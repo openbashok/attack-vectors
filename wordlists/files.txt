@@ -55,8 +55,8 @@ application.yml
 terraform.tfstate
 test.php
 docker-compose.yaml
-web
 sse
+web
 debug.log
 aws.yml
 database.sql
@@ -191,10 +191,10 @@ Dr0v
 about
 api
 update
+welcome.cgi
 .env.sandbox
 index
 sdk
-welcome.cgi
 .env.test.local
 hello.world
 test.hello

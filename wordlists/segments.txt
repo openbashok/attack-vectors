@@ -41,8 +41,8 @@ robots.txt
 .env.dev
 server
 frontend
-storage
 auth
+storage
 config.php
 core
 v2
@@ -134,8 +134,8 @@ uploads
 htdocs
 test.php
 docker-compose.yaml
-images
 sse
+images
 .env:80
 .vscode
 debug.log
@@ -241,13 +241,13 @@ saas
 .env.preprod
 .json
 credentials.xml
+dana-na
 id_rsa
 requirements.txt
 .env.save.1
 .env.staging.local
 .github
 Application
-dana-na
 wp-config.php.backup
 wp-config.php.old
 %00.env
@@ -339,6 +339,7 @@ account
 modules
 pub
 sdk
+welcome.cgi
 workspace
 .env.sandbox
 LogonPoint
@@ -350,7 +351,6 @@ etc
 includes
 index
 logon
-welcome.cgi
 $(pwd)
 .env.test.local
 bdd
@@ -467,6 +467,7 @@ lang
 master
 secrets
 server-status
+url_default
 website
 wordpress
 .env.prod.local
@@ -483,7 +484,6 @@ kyc
 pentest_proof_6c9f30.php
 phpMyAdmin
 task
-url_default
 withMongo
 withPostgres
 wp

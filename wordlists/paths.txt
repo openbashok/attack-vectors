@@ -46,14 +46,14 @@ www/.env
 .env.testing
 core/.env
 security.txt
+mcp/
 prod/.env
 secrets.json
-mcp/
 test.php
 docker-compose.yaml
 html/.env
-storage/.env
 sse
+storage/.env
 storage/logs/laravel.log
 api/.git/config
 .svn/entries
@@ -68,10 +68,10 @@ dev/.env
 env
 settings/.env
 .env.dist
+api/mcp
 database.yml
 old/.env
 v1/.env
-api/mcp
 appsettings.json
 crm/.env
 dump.sql
@@ -432,6 +432,7 @@ web/.env.local
 .env_old
 GponForm/diag_Form
 compose/.env
+dana-na/auth/url_default/welcome.cgi
 instance/config.py
 server-status
 wp-admin/admin-ajax.php
@@ -445,7 +446,6 @@ boaform/admin/formLogin
 config/application.yml
 config/credentials.yml.enc
 config/settings.py
-dana-na/auth/url_default/welcome.cgi
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
