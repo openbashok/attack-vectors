@@ -284,6 +284,7 @@ www/.git/config
 .vscode/sftp.json
 config/app.php
 owa/auth/logon.aspx
+version
 .env.sample
 .git-credentials
 Dr0v
@@ -293,7 +294,6 @@ containers/json
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
-version
 wp-config.php~
 .env.sandbox
 boaform/adminformLogout//boaform/admin/login.asp
@@ -452,6 +452,7 @@ laravel/.env.example
 server-status
 sftp.json
 src/.env.local
+v1
 wp-content/.env
 .dockerenv
 actuator/configprops
@@ -464,7 +465,6 @@ credentials.py
 current/.env
 manager/html
 openapi.json
-v1
 var/www/.env
 wp-config.old
 .env.bak~

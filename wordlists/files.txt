@@ -159,9 +159,9 @@ database.php
 .env~
 admin
 version
+v1
 json
 logon.html
-v1
 HNAP1
 backup.zip
 configuration.php

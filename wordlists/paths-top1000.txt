@@ -286,6 +286,7 @@ www/.git/config
 config/app.php
 containers/json
 owa/auth/logon.aspx
+version
 wp-config.php~
 Dr0v
 admin/.git/config
@@ -295,7 +296,6 @@ docker/.env
 index.html
 server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
-version
 .env.sandbox
 boaform/adminformLogout//boaform/admin/login.asp
 configuration/.env
@@ -453,6 +453,7 @@ laravel/.env.example
 openapi.json
 sftp.json
 src/.env.local
+v1
 .dockerenv
 .netrc
 .ssh/config
@@ -464,7 +465,6 @@ current/.env
 manager/html
 service-account.json
 terraform.tfvars
-v1
 var/www/.env
 vendor/.env
 wp-config.old

@@ -278,9 +278,9 @@ readme.md
 twilio.env
 .env.default
 login.asp
+version
 database.php
 json
-version
 workflows
 .env_sample
 .env~
