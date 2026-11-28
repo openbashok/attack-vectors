@@ -547,6 +547,7 @@ hudson
 portal/redlion
 private/.env
 protected/.env
+static/admin/javascript/hetong.js
 vpn/index.html
 web/
 webpages/login.html
@@ -556,6 +557,7 @@ wp-content/uploads/
 .env.www
 .github/workflows/ci.yml
 .pypirc
+Public/home/js/check.js
 api
 api/.env.production
 api/metrics/run
@@ -586,7 +588,6 @@ sites/all/libraries/mailchimp/.env
 socket.io/?EIO=4&transport=websocket
 solr/admin/cores?action=STATUS&wt=json
 solr/admin/info/system
-static/admin/javascript/hetong.js
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
 wp-config.php.txt
@@ -601,7 +602,6 @@ wp-config.txt
 .npmrc._default
 .ssh/id_ecdsa
 .vscode/.env
-Public/home/js/check.js
 _static/.env
 admin/
 admin/.env.production

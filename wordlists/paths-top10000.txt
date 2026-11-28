@@ -548,6 +548,7 @@ mail/.env
 nginx/.env
 portal/redlion
 protected/.env
+static/admin/javascript/hetong.js
 vpn/index.html
 web/
 webpages/login.html
@@ -561,6 +562,7 @@ wp-content/uploads/
 .env.www
 .github/workflows/ci.yml
 .vscode/.env
+Public/home/js/check.js
 _profiler
 api
 api/metrics/run
@@ -594,7 +596,6 @@ sites/all/libraries/mailchimp/.env
 socket.io/
 solr/admin/cores
 solr/admin/info/system
-static/admin/javascript/hetong.js
 tools/.env
 vpn/js/rdx/core/lang/rdx_en.json.gz
 .env.production.backup
@@ -604,7 +605,6 @@ vpn/js/rdx/core/lang/rdx_en.json.gz
 .gitignore
 .npmrc._default
 .ssh/id_ecdsa
-Public/home/js/check.js
 _static/.env
 admin/
 admin/.env.production
