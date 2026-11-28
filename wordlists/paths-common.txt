@@ -62,13 +62,13 @@ credentials.json
 settings.py
 client/.env
 .env.orig
+api/mcp
 config.php.bak
 database.sql
 dev/.env
 env
 settings/.env
 .env.dist
-api/mcp
 database.yml
 old/.env
 v1/.env
@@ -283,12 +283,12 @@ www/.git/config
 .env.sample
 .git-credentials
 .vscode/sftp.json
+Dr0v
 config/app.php
 containers/json
 owa/auth/logon.aspx
 version
 wp-config.php~
-Dr0v
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/database.yml
@@ -413,6 +413,7 @@ abc8
 api/
 config/config.php
 deploy/.env
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 .env.copy
 .env.tmp
@@ -423,7 +424,6 @@ composer.json
 composer.lock
 docker-compose.override.yml
 docker-compose/.env
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 server/.env.local
 shared/.env
 web/.env.local
