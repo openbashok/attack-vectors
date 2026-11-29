@@ -366,19 +366,19 @@ src/.git/config
 .well-known/pki-validation/update
 HNAP1
 admin/index.html
+api.ipinfo.io:443
 app/.env.local
 config.py
 config/aws.json
 docker-compose.prod.yml
 evox/about
+icanhazip.com:443
 public_html/.env
 .env.test.local
 aab9
-api.ipinfo.io:443
 app/.env.production
 backup/.git/config
 files/
-icanhazip.com:443
 static../.git/config
 wp-config.php.orig
 assets../.git/config
@@ -528,6 +528,7 @@ id_rsa
 local.py
 logon/LogonPoint/tmindex.html
 mailer/.env
+portal/redlion
 sonicui/7/sslvpn-portal/
 wsman
 .env.local.backup
@@ -545,7 +546,6 @@ cron/.env
 env/.env
 hudson
 manager/text/list
-portal/redlion
 private/.env
 protected/.env
 static/admin/javascript/hetong.js

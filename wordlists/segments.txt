@@ -110,9 +110,9 @@ secrets.yml
 settings.json
 services
 system
+portal
 compose
 credentials.json
-portal
 project
 blog
 site
@@ -378,18 +378,18 @@ downloads
 login.htm
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.1
+api.ipinfo.io:443
 evox
+icanhazip.com:443
 id_ed25519
 phpmyadmin
 pki-validation
 qa
 wp-config.php.orig
 aab9
-api.ipinfo.io:443
 backup.tar.gz
 css
 current
-icanhazip.com:443
 openai
 resources
 static..
@@ -596,6 +596,7 @@ login.esp
 mailchimp
 manifest
 mifs
+redlion
 script
 shell
 sslvpn-portal
@@ -626,7 +627,6 @@ php.php
 picture
 protected
 react
-redlion
 refs
 status
 swagger-ui.html

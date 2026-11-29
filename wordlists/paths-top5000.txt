@@ -361,18 +361,18 @@ src/.git/config
 .well-known/pki-validation/update
 HNAP1
 admin/index.html
+api.ipinfo.io:443
 app/.env.production
 config.py
 config/aws.json
 evox/about
+icanhazip.com:443
 public_html/.env
 wp-config.php.orig
 .env.test.local
 aab9
-api.ipinfo.io:443
 backup/.git/config
 files/
-icanhazip.com:443
 static../.git/config
 wp-config.bak
 .git/logs/HEAD
@@ -526,6 +526,7 @@ ews/exchange.asmx
 global-protect/login.esp
 local.py
 logon/LogonPoint/tmindex.html
+portal/redlion
 private/.env
 sonicui/7/sslvpn-portal/
 wp-content/debug.log
@@ -547,7 +548,6 @@ lib/.env
 mail/.env
 manager/text/list
 nginx/.env
-portal/redlion
 protected/.env
 static/admin/javascript/hetong.js
 vpn/index.html
