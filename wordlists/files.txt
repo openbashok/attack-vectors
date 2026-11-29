@@ -53,9 +53,9 @@ secrets.json
 .env.testing
 application.yml
 terraform.tfstate
+sse
 test.php
 docker-compose.yaml
-sse
 web
 debug.log
 metadatauploader

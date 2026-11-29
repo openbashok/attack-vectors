@@ -43,13 +43,13 @@ site/.env
 config.js
 www/.env
 .env.testing
-security.txt
 mcp/
+security.txt
 core/.env
 prod/.env
+sse
 html/.env
 secrets.json
-sse
 docker-compose.yaml
 storage/.env
 test.php
@@ -57,9 +57,9 @@ api/.git/config
 storage/logs/laravel.log
 developmentserver/metadatauploader
 .svn/entries
+api/mcp
 credentials.json
 settings.py
-api/mcp
 client/.env
 env
 settings/.env

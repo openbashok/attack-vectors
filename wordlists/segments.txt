@@ -132,9 +132,9 @@ data
 terraform.tfstate
 uploads
 htdocs
+sse
 test.php
 docker-compose.yaml
-sse
 images
 .env:80
 .vscode
