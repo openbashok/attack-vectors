@@ -217,10 +217,10 @@ cache
 config.dev.php
 google-services.json
 rest
+aaa9
 remote
 .env.sample
 .env.uat
-aaa9
 base
 kubernetes
 library
@@ -306,12 +306,12 @@ php
 config.yml
 wc.db
 %252eenv
+aab8
 aws.json
 testing
 wp-config.php.save
 .htaccess
 Jenkinsfile
-aab8
 containers
 plugins
 update
