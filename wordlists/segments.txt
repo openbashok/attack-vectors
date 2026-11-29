@@ -75,8 +75,8 @@ settings.py
 config.js
 HEAD
 debug
-index.html
 .well-known
+index.html
 tests
 static
 html
@@ -182,10 +182,10 @@ service
 .claude
 .env.live
 sh
+sitemap.xml
 store
 open
 parameters.yml
-sitemap.xml
 health
 node
 web.config

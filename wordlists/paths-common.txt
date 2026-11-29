@@ -39,8 +39,8 @@ _profiler/phpinfo
 server/.env
 admin/.env
 mcp
-site/.env
 .well-known/security.txt
+site/.env
 config.js
 www/.env
 .env.testing
@@ -99,10 +99,10 @@ config.env
 dashboard/.env
 favicon.ico/
 secrets.yml
+sitemap.xml
 staging/.env
 debug.log
 sendgrid.env
-sitemap.xml
 debug/default/view
 portal/.env
 web.config

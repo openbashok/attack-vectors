@@ -93,13 +93,13 @@ backup/.env
 _
 application.yml
 favicon.ico/
+sitemap.xml
 staging/.env
 terraform.tfstate
 config.env
 dashboard/.env
 secrets.yml
 sendgrid.env
-sitemap.xml
 debug.log
 .aws/config
 .env.local.php

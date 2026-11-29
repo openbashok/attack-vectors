@@ -83,8 +83,8 @@ sendgrid.env
 *
 .env.live
 sh
-parameters.yml
 sitemap.xml
+parameters.yml
 open
 web.config
 secrets.env
