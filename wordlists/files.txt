@@ -293,6 +293,7 @@ env.txt
 environ
 main.js
 webui
+x.js
 .env.prev
 .env.saved
 .env.temp
@@ -311,7 +312,6 @@ login.php
 nc_gina_ver.txt
 properties
 wlwmanifest.xml
-x.js
 .remote-sync.json
 Dashboard.jspa
 authLogin.cgi
@@ -863,6 +863,7 @@ login_auth.csp
 login_psw.csp
 login_up.php
 logout
+luci
 main.pl
 manage.php
 master
@@ -1168,7 +1169,6 @@ local.yml
 localstart.cgi
 localstart.html
 localstart.jsp
-luci
 main.asp
 main.aspx
 main.cfm

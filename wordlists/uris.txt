@@ -23,8 +23,8 @@ laravel/.env
 .env.test
 backend/.env
 .env.example
-docker-compose.yml
 .env.staging
+docker-compose.yml
 .env.development
 .gitlab-ci.yml
 info.php
@@ -381,6 +381,7 @@ backup/.git/config
 files/
 static../.git/config
 wp-config.php.orig
+actuator/env
 assets../.git/config
 cgi-bin/login.cgi
 cms/.git/config
@@ -397,7 +398,6 @@ remote/login
 wp-config.bak
 .env.2
 .git/logs/HEAD
-actuator/env
 conf/.env
 config/aws.yml
 secrets.py
@@ -479,6 +479,7 @@ adminer.php
 config.php~
 config.yaml
 dist/.env
+owa/auth/x.js
 service-account.json
 terraform.tfvars
 vendor/.env
@@ -505,7 +506,6 @@ env.txt
 frontend/.env.local
 index.php
 myapp/settings.py
-owa/auth/x.js
 php/.env
 remote/login?lang=en
 .boto
@@ -4128,6 +4128,7 @@ cert.zip
 cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/cstecgi.cgi
+cgi-bin/luci/
 cgi-bin/main.pl
 cgi-bin/nas_sharing.cgi?user=messagebus&passwd=&cmd=15&system=aWQ=
 cgi-bin/network_tools

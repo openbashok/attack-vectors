@@ -13,9 +13,9 @@ get
 ip.cypher.rest:443
 .aws/credentials
 api/.env
-.env.prod
 config/.env
 .env.dev
+.env.prod
 config.json
 phpinfo.php
 .env.backup
@@ -24,8 +24,8 @@ laravel/.env
 .env.test
 backend/.env
 .env.example
-docker-compose.yml
 .env.staging
+docker-compose.yml
 .env.development
 .gitlab-ci.yml
 info.php
@@ -371,12 +371,12 @@ public_html/.env
 wp-config.php.orig
 .env.test.local
 aab9
+actuator/env
 backup/.git/config
 files/
 static../.git/config
 wp-config.bak
 .git/logs/HEAD
-actuator/env
 assets../.git/config
 cgi-bin/login.cgi
 cms/.git/config
@@ -481,6 +481,7 @@ config.php~
 dist/.env
 env.txt
 frontend/.env.local
+owa/auth/x.js
 .boto
 .env.prev
 .env.saved
@@ -505,7 +506,6 @@ env/.env
 id_rsa
 mailer/.env
 myapp/settings.py
-owa/auth/x.js
 php/.env
 .env.prod.local
 .remote-sync.json
@@ -3899,6 +3899,7 @@ cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/account_mgr.cgi
 cgi-bin/cstecgi.cgi
+cgi-bin/luci/
 cgi-bin/main.pl
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
