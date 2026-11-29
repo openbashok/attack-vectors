@@ -55,8 +55,8 @@ lib
 docker
 .env.prod
 assets
-secrets.yaml
 cgi-bin
+secrets.yaml
 demo
 .env.old
 backup
@@ -73,10 +73,10 @@ staging
 .env.development
 settings.py
 config.js
+index.html
 HEAD
 debug
 .well-known
-index.html
 tests
 static
 html
@@ -171,10 +171,10 @@ local
 .kube
 error.log
 application.properties
+login.html
 package.json
 .docker
 apis
-login.html
 package-lock.json
 yarn.lock
 sendgrid.env
@@ -203,6 +203,7 @@ download
 sql
 twilio
 .env.development.local
+aaa9
 mysql.sql
 .config.yaml
 .env.example.php
@@ -217,7 +218,6 @@ cache
 config.dev.php
 google-services.json
 rest
-aaa9
 remote
 .env.sample
 .env.uat
@@ -248,13 +248,13 @@ requirements.txt
 .env.staging.local
 .github
 Application
+login.jsp
 wp-config.php.backup
 wp-config.php.old
 %00.env
 client_secrets.json
 config.ini
 crossdomain.xml
-login.jsp
 sandbox
 sftp.json
 .bedrock
@@ -287,10 +287,10 @@ workflows
 panel
 users
 wp-json
-root
-s3
 +CSCOE+
 logon.html
+root
+s3
 HNAP1
 RDWeb
 backup.zip
@@ -298,6 +298,7 @@ configuration.php
 database
 settings.php
 .htpasswd
+aab8
 packages
 php
 .env.ci
@@ -306,7 +307,6 @@ php
 config.yml
 wc.db
 %252eenv
-aab8
 aws.json
 testing
 wp-config.php.save
@@ -326,6 +326,7 @@ drupal
 .git-credentials
 Dr0v
 Login
+account
 app.php
 autodiscover
 logon.aspx
@@ -335,7 +336,6 @@ wp-config.php~
 wp-includes
 .s3cfg
 LICENSE
-account
 adminformLogout
 modules
 pub
@@ -351,12 +351,13 @@ etc
 includes
 index
 logon
+manage
 $(pwd)
 .env.test.local
 bdd
 console
 hello.world
-manage
+login.cgi
 manager
 solr
 test.hello
@@ -365,7 +366,6 @@ zend
 .env.txt
 backups
 ec
-login.cgi
 master.key
 production
 sftp-config.json
@@ -375,11 +375,11 @@ sftp-config.json
 authorized_keys
 docker-compose.prod.yml
 downloads
+login.htm
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.1
 evox
 id_ed25519
-login.htm
 phpmyadmin
 pki-validation
 qa
@@ -398,6 +398,7 @@ wp-config.bak
 assets..
 db.php
 dist
+doc
 environments
 id_dsa
 media..
@@ -410,7 +411,6 @@ webui
 _next
 deploy
 development
-doc
 docker-compose
 graphql
 local_settings.py
