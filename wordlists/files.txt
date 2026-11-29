@@ -27,9 +27,9 @@ secrets.yaml
 test
 .env.backup
 .env.test
-.env.dist
 get
 ip.cypher.rest:443
+.env.dist
 laravel.log
 .env.development
 settings.py

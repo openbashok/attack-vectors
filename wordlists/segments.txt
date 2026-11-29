@@ -65,9 +65,9 @@ default
 .env.backup
 .env.test
 info
-.env.dist
 get
 ip.cypher.rest:443
+.env.dist
 laravel.log
 staging
 .env.development
