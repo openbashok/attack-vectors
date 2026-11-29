@@ -151,10 +151,10 @@ ws
 .env.production.local
 db
 bin
+*
 .env.orig
 config.php.bak
 site.zip
-*
 appsettings.json
 dump.sql
 examples
@@ -179,10 +179,10 @@ package-lock.json
 yarn.lock
 sendgrid.env
 service
+sitemap.xml
 .claude
 .env.live
 sh
-sitemap.xml
 store
 open
 parameters.yml

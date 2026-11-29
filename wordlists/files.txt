@@ -55,8 +55,8 @@ application.yml
 terraform.tfstate
 sse
 test.php
-docker-compose.yaml
 web
+docker-compose.yaml
 debug.log
 metadatauploader
 aws.yml
@@ -79,11 +79,11 @@ login.html
 package.json
 package-lock.json
 yarn.lock
-sendgrid.env
 *
+sendgrid.env
+sitemap.xml
 .env.live
 sh
-sitemap.xml
 parameters.yml
 open
 web.config
