@@ -41,13 +41,13 @@ mcp
 .well-known/security.txt
 site/.env
 config.js
+mcp/
 www/.env
 .env.testing
-mcp/
 security.txt
 core/.env
-prod/.env
 sse
+prod/.env
 html/.env
 secrets.json
 docker-compose.yaml
@@ -182,6 +182,7 @@ assets/config.json
 bak/.env
 beta/.env
 download/.env
+phpinfo
 saas/.env
 server.key
 temp/.env
@@ -189,7 +190,6 @@ bedrock.env
 credentials.xml
 images/.env
 login/.env
-phpinfo
 static/.env
 tmp/.env
 .env.save.1

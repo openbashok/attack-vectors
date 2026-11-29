@@ -130,9 +130,9 @@ application.yml
 dashboard
 data
 terraform.tfstate
+sse
 uploads
 htdocs
-sse
 test.php
 docker-compose.yaml
 images
