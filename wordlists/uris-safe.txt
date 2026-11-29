@@ -42,9 +42,9 @@ mcp
 site/.env
 config.js
 mcp/
+security.txt
 www/.env
 .env.testing
-security.txt
 core/.env
 sse
 prod/.env
@@ -4493,6 +4493,7 @@ gcp/credentials.json
 gemini/.env_v=18e621119232eb8e
 geoip/
 geoserver/ows_service=WFS_request=GetCapabilities
+geoserver/ows_service=WFS_version=2.0.0_request=GetCapabilities
 geoserver/rest/about/version.json
 geoserver/rest/about/version.json_v=18e6211cd4369a4b
 ghost/

@@ -44,9 +44,9 @@ site/.env
 config.js
 www/.env
 mcp/
+security.txt
 .env.testing
 core/.env
-security.txt
 prod/.env
 secrets.json
 sse

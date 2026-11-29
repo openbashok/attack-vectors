@@ -120,8 +120,8 @@ js
 settings
 administrator
 media
-secrets.json
 geoserver
+secrets.json
 new
 home
 .env.testing
@@ -1589,6 +1589,7 @@ opencode.json
 org
 orientdb-client
 output
+ows
 pMA
 package
 page
@@ -2249,7 +2250,6 @@ original
 out
 outputs
 override-value
-ows
 p.php
 pa
 packed

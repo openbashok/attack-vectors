@@ -44,9 +44,9 @@ site/.env
 config.js
 www/.env
 mcp/
+security.txt
 .env.testing
 core/.env
-security.txt
 prod/.env
 secrets.json
 sse
@@ -2650,6 +2650,7 @@ frontend/react/.env
 frontendfinaltest/.env
 gcloud/credentials.json
 gemini.yml
+geoserver/ows
 geoserver/rest/about/version.json
 geoserver/wfs
 github-connect/.env
@@ -4174,7 +4175,6 @@ gb6mlorz6ohbq2
 gcp/credentials.json
 gemini/.env
 geoip/
-geoserver/ows
 ghost/
 ghost/.env
 ghost/api/admin/

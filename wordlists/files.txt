@@ -884,6 +884,7 @@ openai.config
 openai.js
 openai.yml
 opencode.json
+ows
 parameters.php
 php-info.php
 pi.php
@@ -1186,7 +1187,6 @@ nuxt.config.ts
 openai.config.js
 openai.ts
 openaikey
-ows
 p.php
 pa
 pandora_console

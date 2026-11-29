@@ -42,9 +42,9 @@ mcp
 site/.env
 config.js
 mcp/
+security.txt
 www/.env
 .env.testing
-security.txt
 core/.env
 sse
 prod/.env
