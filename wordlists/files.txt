@@ -161,6 +161,7 @@ version
 .env~
 v1
 logon.html
+update
 json
 HNAP1
 backup.zip
@@ -175,7 +176,6 @@ config.yml
 wc.db
 %252eenv
 aws.json
-update
 wp-config.php.save
 .htaccess
 Jenkinsfile
@@ -347,6 +347,7 @@ id_rsa.pub
 index.jsp
 openai.json
 php.php
+register
 status
 swagger-ui.html
 system
@@ -413,7 +414,6 @@ main.js.map
 models
 private.key
 rdweb
-register
 runtime-env.js
 s3.json
 secrets.toml
@@ -656,6 +656,7 @@ config.dev.json
 config.development.json
 config.prod.json
 connect.cgi
+contact
 credentials.tfrc.json
 data
 db
@@ -670,6 +671,7 @@ execute-solution
 favicon-19fbef86.svg
 favicon-abe32304.png
 firebase.json
+forgot-password
 gemini.env
 geoserver
 header_logo.cgi
@@ -804,7 +806,6 @@ config.php.orig
 config.php.swo
 config.php.swp
 connectionstrings.config
-contact
 databases.yml
 dbadmin
 debug.php
@@ -825,7 +826,6 @@ faspex
 fav.png
 favicon-32x32.png
 fly.toml
-forgot-password
 ftp-settings.json
 fullchain.pem
 gaukingo
@@ -893,6 +893,7 @@ prelogin.esp
 prod.decrypt.private.php
 proxy
 requests
+reset
 route
 rsc
 script
@@ -1184,6 +1185,7 @@ node_modules
 nova
 nsepa_setup.exe
 nuxt.config.ts
+onboarding
 openai.config.js
 openai.ts
 openaikey
@@ -1212,7 +1214,6 @@ readiness
 redis
 redoc
 refs
-reset
 resolve
 runtime-config.js
 s3.js
@@ -1239,11 +1240,13 @@ svs-path-check-nonexistent
 system.php
 system:ping
 token
+two-factor-challenge
 upload.php
 userfiles
 vault.json
 vcs
 vendor
+verify
 wallets
 web.config.bak
 webhook_secret.env

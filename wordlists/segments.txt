@@ -277,6 +277,7 @@ wp-admin
 .npmrc
 config.py
 login.asp
+update
 version
 .env.default
 database.php
@@ -291,7 +292,6 @@ wp-json
 logon.html
 root
 s3
-update
 HNAP1
 RDWeb
 backup.zip
@@ -498,6 +498,7 @@ javascript
 list
 mail
 main.js
+register
 secure
 self
 webclient
@@ -591,6 +592,7 @@ gcp-credentials.json
 heapdump
 id_ecdsa
 jsp
+livewire
 local.py
 login.esp
 mailchimp
@@ -630,7 +632,6 @@ picture
 protected
 react
 refs
-register
 status
 swagger-ui.html
 telescope
@@ -801,7 +802,6 @@ install.php
 integration
 keys.json
 kubeconfig
-livewire
 localhost
 login.js
 route
@@ -1171,6 +1171,7 @@ config.dev.json
 config.development.json
 config.prod.json
 connect.cgi
+contact
 contact-form-7
 controller
 credentials.tfrc.json
@@ -1201,6 +1202,7 @@ films
 firebase.json
 fisdom
 fog
+forgot-password
 ftp
 ftpmaster
 fvt
@@ -1448,7 +1450,6 @@ config.php.orig
 config.php.swo
 config.php.swp
 connectionstrings.config
-contact
 counterwallet
 cpanel
 cryo_project
@@ -1471,6 +1472,7 @@ dotfiles
 e
 e2e
 ec2-user
+email
 embeddings
 env.backup
 env.bak
@@ -1490,7 +1492,6 @@ fhir-api
 firebase
 fly.toml
 fonts
-forgot-password
 ftp-settings.json
 fullchain.pem
 gaukingo
@@ -1595,6 +1596,7 @@ package
 page
 parameters.php
 partymgr
+password
 pbxapi
 php-info.php
 php-my-admin
@@ -1655,6 +1657,7 @@ r
 rabbitmq
 registry
 requests
+reset
 results
 rsc
 runtime
@@ -2078,7 +2081,6 @@ edv-rest
 elasticemail
 elfinder.min.css
 elmah.axd
-email
 empty-values
 env.local.php
 environment.prod.ts
@@ -2240,6 +2242,7 @@ nuxt.config.ts
 oauth
 office
 oldsanta
+onboarding
 openai.config.js
 openai.ts
 openaikey
@@ -2258,7 +2261,6 @@ painel
 pandora_console
 parity
 partner
-password
 password.php
 patchwork
 path
@@ -2316,7 +2318,6 @@ rediscommander
 redoc
 renderer
 repository
-reset
 resolve
 resourcesync
 restapi
@@ -2389,6 +2390,7 @@ train
 trufusionPortal
 ts
 twitter
+two-factor-challenge
 typeScriptIntegrationProject
 uat
 ucs
@@ -2410,6 +2412,7 @@ vault.json
 vc-rest
 vcs
 vercel
+verify
 vicidial
 vm-docker-compose
 vuecli

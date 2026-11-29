@@ -104,6 +104,7 @@ staging/.env
 debug.log
 sendgrid.env
 debug/default/view
+login
 portal/.env
 web.config
 ../.env
@@ -115,7 +116,6 @@ info
 secrets.yaml
 test/.env
 cms/.env
-login
 main/.env
 media/.env
 settings.json
@@ -492,6 +492,7 @@ owa/auth/x.js
 .env_prod
 .github/workflows/deploy.yml
 HNAP1/
+admin
 api/v1/.env
 app.json
 app/config/.env
@@ -511,7 +512,6 @@ php/.env
 .remote-sync.json
 _layouts/15/error.aspx
 actuator/heapdump
-admin
 admin/login.asp
 application-prod.yml
 autodiscover/autodiscover.xml
@@ -660,6 +660,7 @@ lab/.env
 new/.env.production
 private.key
 psnlink/.env
+register
 rest/applinks/1.0/manifest
 root/.env
 scripts/.env
@@ -772,6 +773,7 @@ WebInterface/login.html
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
+admin/login
 admin_login.html
 api/.env.example
 api/shared/config/.env
@@ -847,7 +849,6 @@ pom.xml
 portal/webclient/index.html
 product/.env.staging
 react/.env
-register
 remote
 remote/fgt_lang
 resources/.env
@@ -886,7 +887,6 @@ xampp/.env
 Pipfile.lock
 RDWeb/Pages/
 _netrc
-admin/login
 ads.txt
 ai/site-profile.json
 api/config
@@ -936,6 +936,7 @@ infra/.env
 k8s/.env
 keys.json
 language/en-GB/en-GB.xml
+livewire/update
 login.php
 magento/.env
 mcp.json
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .gemini/settings.json
 .git/.env
 .git/packed-refs
-.gitconfig

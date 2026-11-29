@@ -104,6 +104,7 @@ staging/.env
 debug.log
 sendgrid.env
 debug/default/view
+login
 portal/.env
 web.config
 ../.env
@@ -115,7 +116,6 @@ info
 secrets.yaml
 test/.env
 cms/.env
-login
 main/.env
 media/.env
 settings.json
@@ -492,6 +492,7 @@ owa/auth/x.js
 .env_prod
 .github/workflows/deploy.yml
 HNAP1/
+admin
 api/v1/.env
 app.json
 app/config/.env
@@ -511,7 +512,6 @@ php/.env
 .remote-sync.json
 _layouts/15/error.aspx
 actuator/heapdump
-admin
 admin/login.asp
 application-prod.yml
 autodiscover/autodiscover.xml
@@ -660,6 +660,7 @@ lab/.env
 new/.env.production
 private.key
 psnlink/.env
+register
 rest/applinks/1.0/manifest
 root/.env
 scripts/.env
@@ -772,6 +773,7 @@ WebInterface/login.html
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
+admin/login
 admin_login.html
 api/.env.example
 api/shared/config/.env
@@ -847,7 +849,6 @@ pom.xml
 portal/webclient/index.html
 product/.env.staging
 react/.env
-register
 remote
 remote/fgt_lang
 resources/.env
@@ -886,7 +887,6 @@ xampp/.env
 Pipfile.lock
 RDWeb/Pages/
 _netrc
-admin/login
 ads.txt
 ai/site-profile.json
 api/config
@@ -936,6 +936,7 @@ infra/.env
 k8s/.env
 keys.json
 language/en-GB/en-GB.xml
+livewire/update
 login.php
 magento/.env
 mcp.json
@@ -1166,6 +1167,7 @@ fileserver/.env
 films/.env
 firebase.json
 fog/management/index.php
+forgot-password
 framework/.env
 front-app/.env
 front-empathy/.env
@@ -1511,6 +1513,7 @@ aspera/faspex/
 assets/app.js
 assets/index.min.js
 auth/config.json
+auth/login
 aws-codecommit
 aws-secret.yaml
 aws/config.json
@@ -1578,6 +1581,7 @@ config/secrets/prod/prod.decrypt.private.php
 config/sendgrid.json
 config/storage.yml
 connectionstrings.config
+contact
 core/persistence/.env
 counterwallet/.env
 cpanel/.env
@@ -1643,7 +1647,6 @@ fhir-api/.env
 fixtures/blocks/.env
 fixtures/kitchensink/.env
 fly.toml
-forgot-password
 frontend/vue/.env
 ftp-settings.json
 fullchain.pem
@@ -1697,7 +1700,6 @@ lcomernbootcamp/projbackend/.env
 leafer-app/.env
 legacy/.env
 linux/.env
-livewire/update
 local.settings.json
 localsettings.php.bak
 login.do
@@ -1747,6 +1749,7 @@ owa/auth/errorFE.aspx
 packages/web/.env
 pages/.env
 partymgr/control/main
+password/reset
 php-info.php
 php-my-admin/index.php
 php-myadmin/index.php
