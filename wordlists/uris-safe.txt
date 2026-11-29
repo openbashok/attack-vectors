@@ -54,8 +54,8 @@ docker-compose.yaml
 storage/.env
 test.php
 api/.git/config
-storage/logs/laravel.log
 developmentserver/metadatauploader
+storage/logs/laravel.log
 .svn/entries
 api/mcp
 credentials.json
@@ -85,10 +85,10 @@ db.sql
 .env.php
 .kube/config
 site.zip
+_
 package-lock.json
 package.json
 yarn.lock
-_
 application/.env
 backup/.env
 sitemap.xml
@@ -3088,6 +3088,7 @@ users/config.env
 usr/.env
 v1/.env.example
 v1/graphql
+v2
 v2/.env.example
 var/backup/.env
 var/log/nginx/error.log
@@ -5420,7 +5421,6 @@ v1/kv/_recurse=true
 v1/mapOverlay
 v1/system/status
 v1/system/version
-v2
 v2/graphql
 v2/keys/_recursive=true
 v2/users

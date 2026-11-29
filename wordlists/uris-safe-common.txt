@@ -54,8 +54,8 @@ docker-compose.yaml
 storage/.env
 test.php
 api/.git/config
-storage/logs/laravel.log
 developmentserver/metadatauploader
+storage/logs/laravel.log
 .svn/entries
 api/mcp
 credentials.json
@@ -85,10 +85,10 @@ db.sql
 .env.php
 .kube/config
 site.zip
+_
 package-lock.json
 package.json
 yarn.lock
-_
 application/.env
 backup/.env
 sitemap.xml

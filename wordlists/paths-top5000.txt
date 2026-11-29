@@ -54,9 +54,9 @@ test.php
 docker-compose.yaml
 html/.env
 storage/.env
+developmentserver/metadatauploader
 storage/logs/laravel.log
 api/.git/config
-developmentserver/metadatauploader
 .svn/entries
 api/mcp
 credentials.json
@@ -88,10 +88,10 @@ site.zip
 .env.php
 backup/.env
 package.json
+*
 application/.env
 package-lock.json
 yarn.lock
-*
 application.yml
 sitemap.xml
 terraform.tfstate
@@ -3110,6 +3110,7 @@ usr/.env
 utils/.env
 v1/.env.example
 v1/graphql
+v2
 v2/.env.example
 var/backup/.env
 var/log/nginx/error.log
@@ -4939,7 +4940,6 @@ v1/kv/
 v1/mapOverlay
 v1/system/status
 v1/system/version
-v2
 v2/graphql
 v2/keys/
 v2/users

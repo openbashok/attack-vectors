@@ -57,8 +57,8 @@ sse
 test.php
 web
 docker-compose.yaml
-debug.log
 metadatauploader
+debug.log
 aws.yml
 database.sql
 entries
@@ -77,9 +77,9 @@ error.log
 application.properties
 login.html
 package.json
+*
 package-lock.json
 yarn.lock
-*
 sendgrid.env
 sitemap.xml
 .env.live
@@ -599,6 +599,7 @@ site-profile.json
 terraform.tfvars.json
 trace
 user
+v2
 %2F.env
 *.auto.tfvars
 ..%2f..%2f..%2f..%2f.env
@@ -717,7 +718,6 @@ template.yaml
 transparentpix.gif
 updates
 userInfos
-v2
 values.yaml
 vpn
 vpntunnel

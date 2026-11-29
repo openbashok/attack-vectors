@@ -43,9 +43,9 @@ server
 frontend
 auth
 storage
+v2
 config.php
 core
-v2
 .env.save
 app_dev.php
 security.txt
@@ -135,14 +135,14 @@ uploads
 htdocs
 test.php
 docker-compose.yaml
+developmentserver
 images
+metadatauploader
 .env:80
 .vscode
 boaform
 debug.log
-developmentserver
 main
-metadatauploader
 aws.yml
 database.sql
 entries
@@ -150,8 +150,8 @@ user
 ws
 .env.production.local
 db
-bin
 *
+bin
 .env.orig
 config.php.bak
 site.zip
