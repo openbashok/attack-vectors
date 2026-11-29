@@ -4,9 +4,9 @@ phpunit
 src
 .git
 eval-stdin.php
+api
 PHP
 Util
-api
 vendor
 favicon.ico
 index.php

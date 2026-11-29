@@ -400,6 +400,7 @@ ws
 .circleci/config.yml
 .ssh/authorized_keys
 .vscode/settings.json
+api/
 backend/.env.local
 backup.zip
 downloads/
@@ -410,7 +411,6 @@ www.zip
 RDWeb
 abc6
 abc8
-api/
 config/config.php
 deploy/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application

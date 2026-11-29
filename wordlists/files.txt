@@ -184,12 +184,12 @@ swagger.json
 config.inc.php
 .git-credentials
 Dr0v
+api
 app.php
 logon.aspx
 wp-config.php~
 .s3cfg
 about
-api
 update
 welcome.cgi
 .env.sandbox

@@ -403,6 +403,7 @@ config/aws.yml
 secrets.py
 ws
 .vscode/settings.json
+api/
 api/.env.local
 backend/.env.local
 backup.tar.gz
@@ -413,7 +414,6 @@ local_settings.py
 RDWeb
 abc6
 abc8
-api/
 backup.zip
 config/config.php
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
