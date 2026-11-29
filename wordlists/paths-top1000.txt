@@ -392,6 +392,7 @@ media/.git/config
 project/.git/config
 pub/
 .env.2
+api/
 api/.env.local
 backup.tar.gz
 local_settings.py
@@ -400,7 +401,6 @@ ws
 .circleci/config.yml
 .ssh/authorized_keys
 .vscode/settings.json
-api/
 backend/.env.local
 backup.zip
 downloads/

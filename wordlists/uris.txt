@@ -398,12 +398,12 @@ remote/login
 wp-config.bak
 .env.2
 .git/logs/HEAD
+api/
 conf/.env
 config/aws.yml
 secrets.py
 ws
 .vscode/settings.json
-api/
 api/.env.local
 backend/.env.local
 backup.tar.gz
