@@ -93,18 +93,18 @@ package-lock.json
 yarn.lock
 application.yml
 terraform.tfstate
+*
 .aws/config
 config.env
 dashboard/.env
 favicon.ico/
 secrets.yml
 staging/.env
-*
 debug.log
 sendgrid.env
+sitemap.xml
 debug/default/view
 portal/.env
-sitemap.xml
 web.config
 ../.env
 .env.local.php
@@ -945,6 +945,7 @@ openapi.yaml
 packages/.env
 parameters.yml
 phpmyadmin/config.inc.php
+portal/
 public/.env.bak
 public/.env.dev
 public/.env.dist
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .gitconfig
 .gitlab/.env
 .hg/
-.hg/hgrc

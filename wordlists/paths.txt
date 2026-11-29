@@ -93,18 +93,18 @@ package-lock.json
 yarn.lock
 application.yml
 terraform.tfstate
+*
 .aws/config
 config.env
 dashboard/.env
 favicon.ico/
 secrets.yml
 staging/.env
-*
 debug.log
 sendgrid.env
+sitemap.xml
 debug/default/view
 portal/.env
-sitemap.xml
 web.config
 ../.env
 .env.local.php
@@ -945,6 +945,7 @@ openapi.yaml
 packages/.env
 parameters.yml
 phpmyadmin/config.inc.php
+portal/
 public/.env.bak
 public/.env.dev
 public/.env.dist
@@ -1243,7 +1244,6 @@ phpMyAdmin/index.php
 phpmyadmin
 pma
 pma/index.php
-portal/
 portal/.env.local
 preview/.env
 private.pem
@@ -2381,6 +2381,7 @@ assets/credentials.json
 assets/favicon.png
 assets/index.js.map
 assets/js/config.js
+awcuser/cgi-bin/vcs
 aws-bedrock.config
 aws-bedrock.env
 aws-bedrock.json
@@ -3811,7 +3812,6 @@ auth/login
 auth/signin
 auth/v1/health
 authpoint/
-awcuser/cgi-bin/vcs
 aws-bedrock/.env
 aws-codecommit/
 azure-credentials.json
@@ -4563,6 +4563,7 @@ password.php
 password/reset
 payments/%2eenv
 paypal.env
+pbxapi/authenticate
 perplexity/.env
 photo/webapi/query.php
 php%252ephp

@@ -90,17 +90,17 @@ package.json
 yarn.lock
 application/.env
 backup/.env
+*
 application.yml
 favicon.ico/
 staging/.env
 terraform.tfstate
-*
 config.env
 dashboard/.env
 secrets.yml
 sendgrid.env
-debug.log
 sitemap.xml
+debug.log
 .aws/config
 .env.local.php
 info
@@ -934,6 +934,7 @@ nuxt/.env
 packages/.env
 parameters.yml
 phpmyadmin/config.inc.php
+portal/
 public/.env.bak
 public/.env.dev
 public/.env.dist
@@ -1210,7 +1211,6 @@ packages/api/.env
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
-portal/
 portal/.env.local
 preview/.env
 prod/.env.local

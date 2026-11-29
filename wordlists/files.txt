@@ -80,12 +80,12 @@ login.html
 package-lock.json
 yarn.lock
 sendgrid.env
+*
 .env.live
 sh
-*
 parameters.yml
-open
 sitemap.xml
+open
 web.config
 secrets.env
 env.json
@@ -585,6 +585,7 @@ meta
 next.config.js
 openapi.yaml
 phpmyadmin
+portal
 query
 register
 routes
@@ -694,7 +695,6 @@ org.geoserver.web.AboutGeoServerPage
 packed-refs
 param.cgi
 passwd
-portal
 private.pem
 production.json
 rm-logo_small.png
@@ -1241,6 +1241,7 @@ token
 upload.php
 userfiles
 vault.json
+vcs
 vendor
 wallets
 web.config.bak

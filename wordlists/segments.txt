@@ -112,9 +112,9 @@ services
 system
 compose
 credentials.json
+portal
 project
 blog
-portal
 site
 js
 settings
@@ -154,10 +154,10 @@ bin
 .env.orig
 config.php.bak
 site.zip
+*
 appsettings.json
 dump.sql
 examples
-*
 backup.sql
 db.sql
 docs
@@ -185,9 +185,9 @@ sh
 store
 open
 parameters.yml
+sitemap.xml
 health
 node
-sitemap.xml
 web.config
 secrets.env
 v3
@@ -1591,6 +1591,7 @@ package
 page
 parameters.php
 partymgr
+pbxapi
 php-info.php
 php-my-admin
 phpMyAdmin-4.9.10-all-languages
@@ -1970,6 +1971,7 @@ aries-js-worker
 assembly
 asset_img
 autoload.php
+awcuser
 aws-bedrock.config
 aws-bedrock.env
 aws-bedrock.json
@@ -2258,7 +2260,6 @@ partner
 password.php
 patchwork
 path
-pbxapi
 pbxcore
 persistence.xml
 php-apache
@@ -2404,6 +2405,7 @@ validate-sso
 validation
 vault.json
 vc-rest
+vcs
 vercel
 vicidial
 vm-docker-compose
