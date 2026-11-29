@@ -254,9 +254,9 @@ twilio.env
 .npmrc
 .env.default
 config.php
+admin/config.php
 +CSCOE+/logon.html
 .env_sample
-admin/config.php
 .env_
 aab8
 .env.config
@@ -279,11 +279,11 @@ config/database.php
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.ci
+Dr0v
 version
 www/.git/config
 .env.secret
 .vscode/sftp.json
-Dr0v
 config/app.php
 owa/auth/logon.aspx
 .env.sample

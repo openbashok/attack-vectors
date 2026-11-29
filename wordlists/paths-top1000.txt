@@ -252,9 +252,9 @@ twilio.env
 .npmrc
 .env.default
 config.php
+admin/config.php
 .env_sample
 +CSCOE+/logon.html
-admin/config.php
 .env~
 .env.uat
 .htpasswd
@@ -279,12 +279,12 @@ config/database.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.ci
 .env.secret
+Dr0v
 version
 www/.git/config
 .env.sample
 .git-credentials
 .vscode/sftp.json
-Dr0v
 config/app.php
 containers/json
 index.html

@@ -26,9 +26,9 @@ secrets.yaml
 .env.old
 test
 .env.backup
-.env.test
 get
 ip.cypher.rest:443
+.env.test
 .env.dist
 laravel.log
 .env.development
@@ -182,10 +182,10 @@ Jenkinsfile
 .%65%6e%76
 swagger.json
 .env.secret
+Dr0v
 api
 config.inc.php
 .git-credentials
-Dr0v
 app.php
 logon.aspx
 wp-config.php~

@@ -42,9 +42,9 @@ robots.txt
 server
 frontend
 auth
+config.php
 storage
 v2
-config.php
 core
 .env.save
 app_dev.php
@@ -63,10 +63,10 @@ env
 backup
 .env.backup
 default
-.env.test
-info
 get
 ip.cypher.rest:443
+.env.test
+info
 .env.dist
 laravel.log
 staging
@@ -74,9 +74,9 @@ staging
 settings.py
 config.js
 index.html
+.well-known
 HEAD
 debug
-.well-known
 tests
 static
 html
@@ -321,10 +321,10 @@ about
 mysql
 swagger.json
 .env.secret
+Dr0v
 config.inc.php
 drupal
 .git-credentials
-Dr0v
 Login
 account
 app.php
