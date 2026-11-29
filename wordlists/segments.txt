@@ -95,9 +95,9 @@ beta
 apps
 sendgrid
 .gitlab-ci.yml
+actuator
 tmp
 ..
-actuator
 shared
 log
 old
@@ -184,9 +184,9 @@ sitemap.xml
 .env.live
 sh
 store
+health
 open
 parameters.yml
-health
 node
 web.config
 secrets.env
@@ -322,13 +322,13 @@ mysql
 swagger.json
 .env.secret
 Dr0v
+autodiscover
 config.inc.php
 drupal
 .git-credentials
 Login
 account
 app.php
-autodiscover
 logon.aspx
 public_html
 sites
@@ -428,6 +428,7 @@ abc6
 abc8
 api-docs
 auth.json
+autodiscover.json
 ecp
 exporttool
 microsoft.exchange.ediscovery.exporttool.application
@@ -442,7 +443,6 @@ terraform.tfvars
 Gemfile.lock
 abc7
 anthropic
-autodiscover.json
 composer.json
 composer.lock
 config.yaml
@@ -753,6 +753,7 @@ rdweb
 runtime-env.js
 s3.json
 secrets.toml
+setup.cgi
 sslvpn_logon.shtml
 stag
 swagger-ui
@@ -770,6 +771,7 @@ HostCheckerInstaller.osx
 WEB-INF
 Web
 _catalog
+app-ads.txt
 aws-ses.json
 backup.tar
 bitbucket-pipelines.yml
@@ -805,7 +807,6 @@ kubeconfig
 localhost
 login.js
 route
-setup.cgi
 setup.php
 sign_in
 signin
@@ -862,7 +863,6 @@ WebServers.xml
 admin_login.html
 ai
 api_key.txt
-app-ads.txt
 app.min.js
 appliance
 auth1.html

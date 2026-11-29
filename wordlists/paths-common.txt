@@ -298,10 +298,10 @@ docker/.env
 server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
+actuator/health
 configuration/.env
 sdk
 .docker/config.json
-actuator/health
 database/.env
 hello.world
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -411,6 +411,7 @@ www.zip
 RDWeb
 abc6
 abc8
+autodiscover/autodiscover.json
 config/config.php
 deploy/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -419,7 +420,6 @@ terraform.tfstate.backup
 .env.tmp
 Gemfile.lock
 abc7
-autodiscover/autodiscover.json
 composer.json
 composer.lock
 docker-compose.override.yml
@@ -664,6 +664,7 @@ register
 rest/applinks/1.0/manifest
 root/.env
 scripts/.env
+setup.cgi
 sources/.env
 sslvpn_logon.shtml
 swagger-ui.html
@@ -682,6 +683,7 @@ admin/modules/framework/amp_conf/var/www/html/admin/config.php
 administrator/
 api-docs
 api/.env.staging
+app-ads.txt
 app.js
 app/.env.example
 aws-ses.json
@@ -724,7 +726,6 @@ rest/.env
 s3/bucket.env
 script/.env
 server/.env.production
-setup.cgi
 setup.php
 solr/
 sonicui/7/login/
@@ -783,7 +784,6 @@ api/sonicos/tfa
 api/v1/validate/code
 api/v2/cmdb/system/admin
 api/v2/cmdb/system/admin/admin
-app-ads.txt
 appliance
 auth
 auth/admin

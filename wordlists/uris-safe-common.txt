@@ -298,12 +298,12 @@ server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 wp-config.php_
 .env.sandbox
+actuator/health
 config/database.yml
 configuration/.env
 docker/.env
 sdk
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
-actuator/health
 database/.env
 hello.world_%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php_-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
@@ -414,6 +414,7 @@ local_settings.py
 RDWeb
 abc6
 abc8
+autodiscover/autodiscover.json_@zdi/Powershell
 backup.zip
 config/config.php
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -425,7 +426,6 @@ www.zip
 .ssh/id_ed25519
 Gemfile.lock
 abc7
-autodiscover/autodiscover.json_@zdi/Powershell
 composer.json
 composer.lock
 deploy/.env
@@ -675,6 +675,7 @@ admin/modules/framework/amp_conf/var/www/html/admin/config.php
 administrator/
 api/.env.staging
 api/config.env
+app-ads.txt
 app/.env.example
 aws-ses.json
 aws.json
@@ -775,7 +776,6 @@ api/sonicos/tfa
 api/v1/validate/code
 api/v2/cmdb/system/admin
 api/v2/cmdb/system/admin/admin
-app-ads.txt
 app.js
 appliance
 auth

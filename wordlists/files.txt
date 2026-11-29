@@ -116,11 +116,11 @@ app.log
 .env.preprod
 .json
 credentials.xml
+health
 id_rsa
 requirements.txt
 .env.save.1
 .env.staging.local
-health
 login.jsp
 logs
 wp-config.php.backup
@@ -236,6 +236,7 @@ abc8
 api-docs
 auth
 auth.json
+autodiscover.json
 microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 terraform.tfvars
@@ -244,7 +245,6 @@ terraform.tfvars
 .env_old
 Gemfile.lock
 abc7
-autodiscover.json
 composer.json
 composer.lock
 config.yaml
@@ -417,6 +417,7 @@ rdweb
 runtime-env.js
 s3.json
 secrets.toml
+setup.cgi
 sslvpn_logon.shtml
 telescope
 welcome
@@ -428,6 +429,7 @@ www.tar.gz
 HostCheckerInstaller.osx
 Pages
 _catalog
+app-ads.txt
 aws-ses.json
 backup.tar
 bitbucket-pipelines.yml
@@ -451,7 +453,6 @@ kubeconfig
 lang
 login.js
 remote
-setup.cgi
 setup.php
 sign_in
 signin
@@ -486,7 +487,6 @@ RASHTML5Gateway
 WebServers.xml
 admin_login.html
 api_key.txt
-app-ads.txt
 app.min.js
 appliance
 auth1.html
