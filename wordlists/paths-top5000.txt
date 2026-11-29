@@ -56,8 +56,8 @@ sse
 storage/.env
 storage/logs/laravel.log
 api/.git/config
-.svn/entries
 developmentserver/metadatauploader
+.svn/entries
 credentials.json
 settings.py
 client/.env
@@ -82,8 +82,8 @@ backup.sql
 htdocs/.env
 .env.json
 db.sql
-.kube/config
 geoserver/web/
+.kube/config
 site.zip
 .env.php
 backup/.env
@@ -351,6 +351,7 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.local
 config.inc.php
 docker-compose.prod.yml
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 .docker/.env
 .env.1
@@ -364,7 +365,6 @@ login.htm
 login.jsp
 manage/account/login
 public_html/.env
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 wp-config.php.orig
 .env.test.local
 aab9

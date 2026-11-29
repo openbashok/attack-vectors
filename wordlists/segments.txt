@@ -121,8 +121,8 @@ settings
 administrator
 media
 secrets.json
-new
 geoserver
+new
 home
 .env.testing
 application
@@ -139,12 +139,12 @@ images
 .env:80
 .vscode
 debug.log
+developmentserver
 main
+metadatauploader
 aws.yml
 database.sql
-developmentserver
 entries
-metadatauploader
 user
 ws
 .env.production.local
@@ -375,6 +375,7 @@ sftp-config.json
 authorized_keys
 docker-compose.prod.yml
 downloads
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.1
 evox
 id_ed25519
@@ -382,7 +383,6 @@ login.htm
 phpmyadmin
 pki-validation
 qa
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
 aab9
 api.ipinfo.io:443

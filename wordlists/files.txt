@@ -58,10 +58,10 @@ docker-compose.yaml
 sse
 web
 debug.log
+metadatauploader
 aws.yml
 database.sql
 entries
-metadatauploader
 .env.production.local
 .env.orig
 config.php.bak
@@ -206,10 +206,10 @@ sftp-config.json
 .travis.yml
 authorized_keys
 docker-compose.prod.yml
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.1
 id_ed25519
 login.htm
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
 aab9
 api.ipinfo.io:443
