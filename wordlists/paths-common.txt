@@ -128,6 +128,7 @@ project/.env
 app_dev.php/_profiler/open
 demo/.env
 home/.env
+login
 secrets.env
 test
 .config.yaml
@@ -148,7 +149,6 @@ config.dev.php
 config/.env.php
 google-services.json
 info/
-login
 mysql.sql
 phpinfo/
 sendgrid/.env
@@ -290,6 +290,7 @@ owa/auth/logon.aspx
 version
 wp-config.php~
 admin/.git/config
+boaform/adminformLogout//boaform/admin/login.asp
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/database.yml
 docker/.env
@@ -297,7 +298,6 @@ index.html
 server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
-boaform/adminformLogout//boaform/admin/login.asp
 configuration/.env
 sdk
 .docker/config.json

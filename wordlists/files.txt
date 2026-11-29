@@ -152,8 +152,8 @@ tmp
 twilio.env
 .npmrc
 config.py
-.env.default
 login.asp
+.env.default
 database.php
 .env_sample
 .env~

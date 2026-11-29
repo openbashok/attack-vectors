@@ -159,6 +159,7 @@ app/config/parameters.yml
 auth/.env
 env.json
 google-services.json
+login
 store/.env
 uploads/.env
 api/v2/.env
@@ -167,7 +168,6 @@ base/.env
 bot/.env
 docs/.env
 library/.env
-login
 .env.development.local
 .env.stage
 administrator/.env
@@ -289,6 +289,7 @@ version
 .env.sample
 .git-credentials
 admin/.git/config
+boaform/adminformLogout//boaform/admin/login.asp
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 containers/json
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
@@ -296,7 +297,6 @@ server/.git/config
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 wp-config.php~
 .env.sandbox
-boaform/adminformLogout//boaform/admin/login.asp
 config/database.yml
 configuration/.env
 docker/.env
