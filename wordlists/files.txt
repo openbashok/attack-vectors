@@ -275,6 +275,7 @@ pentest_proof_6c9f30.php
 adminer.php
 credentials.py
 html
+list
 wp-config.old
 .env.bak~
 .env.new
@@ -290,7 +291,6 @@ credentials.yml
 env.js
 env.txt
 environ
-list
 main.js
 webui
 .env.prev

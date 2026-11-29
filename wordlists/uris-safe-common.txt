@@ -544,6 +544,7 @@ credentials.yml
 cron/.env
 env/.env
 hudson
+manager/text/list
 portal/redlion
 private/.env
 protected/.env
@@ -577,7 +578,6 @@ health/liveliness
 lib/.env
 logon/LogonPoint/index.html
 mail/.env
-manager/text/list
 nginx/.env
 owa/
 panel/.env

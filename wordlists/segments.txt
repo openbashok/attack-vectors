@@ -357,6 +357,7 @@ bdd
 console
 hello.world
 manage
+manager
 solr
 test.hello
 yii
@@ -365,7 +366,6 @@ zend
 backups
 ec
 login.cgi
-manager
 master.key
 production
 sftp-config.json
@@ -495,6 +495,7 @@ amp_conf
 common
 credentials.py
 javascript
+list
 mail
 main.js
 secure
@@ -521,7 +522,6 @@ environ
 global-protect
 img
 libraries
-list
 market
 proc
 run
@@ -631,6 +631,7 @@ refs
 status
 swagger-ui.html
 telescope
+text
 wp-config.php.swp
 wp-config.php.txt
 wp-config.txt
@@ -668,7 +669,6 @@ routes
 socket.io
 sslvpn
 template
-text
 themes
 ubuntu
 versions

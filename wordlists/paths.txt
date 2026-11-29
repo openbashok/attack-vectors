@@ -545,6 +545,7 @@ graphql
 hudson
 lib/.env
 mail/.env
+manager/text/list
 nginx/.env
 portal/redlion
 protected/.env
@@ -583,7 +584,6 @@ human.aspx
 kyc/.env
 laravel/core/.env
 logon/LogonPoint/index.html
-manager/text/list
 new/.env.local
 new/.env.staging
 owa/
