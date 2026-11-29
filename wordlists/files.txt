@@ -154,13 +154,13 @@ twilio.env
 config.py
 login.asp
 .env.default
+admin
 database.php
+version
 .env_sample
 .env~
-admin
-version
-logon.html
 v1
+logon.html
 json
 HNAP1
 backup.zip
@@ -175,6 +175,7 @@ config.yml
 wc.db
 %252eenv
 aws.json
+update
 wp-config.php.save
 .htaccess
 Jenkinsfile
@@ -190,7 +191,6 @@ logon.aspx
 wp-config.php~
 .s3cfg
 about
-update
 welcome.cgi
 .env.sandbox
 index
@@ -217,6 +217,7 @@ aab9
 backup.tar.gz
 files
 wp-config.bak
+ws
 RDWeb
 db.php
 id_dsa
@@ -226,7 +227,6 @@ pub
 .env.docker
 local_settings.py
 secrets.py
-ws
 downloads
 index.js
 openapi.json
@@ -328,7 +328,9 @@ id_ecdsa
 local.py
 login.esp
 manifest
+raw
 redlion
+socket.io
 sslvpn-portal
 tmindex.html
 wp-json
@@ -371,10 +373,8 @@ human.aspx
 liveliness
 login.aspx
 owa
-raw
 rdx_en.json.gz
 run
-socket.io
 .env.production.backup
 .env.zip
 .git
@@ -413,6 +413,7 @@ main.js.map
 models
 private.key
 rdweb
+register
 runtime-env.js
 s3.json
 secrets.toml
@@ -587,7 +588,6 @@ openapi.yaml
 phpmyadmin
 portal
 query
-register
 routes
 s3_config.json
 sample.env
@@ -804,6 +804,7 @@ config.php.orig
 config.php.swo
 config.php.swp
 connectionstrings.config
+contact
 databases.yml
 dbadmin
 debug.php
@@ -824,6 +825,7 @@ faspex
 fav.png
 favicon-32x32.png
 fly.toml
+forgot-password
 ftp-settings.json
 fullchain.pem
 gaukingo
@@ -1096,7 +1098,6 @@ config.dev.env
 config.exp
 config.ts
 configs.json
-contact
 context.xml
 credentials-for-node
 credentials.env
@@ -1129,7 +1130,6 @@ executions
 fast_setting_wifi_set
 fetch
 filesvr.dn
-forgot-password
 function
 gemini.yml
 global.asax
@@ -1212,6 +1212,7 @@ readiness
 redis
 redoc
 refs
+reset
 resolve
 runtime-config.js
 s3.js

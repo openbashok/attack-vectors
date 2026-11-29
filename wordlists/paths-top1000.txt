@@ -19,8 +19,8 @@ config/.env
 config.json
 phpinfo.php
 .env.backup
-laravel/.env
 .env.old
+laravel/.env
 .env.test
 backend/.env
 .env.example
@@ -115,6 +115,7 @@ info
 secrets.yaml
 test/.env
 cms/.env
+login
 main/.env
 media/.env
 settings.json
@@ -123,7 +124,6 @@ blog/.env
 local/.env
 apps/.env
 laravel.log
-login
 new/.env
 project/.env
 aaa9
@@ -279,6 +279,7 @@ config/database.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.ci
 .env.secret
+version
 www/.git/config
 .env.sample
 .git-credentials
@@ -288,7 +289,6 @@ config/app.php
 containers/json
 index.html
 owa/auth/logon.aspx
-version
 wp-config.php~
 admin/.git/config
 boaform/adminformLogout//boaform/admin/login.asp
@@ -376,6 +376,7 @@ backup/.git/config
 files/
 static../.git/config
 wp-config.bak
+ws
 .git/logs/HEAD
 assets../.git/config
 cgi-bin/login.cgi
@@ -397,7 +398,6 @@ api/.env.local
 backup.tar.gz
 local_settings.py
 secrets.py
-ws
 .circleci/config.yml
 .ssh/authorized_keys
 .vscode/settings.json
@@ -435,6 +435,7 @@ compose/.env
 dana-na/auth/url_default/welcome.cgi
 instance/config.py
 server-status
+v1
 wp-admin/admin-ajax.php
 wp-content/.env
 .env.yaml
@@ -453,7 +454,6 @@ laravel/.env.example
 openapi.json
 sftp.json
 src/.env.local
-v1
 .dockerenv
 .netrc
 .ssh/config
@@ -511,6 +511,7 @@ php/.env
 .remote-sync.json
 _layouts/15/error.aspx
 actuator/heapdump
+admin
 admin/login.asp
 application-prod.yml
 autodiscover/autodiscover.xml
@@ -528,6 +529,8 @@ local.py
 logon/LogonPoint/tmindex.html
 portal/redlion
 private/.env
+raw
+socket.io/
 sonicui/7/sslvpn-portal/
 wp-content/debug.log
 wsman
@@ -536,7 +539,6 @@ wsman
 .yarnrc.yml
 127.0.0.1:801
 ReportServer
-admin
 api/.env.production
 api/settings
 app/etc/env.php
@@ -590,10 +592,8 @@ owa/
 panel/.env
 php.php
 production/.env
-raw
 root/.aws/credentials
 sites/all/libraries/mailchimp/.env
-socket.io/
 solr/admin/cores
 solr/admin/info/system
 tools/.env
@@ -847,6 +847,7 @@ pom.xml
 portal/webclient/index.html
 product/.env.staging
 react/.env
+register
 remote
 remote/fgt_lang
 resources/.env
@@ -885,6 +886,7 @@ xampp/.env
 Pipfile.lock
 RDWeb/Pages/
 _netrc
+admin/login
 ads.txt
 ai/site-profile.json
 api/config
@@ -996,5 +998,3 @@ $(pwd)/terraform.tfvars
 .git/.env
 .git/packed-refs
 .gitconfig
-.gitlab/.env
-.hg/

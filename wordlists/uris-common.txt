@@ -18,8 +18,8 @@ config/.env
 config.json
 phpinfo.php
 .env.backup
-laravel/.env
 .env.old
+laravel/.env
 .env.test
 backend/.env
 .env.example
@@ -120,6 +120,7 @@ secrets.yaml
 settings.json
 laravel.log
 local/.env
+login
 project/.env
 aaa9
 app_dev.php/_profiler/open?file=app/config/parameters.yml
@@ -147,7 +148,6 @@ assets/.env
 config.dev.php
 config/.env.php
 info/
-login
 mysql.sql
 phpinfo/
 sendgrid/.env
@@ -279,13 +279,13 @@ config/database.php
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.ci
+version
 www/.git/config
 .env.secret
 .vscode/sftp.json
 Dr0v
 config/app.php
 owa/auth/logon.aspx
-version
 .env.sample
 .git-credentials
 admin/.git/config
@@ -381,6 +381,7 @@ backup/.git/config
 files/
 static../.git/config
 wp-config.php.orig
+ws
 actuator/env
 assets../.git/config
 cgi-bin/login.cgi
@@ -402,7 +403,6 @@ api/
 conf/.env
 config/aws.yml
 secrets.py
-ws
 .vscode/settings.json
 api/.env.local
 backend/.env.local
@@ -442,6 +442,7 @@ compose/.env
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 instance/config.py
+v1
 .env.yaml
 .env_backup
 .yarnrc
@@ -452,7 +453,6 @@ laravel/.env.example
 server-status
 sftp.json
 src/.env.local
-v1
 wp-content/.env
 .dockerenv
 actuator/configprops
@@ -513,6 +513,7 @@ remote/login?lang=en
 .github/workflows/deploy.yml
 .remote-sync.json
 _layouts/15/error.aspx
+admin
 admin/login.asp
 app/settings.py
 autodiscover/autodiscover.xml
@@ -529,6 +530,8 @@ local.py
 logon/LogonPoint/tmindex.html
 mailer/.env
 portal/redlion
+raw
+socket.io/?EIO=4&transport=websocket
 sonicui/7/sslvpn-portal/
 wsman
 .env.local.backup
@@ -536,7 +539,6 @@ wsman
 127.0.0.1:801
 ReportServer
 actuator/heapdump
-admin
 api/settings
 app/etc/env.php
 application-prod.yml
@@ -582,10 +584,8 @@ nginx/.env
 owa/
 panel/.env
 production/.env
-raw
 root/.aws/credentials
 sites/all/libraries/mailchimp/.env
-socket.io/?EIO=4&transport=websocket
 solr/admin/cores?action=STATUS&wt=json
 solr/admin/info/system
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -844,6 +844,7 @@ pom.xml
 portal/webclient/index.html
 product/.env.staging
 react/.env
+register
 remote
 remote/fgt_lang?lang=/../../../..//////////dev/cmdb/sslvpn_websession
 resources/.env
@@ -876,6 +877,7 @@ wordpress/.env
 Pipfile.lock
 RDWeb/Pages/
 _netrc
+admin/login
 ads.txt
 ai/site-profile.json
 api/config
@@ -1018,7 +1020,6 @@ admin/.env.bak
 admin/.env.dev
 admin/.env.old
 admin/info.php
-admin/login
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
@@ -1226,7 +1227,6 @@ qa/.env.production
 qa/.env.staging
 r-seenet/index.php
 rails/.env
-register
 release/.env
 repos/.env
 robots/.env
@@ -1618,6 +1618,7 @@ fhir-api/.env
 firebase.json
 fixtures/blocks/.env
 fixtures/kitchensink/.env
+forgot-password
 frontend/vue/.env
 ftp-settings.json
 fullchain.pem
@@ -1673,6 +1674,7 @@ lcomernbootcamp/projbackend/.env
 leafer-app/.env
 linux/.env
 live/.env
+livewire/update
 local.settings.json
 localsettings.php.bak
 login.do
