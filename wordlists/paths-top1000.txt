@@ -17,8 +17,8 @@ config/.env
 .env.dev
 .env.prod
 .env.backup
-config.json
 .env.old
+config.json
 phpinfo.php
 laravel/.env
 .env.test
@@ -85,12 +85,12 @@ htdocs/.env
 .env.json
 db.sql
 .kube/config
+login
 site.zip
 .env.php
 backup/.env
 package.json
 application/.env
-login
 package-lock.json
 yarn.lock
 application.yml
@@ -115,6 +115,7 @@ error.log
 info
 secrets.yaml
 test/.env
+aaa9
 cms/.env
 main/.env
 media/.env
@@ -122,7 +123,6 @@ settings.json
 shop/.env
 blog/.env
 local/.env
-aaa9
 apps/.env
 laravel.log
 new/.env
@@ -255,9 +255,9 @@ config.php
 +CSCOE+/logon.html
 .env.default
 .env_sample
+aab8
 .env~
 .htpasswd
-aab8
 remote/login
 .env.uat
 .svn/wc.db
@@ -460,6 +460,7 @@ src/.env.local
 var/www/.env
 .dockerenv
 .ssh/config
+admin
 adminer.php
 client/.env.local
 config.php.old
@@ -479,7 +480,6 @@ wp-config.old
 .github/workflows/deploy.yml
 .ssh/id_dsa
 Dockerfile
-admin
 dist/.env
 env.txt
 frontend/.env.local
@@ -533,6 +533,7 @@ local.py
 logon/LogonPoint/tmindex.html
 portal/redlion
 private/.env
+register
 sonicui/7/sslvpn-portal/
 vpn/index.html
 web/
@@ -594,7 +595,6 @@ owa/
 panel/.env
 php.php
 production/.env
-register
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -624,6 +624,7 @@ database.php
 deployment.yaml
 firebase-adminsdk.json
 i.php
+livewire/update
 php_info.php
 redmine/.env
 releases/.env
@@ -643,6 +644,7 @@ wp-login.php
 .gitmodules
 actuator
 admin-app/.env
+admin/login
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
 ansible.cfg
@@ -694,7 +696,6 @@ www.tar.gz
 .dockercfg
 __tests__/test-become/.env
 admin.php
-admin/login
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 api-docs
 api/.env.staging
@@ -729,7 +730,6 @@ infophp.php
 install.php
 lib/config.php
 license.txt
-livewire/update
 modules/faxnew/lang/
 node_modules/.env
 proc/self/environ
@@ -825,6 +825,7 @@ engine/.env
 export.sql
 favicon
 fedex/.env
+forgot-password
 fpui/jsp/login.jsp
 front/.env
 home.tar.gz
@@ -903,6 +904,7 @@ app/.env.sample
 app/.env.save
 app/.env.staging
 application.yaml
+auth/login
 authorized_keys
 aws-exports.js
 backup/
@@ -916,6 +918,7 @@ config.xml
 config/aws.php
 config/filesystems.php
 config/openai.json
+contact
 css/.env
 custom/.env
 dana-na
@@ -928,7 +931,6 @@ env.php
 env.prod.js
 env.production.js
 export/.env
-forgot-password
 gcloud-credentials.json
 git/.env
 google-credentials.json
@@ -950,6 +952,7 @@ nuxt/.env
 openapi.yaml
 packages/.env
 parameters.yml
+password/reset
 phpmyadmin/config.inc.php
 portal/
 public/.env.bak
@@ -995,6 +998,3 @@ $(pwd)/terraform.tfvars
 .env.mail
 .env.vault
 .env_bak
-.env_copy
-.env_secret
-.gemini/settings.json

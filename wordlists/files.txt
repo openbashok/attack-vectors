@@ -13,8 +13,8 @@ config.json
 .env.staging
 .env.bak
 mcp
-credentials
 login
+credentials
 robots.txt
 .env.dev
 config.php
@@ -24,8 +24,8 @@ phpinfo.php
 .env.prod
 .env.old
 secrets.yaml
-test
 .env.backup
+test
 get
 ip.cypher.rest:443
 .env.test
@@ -88,9 +88,9 @@ parameters.yml
 open
 web.config
 secrets.env
+aaa9
 env.json
 %2eenv
-aaa9
 .env.development.local
 mysql.sql
 .config.yaml
@@ -113,6 +113,7 @@ configuration.json
 env-config.js
 server.key
 app.log
+update
 .env.preprod
 .json
 credentials.xml
@@ -133,6 +134,7 @@ login.asp
 sftp.json
 .env.template
 .npmrc
+admin
 beta
 claude.env
 configuration.xml
@@ -152,9 +154,7 @@ temp
 tests
 tmp
 twilio.env
-admin
 config.py
-update
 .env.default
 logon.html
 version
@@ -162,11 +162,11 @@ database.php
 v1
 .env_sample
 .env~
+aab8
 configuration.php
 json
 .htpasswd
 HNAP1
-aab8
 backup.zip
 settings.php
 wc.db
@@ -261,6 +261,7 @@ admin-ajax.php
 app.js
 configprops
 diag_Form
+register
 server-status
 .env.prod.local
 .env.yaml
@@ -296,7 +297,6 @@ environ
 main.js
 properties
 raw
-register
 socket.io
 webui
 x.js
@@ -507,6 +507,7 @@ configuration.php.bak
 configurations
 configurations.do
 connection.php
+contact
 custom.html
 database.json
 database.zip
@@ -521,6 +522,7 @@ env.production.js
 export.sql
 favicon
 fgt_lang
+forgot-password
 ftp-sync.json
 gcp.json
 gradle.properties
@@ -573,13 +575,11 @@ cert.pem
 compose.yml
 config.toml
 config.xml
-contact
 credentials.db
 dana-na
 dump
 en-GB.xml
 filesystems.php
-forgot-password
 gcloud-credentials.json
 google-credentials.json
 graphiql
@@ -592,6 +592,7 @@ openapi.yaml
 phpmyadmin
 portal
 query
+reset
 routes
 s3_config.json
 sample.env
@@ -708,6 +709,7 @@ main.pl
 manifest.json
 metadata
 myadmin
+onboarding
 one.one.one.one:443
 org.geoserver.web.AboutGeoServerPage
 packed-refs
@@ -715,7 +717,6 @@ param.cgi
 passwd
 private.pem
 production.json
-reset
 rm-logo_small.png
 s3.key
 s3.secret
@@ -737,9 +738,11 @@ swagger-ui
 team-provider-info.json
 template.yaml
 transparentpix.gif
+two-factor-challenge
 updates
 userInfos
 values.yaml
+verify
 vpn
 vpntunnel
 web_shell_cmd.gch
@@ -886,7 +889,6 @@ nmaplowercheck1792956439
 nmaplowercheck1792956465
 nuxt.config.js
 old
-onboarding
 openai.config
 openai.js
 openai.yml
@@ -923,9 +925,7 @@ sunrise
 superset_config.py
 test_smtp.py
 tile.vf
-two-factor-challenge
 vault.yml
-verify
 version.json
 vertex-ai-credentials.json
 vertex-ai.json

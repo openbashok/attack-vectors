@@ -17,8 +17,8 @@ config/.env
 .env.dev
 .env.prod
 .env.backup
-config.json
 .env.old
+config.json
 phpinfo.php
 laravel/.env
 .env.test
@@ -85,12 +85,12 @@ htdocs/.env
 .env.json
 db.sql
 .kube/config
+login
 site.zip
 .env.php
 backup/.env
 package.json
 application/.env
-login
 package-lock.json
 yarn.lock
 application.yml
@@ -115,6 +115,7 @@ error.log
 info
 secrets.yaml
 test/.env
+aaa9
 cms/.env
 main/.env
 media/.env
@@ -122,7 +123,6 @@ settings.json
 shop/.env
 blog/.env
 local/.env
-aaa9
 apps/.env
 laravel.log
 new/.env
@@ -255,9 +255,9 @@ config.php
 +CSCOE+/logon.html
 .env.default
 .env_sample
+aab8
 .env~
 .htpasswd
-aab8
 remote/login
 .env.uat
 .svn/wc.db
@@ -460,6 +460,7 @@ src/.env.local
 var/www/.env
 .dockerenv
 .ssh/config
+admin
 adminer.php
 client/.env.local
 config.php.old
@@ -479,7 +480,6 @@ wp-config.old
 .github/workflows/deploy.yml
 .ssh/id_dsa
 Dockerfile
-admin
 dist/.env
 env.txt
 frontend/.env.local
@@ -533,6 +533,7 @@ local.py
 logon/LogonPoint/tmindex.html
 portal/redlion
 private/.env
+register
 sonicui/7/sslvpn-portal/
 vpn/index.html
 web/
@@ -594,7 +595,6 @@ owa/
 panel/.env
 php.php
 production/.env
-register
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -624,6 +624,7 @@ database.php
 deployment.yaml
 firebase-adminsdk.json
 i.php
+livewire/update
 php_info.php
 redmine/.env
 releases/.env
@@ -643,6 +644,7 @@ wp-login.php
 .gitmodules
 actuator
 admin-app/.env
+admin/login
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
 ansible.cfg
@@ -694,7 +696,6 @@ www.tar.gz
 .dockercfg
 __tests__/test-become/.env
 admin.php
-admin/login
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 api-docs
 api/.env.staging
@@ -729,7 +730,6 @@ infophp.php
 install.php
 lib/config.php
 license.txt
-livewire/update
 modules/faxnew/lang/
 node_modules/.env
 proc/self/environ
@@ -825,6 +825,7 @@ engine/.env
 export.sql
 favicon
 fedex/.env
+forgot-password
 fpui/jsp/login.jsp
 front/.env
 home.tar.gz
@@ -903,6 +904,7 @@ app/.env.sample
 app/.env.save
 app/.env.staging
 application.yaml
+auth/login
 authorized_keys
 aws-exports.js
 backup/
@@ -916,6 +918,7 @@ config.xml
 config/aws.php
 config/filesystems.php
 config/openai.json
+contact
 css/.env
 custom/.env
 dana-na
@@ -928,7 +931,6 @@ env.php
 env.prod.js
 env.production.js
 export/.env
-forgot-password
 gcloud-credentials.json
 git/.env
 google-credentials.json
@@ -950,6 +952,7 @@ nuxt/.env
 openapi.yaml
 packages/.env
 parameters.yml
+password/reset
 phpmyadmin/config.inc.php
 portal/
 public/.env.bak
@@ -1042,6 +1045,7 @@ admin/.env.bak
 admin/.env.dev
 admin/.env.old
 admin/info.php
+admin/login/livewire/update
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
@@ -1083,7 +1087,7 @@ aspera/faspex/
 assets/config.production.json
 assets/img/favicon.ico
 assets/png/favicon-abe32304.png
-auth/login
+auth/register
 aws.yaml
 aws/bucket
 aws/buckets
@@ -1138,7 +1142,6 @@ config/config.json
 config/services.php
 config/vertex.json
 confluence/rest/applinks/1.0/manifest
-contact
 crm/.env.local
 crm/.env.production
 crm/.env.staging
@@ -1162,6 +1165,7 @@ dns-query
 docker-node-mongo-redis/.env
 dqgqoeCXckuwPtxov
 ecommerce/.env
+email/verify
 environments/.env
 environments/production/.env
 error/.env
@@ -1234,6 +1238,7 @@ locally/.env
 logging/.env
 login.aspx
 login.do
+login/livewire/update
 login/login
 login/login.html
 logs/error.log
@@ -1253,6 +1258,7 @@ old/.env.local
 old/.env.production
 old/.env.staging
 old/aws_config
+onboarding
 one.one.one.one:443
 openai.json
 openai/.env
@@ -1260,7 +1266,6 @@ opt/.env
 p/login/
 packages/api/.env
 partymgr/control/main
-password/reset
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
@@ -1285,6 +1290,7 @@ qa/.env.production
 qa/.env.staging
 r-seenet/index.php
 rails/.env
+register/livewire/update
 release/.env
 repos/.env
 robots/.env
@@ -1339,6 +1345,7 @@ tests/drupal-test/.env
 theme/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php
+two-factor-challenge
 ubuntu/.env
 user
 v3/api-docs
@@ -1472,7 +1479,6 @@ account/.env
 actuator/logfile
 admin/db/index.php
 admin/index.php
-admin/login/livewire/update
 admin/phpMyAdmin/index.php
 admin/phpinfo.php
 admin/phpmyadmin/index.php
@@ -1539,7 +1545,6 @@ archive/.env
 assets/app.js
 assets/index.min.js
 auth/config.json
-auth/register
 aws-codecommit
 aws-secret.yaml
 aws/config.json
@@ -1654,7 +1659,6 @@ docs/setup.md
 dotfiles/.env
 downloads/.env
 e2e/.env
-email/verify
 env.backup
 env.bak
 env/template/.env
@@ -1717,7 +1721,6 @@ legacy/.env
 linux/.env
 local.settings.json
 localsettings.php.bak
-login/livewire/update
 login_up.php
 mailman/.env
 main_user/.env
@@ -1754,7 +1757,6 @@ nmaplowercheck1792956439
 nmaplowercheck1792956465
 nuxt.config.js
 old/
-onboarding
 openai.config
 opencart/.env
 opencode.json
@@ -1843,7 +1845,6 @@ public/static/favicon.png
 query
 rails/info/properties
 react/config.json
-register/livewire/update
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth
@@ -1935,7 +1936,6 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 tile.vf
-two-factor-challenge
 typo3/.env
 ui/.env
 urlmem-app/.env

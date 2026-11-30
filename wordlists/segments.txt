@@ -22,11 +22,11 @@ web
 phpinfo
 .aws
 _profiler
+login
 public
 config.json
 .env.example
 .env.staging
-login
 .env.php
 .env.bak
 mcp
@@ -55,13 +55,13 @@ lib
 docker
 cgi-bin
 .env.prod
-assets
 .env.old
+assets
 secrets.yaml
 demo
 env
-backup
 .env.backup
+backup
 default
 get
 ip.cypher.rest:443
@@ -190,6 +190,7 @@ parameters.yml
 node
 web.config
 secrets.env
+aaa9
 owa
 v3
 API
@@ -198,7 +199,6 @@ bot
 env.json
 k8s
 %2eenv
-aaa9
 aws
 download
 sql
@@ -219,6 +219,7 @@ config.dev.php
 google-services.json
 remote
 rest
+update
 .env.sample
 .env.uat
 base
@@ -246,7 +247,6 @@ credentials.xml
 id_rsa
 login.jsp
 requirements.txt
-update
 wp-config.php.old
 .env.save.1
 .env.staging.local
@@ -290,13 +290,13 @@ users
 .env_sample
 .env~
 panel
+aab8
 root
 s3
 configuration.php
 .htpasswd
 HNAP1
 RDWeb
-aab8
 backup.zip
 database
 settings.php
@@ -393,6 +393,7 @@ backup.tar.gz
 current
 doc
 openai
+register
 resources
 scripts
 static..
@@ -403,6 +404,7 @@ deploy
 dist
 environments
 id_dsa
+livewire
 media..
 webui
 .boto
@@ -434,7 +436,6 @@ exporttool
 microsoft.exchange.ediscovery.exporttool.application
 pma
 private
-register
 service-account.json
 swagger
 terraform.tfstate.backup
@@ -465,7 +466,6 @@ configprops
 default_settings
 diag_Form
 lang
-livewire
 master
 secrets
 server-status
@@ -885,6 +885,7 @@ configuration.php.bak
 configurations
 configurations.do
 connection.php
+contact
 controllers
 custom.html
 database.json
@@ -903,6 +904,7 @@ example27-how-to-load-env
 export.sql
 favicon
 fgt_lang
+forgot-password
 fpui
 front-app
 front-empathy
@@ -1004,15 +1006,14 @@ composer
 config.toml
 config.xml
 confluence
-contact
 credentials.db
 custom
 design
+email
 en-GB
 en-GB.xml
 error
 filesystems.php
-forgot-password
 gcloud-credentials.json
 gcp
 git
@@ -1039,11 +1040,13 @@ nuxt
 openapi.yaml
 opt
 order
+password
 persistence
 prisma
 query
 redis
 repo
+reset
 s3_config.json
 sample.env
 secret
@@ -1201,7 +1204,6 @@ dockers
 dqgqoeCXckuwPtxov
 drupal-test
 ecommerce
-email
 env-config
 environment.json
 error_log
@@ -1270,6 +1272,7 @@ misc
 nest
 newsite
 nginx-server
+onboarding
 one.one.one.one:443
 openrouter
 org.geoserver.web.AboutGeoServerPage
@@ -1279,7 +1282,6 @@ packed-refs
 param.cgi
 partymgr
 passwd
-password
 payment
 pfbe
 phoenix
@@ -1293,7 +1295,6 @@ proxy
 r-seenet
 release
 repos
-reset
 rm-logo_small.png
 robots
 rust-backend
@@ -1330,6 +1331,7 @@ tos
 traefik
 translation
 transparentpix.gif
+two-factor-challenge
 universalresolver
 updates
 userInfos
@@ -1338,6 +1340,7 @@ v13.0
 v4
 vRNIUI
 values.yaml
+verify
 versa
 vip
 vod_installer
@@ -1590,7 +1593,6 @@ nova
 nuxt.config.js
 oauth1-credential
 oauth2-credential
-onboarding
 op
 openai.config
 openai.js
@@ -1704,7 +1706,6 @@ tiedostot
 tile.vf
 todo-react
 token
-two-factor-challenge
 typeScriptProject
 typeScriptVisualizeProject
 typo3
@@ -1712,7 +1713,6 @@ urlmem-app
 userportal
 v11.0
 vault.yml
-verify
 version.json
 vertex-ai-credentials.json
 vertex-ai.json
