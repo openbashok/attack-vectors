@@ -43,8 +43,8 @@ mcp
 site/.env
 config.js
 mcp/
-www/.env
 security.txt
+www/.env
 .env.testing
 core/.env
 sse
@@ -81,9 +81,9 @@ v2/.env
 .env.production.local
 backup.sql
 htdocs/.env
+*
 .env.json
 db.sql
-*
 .kube/config
 site.zip
 .env.php
@@ -352,9 +352,11 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+api.ipinfo.io:443
 app/.env.local
 config.inc.php
 docker-compose.prod.yml
+icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 wp-config.php.orig
@@ -363,13 +365,11 @@ ws
 .env.1
 .well-known/pki-validation/update
 HNAP1
-api.ipinfo.io:443
 app/.env.production
 cgi-bin/login.cgi
 config.py
 config/aws.json
 evox/about
-icanhazip.com:443
 public_html/.env
 wp-config.bak
 .env.test.local

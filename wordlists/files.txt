@@ -72,9 +72,9 @@ login.html
 wp-config.php.bak
 backup.sql
 db.sql
+*
 .env.json
 .env.stage
-*
 error.log
 application.properties
 package.json
@@ -205,14 +205,14 @@ login.htm
 master.key
 sftp-config.json
 .env.qa
+api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
+icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
 ws
 .env.1
-api.ipinfo.io:443
-icanhazip.com:443
 id_ed25519
 wp-config.bak
 aab9
