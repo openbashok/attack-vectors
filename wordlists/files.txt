@@ -113,13 +113,13 @@ configuration.json
 env-config.js
 server.key
 app.log
+login.jsp
 update
 .env.preprod
 .json
 credentials.xml
 health
 id_rsa
-login.jsp
 requirements.txt
 wp-config.php.old
 .env.save.1

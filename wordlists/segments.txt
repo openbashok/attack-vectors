@@ -35,8 +35,8 @@ www
 credentials
 v1
 backend
-logs
 robots.txt
+logs
 %%32%65%%32%65
 .env.dev
 server
@@ -74,8 +74,8 @@ index.html
 staging
 settings.py
 HEAD
-config.js
 .well-known
+config.js
 debug
 tests
 static
@@ -240,12 +240,12 @@ app.log
 dana-na
 developer
 erp
+login.jsp
 saas
 .env.preprod
 .json
 credentials.xml
 id_rsa
-login.jsp
 requirements.txt
 wp-config.php.old
 .env.save.1
