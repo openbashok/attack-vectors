@@ -50,8 +50,8 @@ core/.env
 sse
 prod/.env
 secrets.json
-test.php
 developmentserver/metadatauploader
+test.php
 docker-compose.yaml
 html/.env
 storage/.env

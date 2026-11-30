@@ -133,11 +133,11 @@ dashboard
 data
 terraform.tfstate
 uploads
-htdocs
-test.php
 developmentserver
-docker-compose.yaml
+htdocs
 metadatauploader
+test.php
+docker-compose.yaml
 ws
 images
 debug.log
@@ -1440,6 +1440,7 @@ agent
 agora
 amplifyconfiguration.json
 angular
+api.ipify.org:443
 apiconfig.json
 apikey.txt
 app-order-client
@@ -1960,7 +1961,6 @@ api-backend
 api-key.txt
 api-node
 api-server
-api.ipify.org:443
 api1
 api2
 api3

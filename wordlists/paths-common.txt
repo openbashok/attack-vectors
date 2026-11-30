@@ -50,8 +50,8 @@ core/.env
 sse
 prod/.env
 secrets.json
-test.php
 developmentserver/metadatauploader
+test.php
 docker-compose.yaml
 html/.env
 storage/.env
@@ -1505,6 +1505,7 @@ amplifyconfiguration.json
 angular/config.json
 ansible/vault.yml
 api-docs/
+api.ipify.org:443
 api/config.json
 api/graphql
 api/hyper.Index/config

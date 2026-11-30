@@ -55,9 +55,9 @@ application.yml
 sse
 web
 terraform.tfstate
+metadatauploader
 test.php
 docker-compose.yaml
-metadatauploader
 debug.log
 aws.yml
 database.sql
@@ -801,6 +801,7 @@ _phpinfo.php
 adminer
 adminpanel
 amplifyconfiguration.json
+api.ipify.org:443
 apiconfig.json
 apikey.txt
 app.config
@@ -1066,7 +1067,6 @@ admin.html
 admin.jhtml
 amlogin
 api-key.txt
-api.ipify.org:443
 apidocs
 app.zip
 application-local.yml

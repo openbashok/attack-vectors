@@ -48,9 +48,9 @@ www/.env
 sse
 core/.env
 prod/.env
+developmentserver/metadatauploader
 html/.env
 secrets.json
-developmentserver/metadatauploader
 docker-compose.yaml
 storage/.env
 api/.git/config
@@ -1477,6 +1477,7 @@ amplifyconfiguration.json
 angular/config.json
 ansible/vault.yml
 api-docs/
+api.ipify.org:443
 api/config.json
 api/hyper.Index/config
 api/login
@@ -2251,7 +2252,6 @@ am_bin/amlogin
 api-backend/.env
 api-node/.env
 api-server/.env
-api.ipify.org:443
 api/%2eenv?v=BMV1r
 api/.env,
 api/.env.back
