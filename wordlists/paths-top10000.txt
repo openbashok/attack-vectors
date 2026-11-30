@@ -774,6 +774,7 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
+RDWeb/Pages/
 WebInterface/login.html
 admin/.env.local
 admin/.env.staging
@@ -890,7 +891,6 @@ xampp/.env
 .mcp.json
 .vault-token
 Pipfile.lock
-RDWeb/Pages/
 WebInterface/
 _netrc
 ads.txt

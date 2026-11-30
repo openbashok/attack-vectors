@@ -404,6 +404,7 @@ wp-config.php.gz
 .env.docker.dev
 .env.jpg
 .gitmodules
+Pages
 admin.php
 amplify.yaml
 amplify.yml
@@ -436,7 +437,6 @@ zld_product_spec.js
 .dockercfg
 .env.private
 HostCheckerInstaller.osx
-Pages
 _catalog
 app-ads.txt
 aws-ses.json
