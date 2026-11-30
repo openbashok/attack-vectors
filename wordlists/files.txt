@@ -90,8 +90,8 @@ web.config
 secrets.env
 env.json
 %2eenv
-.env.development.local
 aaa9
+.env.development.local
 mysql.sql
 .config.yaml
 .env.example.php
@@ -164,11 +164,11 @@ v1
 logon.html
 json
 HNAP1
+aab8
 backup.zip
 configuration.php
 settings.php
 .htpasswd
-aab8
 .env.ci
 .env.config
 .env.dev.local

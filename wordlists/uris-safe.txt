@@ -119,10 +119,10 @@ blog/.env
 main/.env
 secrets.yaml
 settings.json
+aaa9
 laravel.log
 local/.env
 project/.env
-aaa9
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 apps/.env
 debug/default/view_panel=config
