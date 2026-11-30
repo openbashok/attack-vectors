@@ -52,9 +52,9 @@ html/.env
 secrets.json
 docker-compose.yaml
 storage/.env
+developmentserver/metadatauploader
 test.php
 api/.git/config
-developmentserver/metadatauploader
 storage/logs/laravel.log
 .svn/entries
 api/mcp
@@ -252,9 +252,9 @@ tmp/
 twilio.env
 .env.template
 .npmrc
+admin/config.php
 .env.default
 config.php
-admin/config.php
 +CSCOE+/logon.html
 .env_sample
 .env~

@@ -53,8 +53,8 @@ sse
 test.php
 docker-compose.yaml
 html/.env
-storage/.env
 developmentserver/metadatauploader
+storage/.env
 storage/logs/laravel.log
 api/.git/config
 .svn/entries
@@ -250,9 +250,9 @@ tests/
 tmp/
 twilio.env
 .npmrc
+admin/config.php
 .env.default
 config.php
-admin/config.php
 .env_sample
 +CSCOE+/logon.html
 .env~

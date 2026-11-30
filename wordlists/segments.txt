@@ -136,8 +136,8 @@ htdocs
 test.php
 docker-compose.yaml
 developmentserver
-images
 metadatauploader
+images
 ws
 .env:80
 .vscode
