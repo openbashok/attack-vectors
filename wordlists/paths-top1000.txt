@@ -85,10 +85,10 @@ htdocs/.env
 db.sql
 .kube/config
 site.zip
+*
 .env.php
 backup/.env
 package.json
-*
 application/.env
 package-lock.json
 yarn.lock
@@ -169,6 +169,7 @@ aws.yml
 base/.env
 docs/.env
 library/.env
+phpinfo
 server.js
 .env.development.local
 administrator/.env
@@ -176,7 +177,6 @@ back/.env
 configuration.json
 data/.env
 env-config.js
-phpinfo
 server.key
 services/.env
 assets/config.json
@@ -378,6 +378,7 @@ static../.git/config
 wp-config.bak
 ws
 .git/logs/HEAD
+api/
 assets../.git/config
 cgi-bin/login.cgi
 cms/.git/config
@@ -393,18 +394,17 @@ media/.git/config
 project/.git/config
 pub/
 .env.2
-api/
 api/.env.local
 backup.tar.gz
 local_settings.py
 secrets.py
+swagger.json
 .circleci/config.yml
 .ssh/authorized_keys
 .vscode/settings.json
 backend/.env.local
 backup.zip
 downloads/
-swagger.json
 www.zip
 .s3cfg
 .ssh/id_ed25519
@@ -498,6 +498,7 @@ app.json
 app/config/.env
 app/settings.py
 auth.html
+cgi-bin/authLogin.cgi
 dana-na/nc/nc_gina_ver.txt
 development/.env
 docker/compose/.env
@@ -515,7 +516,6 @@ actuator/heapdump
 admin/login.asp
 application-prod.yml
 autodiscover/autodiscover.xml
-cgi-bin/authLogin.cgi
 config.inc.php.bak
 config.yml
 config/environment.rb
@@ -540,6 +540,7 @@ wsman
 127.0.0.1:801
 ReportServer
 api/.env.production
+api/session/properties
 api/settings
 app/etc/env.php
 application-prod.properties
@@ -567,9 +568,9 @@ wp-content/uploads/
 .vscode/.env
 Public/home/js/check.js
 _profiler
+admin/
 api
 api/metrics/run
-api/session/properties
 application.properties.bak
 audio/.env
 backend/.git/config
@@ -593,6 +594,7 @@ panel/.env
 php.php
 production/.env
 root/.aws/credentials
+showLogin.cc
 sites/all/libraries/mailchimp/.env
 solr/admin/cores
 solr/admin/info/system
@@ -606,7 +608,6 @@ vpn/js/rdx/core/lang/rdx_en.json.gz
 .npmrc._default
 .ssh/id_ecdsa
 _static/.env
-admin/
 admin/.env.production
 adminer.sql
 airflow.cfg
@@ -624,7 +625,6 @@ php_info.php
 redmine/.env
 releases/.env
 shell
-showLogin.cc
 sitemaps/.env
 sites/default/settings.php
 wp-config.php.dist
@@ -651,6 +651,7 @@ cronlab/.env
 db.php
 en/.env
 exapi/.env
+ext-js/app/common/zld_product_spec.js
 functions/.env
 id_dsa
 inc/config.php
@@ -665,6 +666,7 @@ rest/applinks/1.0/manifest
 root/.env
 scripts/.env
 setup.cgi
+solr/
 sources/.env
 sslvpn_logon.shtml
 swagger-ui.html
@@ -698,6 +700,7 @@ config/.env.local
 config/db.php
 config/mail.php
 connect.php
+console
 credentials.csv
 dana-cached/hc/HostCheckerInstaller.osx
 data.sql
@@ -706,7 +709,6 @@ dbconfig.php
 dump.sql.gz
 enviroments/.env
 enviroments/.env.production
-ext-js/app/common/zld_product_spec.js
 frontend/.git/config
 id_rsa.pub
 include/config.php
@@ -715,6 +717,7 @@ index.htm
 infophp.php
 install.php
 lib/config.php
+license.txt
 modules/faxnew/lang/
 node_modules/.env
 proc/self/environ
@@ -727,7 +730,6 @@ s3/bucket.env
 script/.env
 server/.env.production
 setup.php
-solr/
 sonicui/7/login/
 sslvpn/Login/Login
 sslvpnLogin.html
@@ -804,7 +806,6 @@ configuration.php.bak
 configurations
 configurations.do
 connection.php
-console
 core/Datavase/.env
 cp/.env
 dana-na/auth/url_2/welcome.cgi
@@ -828,6 +829,7 @@ home.tar.gz
 iam/login
 images/
 index.do
+index.jsp
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 kubeconfig
@@ -835,7 +837,6 @@ lambda/.env
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
-license.txt
 login.action
 logon/LogonPoint/custom.html
 master/.env
@@ -873,6 +874,7 @@ webconsole
 webui/
 wiki
 wordpress/.env
+wp-json
 xampp/.env
 .claude.json
 .claude/settings.local.json
@@ -886,6 +888,7 @@ xampp/.env
 .vault-token
 Pipfile.lock
 RDWeb/Pages/
+WebInterface/
 _netrc
 ads.txt
 ai/site-profile.json
@@ -931,7 +934,6 @@ graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
 id_ed25519
-index.jsp
 infra/.env
 k8s/.env
 keys.json
@@ -971,7 +973,6 @@ web/.env.dist
 web/.env.example
 web/.env.production
 web/.env.staging
-wp-json
 wp-json/batch/v1
 $(pwd)/*.auto.tfvars
 $(pwd)/.terraform/terraform.tfstate
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .env_secret
 .gemini/settings.json
 .git/.env
-.git/packed-refs
