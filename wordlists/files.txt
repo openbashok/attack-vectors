@@ -52,9 +52,9 @@ credentials.json
 secrets.json
 .env.testing
 application.yml
+sse
 terraform.tfstate
 web
-sse
 test.php
 docker-compose.yaml
 metadatauploader
@@ -156,8 +156,8 @@ admin
 config.py
 update
 .env.default
-database.php
 logon.html
+database.php
 version
 .env_sample
 .env~
@@ -191,10 +191,10 @@ app.php
 logon.aspx
 .s3cfg
 about
+login.cgi
 welcome.cgi
 .env.sandbox
 index
-login.cgi
 sdk
 .env.test.local
 hello.world

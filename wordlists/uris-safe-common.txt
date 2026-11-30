@@ -36,17 +36,17 @@ wp-config.php
 .git/HEAD
 _profiler/phpinfo
 server/.env
-admin/.env
 mcp
+admin/.env
 .well-known/security.txt
 site/.env
-config.js
 mcp/
+config.js
 security.txt
 www/.env
 .env.testing
-core/.env
 sse
+core/.env
 prod/.env
 html/.env
 secrets.json
@@ -56,8 +56,8 @@ api/.git/config
 developmentserver/metadatauploader
 test.php
 storage/logs/laravel.log
-.svn/entries
 api/mcp
+.svn/entries
 credentials.json
 settings.py
 .env.orig
@@ -94,11 +94,11 @@ backup/.env
 sitemap.xml
 application.yml
 favicon.ico/
+login
 staging/.env
 terraform.tfstate
 config.env
 dashboard/.env
-login
 secrets.yml
 sendgrid.env
 debug.log
@@ -254,8 +254,8 @@ twilio.env
 .env.template
 .npmrc
 config.php
-.env.default
 +CSCOE+/logon.html
+.env.default
 .env_sample
 .env_
 aab8
@@ -281,6 +281,7 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/.git/config
 .env.ci
 Dr0v
+index.html
 version
 .env.secret
 .git-credentials
@@ -288,7 +289,6 @@ version
 admin/.git/config
 boaform/adminformLogout//boaform/admin/login.asp
 config/app.php
-index.html
 owa/auth/logon.aspx
 server/.git/config
 wp-config.php_
@@ -310,6 +310,7 @@ index.php_-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+manage/account/login
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 settings.php
@@ -322,6 +323,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .docker/config.json
 .env.txt
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+admin/index.html
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -339,7 +341,6 @@ lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
 login.htm
 login.jsp
-manage/account/login
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -357,7 +358,6 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .git/index
 .travis.yml
-admin/index.html
 config.inc.php
 config/master.key
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
@@ -368,6 +368,7 @@ src/.git/config
 HNAP1
 api.ipinfo.io:443
 app/.env.local
+cgi-bin/login.cgi
 config.py
 config/aws.json
 docker-compose.prod.yml
@@ -379,7 +380,6 @@ wp-config.php.orig
 aab9
 app/.env.production
 backup/.git/config
-cgi-bin/login.cgi
 files/
 remote/login
 static../.git/config
