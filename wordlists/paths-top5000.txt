@@ -278,13 +278,13 @@ cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
 index.html
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+version
 www/.git/config
 .env.ci
 .env.secret
 .git-credentials
 Dr0v
 boaform/adminformLogout//boaform/admin/login.asp
-version
 wp-config.php~
 .env.sample
 .vscode/sftp.json
@@ -358,6 +358,7 @@ docker-compose.prod.yml
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 wp-config.php.orig
+ws
 .docker/.env
 .env.1
 .well-known/pki-validation/update
@@ -378,7 +379,6 @@ actuator/env
 backup/.git/config
 files/
 static../.git/config
-ws
 api/
 assets../.git/config
 cms/.git/config
@@ -426,6 +426,7 @@ docker-compose.override.yml
 docker-compose/.env
 server/.env.local
 shared/.env
+v1
 web/.env.local
 .env.docker
 .env.yml
@@ -435,7 +436,6 @@ compose/.env
 dana-na/auth/url_default/welcome.cgi
 instance/config.py
 server-status
-v1
 wp-admin/admin-ajax.php
 wp-content/.env
 .env.yaml
@@ -484,6 +484,8 @@ dist/.env
 env.txt
 frontend/.env.local
 owa/auth/x.js
+raw
+socket.io/
 .boto
 .env.prev
 .env.saved
@@ -531,8 +533,6 @@ local.py
 logon/LogonPoint/tmindex.html
 portal/redlion
 private/.env
-raw
-socket.io/
 sonicui/7/sslvpn-portal/
 vpn/index.html
 web/
@@ -652,6 +652,7 @@ awstats/.env
 backend/.env.production
 blogs/.env
 cgi-bin/welcome
+cgi-mod/index.cgi
 cronlab/.env
 db.php
 en/.env
@@ -707,7 +708,6 @@ backup.tar
 bitbucket-pipelines.yml
 bootstrap/.env
 build.gradle
-cgi-mod/index.cgi
 config/.env.local
 config/db.php
 config/mail.php
@@ -798,6 +798,7 @@ aws/s3/env.env
 aws/ses/smtp.env
 backup.bak
 backup.tgz
+cdn-cgi/trace
 cgi-bin/luci/;stok=/locale
 ci/.env
 client
@@ -906,7 +907,6 @@ authorized_keys
 aws-exports.js
 backup/
 backups/
-cdn-cgi/trace
 cert.pem
 checkout/.env
 cloud/.env

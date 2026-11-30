@@ -33,8 +33,8 @@ mcp
 laravel
 www
 credentials
-backend
 v1
+backend
 logs
 robots.txt
 %%32%65%%32%65
@@ -136,12 +136,12 @@ boaform
 htdocs
 test.php
 docker-compose.yaml
+ws
 developmentserver
 images
 metadatauploader
 debug.log
 main
-ws
 .env:80
 .vscode
 *
@@ -529,7 +529,9 @@ libraries
 market
 proc
 properties
+raw
 run
+socket.io
 sonicos
 sources
 stg
@@ -581,6 +583,7 @@ applinks
 autodiscover.xml
 b
 bootstrap
+cgi-mod
 cmdb
 config.inc.php.bak
 db.sql.gz
@@ -601,10 +604,8 @@ local.py
 mailchimp
 manifest
 mifs
-raw
 redlion
 script
-socket.io
 sslvpn-portal
 tmindex.html
 vue
@@ -617,7 +618,6 @@ wsman
 ReportServer
 adminer
 application-prod.properties
-cgi-mod
 chunks
 ci.yml
 config.php.save
@@ -663,6 +663,7 @@ end
 front
 human.aspx
 inc
+index.cgi
 liveliness
 lms
 login.aspx
@@ -692,7 +693,6 @@ cloud
 firebase-adminsdk.json
 functions
 i.php
-index.cgi
 install
 luci
 mail.php
@@ -878,6 +878,7 @@ backup.sql.gz
 backup.tgz
 bedrock.yml
 bucket
+cdn-cgi
 colors
 com
 configuration.php.bak
@@ -951,6 +952,7 @@ ssl.key
 start.htm
 symfony
 tfa
+trace
 url_2
 url_3
 vars
@@ -992,7 +994,6 @@ aws.php
 bedrock.config
 buckets
 c
-cdn-cgi
 cert.pem
 charts
 checkout
@@ -1054,7 +1055,6 @@ setup
 site-profile.json
 terraform.tfvars.json
 test-network
-trace
 usr
 utils
 zabbix

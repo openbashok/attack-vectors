@@ -278,12 +278,12 @@ cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+version
 www/.git/config
 .env.ci
 Dr0v
 boaform/adminformLogout//boaform/admin/login.asp
 index.html
-version
 .env.secret
 .git-credentials
 .vscode/sftp.json
@@ -362,6 +362,7 @@ config.inc.php
 config/master.key
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
+ws
 .docker/.env
 .env.1
 .well-known/pki-validation/update
@@ -384,7 +385,6 @@ files/
 remote/login
 static../.git/config
 wp-config.bak
-ws
 .git/logs/HEAD
 actuator/env
 api/
@@ -433,6 +433,7 @@ docker-compose/.env
 server/.env.local
 shared/.env
 terraform.tfstate.backup
+v1
 web/.env.local
 .env.docker
 .env.yml
@@ -442,7 +443,6 @@ compose/.env
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 instance/config.py
-v1
 .env.yaml
 .env_backup
 .yarnrc
@@ -483,6 +483,8 @@ config.php.old
 config.yaml
 dist/.env
 owa/auth/x.js
+raw
+socket.io/?EIO=4&transport=websocket
 terraform.tfvars
 vendor/.env
 .env.prev
@@ -530,8 +532,6 @@ local.py
 logon/LogonPoint/tmindex.html
 mailer/.env
 portal/redlion
-raw
-socket.io/?EIO=4&transport=websocket
 sonicui/7/sslvpn-portal/
 vpn/index.html
 web/
@@ -653,6 +653,7 @@ aws/credentials
 backend/.env.production
 blogs/.env
 cgi-bin/welcome
+cgi-mod/index.cgi
 cronlab/.env
 db.php
 en/.env
@@ -697,7 +698,6 @@ aws.json
 awstats/.env
 bootstrap/.env
 build.gradle
-cgi-mod/index.cgi
 config/db.php
 config/mail.php
 connect.php
@@ -795,6 +795,7 @@ backup.tar
 backup.tgz
 bitbucket-pipelines.yml
 boaform/admin/formLogin?username=admin&psd=admin
+cdn-cgi/trace
 client
 config/.env.local
 configuration.php.bak
@@ -899,7 +900,6 @@ aws-exports.js
 backup/
 backups/
 boaform/admin/formLogin?username=adminisp&psd=adminisp
-cdn-cgi/trace
 checkout/.env
 ci/.env
 cloud/.env

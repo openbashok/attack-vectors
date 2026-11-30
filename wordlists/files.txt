@@ -157,11 +157,11 @@ config.py
 update
 .env.default
 logon.html
-database.php
 version
+database.php
+v1
 .env_sample
 .env~
-v1
 configuration.php
 json
 .htpasswd
@@ -209,6 +209,7 @@ authorized_keys
 docker-compose.prod.yml
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
+ws
 .env.1
 api.ipinfo.io:443
 icanhazip.com:443
@@ -217,7 +218,6 @@ wp-config.bak
 aab9
 backup.tar.gz
 files
-ws
 RDWeb
 db.php
 id_dsa
@@ -295,7 +295,9 @@ env.txt
 environ
 main.js
 properties
+raw
 register
+socket.io
 webui
 x.js
 .env.prev
@@ -332,9 +334,7 @@ id_ecdsa
 index.jsp
 local.py
 manifest
-raw
 redlion
-socket.io
 sslvpn-portal
 tmindex.html
 uploads
@@ -372,6 +372,7 @@ check.js
 client
 cores
 human.aspx
+index.cgi
 liveliness
 login.aspx
 main
@@ -392,7 +393,6 @@ appsettings.production.json
 docs
 firebase-adminsdk.json
 i.php
-index.cgi
 mail.php
 main.yml
 php_info.php
@@ -545,6 +545,7 @@ ssl.key
 start.htm
 swagger
 tfa
+trace
 vars
 versions
 webconsole
@@ -600,7 +601,6 @@ service_account.json
 settings.local.json
 site-profile.json
 terraform.tfvars.json
-trace
 user
 v2
 %2F.env
