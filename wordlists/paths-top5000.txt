@@ -93,13 +93,13 @@ application/.env
 package-lock.json
 yarn.lock
 application.yml
+login
 sitemap.xml
 terraform.tfstate
 .aws/config
 config.env
 dashboard/.env
 favicon.ico/
-login
 secrets.yml
 staging/.env
 debug.log
@@ -253,20 +253,20 @@ tmp/
 twilio.env
 config.php
 .env.default
-.env_sample
 +CSCOE+/logon.html
+.env_sample
 .env~
 .htpasswd
 aab8
+remote/login
 .env.uat
 .svn/wc.db
 configuration.php
-remote/login
+login.html
 .env.config
 .env.dev.local
 .env.swp
 .ssh/id_rsa
-login.html
 wp-config.php.save
 .htaccess
 .env.preprod
@@ -282,6 +282,7 @@ www/.git/config
 .env.secret
 .git-credentials
 Dr0v
+index.html
 version
 wp-config.php~
 .env.sample
@@ -290,7 +291,6 @@ admin/.git/config
 boaform/adminformLogout//boaform/admin/login.asp
 config/app.php
 containers/json
-index.html
 owa/auth/logon.aspx
 server/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
@@ -333,6 +333,9 @@ demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
+login.htm
+login.jsp
+manage/account/login
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -348,12 +351,10 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+admin/index.html
 app/.env.local
 config.inc.php
 docker-compose.prod.yml
-login.htm
-login.jsp
-manage/account/login
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 wp-config.php.orig
@@ -361,7 +362,6 @@ wp-config.php.orig
 .env.1
 .well-known/pki-validation/update
 HNAP1
-admin/index.html
 api.ipinfo.io:443
 app/.env.production
 config.py
@@ -375,12 +375,12 @@ wp-config.bak
 aab9
 actuator/env
 backup/.git/config
+cgi-bin/login.cgi
 files/
 static../.git/config
 ws
 api/
 assets../.git/config
-cgi-bin/login.cgi
 cms/.git/config
 conf/.env
 config/.git/config
@@ -448,6 +448,7 @@ boaform/admin/formLogin
 config/application.yml
 config/credentials.yml.enc
 config/settings.py
+doc/index.html
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
@@ -466,7 +467,6 @@ config.php~
 config.yaml
 credentials.py
 current/.env
-doc/index.html
 manager/html
 terraform.tfvars
 vendor/.env
@@ -493,6 +493,7 @@ owa/auth/x.js
 .env_dev
 .env_prod
 HNAP1/
+admin/login.asp
 api/v1/.env
 app.json
 app/config/.env
@@ -505,6 +506,7 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env/.env
+global-protect/login.esp
 id_rsa
 mailer/.env
 myapp/settings.py
@@ -515,7 +517,6 @@ wp-content/debug.log
 .remote-sync.json
 _layouts/15/error.aspx
 actuator/heapdump
-admin/login.asp
 application-prod.yml
 autodiscover/autodiscover.xml
 config.inc.php.bak
@@ -526,7 +527,6 @@ cron/.env
 django/settings.py
 druid/index.html
 ews/exchange.asmx
-global-protect/login.esp
 local.py
 logon/LogonPoint/tmindex.html
 portal/redlion
@@ -534,6 +534,8 @@ private/.env
 raw
 socket.io/
 sonicui/7/sslvpn-portal/
+vpn/index.html
+web/
 wp-config.php.swp
 wp-config.txt
 wp-content/uploads/
@@ -559,8 +561,6 @@ manager/text/list
 nginx/.env
 protected/.env
 static/admin/javascript/hetong.js
-vpn/index.html
-web/
 webpages/login.html
 wp-admin/.env
 wp-config.php.txt
@@ -4054,6 +4054,7 @@ cve202615748/
 daemon/%2eenv
 daemon/.env
 dana-na/auth/url_for_dana.action
+dana-na/auth/url_for_dana.login
 data
 data.tar.gz
 data/backup.zip
@@ -4803,6 +4804,7 @@ ssl-vpn/
 ssl/.env
 sslvpn
 sslvpn/js/login.js
+sslvpn/login
 sslvpn/portal.html
 sslvpnclient
 sso/login.php
@@ -4994,5 +4996,3 @@ web/debug/default/view
 web/phpinfo.php
 web/wp-includes/wlwmanifest.xml
 web_2024.zip
-webapp/.env
-webclient/
