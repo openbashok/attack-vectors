@@ -17,8 +17,8 @@ config/.env
 .env.dev
 .env.prod
 config.json
-phpinfo.php
 .env.backup
+phpinfo.php
 .env.old
 laravel/.env
 .env.test
@@ -99,12 +99,12 @@ terraform.tfstate
 config.env
 dashboard/.env
 favicon.ico/
+login
 secrets.yml
 staging/.env
 debug.log
 sendgrid.env
 debug/default/view
-login
 portal/.env
 web.config
 ../.env
@@ -476,6 +476,7 @@ wp-config.old
 .ftpconfig
 .ssh/id_dsa
 Dockerfile
+admin
 config.php.old
 config.php~
 dist/.env
@@ -492,7 +493,6 @@ owa/auth/x.js
 .env_prod
 .github/workflows/deploy.yml
 HNAP1/
-admin
 api/v1/.env
 app.json
 app/config/.env
@@ -593,6 +593,7 @@ owa/
 panel/.env
 php.php
 production/.env
+register
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -661,7 +662,6 @@ lab/.env
 new/.env.production
 private.key
 psnlink/.env
-register
 rest/applinks/1.0/manifest
 root/.env
 scripts/.env
@@ -681,6 +681,7 @@ www.tar.gz
 .gitmodules
 __tests__/test-become/.env
 admin.php
+admin/login
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 administrator/
 api-docs
@@ -718,6 +719,7 @@ infophp.php
 install.php
 lib/config.php
 license.txt
+livewire/update
 modules/faxnew/lang/
 node_modules/.env
 proc/self/environ
@@ -776,7 +778,6 @@ WebInterface/login.html
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/login
 admin_login.html
 api/.env.example
 api/shared/config/.env
@@ -927,6 +928,7 @@ env.php
 env.prod.js
 env.production.js
 export/.env
+forgot-password
 gcloud-credentials.json
 git/.env
 google-credentials.json
@@ -938,7 +940,6 @@ infra/.env
 k8s/.env
 keys.json
 language/en-GB/en-GB.xml
-livewire/update
 login.php
 magento/.env
 mcp.json
@@ -1082,6 +1083,7 @@ aspera/faspex/
 assets/config.production.json
 assets/img/favicon.ico
 assets/png/favicon-abe32304.png
+auth/login
 aws.yaml
 aws/bucket
 aws/buckets
@@ -1136,6 +1138,7 @@ config/config.json
 config/services.php
 config/vertex.json
 confluence/rest/applinks/1.0/manifest
+contact
 crm/.env.local
 crm/.env.production
 crm/.env.staging
@@ -1174,7 +1177,6 @@ fileserver/.env
 films/.env
 firebase.json
 fog/management/index.php
-forgot-password
 framework/.env
 front-app/.env
 front-empathy/.env
@@ -1258,6 +1260,7 @@ opt/.env
 p/login/
 packages/api/.env
 partymgr/control/main
+password/reset
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
@@ -1469,6 +1472,7 @@ account/.env
 actuator/logfile
 admin/db/index.php
 admin/index.php
+admin/login/livewire/update
 admin/phpMyAdmin/index.php
 admin/phpinfo.php
 admin/phpmyadmin/index.php
@@ -1535,7 +1539,7 @@ archive/.env
 assets/app.js
 assets/index.min.js
 auth/config.json
-auth/login
+auth/register
 aws-codecommit
 aws-secret.yaml
 aws/config.json
@@ -1602,7 +1606,6 @@ config/secrets/prod/prod.decrypt.private.php
 config/sendgrid.json
 config/storage.yml
 connectionstrings.config
-contact
 core/persistence/.env
 counterwallet/.env
 cpanel/.env
@@ -1651,6 +1654,7 @@ docs/setup.md
 dotfiles/.env
 downloads/.env
 e2e/.env
+email/verify
 env.backup
 env.bak
 env/template/.env
@@ -1713,6 +1717,7 @@ legacy/.env
 linux/.env
 local.settings.json
 localsettings.php.bak
+login/livewire/update
 login_up.php
 mailman/.env
 main_user/.env
@@ -1749,6 +1754,7 @@ nmaplowercheck1792956439
 nmaplowercheck1792956465
 nuxt.config.js
 old/
+onboarding
 openai.config
 opencart/.env
 opencode.json
@@ -1757,7 +1763,6 @@ orientdb-client/.env
 owa/auth/errorFE.aspx
 packages/web/.env
 pages/.env
-password/reset
 php-info.php
 php-my-admin/index.php
 php-myadmin/index.php
@@ -1838,6 +1843,7 @@ public/static/favicon.png
 query
 rails/info/properties
 react/config.json
+register/livewire/update
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth
@@ -1929,6 +1935,7 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 tile.vf
+two-factor-challenge
 typo3/.env
 ui/.env
 urlmem-app/.env
@@ -2256,7 +2263,6 @@ admin/.envrc
 admin/.env~
 admin/config
 admin/env
-admin/login/livewire/update
 adminapp/.env
 adminer/
 administrator/phpinfo.php
@@ -2387,7 +2393,6 @@ assets/credentials.json
 assets/favicon.png
 assets/index.js.map
 assets/js/config.js
-auth/register
 awcuser/cgi-bin/vcs
 aws-bedrock.config
 aws-bedrock.env
@@ -2590,7 +2595,6 @@ doh
 dump.tar.gz
 elasticemail/.env
 elmah.axd
-email/verify
 en/.env.example
 env.dev.js
 env.development.js
@@ -2742,7 +2746,6 @@ localstart.html
 localstart.jsp
 log/.env.example
 login/Auth
-login/livewire/update
 logs/%252eenv
 m/.env
 mail/.env.db
@@ -2810,7 +2813,6 @@ old/.env.dev
 old/.env.dist
 old/config.env
 oldsanta/.env
-onboarding
 op/1_md/1/1/1/1/9
 openai.yml
 openai/config.json
@@ -2907,7 +2909,6 @@ react_todo/.env
 readme.txt
 redoc
 register/.env
-register/livewire/update
 remote/.env
 repository/.env
 resolve
@@ -3106,7 +3107,6 @@ tmp/secrets.env
 ts/prime/.env
 twilio/.env
 twitter/.env
-two-factor-challenge
 uat/.env
 unixtime/.env
 unsplash-downloader/.env

@@ -56,8 +56,8 @@ docker
 cgi-bin
 .env.prod
 assets
-secrets.yaml
 .env.old
+secrets.yaml
 demo
 env
 backup
@@ -244,6 +244,7 @@ credentials.xml
 dana-na
 id_rsa
 requirements.txt
+update
 .env.save.1
 .env.staging.local
 .github
@@ -277,7 +278,6 @@ wp-admin
 .npmrc
 config.py
 login.asp
-update
 version
 .env.default
 database.php
@@ -434,6 +434,7 @@ exporttool
 microsoft.exchange.ediscovery.exporttool.application
 pma
 private
+register
 swagger
 terraform.tfstate.backup
 terraform.tfvars
@@ -464,6 +465,7 @@ configprops
 default_settings
 diag_Form
 lang
+livewire
 master
 secrets
 server-status
@@ -498,7 +500,6 @@ javascript
 list
 mail
 main.js
-register
 secure
 self
 session
@@ -594,7 +595,6 @@ heapdump
 id_ecdsa
 index.jsp
 jsp
-livewire
 local.py
 login.esp
 mailchimp
@@ -1003,6 +1003,7 @@ composer
 config.toml
 config.xml
 confluence
+contact
 credentials.db
 custom
 design
@@ -1010,6 +1011,7 @@ en-GB
 en-GB.xml
 error
 filesystems.php
+forgot-password
 gcloud-credentials.json
 gcp
 git
@@ -1182,7 +1184,6 @@ config.dev.json
 config.development.json
 config.prod.json
 connect.cgi
-contact
 contact-form-7
 controller
 credentials.tfrc.json
@@ -1200,6 +1201,7 @@ dockers
 dqgqoeCXckuwPtxov
 drupal-test
 ecommerce
+email
 env-config
 environment.json
 error_log
@@ -1215,7 +1217,6 @@ films
 firebase.json
 fisdom
 fog
-forgot-password
 ftp
 ftpmaster
 fvt
@@ -1278,6 +1279,7 @@ packed-refs
 param.cgi
 partymgr
 passwd
+password
 payment
 pfbe
 phoenix
@@ -1291,6 +1293,7 @@ proxy
 r-seenet
 release
 repos
+reset
 rm-logo_small.png
 robots
 rust-backend
@@ -1492,7 +1495,6 @@ dotfiles
 e
 e2e
 ec2-user
-email
 embeddings
 env.backup
 env.bak
@@ -1588,6 +1590,7 @@ nova
 nuxt.config.js
 oauth1-credential
 oauth2-credential
+onboarding
 op
 openai.config
 openai.js
@@ -1604,7 +1607,6 @@ pMA
 package
 page
 parameters.php
-password
 pbxapi
 php-info.php
 php-my-admin
@@ -1664,7 +1666,6 @@ r
 rabbitmq
 registry
 requests
-reset
 results
 rsc
 runtime
@@ -1703,6 +1704,7 @@ tiedostot
 tile.vf
 todo-react
 token
+two-factor-challenge
 typeScriptProject
 typeScriptVisualizeProject
 typo3
@@ -1710,6 +1712,7 @@ urlmem-app
 userportal
 v11.0
 vault.yml
+verify
 version.json
 vertex-ai-credentials.json
 vertex-ai.json
@@ -2242,7 +2245,6 @@ nuxt.config.ts
 oauth
 office
 oldsanta
-onboarding
 openai.config.js
 openai.ts
 openaikey
@@ -2390,7 +2392,6 @@ train
 trufusionPortal
 ts
 twitter
-two-factor-challenge
 typeScriptIntegrationProject
 uat
 ucs
@@ -2412,7 +2413,6 @@ vault.json
 vc-rest
 vcs
 vercel
-verify
 vicidial
 vm-docker-compose
 vuecli

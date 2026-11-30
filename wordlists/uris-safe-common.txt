@@ -16,8 +16,8 @@ config/.env
 .env.dev
 .env.prod
 config.json
-phpinfo.php
 .env.backup
+phpinfo.php
 .env.old
 laravel/.env
 .env.test
@@ -101,6 +101,7 @@ dashboard/.env
 secrets.yml
 sendgrid.env
 debug.log
+login
 .aws/config
 .env.local.php
 info
@@ -110,7 +111,6 @@ app_dev.php/_profiler/phpinfo
 application.properties
 cms/.env
 error.log
-login
 media/.env
 shop/.env
 test/.env
@@ -476,6 +476,7 @@ wp-config.old
 .ftpconfig
 .netrc
 .ssh/config
+admin
 adminer.php
 config.php_
 config.yaml
@@ -493,7 +494,6 @@ vendor/.env
 .ssh/id_dsa
 Dockerfile
 HNAP1/
-admin
 api/v1/.env
 app.json
 app/config/.env
@@ -585,6 +585,7 @@ nginx/.env
 owa/
 panel/.env
 production/.env
+register
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -656,7 +657,6 @@ inc/config.php
 includes/config.php
 lab/.env
 psnlink/.env
-register
 rest/applinks/1.0/manifest
 root/.env
 solr/
@@ -673,6 +673,7 @@ xmlrpc.php
 __tests__/test-become/.env
 actuator
 admin.php
+admin/login
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 administrator/
 api/.env.staging
@@ -707,6 +708,7 @@ install.php
 js/.env
 lib/config.php
 license.txt
+livewire/update
 modules/faxnew/lang/
 new/.env.production
 private.key
@@ -769,7 +771,6 @@ WebInterface/login.html
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/login
 admin_login.html
 api-docs
 api/.env.example
@@ -921,6 +922,7 @@ env.php
 env.prod.js
 env.production.js
 export/.env
+forgot-password
 gcloud-credentials.json
 git/.env
 google-credentials.json
@@ -930,7 +932,6 @@ horizon
 k8s/.env
 lambda/.env
 language/en-GB/en-GB.xml
-livewire/update
 login.php
 magento/.env
 middleware/.env
@@ -1067,6 +1068,7 @@ aspera/faspex/
 assets/config.production.json
 assets/img/favicon.ico
 assets/png/favicon-abe32304.png
+auth/login
 aws.yaml
 aws/bucket
 aws/buckets
@@ -1114,6 +1116,7 @@ config.production.json
 config/config.env
 config/services.php
 confluence/rest/applinks/1.0/manifest
+contact
 crm/.env.local
 crm/.env.production
 crm/.env.staging
@@ -1148,7 +1151,6 @@ favicon-32x32.png
 fileserver/.env
 films/.env
 fog/management/index.php_node=client_sub=logininfo
-forgot-password
 framework/.env
 front-app/.env
 front-empathy/.env
@@ -1233,6 +1235,7 @@ opt/.env
 p/login/
 packages/api/.env
 partymgr/control/main
+password/reset
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
@@ -1442,6 +1445,7 @@ account/.env
 actuator/logfile
 admin/db/index.php_lang=en
 admin/index.php_lang=en
+admin/login/livewire/update
 admin/phpMyAdmin/index.php_lang=en
 admin/phpinfo.php
 admin/phpmyadmin/index.php_lang=en
@@ -1506,7 +1510,7 @@ archive/.env
 assets/app.js
 assets/index.min.js
 auth/config.json
-auth/login
+auth/register
 aws-codecommit
 aws/config.json
 aws/credentials.json
@@ -1576,7 +1580,6 @@ config/secrets/aws.json
 config/secrets/prod/prod.decrypt.private.php
 config/sendgrid.json
 config/vertex.json
-contact
 core/persistence/.env
 counterwallet/.env
 cpanel/.env
@@ -1627,6 +1630,7 @@ docs/setup.md
 dotfiles/.env
 downloads/.env
 e2e/.env
+email/verify
 env.bak
 env/template/.env
 environments/local/.env
@@ -1690,6 +1694,7 @@ linux/.env
 live/.env
 local.settings.json
 localsettings.php.bak
+login/livewire/update
 login_up.php
 logs/error.log
 mailman/.env
@@ -1728,6 +1733,7 @@ nmaplowercheck1792956439
 nmaplowercheck1792956465
 node/.env_example
 old/
+onboarding
 openai.config
 opencart/.env
 opencode.json
@@ -1735,7 +1741,6 @@ orientdb-client/.env
 owa/auth/errorFE.aspx_httpCode=500
 packages/web/.env
 pages/.env
-password/reset
 php-my-admin/index.php_lang=en
 php-myadmin/index.php_lang=en
 phpMyAdmin-3/index.php_lang=en
@@ -1819,6 +1824,7 @@ public/.env.uat
 public/static/favicon.png
 rails/info/properties
 react/config.json
+register/livewire/update
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth
@@ -1906,6 +1912,7 @@ tests/default_settings/v11.0/.env
 tests/todo-react/.env
 themes/.env
 tiedostot/.env
+two-factor-challenge
 typo3/.env
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp

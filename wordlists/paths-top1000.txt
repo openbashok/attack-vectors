@@ -17,8 +17,8 @@ config/.env
 .env.dev
 .env.prod
 config.json
-phpinfo.php
 .env.backup
+phpinfo.php
 .env.old
 laravel/.env
 .env.test
@@ -99,12 +99,12 @@ terraform.tfstate
 config.env
 dashboard/.env
 favicon.ico/
+login
 secrets.yml
 staging/.env
 debug.log
 sendgrid.env
 debug/default/view
-login
 portal/.env
 web.config
 ../.env
@@ -476,6 +476,7 @@ wp-config.old
 .ftpconfig
 .ssh/id_dsa
 Dockerfile
+admin
 config.php.old
 config.php~
 dist/.env
@@ -492,7 +493,6 @@ owa/auth/x.js
 .env_prod
 .github/workflows/deploy.yml
 HNAP1/
-admin
 api/v1/.env
 app.json
 app/config/.env
@@ -593,6 +593,7 @@ owa/
 panel/.env
 php.php
 production/.env
+register
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -661,7 +662,6 @@ lab/.env
 new/.env.production
 private.key
 psnlink/.env
-register
 rest/applinks/1.0/manifest
 root/.env
 scripts/.env
@@ -681,6 +681,7 @@ www.tar.gz
 .gitmodules
 __tests__/test-become/.env
 admin.php
+admin/login
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 administrator/
 api-docs
@@ -718,6 +719,7 @@ infophp.php
 install.php
 lib/config.php
 license.txt
+livewire/update
 modules/faxnew/lang/
 node_modules/.env
 proc/self/environ
@@ -776,7 +778,6 @@ WebInterface/login.html
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/login
 admin_login.html
 api/.env.example
 api/shared/config/.env
@@ -927,6 +928,7 @@ env.php
 env.prod.js
 env.production.js
 export/.env
+forgot-password
 gcloud-credentials.json
 git/.env
 google-credentials.json
@@ -938,7 +940,6 @@ infra/.env
 k8s/.env
 keys.json
 language/en-GB/en-GB.xml
-livewire/update
 login.php
 magento/.env
 mcp.json
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .env_copy
 .env_secret
 .gemini/settings.json
-.git/.env

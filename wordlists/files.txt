@@ -14,16 +14,16 @@ config.json
 .env.bak
 mcp
 credentials
+login
 robots.txt
 .env.dev
-login
 config.php
 .env.save
 security.txt
 phpinfo.php
 .env.prod
-secrets.yaml
 .env.old
+secrets.yaml
 test
 .env.backup
 get
@@ -151,9 +151,10 @@ tests
 tmp
 twilio.env
 .npmrc
+admin
 config.py
 login.asp
-admin
+update
 .env.default
 database.php
 version
@@ -161,7 +162,6 @@ version
 .env~
 v1
 logon.html
-update
 json
 HNAP1
 backup.zip
@@ -294,6 +294,7 @@ env.txt
 environ
 main.js
 properties
+register
 webui
 x.js
 .env.prev
@@ -347,7 +348,6 @@ hudson
 id_rsa.pub
 openai.json
 php.php
-register
 status
 swagger-ui.html
 system
@@ -572,11 +572,13 @@ cert.pem
 compose.yml
 config.toml
 config.xml
+contact
 credentials.db
 dana-na
 dump
 en-GB.xml
 filesystems.php
+forgot-password
 gcloud-credentials.json
 google-credentials.json
 graphiql
@@ -663,7 +665,6 @@ config.dev.json
 config.development.json
 config.prod.json
 connect.cgi
-contact
 credentials.tfrc.json
 data
 db
@@ -680,7 +681,6 @@ favicon-19fbef86.svg
 favicon-32x32.png
 favicon-abe32304.png
 firebase.json
-forgot-password
 gemini.env
 geoserver
 header_logo.cgi
@@ -715,6 +715,7 @@ param.cgi
 passwd
 private.pem
 production.json
+reset
 rm-logo_small.png
 s3.key
 s3.secret
@@ -885,6 +886,7 @@ nmaplowercheck1792956439
 nmaplowercheck1792956465
 nuxt.config.js
 old
+onboarding
 openai.config
 openai.js
 openai.yml
@@ -898,7 +900,6 @@ prelogin.esp
 prod.decrypt.private.php
 proxy
 requests
-reset
 route
 rsc
 script
@@ -922,7 +923,9 @@ sunrise
 superset_config.py
 test_smtp.py
 tile.vf
+two-factor-challenge
 vault.yml
+verify
 version.json
 vertex-ai-credentials.json
 vertex-ai.json
@@ -1185,7 +1188,6 @@ node_modules
 nova
 nsepa_setup.exe
 nuxt.config.ts
-onboarding
 openai.config.js
 openai.ts
 openaikey
@@ -1240,13 +1242,11 @@ svs-path-check-nonexistent
 system.php
 system:ping
 token
-two-factor-challenge
 upload.php
 userfiles
 vault.json
 vcs
 vendor
-verify
 wallets
 web.config.bak
 webhook_secret.env
