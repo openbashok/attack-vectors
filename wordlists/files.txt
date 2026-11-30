@@ -18,8 +18,8 @@ credentials
 robots.txt
 .env.dev
 config.php
-.env.save
 security.txt
+.env.save
 phpinfo.php
 .env.prod
 .env.old
@@ -79,9 +79,9 @@ error.log
 application.properties
 package.json
 package-lock.json
+sitemap.xml
 yarn.lock
 sendgrid.env
-sitemap.xml
 .env.live
 sh
 parameters.yml
@@ -124,13 +124,13 @@ requirements.txt
 wp-config.php.old
 .env.save.1
 .env.staging.local
+login.asp
 logs
 wp-config.php.backup
 %00.env
 client_secrets.json
 config.ini
 crossdomain.xml
-login.asp
 sftp.json
 .env.template
 .npmrc

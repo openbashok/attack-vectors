@@ -89,10 +89,10 @@ site.zip
 login
 package-lock.json
 package.json
+sitemap.xml
 yarn.lock
 application/.env
 backup/.env
-sitemap.xml
 application.yml
 favicon.ico/
 staging/.env
@@ -204,6 +204,7 @@ wp-config.php.old
 .env.live
 .env.staging.local
 .json
+admin/config.php
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -219,7 +220,6 @@ wp-config.php.backup
 .claude/.env
 .env/.env
 Application/.env
-admin/config.php
 api/test
 app.log
 beta/
@@ -274,6 +274,7 @@ wp-config.php.save
 app/.git/config
 version
 Jenkinsfile
+boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
@@ -282,7 +283,6 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/.git/config
 .env.ci
 Dr0v
-boaform/adminformLogout//boaform/admin/login.asp
 index.html
 .env.secret
 .git-credentials
