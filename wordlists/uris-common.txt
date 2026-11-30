@@ -69,8 +69,8 @@ settings/.env
 database.sql
 database.yml
 dev/.env
-old/.env
 geoserver/web/
+old/.env
 v1/.env
 v2/.env
 wp-config.php.bak
@@ -281,13 +281,13 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/.git/config
 .env.ci
 Dr0v
+boaform/adminformLogout//boaform/admin/login.asp
 index.html
 version
 .env.secret
 .git-credentials
 .vscode/sftp.json
 admin/.git/config
-boaform/adminformLogout//boaform/admin/login.asp
 config/app.php
 owa/auth/logon.aspx
 server/.git/config
