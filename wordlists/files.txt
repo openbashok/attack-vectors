@@ -9,8 +9,8 @@ webLanguage
 phpinfo
 config.json
 .env.example
-.env.php
 .env.staging
+.env.php
 .env.bak
 mcp
 login
@@ -40,9 +40,9 @@ info
 docker-compose.yml
 info.php
 .env.local.php
+env
 view
 config.env
-env
 .gitlab-ci.yml
 wp-config.php
 database.yml
@@ -52,8 +52,8 @@ credentials.json
 secrets.json
 .env.testing
 application.yml
-web
 sse
+web
 terraform.tfstate
 test.php
 docker-compose.yaml
@@ -155,11 +155,11 @@ tests
 tmp
 twilio.env
 config.py
+version
 .env.default
 logon.html
-version
-database.php
 v1
+database.php
 .env_sample
 .env~
 aab8
