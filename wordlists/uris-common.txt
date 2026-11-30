@@ -451,6 +451,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
 laravel/.env.example
+manager/html
 server-status
 sftp.json
 src/.env.local
@@ -468,7 +469,6 @@ config/credentials.yml.enc
 config/settings.py
 credentials.py
 current/.env
-manager/html
 openapi.json
 service-account.json
 wp-config.old
@@ -634,6 +634,7 @@ sites/default/settings.php
 tools/.env
 wp-admin/
 wp-config.php.dist
+wp-login.php
 xmlrpc.php
 .docker/laravel/app/.env
 .env-example
@@ -684,7 +685,6 @@ wp-includes/
 wp-includes/version.php
 wp-json/wp/v2/users
 wp-load.php
-wp-login.php
 wp-settings.php
 __tests__/test-become/.env
 actuator
@@ -773,6 +773,7 @@ admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
 admin_login.html
+ads.txt
 api-docs
 api/.env.example
 api/sonicos/auth
@@ -884,7 +885,6 @@ wp-json
 Pipfile.lock
 WebInterface/
 _netrc
-ads.txt
 ai/site-profile.json
 api/config
 api/shared/config/.env
@@ -1089,6 +1089,7 @@ beta/.env.staging
 bgoldd/.env
 blankon/.env
 blob/.env
+blog/wp-login.php
 blue/.env
 boxes/oracle-vagrant-boxes/ContainerRegistry/.env
 bucoffea/.env
@@ -1336,7 +1337,9 @@ webfig/
 webroot/.env
 webui/.env
 webui/index.html
+wordpress/wp-login.php
 wp/.env
+wp/wp-login.php
 www.baidu.com:443
 www.cloudflare.com:443
 www.google.com:443
@@ -1535,7 +1538,6 @@ bedrock.yml
 bedrock/.env
 bitcoind/.env
 blog/wp-json/batch/v1
-blog/wp-login.php
 boaform/admin/formLogin?username=user&psd=user
 bootstrap.properties
 bootstrap/cache/config.php
@@ -1943,7 +1945,6 @@ web/.env.stage
 web/.env.swp
 web/.env.test
 web/.env.uat
-wordpress/wp-login.php
 workplace/home.action
 workspace/.env
 wp-admin
@@ -1955,7 +1956,6 @@ wp-content/plugins/portable-phpmyadmin/wp-pma-mod/index.php?lang=en
 wp-content/themes/gaukingo/
 wp-json/Batch/v1
 wp-json/batch/v1/
-wp/wp-login.php
 www/.env.backup
 www/.env.bak
 www/.env.dev

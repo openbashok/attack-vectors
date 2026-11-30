@@ -453,6 +453,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
 laravel/.env.example
+manager/html
 openapi.json
 service-account.json
 sftp.json
@@ -468,7 +469,6 @@ config.php~
 config.yaml
 credentials.py
 current/.env
-manager/html
 terraform.tfvars
 vendor/.env
 wp-config.old
@@ -603,6 +603,7 @@ solr/admin/info/system
 tools/.env
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.dist
+wp-login.php
 xmlrpc.php
 .env.production.backup
 .env.zip
@@ -633,7 +634,6 @@ sitemaps/.env
 sites/default/settings.php
 wp-admin/
 wp-config.php.gz
-wp-login.php
 .docker/laravel/app/.env
 .env-example
 .env-sample
@@ -780,6 +780,7 @@ admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
 admin_login.html
+ads.txt
 api/.env.example
 api/shared/config/.env
 api/shared/config/config.env
@@ -893,7 +894,6 @@ xampp/.env
 Pipfile.lock
 WebInterface/
 _netrc
-ads.txt
 ai/site-profile.json
 api/config
 api/src/.env

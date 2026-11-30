@@ -112,9 +112,9 @@ services
 system
 credentials.json
 portal
+blog
 compose
 project
-blog
 js
 site
 settings
@@ -354,12 +354,12 @@ etc
 includes
 index
 logon
+manager
 solr
 $(pwd)
 .env.test.local
 bdd
 hello.world
-manager
 test.hello
 yii
 zend
@@ -407,6 +407,7 @@ id_dsa
 livewire
 media..
 webui
+wp-login.php
 .boto
 .config
 .env.2
@@ -455,7 +456,8 @@ env.php
 enviroments
 instance
 mcp.json
-wp-login.php
+wordpress
+wp
 ~
 .env.yml
 GponForm
@@ -471,8 +473,6 @@ secrets
 server-status
 url_default
 website
-wordpress
-wp
 .env.prod.local
 .env.yaml
 .env_backup
@@ -864,6 +864,7 @@ PMA
 RASHTML5Gateway
 WebServers.xml
 admin_login.html
+ads.txt
 ai
 api_key.txt
 app.min.js
@@ -987,7 +988,6 @@ WebObjects
 _debugbar
 _netrc
 adminpanel
-ads.txt
 ajax
 application.yaml
 astguiclient.php

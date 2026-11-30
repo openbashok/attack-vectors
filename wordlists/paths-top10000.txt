@@ -453,6 +453,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
 laravel/.env.example
+manager/html
 openapi.json
 service-account.json
 sftp.json
@@ -468,7 +469,6 @@ config.php~
 config.yaml
 credentials.py
 current/.env
-manager/html
 terraform.tfvars
 vendor/.env
 wp-config.old
@@ -603,6 +603,7 @@ solr/admin/info/system
 tools/.env
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.dist
+wp-login.php
 xmlrpc.php
 .env.production.backup
 .env.zip
@@ -633,7 +634,6 @@ sitemaps/.env
 sites/default/settings.php
 wp-admin/
 wp-config.php.gz
-wp-login.php
 .docker/laravel/app/.env
 .env-example
 .env-sample
@@ -780,6 +780,7 @@ admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
 admin_login.html
+ads.txt
 api/.env.example
 api/shared/config/.env
 api/shared/config/config.env
@@ -893,7 +894,6 @@ xampp/.env
 Pipfile.lock
 WebInterface/
 _netrc
-ads.txt
 ai/site-profile.json
 api/config
 api/src/.env
@@ -1110,6 +1110,7 @@ beta/.env.staging
 bgoldd/.env
 blankon/.env
 blob/.env
+blog/wp-login.php
 blue/.env
 bootstrap.properties
 boxes/oracle-vagrant-boxes/ContainerRegistry/.env
@@ -1366,7 +1367,9 @@ webfig/
 webroot/.env
 webui/.env
 webui/index.html
+wordpress/wp-login.php
 wp/.env
+wp/wp-login.php
 www.baidu.com:443
 www.cloudflare.com:443
 www.google.com:443
@@ -1565,7 +1568,6 @@ bedrock/config.json
 bedrock/credentials
 bitcoind/.env
 blog/wp-json/batch/v1
-blog/wp-login.php
 bootstrap.yml
 bootstrap/cache/config.php
 boxes/oracle-vagrant-boxes/OLCNE/.env
@@ -1967,7 +1969,6 @@ web/.env.swp
 web/.env.test
 web/.env.uat
 webpack.config.js
-wordpress/wp-login.php
 workers/.env
 workplace/home.action
 workspace/.env
@@ -1979,7 +1980,6 @@ wp-content/plugins/portable-phpmyadmin/wp-pma-mod/index.php
 wp-content/themes/gaukingo/
 wp-json/Batch/v1
 wp-json/batch/v1/
-wp/wp-login.php
 www/.env.backup
 www/.env.bak
 www/.env.dev

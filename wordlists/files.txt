@@ -222,6 +222,7 @@ RDWeb
 db.php
 id_dsa
 pub
+wp-login.php
 .boto
 .env.2
 .env.docker
@@ -254,7 +255,6 @@ env.php
 graphql
 mcp.json
 settings
-wp-login.php
 .env.yml
 Login
 admin-ajax.php
@@ -271,13 +271,13 @@ server-status
 credentials.yml.enc
 ecosystem.config.js
 formLogin
+html
 pentest_proof_6c9f30.php
 .dockerenv
 adminer.php
 config.php.old
 config.php~
 credentials.py
-html
 list
 wp-config.old
 .env.bak~
@@ -488,6 +488,7 @@ Login.xhtml
 RASHTML5Gateway
 WebServers.xml
 admin_login.html
+ads.txt
 api_key.txt
 app.min.js
 appliance
@@ -564,7 +565,6 @@ Helpdesk.woa
 Pipfile.lock
 WebInterface
 _netrc
-ads.txt
 application.yaml
 astguiclient.php
 aws-exports.js
