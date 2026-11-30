@@ -152,8 +152,8 @@ tmp
 twilio.env
 .npmrc
 config.py
-admin
 login.asp
+admin
 .env.default
 database.php
 version

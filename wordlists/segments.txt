@@ -135,6 +135,7 @@ uploads
 htdocs
 test.php
 docker-compose.yaml
+boaform
 developmentserver
 images
 metadatauploader
@@ -142,7 +143,6 @@ main
 ws
 .env:80
 .vscode
-boaform
 debug.log
 aws.yml
 database.sql
@@ -328,6 +328,7 @@ drupal
 .git-credentials
 Login
 account
+adminformLogout
 app.php
 logon.aspx
 public_html
@@ -336,7 +337,6 @@ wp-config.php~
 wp-includes
 .s3cfg
 LICENSE
-adminformLogout
 modules
 pub
 sdk
