@@ -144,11 +144,11 @@ metadatauploader
 debug.log
 main
 ws
+*
 aws.yml
 database.sql
 entries
 login.html
-*
 .env:80
 .env.orig
 config.php.bak
@@ -391,6 +391,7 @@ id_ed25519
 phpmyadmin
 pki-validation
 qa
+scripts
 webui
 wp-config.bak
 aab9
@@ -399,7 +400,6 @@ current
 doc
 openai
 resources
-scripts
 static..
 vue-heroes
 assets..
@@ -1042,6 +1042,7 @@ openapi.yaml
 opt
 order
 password
+pbxapi
 persistence
 prisma
 query
@@ -1461,6 +1462,7 @@ appsettings.Local.json
 appsettings.json.bak
 archive
 as-alias
+authenticate
 auto_login
 aws-secret.yaml
 bitcoind
@@ -1513,6 +1515,7 @@ env.backup
 env.bak
 env.dev.js
 env.development.js
+epa
 exist
 expected
 extender.html
@@ -1599,6 +1602,7 @@ new-js
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 nova
+nsepa_setup.exe
 nuxt.config.js
 oauth1-credential
 oauth2-credential
@@ -1618,7 +1622,6 @@ pMA
 package
 page
 parameters.php
-pbxapi
 php-info.php
 php-my-admin
 phpMyAdmin-4.9.10-all-languages
@@ -1733,6 +1736,7 @@ web.xml
 webdav
 webpack.config.js
 wfs
+win
 with-cookie-auth-fauna
 worker
 workers
@@ -2120,7 +2124,6 @@ environment.production.ts
 environment.ts
 envs
 envy
-epa
 error_reporting_enabled
 example.env
 example02-golang-package
@@ -2272,7 +2275,6 @@ node_path
 nodeweb
 notebooks
 notification
-nsepa_setup.exe
 nuxt.config.ts
 oauth
 ocpp
@@ -2468,7 +2470,6 @@ websocket
 webstatic
 well-known
 whturk
-win
 winscp.ini
 with-dotenv
 with-firebase-authentication-serverless

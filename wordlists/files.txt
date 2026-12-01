@@ -73,8 +73,8 @@ backup.sql
 db.sql
 wp-config.php.bak
 .env.json
-error.log
 *
+error.log
 .env.stage
 application.properties
 package.json
@@ -817,6 +817,7 @@ app.env
 application-dev.yml
 appsettings.Local.json
 appsettings.json.bak
+authenticate
 auto_login
 aws-secret.yaml
 bootstrap.yml
@@ -894,6 +895,7 @@ mysql
 nbproject
 nmaplowercheck1792956439
 nmaplowercheck1792956465
+nsepa_setup.exe
 nuxt.config.js
 old
 openai.config
@@ -1208,7 +1210,6 @@ netlify.toml
 nmaplowercheck1795228276
 node_modules
 nova
-nsepa_setup.exe
 nuxt.config.ts
 ocpp
 openai.config.js

@@ -80,11 +80,11 @@ htdocs/.env
 backup.sql
 crm/.env
 wp-config.php.bak
+_
 db.sql
 .env.php
 .env.production.local
 .kube/config
-_
 login
 site.zip
 package-lock.json
@@ -180,6 +180,7 @@ assets/config.json
 bak/.env
 beta/.env
 download/.env
+phpinfo
 saas/.env
 server.key
 temp/.env
@@ -189,7 +190,6 @@ bedrock.env
 credentials.xml
 images/.env
 login/.env
-phpinfo
 static/.env
 tmp/.env
 .env.save.1
@@ -1653,6 +1653,7 @@ e2e/.env
 env.bak
 env/template/.env
 environments/local/.env
+epa/scripts/win/nsepa_setup.exe
 examples/09-production/.env
 examples/vue-dashboard/backend/.env
 examples/web/.env
@@ -1757,6 +1758,7 @@ opencode.json
 orientdb-client/.env
 packages/web/.env
 pages/.env
+pbxapi/authenticate
 php-my-admin/index.php_lang=en
 php-myadmin/index.php_lang=en
 phpMyAdmin-3/index.php_lang=en

@@ -83,10 +83,10 @@ wp-config.php.bak
 .env.json
 db.sql
 login
+*
 .env.production.local
 .kube/config
 site.zip
-*
 .env.php
 backup/.env
 package.json
@@ -1678,6 +1678,7 @@ env.backup
 env.bak
 env/template/.env
 environments/local/.env
+epa/scripts/win/nsepa_setup.exe
 etc/.env
 examples/09-production/.env
 examples/vue-dashboard/backend/.env
@@ -1780,6 +1781,7 @@ order/.env
 orientdb-client/.env
 packages/web/.env
 pages/.env
+pbxapi/authenticate
 php-info.php
 php-my-admin/index.php
 php-myadmin/index.php
@@ -2660,7 +2662,6 @@ env/example/.env
 environment/.env
 environments/.env.example
 envs/.env
-epa/scripts/win/nsepa_setup.exe
 erp/.env.dev
 erp/.env.dist
 erp/.env.jpg
@@ -4674,7 +4675,6 @@ partner/config/config.js
 password.php
 payments/%2eenv
 paypal.env
-pbxapi/authenticate
 perplexity/.env
 photo/webapi/query.php
 php%252ephp
