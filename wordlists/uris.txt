@@ -50,10 +50,10 @@ core/.env
 prod/.env
 html/.env
 secrets.json
+developmentserver/metadatauploader
 docker-compose.yaml
 storage/.env
 api/.git/config
-developmentserver/metadatauploader
 test.php
 api/mcp
 storage/logs/laravel.log
@@ -551,6 +551,7 @@ wp-content/uploads/
 .yarnrc.yml
 127.0.0.1:801
 actuator/heapdump
+admin/
 api/session/properties
 api/settings
 app/etc/env.php
@@ -574,7 +575,6 @@ wp-config.txt
 .env.www
 .gitignore
 Public/home/js/check.js
-admin/
 api
 api/.env.production
 api/metrics/run
@@ -2483,7 +2483,10 @@ cart/.env
 centreon/api/latest/platform/versions
 cgi-bin/config.exp
 cgi-bin/luci
+cgi-bin/luci/;stok=/api/xqsystem/init_info
 cgi-bin/luci/;stok=/locale
+cgi-bin/luci/api/xqsystem/init_info
+cgi-bin/luci/web
 cgi-bin/main.pl
 cgi-bin/printenv
 ch6a-mytodo/.env
@@ -3682,6 +3685,7 @@ ztp/cgi-bin/handler
 .openai/config.json?v=18e62110b27025fc
 .openai/credentials.json?v=18e62110b3916cf7
 .openai/key.json?v=18e62110abe35ba0
+.openclaw/openclaw.json
 .opencode
 .opencode/auth.json?v=18e62111bdddaa5e
 .opencode/config.json?v=18e62111bd511502

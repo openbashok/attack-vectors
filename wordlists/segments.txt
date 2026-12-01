@@ -51,9 +51,9 @@ security.txt
 app_dev.php
 dev
 phpinfo.php
+cgi-bin
 lib
 .env.prod
-cgi-bin
 assets
 docker
 secrets.yaml
@@ -136,11 +136,11 @@ htdocs
 boaform
 images
 test.php
+developmentserver
 docker-compose.yaml
+metadatauploader
 user
 .vscode
-developmentserver
-metadatauploader
 ws
 debug.log
 login.html
@@ -525,6 +525,7 @@ javascript
 list
 login.esp
 login.php
+luci
 mail
 main.js
 product
@@ -702,7 +703,6 @@ firebase-adminsdk.json
 functions
 i.php
 iam
-luci
 mail.php
 main.yml
 oracle-vagrant-boxes
@@ -731,6 +731,7 @@ wp-config.php.gz
 .gitmodules
 .js.map
 09-managing-state
+;stok=
 AHT
 AHT_UI
 CACHE
@@ -887,7 +888,6 @@ wallet.dat
 .envs
 .gitlab-ci
 .openai
-;stok=
 Auth
 ContainerRegistry
 Datavase
@@ -1247,6 +1247,7 @@ image_data
 info.asp
 info.cgi
 info.xml
+init_info
 internal
 internal_forms_authentication
 ise
@@ -1367,6 +1368,7 @@ www.cloudflare.com:443
 www.git
 www.google.com:443
 xmldata
+xqsystem
 zxtm
 %2F.aws%2Fcredentials
 %2F.git%2Fconfig

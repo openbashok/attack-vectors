@@ -50,8 +50,8 @@ secrets.yml
 settings.json
 credentials.json
 secrets.json
-sse
 web
+sse
 .env.testing
 application.yml
 terraform.tfstate
@@ -101,11 +101,11 @@ mysql.sql
 .env.php.bak
 .env.production.php
 .env.sample.php
+admin
 aws.env
 config.dev.php
 google-services.json
 .env.development.local
-admin
 update
 server.js
 bedrock.env
@@ -699,6 +699,7 @@ identity
 info.asp
 info.cgi
 info.xml
+init_info
 internal_forms_authentication
 joomla.xml
 key.pem

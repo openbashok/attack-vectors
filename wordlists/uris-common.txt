@@ -50,10 +50,10 @@ core/.env
 prod/.env
 html/.env
 secrets.json
+developmentserver/metadatauploader
 docker-compose.yaml
 storage/.env
 api/.git/config
-developmentserver/metadatauploader
 test.php
 api/mcp
 storage/logs/laravel.log
@@ -551,6 +551,7 @@ wp-content/uploads/
 .yarnrc.yml
 127.0.0.1:801
 actuator/heapdump
+admin/
 api/session/properties
 api/settings
 app/etc/env.php
@@ -574,7 +575,6 @@ wp-config.txt
 .env.www
 .gitignore
 Public/home/js/check.js
-admin/
 api
 api/.env.production
 api/metrics/run
