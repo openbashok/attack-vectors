@@ -128,9 +128,9 @@ uploads
 .env.testing
 application
 application.yml
+sse
 dashboard
 data
-sse
 terraform.tfstate
 htdocs
 boaform
@@ -141,10 +141,10 @@ user
 .vscode
 developmentserver
 metadatauploader
+ws
 debug.log
 login.html
 main
-ws
 *
 aws.yml
 database.sql
@@ -609,6 +609,7 @@ ews
 exchange.asmx
 gcp-credentials.json
 heapdump
+hudson
 human.aspx
 id_ecdsa
 index.cgi
@@ -634,7 +635,6 @@ config.php.save
 develop
 en
 hetong.js
-hudson
 id_rsa.pub
 install
 login.aspx

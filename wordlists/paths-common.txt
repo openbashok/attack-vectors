@@ -349,6 +349,7 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+ws
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -362,7 +363,6 @@ icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 wp-config.php.orig
-ws
 .docker/.env
 .env.1
 .well-known/pki-validation/update
@@ -536,6 +536,7 @@ credentials.yml
 cron/.env
 django/settings.py
 ews/exchange.asmx
+hudson
 human.aspx
 local.py
 logon/LogonPoint/index.html
@@ -560,7 +561,6 @@ backend/.git/config
 config.php.save
 gcp-credentials.json
 graphql
-hudson
 lib/.env
 mail/.env
 manager/text/list

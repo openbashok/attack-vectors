@@ -35,8 +35,8 @@ public/.env
 wp-config.php
 .git/HEAD
 _profiler/phpinfo
-server/.env
 mcp
+server/.env
 admin/.env
 .well-known/security.txt
 site/.env
@@ -354,6 +354,7 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+ws
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -367,7 +368,6 @@ files/
 icanhazip.com:443
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 src/.git/config
-ws
 .docker/.env
 .env.1
 .well-known/pki-validation/update
@@ -534,6 +534,7 @@ config/environment.rb
 development/.env
 django/settings.py
 ews/exchange.asmx
+hudson
 id_rsa
 local.py
 logon/LogonPoint/index.html
@@ -560,7 +561,6 @@ config.yml
 credentials.yml
 cron/.env
 env/.env
-hudson
 manager/text/list
 private/.env
 protected/.env

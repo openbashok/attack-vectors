@@ -205,6 +205,7 @@ test.hello
 .travis.yml
 master.key
 sftp-config.json
+ws
 .env.qa
 api.ipinfo.io:443
 authorized_keys
@@ -213,7 +214,6 @@ files
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
-ws
 .env.1
 id_ed25519
 wp-config.bak
@@ -338,6 +338,7 @@ environment.rb
 exchange.asmx
 gcp-credentials.json
 heapdump
+hudson
 human.aspx
 id_ecdsa
 index.cgi
@@ -358,7 +359,6 @@ application-prod.properties
 ci.yml
 config.php.save
 hetong.js
-hudson
 id_rsa.pub
 login.aspx
 openai.json
