@@ -804,6 +804,7 @@ setup.php
 swagger/v1/swagger.json
 telescope
 user/.env.staging
+v1/models
 v2/_catalog
 var/www/html/.env
 vendor/laravel/.env
@@ -880,7 +881,6 @@ stag/.env
 storage/.env.local
 templates/.env
 users/.env
-v1/models
 wiki
 wordpress/.env
 wp-json
@@ -1361,6 +1361,8 @@ themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php
 ubuntu/.env
 user
+v1/completions
+v1/embeddings
 v1/statement
 v3/api-docs
 var/task/amplify.yaml
@@ -1958,8 +1960,6 @@ typo3/.env
 ui/.env
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
-v1/completions
-v1/embeddings
 v2/api-docs
 var/task/.env
 vertex-ai-credentials.json

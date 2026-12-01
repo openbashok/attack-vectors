@@ -398,6 +398,7 @@ firebase-adminsdk.json
 i.php
 mail.php
 main.yml
+models
 php_info.php
 remote
 shell
@@ -445,7 +446,6 @@ lang
 login.action
 main.js.map
 mftp
-models
 oem-customization
 pluginlist.xml
 private.key
@@ -573,6 +573,7 @@ aws.php
 bedrock.config
 buckets
 cert.pem
+completions
 compose.yml
 config.toml
 config.xml
@@ -662,7 +663,6 @@ check-version
 ckeditor.js
 claude_desktop_config.json
 clients
-completions
 componentutils
 compose.yaml
 conf
@@ -677,6 +677,7 @@ db
 device.rsp
 dns-query
 dqgqoeCXckuwPtxov
+embeddings
 environment
 environment.json
 errorFE.aspx
@@ -841,7 +842,6 @@ deploy.json
 development.yml
 docker_compose.yml
 download
-embeddings
 env.backup
 env.bak
 env.dev.js

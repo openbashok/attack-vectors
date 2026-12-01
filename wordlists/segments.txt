@@ -34,8 +34,8 @@ laravel
 www
 credentials
 robots.txt
-.env.dev
 v1
+.env.dev
 backend
 logs
 auth
@@ -647,6 +647,7 @@ install
 login.aspx
 management
 metrics
+models
 node_modules
 openai.json
 php.php
@@ -678,7 +679,6 @@ inc
 lara
 liveliness
 lms
-models
 rails
 rdweb
 routes
@@ -1005,6 +1005,7 @@ cert.pem
 charts
 checkout
 clients
+completions
 components
 compose.yml
 composer
@@ -1185,7 +1186,6 @@ claude
 claude_desktop_config.json
 client-app
 cluster
-completions
 componentutils
 compose.yaml
 config.dev.json
@@ -1210,6 +1210,7 @@ dockers
 dqgqoeCXckuwPtxov
 drupal-test
 ecommerce
+embeddings
 env-config
 environment.json
 errorFE.aspx
@@ -1512,7 +1513,6 @@ dotfiles
 e
 e2e
 ec2-user
-embeddings
 env.backup
 env.bak
 env.dev.js

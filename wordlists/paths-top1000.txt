@@ -804,6 +804,7 @@ setup.php
 swagger/v1/swagger.json
 telescope
 user/.env.staging
+v1/models
 v2/_catalog
 var/www/html/.env
 vendor/laravel/.env
@@ -880,7 +881,6 @@ stag/.env
 storage/.env.local
 templates/.env
 users/.env
-v1/models
 wiki
 wordpress/.env
 wp-json

@@ -796,6 +796,7 @@ setup.php
 swagger-ui.html
 telescope
 user/.env.staging
+v1/models
 v2/_catalog
 var/www/html/.env
 vendor/laravel/.env
@@ -878,7 +879,6 @@ stag/.env
 storage/.env.local
 swagger/v1/swagger.json
 templates/.env
-v1/models
 wiki
 wordpress/.env
 wp-json
@@ -1334,6 +1334,8 @@ tos/index.php_user/login
 ubuntu/.env
 upload/.env
 user
+v1/completions
+v1/embeddings
 v1/statement
 var/.env
 var/task/amplify.yaml
@@ -1932,8 +1934,6 @@ tiedostot/.env
 typo3/.env
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
-v1/completions
-v1/embeddings
 v2/api-docs
 v3/api-docs
 var/task/.env
