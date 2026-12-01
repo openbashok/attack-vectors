@@ -68,8 +68,8 @@ settings/.env
 database.sql
 database.yml
 dev/.env
-old/.env
 geoserver/web/
+old/.env
 v1/.env
 v2/.env
 .env.dist
@@ -270,10 +270,10 @@ version
 .env.swp
 .htaccess
 .ssh/id_rsa
+owa/auth/logon.aspx
 wp-config.php.save
 .env.preprod
 app/.git/config
-owa/auth/logon.aspx
 .vscode/sftp.json
 Dr0v
 Jenkinsfile
@@ -294,13 +294,13 @@ login.jsp
 server/.git/config
 wp-config.php_
 .env.sample
+actuator/health
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 containers/json
 index.php_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 sdk
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
-actuator/health
 config/database.yml
 configuration/.env
 docker/.env
