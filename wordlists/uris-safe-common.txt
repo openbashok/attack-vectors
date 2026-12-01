@@ -515,6 +515,7 @@ cgi-bin/authLogin.cgi
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
+druid/index.html
 env.txt
 frontend/.env.local
 index.php
@@ -531,7 +532,6 @@ config.inc.php.bak
 config/environment.rb
 development/.env
 django/settings.py
-druid/index.html
 ews/exchange.asmx
 id_rsa
 local.py

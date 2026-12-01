@@ -514,6 +514,7 @@ development/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
+druid/index.html
 env/.env
 id_rsa
 mailer/.env
@@ -533,7 +534,6 @@ config/environment.rb
 credentials.yml
 cron/.env
 django/settings.py
-druid/index.html
 ews/exchange.asmx
 human.aspx
 local.py

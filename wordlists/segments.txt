@@ -68,8 +68,8 @@ info
 get
 ip.cypher.rest:443
 .env.test
-staging
 index.html
+staging
 laravel.log
 .env.development
 settings.py
@@ -574,6 +574,7 @@ authLogin.cgi
 azure
 batch
 bins
+druid
 gcloud
 mailer
 marketing
@@ -602,7 +603,6 @@ config.inc.php.bak
 db.sql.gz
 dbadmin
 deployment.yaml
-druid
 environment
 environment.rb
 ews
