@@ -272,12 +272,12 @@ wp-config.php.save
 .htaccess
 owa/auth/logon.aspx
 .env.preprod
+Dr0v
 Jenkinsfile
 app/.git/config
 config/secrets.yml
 index.html
 .vscode/sftp.json
-Dr0v
 boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -735,6 +735,7 @@ sslvpn_logon.shtml
 studioserver/.git/config
 swagger-ui.html
 tests/.env
+v2/_catalog
 vpn/pluginlist.xml
 web/.git/config
 web/login
@@ -805,7 +806,6 @@ swagger/v1/swagger.json
 telescope
 user/.env.staging
 v1/models
-v2/_catalog
 var/www/html/.env
 vendor/laravel/.env
 wp-json/

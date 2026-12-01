@@ -320,13 +320,13 @@ aws.json
 conf
 logon.aspx
 testing
+Dr0v
 Jenkinsfile
 account
 containers
 plugins
 swagger.json
 .%65%6e%76
-Dr0v
 about
 adminformLogout
 autodiscover
@@ -747,6 +747,7 @@ Orion
 RASHTML5Gateway
 Web
 WebServers.xml
+_catalog
 _ignition
 admin.php
 admin_login.html
@@ -831,7 +832,6 @@ ztp_gate.php
 .env.private
 07-accessing-data
 WEB-INF
-_catalog
 ads.txt
 app-ads.txt
 aws-ses.json

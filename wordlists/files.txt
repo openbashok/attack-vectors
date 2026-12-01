@@ -182,10 +182,10 @@ wp-config.php.save
 api
 aws.json
 logon.aspx
+Dr0v
 Jenkinsfile
 swagger.json
 .%65%6e%76
-Dr0v
 .env.secret
 .git-credentials
 config.inc.php
@@ -421,6 +421,7 @@ Login.xhtml
 Pages
 RASHTML5Gateway
 WebServers.xml
+_catalog
 admin.php
 admin_login.html
 amplify.yaml
@@ -470,7 +471,6 @@ www.tar.gz
 zld_product_spec.js
 .dockercfg
 .env.private
-_catalog
 ads.txt
 app-ads.txt
 aws-ses.json
