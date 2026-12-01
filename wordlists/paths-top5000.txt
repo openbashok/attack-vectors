@@ -79,10 +79,10 @@ v2/.env
 backup.sql
 geoserver/web/
 htdocs/.env
+login
 wp-config.php.bak
 .env.json
 db.sql
-login
 *
 .env.production.local
 .kube/config
@@ -249,9 +249,9 @@ tests/
 tmp/
 twilio.env
 .env.live
++CSCOE+/logon.html
 .env.template
 .npmrc
-+CSCOE+/logon.html
 config.php
 .env.default
 .env_sample
@@ -274,6 +274,7 @@ wp-config.php.save
 Jenkinsfile
 app/.git/config
 config/secrets.yml
+index.html
 owa/auth/logon.aspx
 .vscode/sftp.json
 Dr0v
@@ -281,7 +282,6 @@ boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
-index.html
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/.git/config
 .env.ci
@@ -292,23 +292,25 @@ wp-config.php~
 admin/.git/config
 config/app.php
 containers/json
+login.jsp
 server/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/database.yml
 docker/.env
-login.jsp
 sdk
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
 actuator/health
 configuration/.env
+manage/account/login
 .docker/config.json
+admin/index.html
 database/.env
 hello.world
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-manage/account/login
+login.htm
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 settings.php
@@ -322,7 +324,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .git/index
 .travis.yml
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-admin/index.html
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -336,7 +337,6 @@ demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
-login.htm
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -354,6 +354,7 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api.ipinfo.io:443
 app/.env.local
+cgi-bin/login.cgi
 config.inc.php
 docker-compose.prod.yml
 icanhazip.com:443
@@ -367,7 +368,6 @@ ws
 HNAP1
 actuator/env
 app/.env.production
-cgi-bin/login.cgi
 config.py
 config/aws.json
 evox/about
@@ -436,6 +436,7 @@ GponForm/diag_Form
 admin
 auth.html
 compose/.env
+doc/index.html
 instance/config.py
 server-status
 wp-admin/admin-ajax.php
@@ -453,7 +454,6 @@ config/application.yml
 config/credentials.yml.enc
 config/settings.py
 dana-na/nc/nc_gina_ver.txt
-doc/index.html
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
@@ -488,6 +488,7 @@ wp-config.old
 .remote-sync.json
 .ssh/id_dsa
 Dockerfile
+admin/login.asp
 dist/.env
 env.txt
 frontend/.env.local
@@ -504,7 +505,6 @@ vpn/index.html
 .env_dev
 .env_prod
 HNAP1/
-admin/login.asp
 api/v1/.env
 app.json
 app/config/.env
@@ -521,6 +521,7 @@ mailer/.env
 myapp/settings.py
 php/.env
 register
+web/
 wp-content/debug.log
 .env.prod.local
 .pypirc
@@ -542,7 +543,7 @@ portal/redlion
 private/.env
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz
-web/
+webpages/login.html
 wp-config.php.swp
 wp-config.txt
 wp-content/uploads/
@@ -566,7 +567,6 @@ manager/text/list
 nginx/.env
 protected/.env
 static/admin/javascript/hetong.js
-webpages/login.html
 wp-admin/.env
 wp-config.php.txt
 .env.aws
