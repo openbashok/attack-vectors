@@ -827,6 +827,7 @@ www.tar.gz
 xml
 zld_product_spec.js
 ztp_gate.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .bitcoin
 .dockercfg
 .env.private
@@ -875,7 +876,6 @@ vertex.json
 views
 wallet.dat
 %252f
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .azure
 .codex
 .env.development.sample

@@ -469,6 +469,7 @@ wp-load.php
 wp-settings.php
 www.tar.gz
 zld_product_spec.js
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
 .env.private
 ads.txt
@@ -500,7 +501,6 @@ setup.php
 signin
 vertex.json
 wallet.dat
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.development.sample
 .env.gz
 .env.js

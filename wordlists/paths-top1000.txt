@@ -168,13 +168,13 @@ api/v2/.env
 aws.env
 aws.yml
 docs/.env
+phpinfo
 server.js
 administrator/.env
 back/.env
 configuration.json
 data/.env
 env-config.js
-phpinfo
 server.key
 services/.env
 .env.stage
@@ -755,6 +755,7 @@ wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
 www.tar.gz
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
 __tests__/test-become/.env
 admin.php
@@ -809,7 +810,6 @@ v1/models
 var/www/html/.env
 vendor/laravel/.env
 wp-json/
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .config/gcloud/application_default_credentials.json
 .env.development.sample
 .env.gz

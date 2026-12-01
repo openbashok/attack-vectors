@@ -174,13 +174,13 @@ back/.env
 configuration.json
 data/.env
 env-config.js
+phpinfo
 server.js
 services/.env
 assets/config.json
 bak/.env
 beta/.env
 download/.env
-phpinfo
 saas/.env
 server.key
 temp/.env
@@ -749,6 +749,7 @@ wp-includes/version.php
 wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 __tests__/test-become/.env
 actuator
 admin.php
@@ -803,7 +804,6 @@ vendor/laravel/.env
 website/.env
 wp-json/
 www.tar.gz
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
 .env.development.sample
 .env.gz
