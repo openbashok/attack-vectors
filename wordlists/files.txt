@@ -55,9 +55,9 @@ sse
 .env.testing
 application.yml
 terraform.tfstate
+metadatauploader
 test.php
 docker-compose.yaml
-metadatauploader
 debug.log
 login.html
 aws.yml
@@ -234,6 +234,7 @@ local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
 register
 secrets.py
+autodiscover.json
 index.js
 openapi.json
 www.zip
@@ -241,7 +242,6 @@ abc6
 abc8
 api-docs
 auth.json
-autodiscover.json
 service-account.json
 terraform.tfstate.backup
 terraform.tfvars

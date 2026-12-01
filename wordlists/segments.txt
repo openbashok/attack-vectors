@@ -134,11 +134,11 @@ data
 terraform.tfstate
 htdocs
 boaform
-images
-test.php
 developmentserver
-docker-compose.yaml
+images
 metadatauploader
+test.php
+docker-compose.yaml
 user
 .vscode
 ws
@@ -328,6 +328,7 @@ swagger.json
 Dr0v
 about
 adminformLogout
+autodiscover
 conf
 console
 modules
@@ -335,7 +336,6 @@ mysql
 wp-includes
 .env.secret
 .git-credentials
-autodiscover
 config.inc.php
 drupal
 manage
@@ -426,6 +426,7 @@ graphql
 local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
 secrets.py
+autodiscover.json
 cron
 index.js
 lang
@@ -437,7 +438,6 @@ abc6
 abc8
 api-docs
 auth.json
-autodiscover.json
 master
 pma
 private

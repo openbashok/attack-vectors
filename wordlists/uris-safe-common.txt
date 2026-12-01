@@ -48,9 +48,9 @@ www/.env
 .env.testing
 core/.env
 prod/.env
+developmentserver/metadatauploader
 html/.env
 secrets.json
-developmentserver/metadatauploader
 docker-compose.yaml
 storage/.env
 api/.git/config
@@ -70,13 +70,13 @@ database.yml
 dev/.env
 geoserver/web/
 old/.env
+login
 v1/.env
 v2/.env
 .env.dist
 appsettings.json
 dump.sql
 htdocs/.env
-login
 .env.json
 _
 backup.sql
@@ -408,6 +408,7 @@ secrets.py
 .vscode/settings.json
 RDWeb
 api/.env.local
+autodiscover/autodiscover.json_@zdi/Powershell
 backend/.env.local
 backup.tar.gz
 dana-na/auth/url_default/welcome.cgi
@@ -417,7 +418,6 @@ swagger.json
 .ssh/authorized_keys
 abc6
 abc8
-autodiscover/autodiscover.json_@zdi/Powershell
 backup.zip
 config/config.php
 deploy/.env

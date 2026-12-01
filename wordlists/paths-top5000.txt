@@ -50,8 +50,8 @@ sse
 core/.env
 prod/.env
 secrets.json
-test.php
 developmentserver/metadatauploader
+test.php
 docker-compose.yaml
 html/.env
 storage/.env
@@ -67,10 +67,10 @@ config.php.bak
 env
 database.sql
 dev/.env
+login
 settings/.env
 database.yml
 geoserver/web/
-login
 old/.env
 v1/.env
 .env.dist
@@ -405,6 +405,7 @@ swagger.json
 .ssh/authorized_keys
 .vscode/settings.json
 RDWeb
+autodiscover/autodiscover.json
 backend/.env.local
 backup.zip
 dana-na/auth/url_default/welcome.cgi
@@ -414,7 +415,6 @@ www.zip
 .ssh/id_ed25519
 abc6
 abc8
-autodiscover/autodiscover.json
 config/config.php
 terraform.tfstate.backup
 v1
