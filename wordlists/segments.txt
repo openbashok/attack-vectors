@@ -129,10 +129,10 @@ application
 application.yml
 dashboard
 data
+sse
 terraform.tfstate
 uploads
 htdocs
-sse
 boaform
 images
 test.php

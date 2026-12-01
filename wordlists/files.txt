@@ -52,8 +52,8 @@ credentials.json
 secrets.json
 .env.testing
 application.yml
-terraform.tfstate
 sse
+terraform.tfstate
 web
 test.php
 docker-compose.yaml
