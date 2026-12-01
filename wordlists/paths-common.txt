@@ -75,15 +75,15 @@ v1/.env
 appsettings.json
 crm/.env
 dump.sql
+geoserver/web/
 v2/.env
 backup.sql
-geoserver/web/
 htdocs/.env
 login
 wp-config.php.bak
+*
 .env.json
 db.sql
-*
 .env.production.local
 .kube/config
 site.zip

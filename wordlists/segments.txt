@@ -46,9 +46,9 @@ config.php
 v2
 core
 storage
+security.txt
 .env.save
 app_dev.php
-security.txt
 dev
 phpinfo.php
 lib
@@ -73,9 +73,9 @@ staging
 laravel.log
 .env.development
 settings.py
+.well-known
 HEAD
 debug
-.well-known
 config.js
 tests
 html

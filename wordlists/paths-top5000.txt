@@ -75,15 +75,15 @@ v1/.env
 appsettings.json
 crm/.env
 dump.sql
+geoserver/web/
 v2/.env
 backup.sql
-geoserver/web/
 htdocs/.env
 login
 wp-config.php.bak
+*
 .env.json
 db.sql
-*
 .env.production.local
 .kube/config
 site.zip
@@ -4627,6 +4627,7 @@ old/.git/config
 old/.git/reconx-6284c93a732e
 old/backup.zip
 old/phpinfo.php
+onvif/device_service
 op/7_md/9/1/2/3/4
 open/tcp//https//
 openai-config.json
@@ -4995,4 +4996,3 @@ tenoaqxfjicxzm
 terraform.tfvars.json
 terraform.zip
 test.php.bak
-test.zip
