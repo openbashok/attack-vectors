@@ -109,6 +109,7 @@ portal/.env
 web.config
 ../.env
 .env.local.php
+aaa9
 app_dev.php/_profiler/phpinfo
 application.properties
 error.log
@@ -120,7 +121,6 @@ main/.env
 media/.env
 settings.json
 shop/.env
-aaa9
 blog/.env
 local/.env
 apps/.env
@@ -254,8 +254,8 @@ twilio.env
 .npmrc
 config.php
 .env.default
-.env_sample
 aab8
+.env_sample
 login.html
 remote/login
 .env~

@@ -103,6 +103,7 @@ sendgrid.env
 debug.log
 favicon.ico/
 .env.local.php
+aaa9
 info
 portal/.env
 web.config
@@ -115,7 +116,6 @@ shop/.env
 test/.env
 ../.env
 .aws/config
-aaa9
 blog/.env
 main/.env
 secrets.yaml
