@@ -396,6 +396,7 @@ appsettings.production.json
 docs
 firebase-adminsdk.json
 i.php
+index.htm
 mail.php
 main.yml
 models
@@ -441,7 +442,6 @@ fgt_lang
 ftp-sync.json
 images
 index.do
-index.htm
 lang
 login.action
 main.js.map
@@ -1088,6 +1088,7 @@ _wdt
 accessTokens.json
 acme.json
 admin.cfm
+admin.cgi
 admin.html
 admin.jhtml
 amlogin

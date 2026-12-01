@@ -630,6 +630,7 @@ database.php
 deployment.yaml
 firebase-adminsdk.json
 i.php
+index.htm
 php_info.php
 rdweb
 redmine/.env
@@ -705,7 +706,6 @@ id_dsa
 inc/config.php
 includes/config.php
 index.do
-index.htm
 jira/secure/Dashboard.jspa
 js/.env
 jsp/index.jsp

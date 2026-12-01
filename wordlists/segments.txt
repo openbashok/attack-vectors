@@ -50,8 +50,8 @@ security.txt
 .env.save
 app_dev.php
 dev
-phpinfo.php
 cgi-bin
+phpinfo.php
 lib
 .env.prod
 .env.old
@@ -703,6 +703,7 @@ firebase-adminsdk.json
 functions
 i.php
 iam
+index.htm
 mail.php
 main.yml
 oracle-vagrant-boxes
@@ -786,7 +787,6 @@ icons
 identity
 include
 index.do
-index.htm
 jenkins
 jira
 lab
@@ -1983,6 +1983,7 @@ add-auth
 addOrg3
 admin-panel
 admin.cfm
+admin.cgi
 admin.html
 admin.jhtml
 adminapp

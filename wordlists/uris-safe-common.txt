@@ -7,9 +7,9 @@ robots.txt
 .env.bak
 .env.local
 app/.env
-.env.save
 get
 ip.cypher.rest:443
+.env.save
 api/.env
 .aws/credentials
 .env.dev
@@ -625,6 +625,7 @@ deployment.yaml
 docker/app/.env
 firebase-adminsdk.json
 i.php
+index.htm
 kyc/.env
 laravel/core/.env
 new/.env.local
@@ -706,7 +707,6 @@ iam/login
 inc/config.php
 includes/config.php
 index.do
-index.htm
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 lab/.env
