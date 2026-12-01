@@ -37,8 +37,8 @@ public/.env
 wp-config.php
 _profiler/phpinfo
 server/.env
-admin/.env
 mcp
+admin/.env
 .well-known/security.txt
 site/.env
 config.js
@@ -120,9 +120,9 @@ main/.env
 media/.env
 settings.json
 shop/.env
+aaa9
 blog/.env
 local/.env
-aaa9
 apps/.env
 laravel.log
 new/.env

@@ -88,8 +88,8 @@ open
 sh
 web.config
 secrets.env
-env.json
 aaa9
+env.json
 login.jsp
 mysql.sql
 %2eenv

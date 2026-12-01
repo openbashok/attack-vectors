@@ -115,11 +115,11 @@ shop/.env
 test/.env
 ../.env
 .aws/config
+aaa9
 blog/.env
 main/.env
 secrets.yaml
 settings.json
-aaa9
 laravel.log
 local/.env
 project/.env
@@ -256,8 +256,8 @@ wp-config.php.old
 .npmrc
 config.php
 .env.default
-.env_sample
 aab8
+.env_sample
 login.html
 .env~
 .htpasswd
