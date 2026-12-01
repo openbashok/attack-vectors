@@ -20,8 +20,8 @@ test
 web
 .%2e
 phpinfo
-.aws
 login
+.aws
 _profiler
 .env.staging
 public
@@ -104,9 +104,9 @@ old
 prod
 shared
 wp-content
+system
 temp
 wp-config.php
-system
 database.yml
 project
 secrets.yml
@@ -163,9 +163,9 @@ backup.sql
 db.sql
 docs
 examples
+files
 wp-config.php.bak
 .env.json
-files
 local
 service
 .kube
@@ -201,6 +201,7 @@ API
 env.json
 k8s
 login.jsp
+update
 cache
 download
 erp
@@ -228,7 +229,6 @@ library
 platform
 rest
 server.js
-update
 bak
 bedrock.env
 configuration.json
@@ -343,12 +343,14 @@ wp-config.php~
 app.php
 etc
 login.cgi
+pub
 public_html
+register
 sdk
 sites
+solr
 .s3cfg
 LICENSE
-pub
 workspace
 .env.sandbox
 V2
@@ -357,11 +359,11 @@ includes
 index
 manager
 production
-solr
 $(pwd)
 .env.test.local
 bdd
 hello.world
+livewire
 login.htm
 test.hello
 yii
@@ -369,9 +371,9 @@ zend
 .env.txt
 .travis.yml
 backups
+downloads
 ec
 master.key
-register
 sftp-config.json
 sonicui
 .circleci
@@ -380,7 +382,6 @@ sonicui
 api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
-downloads
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
@@ -409,7 +410,6 @@ dist
 environments
 framework
 id_dsa
-livewire
 media..
 wp-login.php
 .boto
@@ -517,6 +517,7 @@ wsman
 .dockerenv
 WebInterface
 adminer.php
+authLogin.cgi
 config.php.old
 config.php~
 credentials.py
@@ -541,7 +542,6 @@ wp-config.old
 .terraform
 Dockerfile
 application-prod.yml
-authLogin.cgi
 bedrock
 cgi-mod
 credentials.yml
@@ -632,6 +632,7 @@ application-prod.properties
 chunks
 ci.yml
 config.php.save
+cores
 develop
 en
 hetong.js
@@ -669,7 +670,6 @@ awstats
 begin
 check.js
 configurations
-cores
 end
 front
 inc
@@ -697,6 +697,7 @@ appsettings.Production.json
 appsettings.production.json
 boxes
 cloud
+contact
 firebase-adminsdk.json
 functions
 i.php
@@ -762,7 +763,6 @@ claude.json
 community
 config.production.json
 configurations.do
-contact
 control
 cp
 cronlab
@@ -848,6 +848,7 @@ dump
 dump.sql.gz
 export
 favicon.png
+forgot-password
 gemini.json
 heads
 infophp.php
@@ -916,6 +917,7 @@ db.tar.gz
 db.zip
 deployment
 django_project_path
+email
 engine
 env.env
 env.prod.js
@@ -924,7 +926,6 @@ error
 example27-how-to-load-env
 export.sql
 favicon
-forgot-password
 front-app
 front-empathy
 function
@@ -941,6 +942,7 @@ mysql.php
 mysqlmanager
 nodeapi
 pages
+password
 php-myadmin
 phpMyAdmin-3
 phpMyAdmin-4
@@ -950,6 +952,7 @@ phpMyAdmin3
 phpmy-admin
 pom.xml
 readme.txt
+reset
 samples
 secrets.js
 sellers.json
@@ -1011,7 +1014,6 @@ confluence
 credentials.db
 custom
 design
-email
 en-GB
 en-GB.xml
 filesystems.php
@@ -1038,17 +1040,16 @@ monitoring
 next
 next.config.js
 nuxt
+onboarding
 openapi.yaml
 opt
 order
-password
 pbxapi
 persistence
 prisma
 query
 redis
 repo
-reset
 s3_config.json
 sample.env
 secret
@@ -1060,8 +1061,10 @@ setup
 site-profile.json
 terraform.tfvars.json
 test-network
+two-factor-challenge
 usr
 utils
+verify
 zabbix
 $%28uname$%7BIFS%7D-n%29%7C%7Ccurl$%7BIFS%7D-fsSL$%7BIFS%7D-m$%7BIFS%7D4$%7BIFS%7Dhttp:
 $%28uname$%7BIFS%7D-n%29%7C%7Cwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7Dhttp:
@@ -1277,7 +1280,6 @@ misc
 nest
 newsite
 nginx-server
-onboarding
 one.one.one.one:443
 openrouter
 org.geoserver.web.AboutGeoServerPage
@@ -1340,7 +1342,6 @@ tos
 traefik
 translation
 transparentpix.gif
-two-factor-challenge
 universalresolver
 updates
 userInfos
@@ -1349,7 +1350,6 @@ v13.0
 v4
 vRNIUI
 values.yaml
-verify
 versa
 vip
 vod_installer
