@@ -85,8 +85,8 @@ db.sql
 .env.production.local
 .kube/config
 _
-site.zip
 login
+site.zip
 package-lock.json
 package.json
 yarn.lock
@@ -258,8 +258,8 @@ config.php
 .env.default
 .env_sample
 aab8
-.env_
 login.html
+.env_
 .htpasswd
 configuration.php
 .env.config
@@ -524,6 +524,7 @@ register
 remote/login_lang=en
 .boto
 .env.prod.local
+ReportServer
 app/settings.py
 autodiscover/autodiscover.xml
 config.inc.php.bak
@@ -547,7 +548,6 @@ wp-content/uploads/
 .pypirc
 .yarnrc.yml
 127.0.0.1:801
-ReportServer
 actuator/heapdump
 api/session/properties
 api/settings
@@ -816,6 +816,7 @@ admin/.env.staging
 admin/assets/js/views/login.js
 api-docs
 api/.env.example
+api/health
 api/v1/validate/code
 app.js
 aws.env.json
@@ -888,7 +889,6 @@ WebInterface/
 _netrc
 ai/site-profile.json
 api/config
-api/health
 api/shared/config/.env
 api/shared/config/config.env
 api/src/.env
@@ -1053,6 +1053,7 @@ api/docs
 api/v1.0/environment
 api/v1/check-version
 api/v1/pods
+api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
@@ -1249,6 +1250,7 @@ partymgr/control/main
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
+por/login_psw.csp
 portal/.env.local
 portal/.env.production
 portal/.env.staging
@@ -1501,7 +1503,6 @@ api/v1/auto_login
 api/v1/config
 api/v1/config.json
 api/v1/member/root/exist
-api/v1/version
 api/v2/
 api/v2/config.json
 apiconfig.json
@@ -1814,7 +1815,6 @@ pma
 pma/index.php_lang=en
 pmahomme/index.php_lang=en
 por/login_auth.csp
-por/login_psw.csp
 previous/.env
 prisma/.env
 private.pem
@@ -1839,6 +1839,7 @@ public/.env.uat
 public/static/favicon.png
 rails/info/properties
 react/config.json
+redfish/v1/
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth

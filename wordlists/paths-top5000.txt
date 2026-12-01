@@ -82,9 +82,9 @@ htdocs/.env
 wp-config.php.bak
 .env.json
 db.sql
+login
 .env.production.local
 .kube/config
-login
 site.zip
 *
 .env.php
@@ -256,9 +256,9 @@ config.php
 .env.default
 .env_sample
 aab8
+login.html
 remote/login
 .env~
-login.html
 .htpasswd
 .env.uat
 .svn/wc.db
@@ -523,6 +523,7 @@ register
 wp-content/debug.log
 .env.prod.local
 .pypirc
+ReportServer
 actuator/heapdump
 application-prod.yml
 autodiscover/autodiscover.xml
@@ -549,7 +550,6 @@ wp-content/uploads/
 .github/workflows/ci.yml
 .yarnrc.yml
 127.0.0.1:801
-ReportServer
 api/.env.production
 api/session/properties
 api/settings
@@ -821,6 +821,7 @@ admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
 api/.env.example
+api/health
 api/shared/config/.env
 api/shared/config/config.env
 api/v1/validate/code
@@ -897,7 +898,6 @@ WebInterface/
 _netrc
 ai/site-profile.json
 api/config
-api/health
 api/src/.env
 app/.env.bak
 app/.env.dev
@@ -1069,6 +1069,7 @@ api/shared/config.env
 api/v1.0/environment
 api/v1/check-version
 api/v1/pods
+api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
@@ -1279,6 +1280,7 @@ phpMyAdmin/index.php
 phpmyadmin
 pma
 pma/index.php
+por/login_psw.csp
 portal/.env.local
 portal/.env.production
 portal/.env.staging
@@ -1528,7 +1530,6 @@ api/v1/auto_login
 api/v1/config
 api/v1/config.json
 api/v1/member/root/exist
-api/v1/version
 api/v2/
 api/v2/config.json
 apiconfig.json
@@ -1834,7 +1835,6 @@ pi.php
 plugins/.env
 pmahomme/index.php
 por/login_auth.csp
-por/login_psw.csp
 previous/.env
 prisma/.env
 product/.env
@@ -1859,6 +1859,7 @@ public/static/favicon.png
 query
 rails/info/properties
 react/config.json
+redfish/v1/
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth
@@ -2237,6 +2238,7 @@ Sources/API/.env
 SpotiApps/.env
 Stag/.env
 Staging/.env
+System/Ping
 Tests/Application/.env
 User_info/.env
 V1/.env
@@ -2743,6 +2745,7 @@ host.php
 host/.env
 hotpot-app-frontend/.env
 html.zip
+html/index.html
 http/.env
 httpboot/.env
 httpdocs/.env
@@ -2984,7 +2987,6 @@ rasax/.env
 react/.env.jpg
 react_todo/.env
 readme.txt
-redfish/v1/
 redoc
 register/.env
 register/.env.jpg
@@ -3668,7 +3670,6 @@ RNyC
 RSC/R/0u0h8k9qqz6q4wr.txt
 RSC/cbu8y1xolsftybm.txt
 SiteLoader
-System/Ping
 WEB-INF/classes/application.yml
 Web.Debug.config
 Web.Release.config
@@ -3875,6 +3876,7 @@ app/config/parameters.yml.dist
 app/config/secrets.yml
 app/etc/config.php
 app/etc/env.php.bak
+app/login
 app/logs/prod.log
 app/storage/logs/laravel.log
 app/ui/login.jsp
@@ -4228,6 +4230,7 @@ env/%252eenv
 env/.git/config
 environment.js
 environment.yml
+error
 error/
 es/_cluster/health
 eshccklq8l0hpe
@@ -4316,7 +4319,6 @@ host-info%2ephp
 html/.git/
 html/.git/HEAD
 html/.git/reconx-2350875b8f0c
-html/index.html
 hub/.env
 hubspot/.env
 hx/api/about
@@ -4483,6 +4485,7 @@ log/app.log
 login.cgi
 login/
 login/%252eenv
+login/requireLogin
 logs.tar.gz
 logs/app.log
 logs/backup.zip
@@ -4601,6 +4604,8 @@ nuxt.zip
 nyb0h0bwth696x
 oauth/.env
 oauth/authorize
+ocpp
+ocpp/
 octobercms/.env
 odinhttpcall1793377655
 odinhttpcall1793377692
@@ -4757,6 +4762,7 @@ react.zip
 readme.html
 reconx-cf19e009375d
 recordings/
+redfish/v1
 redis
 redis.conf
 redis/.env
@@ -4990,9 +4996,3 @@ terraform.tfvars.json
 terraform.zip
 test.php.bak
 test.zip
-test/%2eenv
-test/phpinfo.php
-test/wp-includes/wlwmanifest.xml
-testphp.php
-tests/phpinfo.php
-themes/tenant/images/

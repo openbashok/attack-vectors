@@ -82,9 +82,9 @@ htdocs/.env
 wp-config.php.bak
 .env.json
 db.sql
+login
 .env.production.local
 .kube/config
-login
 site.zip
 *
 .env.php
@@ -256,9 +256,9 @@ config.php
 .env.default
 .env_sample
 aab8
+login.html
 remote/login
 .env~
-login.html
 .htpasswd
 .env.uat
 .svn/wc.db
@@ -523,6 +523,7 @@ register
 wp-content/debug.log
 .env.prod.local
 .pypirc
+ReportServer
 actuator/heapdump
 application-prod.yml
 autodiscover/autodiscover.xml
@@ -549,7 +550,6 @@ wp-content/uploads/
 .github/workflows/ci.yml
 .yarnrc.yml
 127.0.0.1:801
-ReportServer
 api/.env.production
 api/session/properties
 api/settings
@@ -821,6 +821,7 @@ admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
 api/.env.example
+api/health
 api/shared/config/.env
 api/shared/config/config.env
 api/v1/validate/code
@@ -897,7 +898,6 @@ WebInterface/
 _netrc
 ai/site-profile.json
 api/config
-api/health
 api/src/.env
 app/.env.bak
 app/.env.dev
@@ -1069,6 +1069,7 @@ api/shared/config.env
 api/v1.0/environment
 api/v1/check-version
 api/v1/pods
+api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
@@ -1279,6 +1280,7 @@ phpMyAdmin/index.php
 phpmyadmin
 pma
 pma/index.php
+por/login_psw.csp
 portal/.env.local
 portal/.env.production
 portal/.env.staging
@@ -1528,7 +1530,6 @@ api/v1/auto_login
 api/v1/config
 api/v1/config.json
 api/v1/member/root/exist
-api/v1/version
 api/v2/
 api/v2/config.json
 apiconfig.json
@@ -1834,7 +1835,6 @@ pi.php
 plugins/.env
 pmahomme/index.php
 por/login_auth.csp
-por/login_psw.csp
 previous/.env
 prisma/.env
 product/.env
@@ -1859,6 +1859,7 @@ public/static/favicon.png
 query
 rails/info/properties
 react/config.json
+redfish/v1/
 resources/docker/rabbitmq/.env
 rest/logout
 rest/oauth1-credential/auth

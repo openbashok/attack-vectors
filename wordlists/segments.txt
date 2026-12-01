@@ -33,8 +33,8 @@ mcp
 laravel
 www
 credentials
-.env.dev
 robots.txt
+.env.dev
 v1
 backend
 logs
@@ -75,18 +75,18 @@ laravel.log
 settings.py
 HEAD
 debug
-config.js
 .well-known
+config.js
 tests
+html
 static
 cms
-html
 client
 config.env
 .svn
 .ssh
-beta
 view
+beta
 .env.local.php
 docker-compose.yml
 info.php
@@ -147,11 +147,11 @@ ws
 aws.yml
 database.sql
 entries
+login.html
 *
 .env:80
 .env.orig
 config.php.bak
-login.html
 .env.production.local
 db
 site.zip
@@ -183,10 +183,10 @@ sendgrid.env
 node
 sitemap.xml
 store
+health
 open
 parameters.yml
 .env.live
-health
 owa
 sh
 web.config
@@ -255,6 +255,7 @@ crossdomain.xml
 id_rsa
 sandbox
 sftp.json
+version
 wp-config.php.old
 .bedrock
 .env.staging.local
@@ -272,7 +273,6 @@ php_errors.log
 pos
 readme.md
 twilio.env
-version
 %00.env
 wp-admin
 .env.template
@@ -593,6 +593,7 @@ xampp
 127.0.0.1:8099
 @fs
 Public
+ReportServer
 applinks
 autodiscover.xml
 b
@@ -625,7 +626,6 @@ wp-config.txt
 .env.local.backup
 .yarnrc.yml
 127.0.0.1:801
-ReportServer
 adminer
 application-prod.properties
 chunks
@@ -858,6 +858,7 @@ kubeconfig
 license.txt
 localhost
 login.js
+por
 route
 setup.php
 signin
@@ -919,6 +920,7 @@ engine
 env.env
 env.prod.js
 env.production.js
+error
 example27-how-to-load-env
 export.sql
 favicon
@@ -947,7 +949,6 @@ phpMyAdmin2
 phpMyAdmin3
 phpmy-admin
 pom.xml
-por
 readme.txt
 samples
 secrets.js
@@ -1013,7 +1014,6 @@ design
 email
 en-GB
 en-GB.xml
-error
 filesystems.php
 gcloud-credentials.json
 gcp
@@ -1264,6 +1264,7 @@ localization.js
 locally
 logging
 login.do
+login_psw.csp
 logo.gif
 logo.png
 magento_version
@@ -1297,6 +1298,7 @@ production.json
 progs
 proxy
 r-seenet
+redfish
 release
 repos
 rm-logo_small.png
@@ -1567,7 +1569,6 @@ local.env
 localsettings.php.bak
 logfile
 login_auth.csp
-login_psw.csp
 login_up.php
 logout
 mailman
@@ -1938,6 +1939,7 @@ Modix
 MyRentals.Web
 Nuke.App.Ui
 OEM.js
+Ping
 Platform
 Prod
 Production
@@ -1954,6 +1956,7 @@ SpotiApps
 Stag
 StartingFile
 SyncServer.asmx
+System
 Tests
 User_info
 V1
@@ -2272,6 +2275,7 @@ notification
 nsepa_setup.exe
 nuxt.config.ts
 oauth
+ocpp
 office
 oldsanta
 openai.config.js
@@ -2347,7 +2351,6 @@ react-dashboard
 react-scripts
 react_todo
 readiness
-redfish
 redis-commander
 rediscommander
 redoc
@@ -2422,6 +2425,7 @@ tenant
 testfiles
 testwork_json
 theme_static
+tplus
 train
 trufusionPortal
 ts
