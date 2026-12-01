@@ -34,8 +34,8 @@ src/.env
 public/.env
 wp-config.php
 .git/HEAD
-_profiler/phpinfo
 mcp
+_profiler/phpinfo
 server/.env
 admin/.env
 .well-known/security.txt
@@ -43,9 +43,9 @@ site/.env
 mcp/
 security.txt
 config.js
+sse
 www/.env
 .env.testing
-sse
 core/.env
 prod/.env
 html/.env
@@ -55,8 +55,8 @@ storage/.env
 api/.git/config
 developmentserver/metadatauploader
 test.php
-storage/logs/laravel.log
 api/mcp
+storage/logs/laravel.log
 .svn/entries
 credentials.json
 env

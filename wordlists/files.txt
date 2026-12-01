@@ -50,10 +50,10 @@ secrets.yml
 settings.json
 credentials.json
 secrets.json
+sse
 web
 .env.testing
 application.yml
-sse
 terraform.tfstate
 test.php
 docker-compose.yaml

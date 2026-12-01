@@ -7,8 +7,8 @@ api
 eval-stdin.php
 PHP
 Util
-vendor
 favicon.ico
+vendor
 index.php
 admin
 SDK
@@ -124,11 +124,11 @@ geoserver
 secrets.json
 new
 home
+sse
 uploads
 .env.testing
 application
 application.yml
-sse
 dashboard
 data
 terraform.tfstate
