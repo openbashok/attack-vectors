@@ -363,6 +363,7 @@ api.ipinfo.io:443
 cgi-bin/login.cgi
 config.inc.php
 config/master.key
+files/
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
@@ -383,7 +384,6 @@ aab9
 actuator/env
 app/.env.production
 backup/.git/config
-files/
 static../.git/config
 wp-config.bak
 .git/logs/HEAD
@@ -488,6 +488,7 @@ wp-config.old
 .ssh/config
 admin/login.asp
 adminer.php
+cgi-bin/authLogin.cgi
 config.php.old
 config.yaml
 dist/.env
@@ -511,7 +512,6 @@ HNAP1/
 api/v1/.env
 app.json
 app/config/.env
-cgi-bin/authLogin.cgi
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
@@ -3183,6 +3183,7 @@ ui/.env
 unixtime/.env
 unsplash-downloader/.env
 upfiles/.env
+uploads/
 user/.env.bak
 user/.env.dist
 user/.env.local

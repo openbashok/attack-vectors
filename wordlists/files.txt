@@ -209,6 +209,7 @@ sftp-config.json
 api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
+files
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
@@ -220,7 +221,6 @@ RDWeb
 aab9
 auth
 backup.tar.gz
-files
 db.php
 id_dsa
 pub
@@ -301,6 +301,7 @@ wp-config.old
 .remote-sync.json
 Dockerfile
 application-prod.yml
+authLogin.cgi
 credentials.yml
 deploy.yml
 env.js
@@ -311,6 +312,7 @@ main.js
 properties
 raw
 socket.io
+uploads
 x.js
 .env.prev
 .env.saved
@@ -323,7 +325,6 @@ x.js
 .environment
 _profiler
 app.json
-authLogin.cgi
 wlwmanifest.xml
 wp-json
 .pypirc
@@ -345,7 +346,6 @@ manifest
 rdx_en.json.gz
 redlion
 showLogin.cc
-uploads
 users
 wp-admin
 wp-config.php.swp

@@ -124,6 +124,7 @@ geoserver
 secrets.json
 new
 home
+uploads
 .env.testing
 application
 application.yml
@@ -131,7 +132,6 @@ dashboard
 data
 sse
 terraform.tfstate
-uploads
 htdocs
 boaform
 images
@@ -165,6 +165,7 @@ docs
 examples
 wp-config.php.bak
 .env.json
+files
 local
 service
 .kube
@@ -172,7 +173,6 @@ error.log
 fixtures
 .env.stage
 application.properties
-files
 package.json
 apis
 package-lock.json
@@ -541,6 +541,7 @@ wp-config.old
 .terraform
 Dockerfile
 application-prod.yml
+authLogin.cgi
 bedrock
 cgi-mod
 credentials.yml
@@ -570,7 +571,6 @@ x.js
 1
 all
 app.json
-authLogin.cgi
 azure
 batch
 bins

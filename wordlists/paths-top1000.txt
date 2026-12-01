@@ -357,6 +357,7 @@ app/.env.local
 cgi-bin/login.cgi
 config.inc.php
 docker-compose.prod.yml
+files/
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
@@ -377,7 +378,6 @@ wp-config.bak
 .git/logs/HEAD
 aab9
 backup/.git/config
-files/
 static../.git/config
 api/
 assets../.git/config
@@ -489,6 +489,7 @@ wp-config.old
 .ssh/id_dsa
 Dockerfile
 admin/login.asp
+cgi-bin/authLogin.cgi
 dist/.env
 env.txt
 frontend/.env.local
@@ -509,7 +510,6 @@ api/v1/.env
 app.json
 app/config/.env
 app/settings.py
-cgi-bin/authLogin.cgi
 development/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
