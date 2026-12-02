@@ -37,8 +37,8 @@ wp-config.php
 mcp
 _profiler/phpinfo
 server/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 site/.env
 mcp/
 www/.env
@@ -70,8 +70,8 @@ database.sql
 database.yml
 dev/.env
 geoserver/web/
-crm/.env
 login
+crm/.env
 v1/.env
 v2/.env
 .env.dist
@@ -93,8 +93,8 @@ yarn.lock
 application/.env
 backup/.env
 dashboard/.env
-application.yml
 sitemap.xml
+application.yml
 staging/.env
 terraform.tfstate
 config.env
@@ -316,6 +316,7 @@ lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 login.htm
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
+remote/login
 settings.php
 test.hello_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 vendor/phpunit/Util/PHP/eval-stdin.php
@@ -349,7 +350,6 @@ phpunit/phpunit/Util/PHP/eval-stdin.php
 public/.git/config
 public/index.php_s=/index/_think_app/invokefunction_function=call_user_func_array_vars_0_=md5_vars_1___=Hello
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-remote/login
 sftp-config.json
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php

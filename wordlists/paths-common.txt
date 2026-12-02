@@ -65,11 +65,11 @@ settings.py
 client/.env
 config.php.bak
 env
+login
 old/.env
 crm/.env
 database.sql
 dev/.env
-login
 settings/.env
 database.yml
 geoserver/web/
@@ -95,10 +95,10 @@ dashboard/.env
 package-lock.json
 yarn.lock
 application.yml
+sitemap.xml
 terraform.tfstate
 config.env
 secrets.yml
-sitemap.xml
 staging/.env
 debug.log
 sendgrid.env
@@ -256,8 +256,8 @@ config.php
 .env.default
 .env_sample
 aab8
-login.html
 remote/login
+login.html
 .env~
 .htpasswd
 .env.uat
