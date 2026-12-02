@@ -103,6 +103,7 @@ staging/.env
 debug.log
 sendgrid.env
 .aws/config
+aaa9
 debug/default/view
 favicon.ico/
 portal/.env
@@ -110,7 +111,6 @@ shop/.env
 web.config
 ../.env
 .env.local.php
-aaa9
 app_dev.php/_profiler/phpinfo
 application.properties
 error.log
@@ -195,6 +195,7 @@ requirements.txt
 static/.env
 v3/.env
 .env.save.1
+admin/config.php
 cache/.env
 developer/.env
 erp/.env
@@ -218,7 +219,6 @@ wp-config.php.old
 .env.staging.local
 .env/.env
 Application/.env
-admin/config.php
 api/test
 app.log
 beta/
@@ -253,9 +253,9 @@ twilio.env
 .env.template
 .npmrc
 config.php
+aab8
 .env.default
 .env_sample
-aab8
 remote/login
 login.html
 .env~
@@ -980,6 +980,7 @@ terraform/.env
 two-factor-challenge
 upload/.env
 var/.env
+vpnsvc/connect.cgi
 web/.env.bak
 web/.env.dev
 web/.env.dist
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .amplifyrc
 .circleci/.env
 .claude/settings.json
-.composer/auth.json

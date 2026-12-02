@@ -84,10 +84,10 @@ sendgrid.env
 sitemap.xml
 parameters.yml
 .env.live
+aaa9
 open
 sh
 web.config
-aaa9
 secrets.env
 env.json
 login.jsp
@@ -158,9 +158,9 @@ version
 logon.html
 v1
 config.py
+aab8
 .env.default
 .env_sample
-aab8
 database.php
 .env~
 .env.jpg
@@ -577,6 +577,7 @@ completions
 compose.yml
 config.toml
 config.xml
+connect.cgi
 credentials.db
 dana-na
 dump
@@ -669,7 +670,6 @@ conf
 config.dev.json
 config.development.json
 config.prod.json
-connect.cgi
 credentials.env
 credentials.tfrc.json
 data

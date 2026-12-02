@@ -100,11 +100,11 @@ terraform.tfstate
 config.env
 secrets.yml
 sendgrid.env
+aaa9
 debug.log
 favicon.ico/
 shop/.env
 .env.local.php
-aaa9
 info
 portal/.env
 web.config
@@ -193,6 +193,7 @@ login/.env
 static/.env
 tmp/.env
 .env.save.1
+admin/config.php
 cache/.env
 content/.env
 developer/.env
@@ -216,7 +217,6 @@ wp-config.php.backup
 .claude/.env
 .env/.env
 Application/.env
-admin/config.php
 api/test
 app.log
 beta/
@@ -255,8 +255,8 @@ wp-config.php.old
 .env.template
 .npmrc
 config.php
-.env.default
 aab8
+.env.default
 .env_sample
 login.html
 .env_
@@ -964,6 +964,7 @@ template/.env
 terraform/.env
 two-factor-challenge
 users/.env
+vpnsvc/connect.cgi
 web/.env.bak
 web/.env.dev
 web/.env.dist
@@ -1346,7 +1347,6 @@ versa/login
 versions
 vod_installer/.env
 vpn
-vpnsvc/connect.cgi
 vpntunnel
 vue/.env
 web/config.php
