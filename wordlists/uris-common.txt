@@ -7,9 +7,9 @@ robots.txt
 .env.bak
 .env.local
 app/.env
-.env.save
 get
 ip.cypher.rest:443
+.env.save
 api/.env
 .aws/credentials
 config/.env
@@ -60,21 +60,21 @@ storage/logs/laravel.log
 credentials.json
 .svn/entries
 env
+login
 old/.env
 settings.py
 .env.orig
 client/.env
 config.php.bak
+geoserver/web/
 settings/.env
+*
 database.sql
 database.yml
 dev/.env
-geoserver/web/
-login
 crm/.env
 v1/.env
 v2/.env
-*
 .env.dist
 appsettings.json
 dump.sql
@@ -162,13 +162,13 @@ app/config/parameters.yml
 auth/.env
 env.json
 google-services.json
+phpinfo
 store/.env
 uploads/.env
 api/v2/.env
 aws.env
 bot/.env
 docs/.env
-phpinfo
 administrator/.env
 aws.yml
 back/.env
@@ -275,9 +275,9 @@ owa/auth/logon.aspx
 .env.preprod
 Dr0v
 app/.git/config
+boaform/adminformLogout//boaform/admin/login.asp
 .vscode/sftp.json
 Jenkinsfile
-boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
@@ -418,6 +418,7 @@ swagger.json
 .ssh/authorized_keys
 abc6
 abc8
+admin
 backup.zip
 composer.json
 composer.lock
@@ -432,7 +433,6 @@ www.zip
 .ssh/id_ed25519
 Gemfile.lock
 abc7
-admin
 docker-compose/.env
 server/.env.local
 shared/.env
@@ -447,6 +447,7 @@ compose/.env
 doc/index.html
 docker-compose.override.yml
 instance/config.py
+register
 .env.yaml
 .env_backup
 .ftpconfig
@@ -483,7 +484,6 @@ current/.env
 global-protect/login.esp
 openapi.json
 owa/auth/x.js
-register
 service-account.json
 wp-config.old
 .env.bak~
@@ -523,6 +523,7 @@ druid/index.html
 env.txt
 frontend/.env.local
 index.php
+livewire/update
 myapp/settings.py
 php/.env
 remote/login?lang=en
@@ -573,7 +574,6 @@ config.php.save
 credentials.yml
 cron/.env
 env/.env
-livewire/update
 manager/text/list
 private/.env
 static/admin/javascript/hetong.js
@@ -582,6 +582,7 @@ wp-config.php.txt
 .environment
 .gitignore
 Public/home/js/check.js
+admin/login
 api
 api/.env.production
 api/metrics/run
@@ -615,7 +616,6 @@ root/.aws/credentials
 .ssh/id_ecdsa
 .vscode/.env
 admin/.env.production
-admin/login
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 adminer.sql
 airflow.cfg
@@ -703,6 +703,7 @@ deployment-config.json
 en/.env
 exapi/.env
 ext-js/app/common/zld_product_spec.js
+forgot-password
 fpui/jsp/login.jsp
 frontend/.git/config
 human.aspx
@@ -759,6 +760,7 @@ api/.env.staging
 api/config.env
 app-ads.txt
 app/.env.example
+auth/login
 aws-ses.json
 aws.json
 awstats/.env
@@ -767,6 +769,7 @@ build.gradle
 config/db.php
 config/mail.php
 console
+contact
 credentials.csv
 data.sql
 database.php.bak
@@ -774,7 +777,6 @@ dbconfig.php
 debug/vars
 enviroments/.env
 enviroments/.env.production
-forgot-password
 functions/.env
 id_dsa
 images/
@@ -786,6 +788,7 @@ js/.env
 lib/config.php
 license.txt
 new/.env.production
+password/reset
 private.key
 proc/self/environ
 public/.env.local
@@ -817,12 +820,13 @@ RDWeb/Pages/
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
+admin/login/livewire/update
 api-docs
 api/.env.example
 api/health
 api/v1/validate/code
 app.js
-auth/login
+auth/register
 aws.env.json
 aws/.env
 aws/s3/env.env
@@ -836,7 +840,6 @@ cdn-cgi/trace
 config/.env.local
 configuration.php.bak
 connection.php
-contact
 core/Datavase/.env
 cp/.env
 database.zip
@@ -847,6 +850,7 @@ deployment/.env
 dev/.env.local
 django/.env
 dump.sql.gz
+email/verify
 engine/.env
 export.sql
 favicon
@@ -859,13 +863,15 @@ kubeconfig
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
+login/livewire/update
 master/.env
 mysql.php
 node_modules/.env
-password/reset
+onboarding
 pom.xml
 product/.env.staging
 react/.env
+register/livewire/update
 resources/.env
 root/.aws/config
 root/.s3cfg
@@ -879,6 +885,7 @@ stag/.env
 storage/.env.local
 swagger/v1/swagger.json
 templates/.env
+two-factor-challenge
 wiki
 wordpress/.env
 wp-json
@@ -891,7 +898,6 @@ RDWeb/Pages/en-US/login.aspx
 WebInterface/
 _netrc
 admin/info.php
-admin/login/livewire/update
 ai/site-profile.json
 api/config
 api/shared/config/.env
@@ -904,7 +910,6 @@ app/.env.sample
 app/.env.save
 app/.env.staging
 application.yaml
-auth/register
 authorized_keys
 aws-exports.js
 backup/
@@ -928,7 +933,6 @@ develop/.env
 doc/.env
 drupal/.env
 dump/
-email/verify
 env.php
 env.prod.js
 env.production.js
@@ -943,13 +947,11 @@ k8s/.env
 lambda/.env
 language/en-GB/en-GB.xml
 login.php
-login/livewire/update
 magento/.env
 middleware/.env
 next.config.js
 next/.env
 nuxt/.env
-onboarding
 packages/.env
 parameters.yml
 phpmyadmin/config.inc.php
@@ -958,7 +960,6 @@ public/.env.bak
 public/.env.dev
 public/.env.dist
 public/.env.example
-register/livewire/update
 repo/.env
 runtime-env.js
 service_account.json
@@ -966,7 +967,6 @@ status
 symfony/.env
 template/.env
 terraform/.env
-two-factor-challenge
 users/.env
 vpnsvc/connect.cgi
 web/.env.bak

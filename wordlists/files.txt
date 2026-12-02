@@ -67,11 +67,11 @@ entries
 config.php.bak
 .env.production.local
 site.zip
+*
 appsettings.json
 dump.sql
 backup.sql
 db.sql
-*
 wp-config.php.bak
 .env.json
 error.log
@@ -89,8 +89,10 @@ open
 sh
 web.config
 secrets.env
+update
 env.json
 login.jsp
+admin
 mysql.sql
 %2eenv
 .config.yaml
@@ -101,12 +103,10 @@ mysql.sql
 .env.php.bak
 .env.production.php
 .env.sample.php
-admin
 aws.env
 config.dev.php
 google-services.json
 .env.development.local
-update
 server.js
 bedrock.env
 configuration.json
@@ -121,6 +121,7 @@ health
 credentials.xml
 requirements.txt
 .env.save.1
+login.asp
 logs
 wp-config.php.backup
 wp-config.php.old
@@ -129,7 +130,6 @@ client_secrets.json
 config.ini
 crossdomain.xml
 id_rsa
-login.asp
 sftp.json
 .env.staging.local
 beta
@@ -216,6 +216,7 @@ docker-compose.prod.yml
 wp-config.php.orig
 .env.1
 id_ed25519
+register
 wp-config.bak
 RDWeb
 aab9
@@ -232,7 +233,6 @@ Login
 downloads
 local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
-register
 secrets.py
 autodiscover.json
 index.js
@@ -439,9 +439,11 @@ config.production.json
 configurations
 configurations.do
 connect.php
+contact
 custom.html
 deployment-config.json
 fgt_lang
+forgot-password
 ftp-sync.json
 images
 index.do
@@ -481,7 +483,6 @@ bitbucket-pipelines.yml
 bucket.env
 build.gradle
 confluenceservice-v2
-contact
 credentials.csv
 dashboard
 data.sql
@@ -490,7 +491,6 @@ database.php.bak
 dbconfig.php
 dump.sql.gz
 favicon.png
-forgot-password
 gemini.json
 infophp.php
 install.php
@@ -498,6 +498,7 @@ keys.json
 kubeconfig
 license.txt
 login.js
+reset
 setup.php
 signin
 vars
@@ -544,10 +545,10 @@ local.settings.json
 locale
 mysql.php
 next.config.js
+onboarding
 pma
 pom.xml
 readme.txt
-reset
 secrets.js
 sellers.json
 site.sql
@@ -555,6 +556,8 @@ smtp.env
 ssl.key
 swagger
 trace
+two-factor-challenge
+verify
 versions
 wiki
 .claude.json
@@ -592,7 +595,6 @@ horizon
 index.js.map
 local.xml
 meta
-onboarding
 openapi.yaml
 phpmyadmin
 portal
@@ -606,10 +608,8 @@ service_account.json
 settings.local.json
 site-profile.json
 terraform.tfvars.json
-two-factor-challenge
 user
 v2
-verify
 %2F.env
 *.auto.tfvars
 ..%2f..%2f..%2f..%2f.env
