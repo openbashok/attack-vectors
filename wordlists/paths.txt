@@ -66,11 +66,11 @@ settings.py
 .env.orig
 client/.env
 config.php.bak
+geoserver/web/
 old/.env
 crm/.env
 database.sql
 dev/.env
-geoserver/web/
 settings/.env
 *
 database.yml
@@ -308,7 +308,9 @@ manage/account/login
 .docker/config.json
 .git/index
 admin/index.html
+api.ipinfo.io:443
 hello.world
+icanhazip.com:443
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -326,7 +328,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .travis.yml
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-api.ipinfo.io:443
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -337,7 +338,6 @@ config/master.key
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 files/
-icanhazip.com:443
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php

@@ -198,14 +198,14 @@ index
 sdk
 .env.sandbox
 .env.test.local
+api.ipinfo.io:443
 hello.world
+icanhazip.com:443
 login.htm
 test.hello
 .env.txt
 .travis.yml
-api.ipinfo.io:443
 files
-icanhazip.com:443
 master.key
 sftp-config.json
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
