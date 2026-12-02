@@ -206,13 +206,13 @@ test.hello
 files
 master.key
 sftp-config.json
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 ws
 .env.qa
 api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
 icanhazip.com:443
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
 .env.1
 id_ed25519
@@ -389,6 +389,7 @@ xmlrpc.php
 .env.zip
 .git
 .npmrc._default
+_catalog
 adminer.sql
 airflow.cfg
 appsettings.Production.json
@@ -421,7 +422,6 @@ Login.xhtml
 Pages
 RASHTML5Gateway
 WebServers.xml
-_catalog
 admin.php
 admin_login.html
 amplify.yaml

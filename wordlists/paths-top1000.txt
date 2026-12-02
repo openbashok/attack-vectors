@@ -346,6 +346,7 @@ public/.git/config
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 sftp-config.json
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -361,7 +362,6 @@ cgi-bin/login.cgi
 config.inc.php
 docker-compose.prod.yml
 icanhazip.com:443
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 src/.git/config
 wp-config.php.orig
 .env.1
@@ -642,6 +642,7 @@ sonicui/7/login/
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
+v2/_catalog
 wp-admin/
 wp-config.php.gz
 +CSCOT+/oem-customization
@@ -735,7 +736,6 @@ sslvpn_logon.shtml
 studioserver/.git/config
 swagger-ui.html
 tests/.env
-v2/_catalog
 vpn/pluginlist.xml
 web/.git/config
 web/login

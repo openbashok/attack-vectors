@@ -376,6 +376,7 @@ ec
 master.key
 sftp-config.json
 sonicui
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .circleci
 .env.qa
 7
@@ -383,7 +384,6 @@ api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
 icanhazip.com:443
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
 .env.1
 css
@@ -691,6 +691,7 @@ xmlrpc.php
 .env.production.backup
 .env.zip
 .npmrc._default
+_catalog
 adminer.sql
 airflow.cfg
 amplify
@@ -747,7 +748,6 @@ Orion
 RASHTML5Gateway
 Web
 WebServers.xml
-_catalog
 _ignition
 admin.php
 admin_login.html
