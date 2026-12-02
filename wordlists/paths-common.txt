@@ -326,6 +326,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .travis.yml
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+api.ipinfo.io:443
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -336,6 +337,7 @@ config/master.key
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 files/
+icanhazip.com:443
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
@@ -356,12 +358,10 @@ ws
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-api.ipinfo.io:443
 app/.env.local
 cgi-bin/login.cgi
 config.inc.php
 docker-compose.prod.yml
-icanhazip.com:443
 src/.git/config
 wp-config.php.orig
 .env.1

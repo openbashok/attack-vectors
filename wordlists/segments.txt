@@ -370,9 +370,11 @@ yii
 zend
 .env.txt
 .travis.yml
+api.ipinfo.io:443
 backups
 downloads
 ec
+icanhazip.com:443
 master.key
 sftp-config.json
 sonicui
@@ -380,10 +382,8 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .circleci
 .env.qa
 7
-api.ipinfo.io:443
 authorized_keys
 docker-compose.prod.yml
-icanhazip.com:443
 wp-config.php.orig
 .env.1
 css
