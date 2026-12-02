@@ -93,8 +93,8 @@ var
 docker-compose.yml
 crm
 sendgrid
-apps
 actuator
+apps
 wp-content
 .gitlab-ci.yml
 portal
@@ -178,11 +178,11 @@ package-lock.json
 package.json
 apis
 yarn.lock
+health
 sendgrid.env
 sitemap.xml
 .claude
 aaa9
-health
 node
 owa
 store
@@ -709,6 +709,7 @@ connect.php
 firebase-adminsdk.json
 functions
 iam
+icons
 include
 index.htm
 mail.php
@@ -799,7 +800,6 @@ fpui
 front-end
 ftp-sync.json
 hc
-icons
 identity
 index.do
 install.php
@@ -1064,6 +1064,7 @@ service_account.json
 settings.local.json
 setup
 site-profile.json
+sphere1.png
 terraform.tfvars.json
 test-network
 usr
@@ -1332,7 +1333,6 @@ sitecore
 sitecore.version.xml
 sms.py
 speed.cloudflare.com:443
-sphere1.png
 ssi.cgi
 staging2
 statement

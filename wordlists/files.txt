@@ -111,11 +111,11 @@ server.js
 bedrock.env
 configuration.json
 env-config.js
+health
 server.key
 .env.sample
 .env.uat
 app.log
-health
 .env.swp
 .json
 credentials.xml
@@ -607,6 +607,7 @@ serverless.yml
 service_account.json
 settings.local.json
 site-profile.json
+sphere1.png
 terraform.tfvars.json
 user
 v2
@@ -743,7 +744,6 @@ sitecore.version.xml
 sms.py
 soap
 speed.cloudflare.com:443
-sphere1.png
 statement
 sugar_version.json
 swagger-ui

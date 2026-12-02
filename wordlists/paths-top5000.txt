@@ -291,11 +291,11 @@ wp-config.php~
 admin/.git/config
 server/.git/config
 .env.sample
+actuator/health
 config/app.php
 containers/json
 database/.env
 login.jsp
-actuator/health
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/database.yml
 docker/.env
@@ -950,6 +950,7 @@ google-credentials.json
 graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
+icons/sphere1.png
 id_ed25519
 infra/.env
 k8s/.env
@@ -1216,7 +1217,6 @@ home/*/.aws/credentials
 html/.git/config
 icon/.env
 icons/.env
-icons/sphere1.png
 identity
 identity/jsLibs/IdmBrandingBar.js
 image_data/.env
