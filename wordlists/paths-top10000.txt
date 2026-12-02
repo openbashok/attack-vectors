@@ -66,11 +66,11 @@ settings.py
 .env.orig
 client/.env
 config.php.bak
+geoserver/web/
 old/.env
 crm/.env
 database.sql
 dev/.env
-geoserver/web/
 settings/.env
 *
 database.yml
@@ -98,13 +98,13 @@ yarn.lock
 config.env
 sitemap.xml
 terraform.tfstate
+aaa9
 secrets.yml
 staging/.env
 debug.log
 sendgrid.env
 shop/.env
 .aws/config
-aaa9
 debug/default/view
 favicon.ico/
 portal/.env
@@ -252,8 +252,8 @@ twilio.env
 +CSCOE+/logon.html
 .env.template
 .npmrc
-config.php
 aab8
+config.php
 .env.default
 .env_sample
 remote/login
