@@ -19,9 +19,9 @@ config/.env
 .env.prod
 config.json
 phpinfo.php
+.env.example
 backend/.env
 laravel/.env
-.env.example
 .env.test
 .env.staging
 docker-compose.yml
@@ -34,8 +34,8 @@ frontend/.env
 public/.env
 .git/HEAD
 wp-config.php
-mcp
 _profiler/phpinfo
+mcp
 server/.env
 .well-known/security.txt
 admin/.env
@@ -53,8 +53,8 @@ html/.env
 secrets.json
 docker-compose.yaml
 storage/.env
-api/.git/config
 test.php
+api/.git/config
 api/mcp
 storage/logs/laravel.log
 .svn/entries
@@ -75,11 +75,11 @@ crm/.env
 v1/.env
 v2/.env
 .env.dist
+_
 appsettings.json
 dump.sql
 htdocs/.env
 .env.json
-_
 backup.sql
 wp-config.php.bak
 db.sql
@@ -168,13 +168,13 @@ api/v2/.env
 aws.env
 bot/.env
 docs/.env
+phpinfo
 administrator/.env
 aws.yml
 back/.env
 configuration.json
 data/.env
 env-config.js
-phpinfo
 server.js
 services/.env
 assets/config.json
@@ -593,11 +593,14 @@ gcp-credentials.json
 graphql
 health
 health/liveliness
+i.php
 lib/.env
 mail/.env
 nginx/.env
 owa/
 panel/.env
+php.php
+php_info.php
 root/.aws/credentials
 wp-config.php.txt
 .env.aws
@@ -624,14 +627,11 @@ db.sql.gz
 deployment.yaml
 docker/app/.env
 firebase-adminsdk.json
-i.php
 index.htm
 kyc/.env
 laravel/core/.env
 new/.env.local
 new/.env.staging
-php.php
-php_info.php
 rdweb
 redmine/.env
 releases/.env
@@ -673,6 +673,7 @@ admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
 administrator/
+ads.txt
 ansible.cfg
 api/config.php
 api/sonicos/auth
@@ -753,7 +754,6 @@ wp-settings.php
 __tests__/test-become/.env
 actuator
 admin.php
-ads.txt
 api/.env.staging
 api/config.env
 app-ads.txt
@@ -890,6 +890,7 @@ Pipfile.lock
 RDWeb/Pages/en-US/login.aspx
 WebInterface/
 _netrc
+admin/info.php
 admin/login/livewire/update
 ai/site-profile.json
 api/config
@@ -1041,7 +1042,7 @@ acme/.env
 admin/.env.bak
 admin/.env.dev
 admin/.env.old
-admin/info.php
+admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
@@ -1253,6 +1254,7 @@ partymgr/control/main
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
+pi.php
 por/login_psw.csp
 portal/.env.local
 portal/.env.production
@@ -1471,7 +1473,6 @@ actuator/logfile
 admin/db/index.php_lang=en
 admin/index.php_lang=en
 admin/phpMyAdmin/index.php_lang=en
-admin/phpinfo.php
 admin/phpmyadmin/index.php_lang=en
 admin/pma/index.php_lang=en
 admin/sqladmin/index.php_lang=en
@@ -1526,6 +1527,7 @@ app/.env.test
 app/.env.uat
 app/config/dev/.env
 app/credentials.json
+app/phpinfo.php
 application_default_credentials.json
 apps/web/.env
 appsettings.Development.json
@@ -1632,6 +1634,7 @@ db/websql/index.php_lang=en
 dbadmin/index.php_lang=en
 debug.php
 debug/default/view
+debug/phpinfo.php
 default.asp
 default/.env
 delivery/.env
@@ -1813,7 +1816,8 @@ phpmyadmin5/index.php_lang=en
 phpmyadmin6/index.php_lang=en
 phpmyadmin_/index.php_lang=en
 phppma/index.php_lang=en
-pi.php
+phpversion.php
+pinfo.php
 plugins/.env
 pma
 pma/index.php_lang=en
@@ -2361,6 +2365,7 @@ api/config/.env
 api/docs/
 api/graphql
 api/json
+api/phpinfo.php
 api/sonicos/is-sslvpn-enabled
 api/system/system/error_reporting_enabled
 api/v1/Accounts
@@ -2384,7 +2389,6 @@ app/config.env
 app/config/parameters.php
 app/etc/env.local.php
 app/frontend/.env.example
-app/phpinfo.php
 app_dev.php/_profiler
 app_dir/.env
 application-dev.yml
@@ -2438,6 +2442,7 @@ backend/.env.bak
 backend/.env.dev
 backend/.env.jpg
 backend/admin/.env
+backend/phpinfo.php
 backendfinaltest/.env
 backup/.env.bak
 backup/.env.example
@@ -2489,6 +2494,7 @@ cgi-bin/luci/_stok=/locale
 cgi-bin/luci/api/xqsystem/init_info
 cgi-bin/luci/web
 cgi-bin/main.pl
+cgi-bin/phpinfo.php
 cgi-bin/printenv
 ch6a-mytodo/.env
 ch7-mytodo/.env
@@ -2589,7 +2595,6 @@ dataset2/.env
 db.sqlite3
 db_backup.sql
 dbadmin/
-debug/phpinfo.php
 default.cgi
 default.php
 default/.env.bak
@@ -2865,6 +2870,7 @@ old/.env.bak
 old/.env.dev
 old/.env.dist
 old/config.env
+old/phpinfo.php
 oldsanta/.env
 op/1_md/1/1/1/1/9
 openai.yml
@@ -2905,9 +2911,7 @@ php/ViewUserInfo.php
 php/info%252ephp
 php/model/sql.php
 phpinfo.php.bak
-phpversion.php
 pictures/.env
-pinfo.php
 pipeline/.env
 playground/.env
 plugin_static/.env
@@ -3011,6 +3015,7 @@ sendgrid/.env.jpg
 sendgrid_email/.env
 sendinblue.env
 server-info.php_v=HaLmL
+server.php
 server/.env.bak
 server/.env.dev
 server/.env.jpg
@@ -4006,7 +4011,6 @@ api/openapi.json
 api/opencode/config.js_v=18e62111a8ddaa38
 api/openrouter/config.js_v=18e6211188fe07bb
 api/org
-api/phpinfo.php
 api/ping
 api/query
 api/redis
@@ -4157,7 +4161,6 @@ backend/config/development.yml_v=18e62111064fe181
 backend/config/settings.yml_v=18e6211107b05315
 backend/login
 backend/mail.php
-backend/phpinfo.php
 backup%252egz
 backup%252ezip
 backup-2020.zip
@@ -4246,11 +4249,11 @@ cgi-bin/cstecgi.cgi
 cgi-bin/luci/
 cgi-bin/nas_sharing.cgi_user=messagebus_passwd=_cmd=15_system=aWQ=
 cgi-bin/network_tools
-cgi-bin/phpinfo.php
 cgi-bin/userLogin
 chart/values.yaml
 charts/values.yaml_v=18e6211fa9d09365
 chatbot/.env_v=18e6211f1825c386
+check.php
 ci.zip
 ci/%252eenv
 ci/.env_v=z0emT
@@ -4732,6 +4735,7 @@ inicio.pl
 inicio.shtml
 inventories/hosts
 ipp
+item/list/new.js
 jenkins
 jenkins/api/json
 jenkins/credentials
@@ -5013,7 +5017,6 @@ old/.git/HEAD
 old/.git/config
 old/.git/reconx-6284c93a732e
 old/backup.zip
-old/phpinfo.php
 onvif/device_service
 op/7_md/9/1/2/3/4
 open/tcp//https//
@@ -5080,10 +5083,12 @@ php-info.php_v=GZHRZ
 php.php5
 php.php7
 php.php_v=BddwN
+php/info.php
 php/info.php_v=nJSUj
 php/phpinfo.php
 php8.php
 phpMyAdmin/index.php_v=18e6211c814f31f9
+php_version.php
 phpi.php
 phpinf.php
 phpinfo.old
@@ -5094,6 +5099,7 @@ phpinfo2.php
 phpinfo_v=18e621121066ad98
 phpmyadmin.php
 phpmyadmin/
+phpmyadmin/phpinfo.php
 phpmyadmin_v=18e6211cfb5288ed
 pipeline.zip
 platform/%2eenv_v=xgirq
@@ -5253,13 +5259,13 @@ sendgrid.json
 server-info
 server-info%252ephp
 server-info%2ephp_v=cWlUS
+server-info.php
 server-info.php_v=18e62111ef76c3cb
 server-info_v=18e62111e786be0d
 server-status_v=18e62110fe791d74
 server.js_v=18e62111d1a9e482
 server.key_v=18e6211c899bc933
 server.pem
-server.php
 server.php_v=iVvSF
 server.tar.gz
 server/%2eenv_v=eFYQf
@@ -5640,6 +5646,7 @@ wp-admin/admin-ajax.php_action=wmuUploadFiles
 wp-admin/admin-ajax.php_action=wpgdprc_process_action
 wp-admin/admin-ajax.php_action=wpr_addons_upload_file
 wp-admin/admin-ajax.php_template=../../../../../../../wp-config_value=a_min_symbols=1
+wp-admin/phpinfo.php
 wp-config-sample.php
 wp-config.bak_v=18e6211304a989f8
 wp-config.orig

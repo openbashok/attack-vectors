@@ -9,8 +9,8 @@ webLanguage
 phpinfo
 .env.staging
 .env.php
-config.json
 .env.example
+config.json
 .env.bak
 mcp
 login
@@ -19,8 +19,8 @@ robots.txt
 credentials
 config.php
 security.txt
-.env.save
 phpinfo.php
+.env.save
 .env.prod
 .env.old
 secrets.yaml
@@ -38,9 +38,9 @@ settings.py
 config.js
 info
 config.env
+info.php
 .env.local.php
 docker-compose.yml
-info.php
 view
 env
 .gitlab-ci.yml
@@ -55,8 +55,8 @@ sse
 .env.testing
 application.yml
 terraform.tfstate
-metadatauploader
 test.php
+metadatauploader
 docker-compose.yaml
 debug.log
 login.html
@@ -71,8 +71,8 @@ appsettings.json
 dump.sql
 backup.sql
 db.sql
-wp-config.php.bak
 *
+wp-config.php.bak
 .env.json
 error.log
 .env.stage
@@ -347,6 +347,7 @@ id_ecdsa
 index.cgi
 local.py
 manifest
+php.php
 rdx_en.json.gz
 redlion
 showLogin.cc
@@ -365,7 +366,6 @@ hetong.js
 id_rsa.pub
 login.aspx
 openai.json
-php.php
 status
 swagger-ui.html
 wp-config.php.txt
@@ -377,9 +377,11 @@ actuator
 application.properties.bak
 application_default_credentials.json
 check.js
+i.php
 liveliness
 main
 owa
+php_info.php
 rdweb
 run
 welcome
@@ -396,12 +398,10 @@ appsettings.Production.json
 appsettings.production.json
 docs
 firebase-adminsdk.json
-i.php
 index.htm
 mail.php
 main.yml
 models
-php_info.php
 remote
 shell
 sign_in
@@ -424,6 +424,7 @@ RASHTML5Gateway
 WebServers.xml
 admin.php
 admin_login.html
+ads.txt
 amplify.yaml
 amplify.yml
 ansible.cfg
@@ -472,7 +473,6 @@ zld_product_spec.js
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
 .env.private
-ads.txt
 app-ads.txt
 aws-ses.json
 backup.tar
@@ -723,6 +723,7 @@ org.geoserver.web.AboutGeoServerPage
 packed-refs
 param.cgi
 passwd
+pi.php
 pods
 private.pem
 production.json
@@ -733,6 +734,7 @@ s3.yml
 s3cmd.ini
 sam-template.yaml
 sendgrid.json
+server-info.php
 service-account-credentials.json
 services.php
 settings.ini
@@ -906,7 +908,8 @@ opencode.json
 ows
 parameters.php
 php-info.php
-pi.php
+phpversion.php
+pinfo.php
 prelogin.esp
 prod.decrypt.private.php
 proxy
@@ -920,8 +923,8 @@ secret.json
 secret.yaml
 secrets
 server
-server-info.php
 server.crt
+server.php
 server_info.php
 session
 setup.md
@@ -1224,8 +1227,6 @@ password.php
 pbxapi
 persistence.xml
 phpinfo.php.bak
-phpversion.php
-pinfo.php
 pnpm-lock.yaml
 post.js
 printenv
@@ -1252,7 +1253,6 @@ sendgrid.yml
 sendgrid_keys.env
 sendinblue.env
 server-info
-server.php
 server_info
 service-account-key.json
 settings.env

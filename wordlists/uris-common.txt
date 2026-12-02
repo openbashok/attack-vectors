@@ -19,9 +19,9 @@ config/.env
 .env.prod
 config.json
 phpinfo.php
+.env.example
 backend/.env
 laravel/.env
-.env.example
 .env.test
 .env.staging
 docker-compose.yml
@@ -34,8 +34,8 @@ frontend/.env
 public/.env
 .git/HEAD
 wp-config.php
-mcp
 _profiler/phpinfo
+mcp
 server/.env
 .well-known/security.txt
 admin/.env
@@ -53,8 +53,8 @@ html/.env
 secrets.json
 docker-compose.yaml
 storage/.env
-api/.git/config
 test.php
+api/.git/config
 api/mcp
 storage/logs/laravel.log
 .svn/entries
@@ -74,11 +74,11 @@ login
 crm/.env
 v1/.env
 v2/.env
+*
 .env.dist
 appsettings.json
 dump.sql
 htdocs/.env
-*
 .env.json
 backup.sql
 wp-config.php.bak
@@ -168,13 +168,13 @@ api/v2/.env
 aws.env
 bot/.env
 docs/.env
+phpinfo
 administrator/.env
 aws.yml
 back/.env
 configuration.json
 data/.env
 env-config.js
-phpinfo
 server.js
 services/.env
 assets/config.json
@@ -593,11 +593,14 @@ gcp-credentials.json
 graphql
 health
 health/liveliness
+i.php
 lib/.env
 mail/.env
 nginx/.env
 owa/
 panel/.env
+php.php
+php_info.php
 root/.aws/credentials
 wp-config.php.txt
 .env.aws
@@ -624,14 +627,11 @@ db.sql.gz
 deployment.yaml
 docker/app/.env
 firebase-adminsdk.json
-i.php
 index.htm
 kyc/.env
 laravel/core/.env
 new/.env.local
 new/.env.staging
-php.php
-php_info.php
 rdweb
 redmine/.env
 releases/.env
@@ -673,6 +673,7 @@ admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
 administrator/
+ads.txt
 ansible.cfg
 api/config.php
 api/sonicos/auth
@@ -753,7 +754,6 @@ wp-settings.php
 __tests__/test-become/.env
 actuator
 admin.php
-ads.txt
 api/.env.staging
 api/config.env
 app-ads.txt
@@ -890,6 +890,7 @@ Pipfile.lock
 RDWeb/Pages/en-US/login.aspx
 WebInterface/
 _netrc
+admin/info.php
 admin/login/livewire/update
 ai/site-profile.json
 api/config
@@ -1037,7 +1038,7 @@ acme/.env
 admin/.env.bak
 admin/.env.dev
 admin/.env.old
-admin/info.php
+admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
@@ -1249,6 +1250,7 @@ partymgr/control/main
 payment/.env
 pfbe/.env
 phoenix/favicon.ico
+pi.php
 por/login_psw.csp
 portal/.env.local
 portal/.env.production
@@ -1471,7 +1473,6 @@ actuator/logfile
 admin/db/index.php?lang=en
 admin/index.php?lang=en
 admin/phpMyAdmin/index.php?lang=en
-admin/phpinfo.php
 admin/phpmyadmin/index.php?lang=en
 admin/pma/index.php?lang=en
 admin/sqladmin/index.php?lang=en
@@ -1526,6 +1527,7 @@ app/.env.test
 app/.env.uat
 app/config/dev/.env
 app/credentials.json
+app/phpinfo.php
 application_default_credentials.json
 apps/web/.env
 appsettings.Development.json
@@ -1632,6 +1634,7 @@ db/websql/index.php?lang=en
 dbadmin/index.php?lang=en
 debug.php
 debug/default/view
+debug/phpinfo.php
 default.asp
 default/.env
 delivery/.env
@@ -1813,7 +1816,8 @@ phpmyadmin5/index.php?lang=en
 phpmyadmin6/index.php?lang=en
 phpmyadmin_/index.php?lang=en
 phppma/index.php?lang=en
-pi.php
+phpversion.php
+pinfo.php
 plugins/.env
 pma
 pma/index.php?lang=en

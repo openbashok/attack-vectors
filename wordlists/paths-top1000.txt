@@ -16,13 +16,13 @@ api/.env
 .env.dev
 config/.env
 .env.old
-.env.prod
 .env.backup
+.env.prod
 config.json
 phpinfo.php
+.env.example
 backend/.env
 laravel/.env
-.env.example
 .env.test
 .env.staging
 docker-compose.yml
@@ -50,8 +50,8 @@ sse
 .env.testing
 prod/.env
 secrets.json
-developmentserver/metadatauploader
 test.php
+developmentserver/metadatauploader
 docker-compose.yaml
 html/.env
 storage/.env
@@ -78,10 +78,10 @@ v1/.env
 appsettings.json
 dump.sql
 v2/.env
+*
 backup.sql
 htdocs/.env
 wp-config.php.bak
-*
 .env.json
 db.sql
 .env.production.local
@@ -162,13 +162,13 @@ twilio/.env.php
 var/.env.local.php
 bot/.env
 env.json
+phpinfo
 store/.env
 uploads/.env
 api/v2/.env
 aws.env
 aws.yml
 docs/.env
-phpinfo
 server.js
 administrator/.env
 back/.env
@@ -577,6 +577,7 @@ livewire/update
 mail/.env
 manager/text/list
 nginx/.env
+php.php
 static/admin/javascript/hetong.js
 wp-config.php.txt
 .env.aws
@@ -597,13 +598,14 @@ env.js
 files/.env
 health
 health/liveliness
+i.php
 kyc/.env
 laravel/core/.env
 new/.env.local
 new/.env.staging
 owa/
 panel/.env
-php.php
+php_info.php
 root/.aws/credentials
 tools/.env
 wp-config.php.dist
@@ -629,9 +631,7 @@ core/app/.env
 database.php
 deployment.yaml
 firebase-adminsdk.json
-i.php
 index.htm
-php_info.php
 rdweb
 redmine/.env
 releases/.env
@@ -671,6 +671,7 @@ admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
 administrator/
+ads.txt
 ansible.cfg
 api/config.env
 api/config.php
@@ -759,7 +760,6 @@ www.tar.gz
 .dockercfg
 __tests__/test-become/.env
 admin.php
-ads.txt
 api-docs
 api/.env.staging
 app-ads.txt
@@ -899,6 +899,7 @@ Pipfile.lock
 RDWeb/Pages/en-US/login.aspx
 WebInterface/
 _netrc
+admin/info.php
 admin/login/livewire/update
 ai/site-profile.json
 api/config
@@ -997,4 +998,3 @@ $(pwd)/terraform.tfvars
 .DS_Store
 .amplifyrc
 .circleci/.env
-.claude/settings.json
