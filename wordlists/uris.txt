@@ -828,6 +828,7 @@ www.tar.gz
 .gitlab-ci/.env
 .well-known/robots.txt
 RDWeb/Pages/
+RDWeb/Pages/en-US/login.aspx
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
@@ -894,7 +895,6 @@ wp-json
 .env.sendgrid
 .github/.env
 Pipfile.lock
-RDWeb/Pages/en-US/login.aspx
 WebInterface/
 _netrc
 admin/info.php
