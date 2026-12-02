@@ -95,9 +95,9 @@ crm
 sendgrid
 actuator
 apps
+portal
 wp-content
 .gitlab-ci.yml
-portal
 old
 tmp
 ..
@@ -244,12 +244,12 @@ saas
 .env.swp
 .json
 credentials.xml
+login.asp
 requirements.txt
 wp-admin
 wp-config.php.old
 .env.save.1
 Application
-login.asp
 wp-config.php.backup
 .env.preprod
 client_secrets.json
@@ -385,13 +385,13 @@ wp-config.php.orig
 .env.qa
 7
 authorized_keys
+doc
 docker-compose.prod.yml
 phpmyadmin
 wp-config.bak
 .env.1
 backup.tar.gz
 css
-doc
 evox
 id_ed25519
 pki-validation
@@ -591,6 +591,7 @@ myadmin
 myapp
 nginx
 react
+redlion
 shell
 sslvpn
 tools
@@ -629,7 +630,6 @@ manifest
 php.php
 rdx
 rdx_en.json.gz
-redlion
 script
 showLogin.cc
 status
@@ -1290,6 +1290,7 @@ org.geoserver.web.AboutGeoServerPage
 owncloud
 p
 packed-refs
+page
 param.cgi
 partymgr
 passwd
@@ -1627,7 +1628,6 @@ output
 ows
 pMA
 package
-page
 parameters.php
 php-info.php
 php-my-admin

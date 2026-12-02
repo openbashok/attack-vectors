@@ -119,10 +119,10 @@ app.log
 .env.swp
 .json
 credentials.xml
+login.asp
 requirements.txt
 wp-config.php.old
 .env.save.1
-login.asp
 logs
 wp-config.php.backup
 .env.preprod
@@ -328,6 +328,7 @@ wp-config.txt
 .env_prod
 .pypirc
 _profiler
+redlion
 system
 users
 wlwmanifest.xml
@@ -356,7 +357,6 @@ local.py
 manifest
 php.php
 rdx_en.json.gz
-redlion
 showLogin.cc
 status
 wp-config.php.txt

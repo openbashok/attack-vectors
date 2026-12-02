@@ -526,6 +526,7 @@ index.php
 livewire/update
 myapp/settings.py
 php/.env
+portal/redlion
 remote/login_lang=en
 web/
 wp-admin/.env
@@ -553,7 +554,6 @@ id_rsa
 local.py
 logon/LogonPoint/index.html
 mailer/.env
-portal/redlion
 production/.env
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -1643,6 +1643,7 @@ demo-app/.env
 deploy.json
 devops/.env
 dist/config.json
+doc/page/login.asp
 docker-compose/platform/.env
 docker-elk/.env
 docker/.env.local

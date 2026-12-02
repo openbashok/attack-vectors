@@ -529,6 +529,7 @@ livewire/update
 mailer/.env
 myapp/settings.py
 php/.env
+portal/redlion
 web/
 wp-admin/.env
 wp-config.php.swp
@@ -552,7 +553,6 @@ hudson
 human.aspx
 local.py
 logon/LogonPoint/index.html
-portal/redlion
 private/.env
 production/.env
 showLogin.cc
