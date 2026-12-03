@@ -197,7 +197,9 @@ login.cgi
 sdk
 .s3cfg
 .env.sandbox
+files
 .env.test.local
+.env.txt
 .travis.yml
 api.ipinfo.io:443
 hello.world
@@ -205,9 +207,7 @@ icanhazip.com:443
 login.htm
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 test.hello
-.env.txt
 db.php
-files
 master.key
 sftp-config.json
 wp-config.php.orig
@@ -215,6 +215,7 @@ ws
 .env.qa
 authorized_keys
 docker-compose.prod.yml
+pub
 wp-config.bak
 .env.1
 backup.tar.gz
@@ -223,14 +224,13 @@ register
 RDWeb
 aab9
 auth
-pub
+downloads
 id_dsa
 wp-login.php
 .boto
 .env.2
 .env.docker
 Login
-downloads
 local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
 secrets.py
@@ -250,6 +250,7 @@ terraform.tfstate.backup
 terraform.tfvars
 .env.copy
 .env.tmp
+.env.yml
 .env_old
 Gemfile.lock
 abc7
@@ -259,15 +260,16 @@ env.php
 graphql
 mcp.json
 settings
-.env.yml
+.env.yaml
 .netrc
 admin-ajax.php
 app.js
 auth.html
 diag_Form
+formLogin
 server-status
 .env.prod.local
-.env.yaml
+.env_1
 .env_backup
 .ftpconfig
 .yarnrc
@@ -278,7 +280,6 @@ console
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
-formLogin
 html
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
@@ -287,7 +288,6 @@ tmindex.html
 webui
 wsman
 .dockerenv
-.env_1
 adminer.php
 authLogin.cgi
 credentials.py
@@ -483,6 +483,7 @@ www.tar.gz
 zld_product_spec.js
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
+.env.js
 .env.private
 app-ads.txt
 aws-ses.json
@@ -517,7 +518,6 @@ vertex.json
 wallet.dat
 .env.development.sample
 .env.gz
-.env.js
 .env.travis
 .env2
 .env_bak
@@ -616,10 +616,12 @@ v2
 *.auto.tfvars
 ..%2f..%2f..%2f..%2f.env
 .DS_Store
+.ENV
 .EnV
 .amplifyrc
 .dockerignore
 .env-prod
+.env.
 .env.defaults
 .env.ini
 .env.mail
@@ -771,10 +773,9 @@ xmldata
 %2f.env.production
 %3Cinvalid%3Ehello.html
 %c0
-.ENV
 .bzr
 .drone.yml
-.env.
+.env%20
 .env.credentials
 .env.debug
 .env.email
@@ -846,6 +847,7 @@ debug.php
 default.asp
 deploy.json
 development.yml
+docker.env
 docker_compose.yml
 download
 env.backup
@@ -956,7 +958,9 @@ wp-config.php-backup
 %00status.php
 %2F.aws%2Fconfig
 %2e%2e%2f%2eenv
+..%2F.env
 .EnV.SaVe
+.Env
 .bash_history
 .credentials.json
 .deploy.env
@@ -964,7 +968,6 @@ wp-config.php-backup
 .dist.env
 .docker.env
 .env%00
-.env%20
 .env,
 .env-1
 .env-1.old
@@ -1062,6 +1065,7 @@ wp-config.php-backup
 .env.xml
 .env.zip.bak
 .env:80
+.env;
 .env_aws
 .env_config
 .env_config.json
@@ -1164,7 +1168,6 @@ development%252eyml
 device_service
 docker-compose.env
 docker-compose.production.yml
-docker.env
 doh
 download.php
 dump.tar.gz

@@ -45,8 +45,8 @@ server
 config.php
 v2
 core
-storage
 .env.save
+storage
 security.txt
 app_dev.php
 phpinfo.php
@@ -133,9 +133,9 @@ application
 data
 terraform.tfstate
 test.php
+boaform
 htdocs
 user
-boaform
 developmentserver
 images
 metadatauploader
@@ -163,13 +163,13 @@ db.sql
 db
 docs
 service
-bin
 .env.json
+bin
+files
 wp-config.php.bak
 .kube
 error.log
 examples
-files
 node
 application.properties
 package-lock.json
@@ -339,6 +339,7 @@ console
 livewire
 modules
 mysql
+pub
 public_html
 solr
 wp-config.php~
@@ -352,7 +353,6 @@ includes
 index
 login.cgi
 production
-pub
 .s3cfg
 LICENSE
 workspace
@@ -362,9 +362,11 @@ configuration
 manager
 $(pwd)
 .env.test.local
+.env.txt
 .travis.yml
 api.ipinfo.io:443
 bdd
+downloads
 hello.world
 icanhazip.com:443
 login.htm
@@ -372,10 +374,8 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 test.hello
 yii
 zend
-.env.txt
 backups
 db.php
-downloads
 ec
 master.key
 sftp-config.json
@@ -455,6 +455,7 @@ website
 wp
 .env.copy
 .env.tmp
+.env.yml
 .env_old
 .idea
 Gemfile.lock
@@ -472,7 +473,7 @@ mcp.json
 sonicos
 wordpress
 ~
-.env.yml
+.env.yaml
 .netrc
 GponForm
 __tests__
@@ -482,11 +483,12 @@ app.js
 auth.html
 default_settings
 diag_Form
+formLogin
 global-protect
 secrets
 server-status
 .env.prod.local
-.env.yaml
+.env_1
 .env_backup
 .ftpconfig
 .yarnrc
@@ -502,7 +504,6 @@ config.php~
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
-formLogin
 jsp
 kyc
 libraries
@@ -521,7 +522,6 @@ withMongo
 withPostgres
 wsman
 .dockerenv
-.env_1
 WebInterface
 adminer.php
 all
@@ -602,6 +602,7 @@ withRedis
 wlwmanifest.xml
 wp-config.php.swp
 xampp
+..;
 1.0
 127.0.0.1:8099
 Public
@@ -666,7 +667,7 @@ text
 themes
 wp-config.php.dist
 xmlrpc.php
-..;
+....
 .env.aws
 .env.project
 .env1
@@ -737,7 +738,6 @@ wp-config.php.zip
 wp-load.php
 wp-settings.php
 +CSCOT+
-....
 .env-example
 .env-sample
 .env.back
@@ -843,6 +843,7 @@ ztp_gate.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .bitcoin
 .dockercfg
+.env.js
 .env.private
 07-accessing-data
 WEB-INF
@@ -900,7 +901,6 @@ wallet.dat
 .codex
 .env.development.sample
 .env.gz
-.env.js
 .env.travis
 .env2
 .env_bak
@@ -1085,6 +1085,7 @@ $%28uname$%7BIFS%7D-n%29%7C%7Cwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7
 ..%2f..%2f..%2f..%2f.env
 .AWS_
 .DS_Store
+.ENV
 .EnV
 .amazonq
 .amplifyrc
@@ -1092,6 +1093,7 @@ $%28uname$%7BIFS%7D-n%29%7C%7Cwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7
 .continue
 .dockerignore
 .env-prod
+.env.
 .env.defaults
 .env.ini
 .env.mail
@@ -1389,13 +1391,12 @@ zxtm
 %3Cscript%3Ealert%281%29%3C
 %c0
 %u002f
-.ENV
 .auth
 .bundle
 .bzr
 .drone.yml
 .electrum
-.env.
+.env%20
 .env.credentials
 .env.debug
 .env.email
@@ -1519,6 +1520,7 @@ deployment-agent
 development.yml
 devops
 docker-elk
+docker.env
 docker_compose.yml
 dot_env
 dotfiles
@@ -1770,8 +1772,10 @@ xx-final
 %2F.aws%2Fconfig
 %2e%2e%2f%2eenv
 %64%65%66%61%75%6c%74
+..%2F.env
 ..%2f..%2f..%2fproxy
 .EnV.SaVe
+.Env
 ._dockerSetup
 .bash_history
 .bitbucket
@@ -1785,7 +1789,6 @@ xx-final
 .distribution
 .docker.env
 .env%00
-.env%20
 .env,
 .env-1
 .env-1.old
@@ -1883,6 +1886,7 @@ xx-final
 .env.webpack
 .env.xml
 .env.zip.bak
+.env;
 .env_aws
 .env_config
 .env_config.json
@@ -2137,7 +2141,6 @@ django-blog
 docker-compose.env
 docker-compose.production.yml
 docker-network-healthcheck
-docker.env
 document
 documentation
 documents
