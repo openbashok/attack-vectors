@@ -337,6 +337,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 HNAP1
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+api/
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -378,7 +379,6 @@ wp-config.php.orig
 .well-known/pki-validation/update
 aab9
 actuator/env
-api/
 app/.env.local
 config.py
 config/aws.json
@@ -796,6 +796,7 @@ favicon
 functions/.env
 id_dsa
 images/
+index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
 js/.env
 license.txt
@@ -863,7 +864,6 @@ home.tar.gz
 icons/sphere1.png
 id_rsa.pub
 index.jsp
-index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 kubeconfig
 laravel/.env.local
 laravel/.env.production

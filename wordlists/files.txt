@@ -172,6 +172,7 @@ json
 settings.php
 wc.db
 wp-config.php.save
+api
 config.yml
 welcome.cgi
 .env.ci
@@ -181,7 +182,6 @@ welcome.cgi
 logon.aspx
 %252eenv
 Dr0v
-api
 aws.json
 swagger.json
 Jenkinsfile

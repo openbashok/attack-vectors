@@ -332,6 +332,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 HNAP1
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+api/
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -373,7 +374,6 @@ wp-config.bak
 .env.1
 .well-known/pki-validation/update
 aab9
-api/
 app/.env.production
 conf/.env
 config.py
