@@ -667,6 +667,7 @@ text
 themes
 wp-config.php.dist
 xmlrpc.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 ....
 .env.aws
 .env.project
@@ -738,7 +739,6 @@ wp-config.php.zip
 wp-load.php
 wp-settings.php
 +CSCOT+
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env-example
 .env-sample
 .env.back

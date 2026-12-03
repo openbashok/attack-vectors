@@ -584,6 +584,7 @@ php.php
 static/admin/javascript/hetong.js
 wp-config.php.dist
 xmlrpc.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws
 .env.qa
 .environment
@@ -665,7 +666,6 @@ wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
 +CSCOT+/oem-customization
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .docker/laravel/app/.env
 .env-example
 .env-sample

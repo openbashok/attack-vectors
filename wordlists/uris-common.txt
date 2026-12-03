@@ -581,6 +581,7 @@ manager/text/list
 private/.env
 static/admin/javascript/hetong.js
 wp-config.php.txt
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .environment
 Public/home/js/check.js
 admin/login
@@ -668,7 +669,6 @@ wp-load.php
 wp-login.php
 wp-settings.php
 +CSCOT+/oem-customization?app=AnyConnect&type=oem&platform=..&resource-type=..&name=%2BCSCOE%2B/portal_inc.lua
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .docker/laravel/app/.env
 .env-example
 .env-sample

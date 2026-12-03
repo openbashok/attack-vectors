@@ -372,6 +372,7 @@ openai.json
 swagger-ui.html
 wp-config.php.dist
 xmlrpc.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws
 .env.project
 .env1
@@ -416,7 +417,6 @@ wp-content
 wp-includes
 wp-load.php
 wp-settings.php
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env-example
 .env-sample
 .env.back
