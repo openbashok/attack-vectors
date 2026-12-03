@@ -48,8 +48,8 @@ security.txt
 sse
 config.js
 .env.testing
-test.php
 developmentserver/metadatauploader
+test.php
 prod/.env
 secrets.json
 docker-compose.yaml
