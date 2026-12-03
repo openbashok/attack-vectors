@@ -62,9 +62,9 @@ demo
 docker
 backup
 env
-info
 get
 ip.cypher.rest:443
+info
 .env.backup
 default
 index.html
@@ -130,12 +130,12 @@ application.yml
 home
 .env.testing
 application
+boaform
 data
 developmentserver
 metadatauploader
 terraform.tfstate
 test.php
-boaform
 htdocs
 user
 *
@@ -171,11 +171,11 @@ wp-config.php.bak
 error.log
 examples
 node
+sitemap.xml
 application.properties
 package-lock.json
 package.json
 sendgrid.env
-sitemap.xml
 apis
 fixtures
 yarn.lock
@@ -240,13 +240,13 @@ developer
 saas
 .json
 credentials.xml
+login.asp
 requirements.txt
 .env.sample
 .env.save.1
 .env.uat
 .github
 Application
-login.asp
 wp-config.php.backup
 .env.jpg
 .env.swp
@@ -319,6 +319,7 @@ logon.aspx
 %252eenv
 Dr0v
 account
+adminformLogout
 aws.json
 conf
 register
@@ -328,7 +329,6 @@ testing
 wp-includes
 Jenkinsfile
 about
-adminformLogout
 autodiscover
 containers
 plugins
@@ -557,6 +557,7 @@ application-prod.yml
 bedrock
 cgi-mod
 credentials.yml
+druid
 env.js
 env.txt
 environ
@@ -586,7 +587,6 @@ audio
 azure
 batch
 bins
-druid
 gcloud
 mailer
 myadmin

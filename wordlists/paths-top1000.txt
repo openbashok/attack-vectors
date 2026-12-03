@@ -87,11 +87,11 @@ site.zip
 wp-config.php.bak
 .env.php
 .kube/config
+sitemap.xml
 backup/.env
 dashboard/.env
 package-lock.json
 package.json
-sitemap.xml
 .env.production.local
 application.yml
 application/.env
@@ -273,10 +273,10 @@ version
 owa/auth/logon.aspx
 Dr0v
 app/.git/config
+boaform/adminformLogout//boaform/admin/login.asp
 index.html
 .env.preprod
 Jenkinsfile
-boaform/adminformLogout//boaform/admin/login.asp
 config/secrets.yml
 www/.git/config
 .git-credentials
@@ -496,6 +496,7 @@ wp-config.old
 Dockerfile
 app.json
 dist/.env
+druid/index.html
 env.txt
 frontend/.env.local
 protected/.env
@@ -523,7 +524,6 @@ development/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
-druid/index.html
 env/.env
 id_rsa
 livewire/update

@@ -75,11 +75,11 @@ db.sql
 .env.json
 wp-config.php.bak
 error.log
+sitemap.xml
 application.properties
 package-lock.json
 package.json
 sendgrid.env
-sitemap.xml
 yarn.lock
 .env.stage
 aaa9
@@ -116,11 +116,11 @@ app.log
 .json
 credentials.xml
 health
+login.asp
 requirements.txt
 .env.sample
 .env.save.1
 .env.uat
-login.asp
 logs
 wp-config.php.backup
 .env.jpg

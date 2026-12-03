@@ -84,10 +84,10 @@ htdocs/.env
 db.sql
 .env.php
 site.zip
+sitemap.xml
 wp-config.php.bak
 .kube/config
 package-lock.json
-sitemap.xml
 dashboard/.env
 package.json
 yarn.lock
@@ -274,8 +274,8 @@ owa/auth/logon.aspx
 .ssh/id_rsa
 Dr0v
 app/.git/config
-.env.preprod
 boaform/adminformLogout//boaform/admin/login.asp
+.env.preprod
 index.html
 www/.git/config
 .vscode/sftp.json
@@ -498,6 +498,7 @@ wp-config.old
 adminer.php
 app.json
 dist/.env
+druid/index.html
 protected/.env
 raw
 socket.io/?EIO=4&transport=websocket
@@ -520,7 +521,6 @@ audio/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
-druid/index.html
 env.txt
 frontend/.env.local
 index.php
