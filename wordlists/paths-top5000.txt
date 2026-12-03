@@ -72,10 +72,10 @@ old/.env
 crm/.env
 dev/.env
 settings/.env
+*
 database.yml
 dump.sql
 v1/.env
-*
 .env.dist
 appsettings.json
 backup.sql

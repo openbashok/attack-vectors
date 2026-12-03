@@ -67,10 +67,10 @@ entries
 config.php.bak
 site.zip
 dump.sql
+*
 appsettings.json
 backup.sql
 db.sql
-*
 .env.production.local
 .env.json
 wp-config.php.bak

@@ -139,8 +139,8 @@ user
 developmentserver
 images
 metadatauploader
-docker-compose.yaml
 *
+docker-compose.yaml
 debug.log
 main
 .vscode

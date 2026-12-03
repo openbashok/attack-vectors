@@ -69,9 +69,9 @@ client/.env
 database.sql
 login
 settings/.env
+*
 database.yml
 dev/.env
-*
 crm/.env
 dump.sql
 v1/.env
