@@ -82,8 +82,8 @@ sendgrid.env
 yarn.lock
 .env.stage
 sitemap.xml
-parameters.yml
 aaa9
+parameters.yml
 open
 web.config
 secrets.env
@@ -154,9 +154,9 @@ sftp.json
 .env.staging.local
 %00.env
 .npmrc
+aab8
 version
 .env.template
-aab8
 logon.html
 v1
 config.py
@@ -561,6 +561,7 @@ two-factor-challenge
 verify
 versions
 wiki
+www.baidu.com:443
 .claude.json
 .env.bkp
 .env.db
@@ -759,7 +760,6 @@ vpntunnel
 web_shell_cmd.gch
 webfig
 workflows
-www.baidu.com:443
 www.cloudflare.com:443
 www.google.com:443
 xml
