@@ -96,11 +96,11 @@ application.yml
 application/.env
 sitemap.xml
 yarn.lock
+aaa9
 config.env
 terraform.tfstate
 secrets.yml
 staging/.env
-aaa9
 debug.log
 sendgrid.env
 shop/.env
@@ -247,11 +247,11 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+aab8
 .env.staging.local
 +CSCOE+/logon.html
 .env.live
 .npmrc
-aab8
 .env.template
 config.php
 .env.default
@@ -326,6 +326,7 @@ test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
+ws
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 HNAP1
@@ -358,7 +359,6 @@ tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.orig
-ws
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -398,6 +398,7 @@ project/.git/config
 swagger.json
 .env.2
 api/.env.local
+autodiscover/autodiscover.json
 backup.zip
 deploy/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -407,7 +408,6 @@ secrets.py
 .ssh/authorized_keys
 .vscode/settings.json
 RDWeb
-autodiscover/autodiscover.json
 backend/.env.local
 config/config.php
 dana-na/auth/url_default/welcome.cgi

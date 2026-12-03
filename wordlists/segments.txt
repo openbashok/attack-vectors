@@ -143,10 +143,10 @@ images
 docker-compose.yaml
 debug.log
 main
+ws
 .vscode
 database.sql
 login.html
-ws
 aws.yml
 entries
 .env.orig
@@ -181,9 +181,9 @@ sitemap.xml
 yarn.lock
 .docker
 .env.stage
+aaa9
 .claude
 store
-aaa9
 bot
 health
 open
@@ -271,6 +271,7 @@ pos
 readme.md
 twilio.env
 .env.preprod
+aab8
 id_rsa
 sftp.json
 version
@@ -278,7 +279,6 @@ version
 %00.env
 +CSCOE+
 .npmrc
-aab8
 logon.html
 .env.template
 build
@@ -329,11 +329,11 @@ wp-includes
 Jenkinsfile
 about
 adminformLogout
+autodiscover
 containers
 plugins
 .%65%6e%76
 .git-credentials
-autodiscover
 config.inc.php
 console
 livewire
@@ -419,6 +419,7 @@ wp-login.php
 .env.docker
 Current
 _next
+autodiscover.json
 development
 docker-compose
 ecp
@@ -427,7 +428,6 @@ graphql
 local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
 secrets.py
-autodiscover.json
 common
 index.js
 lang
