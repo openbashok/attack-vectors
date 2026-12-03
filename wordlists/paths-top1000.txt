@@ -70,15 +70,15 @@ login
 old/.env
 crm/.env
 dev/.env
+geoserver/web/
 settings/.env
 database.yml
 dump.sql
-geoserver/web/
 v1/.env
+*
 appsettings.json
 backup.sql
 v2/.env
-*
 .env.dist
 db.sql
 htdocs/.env

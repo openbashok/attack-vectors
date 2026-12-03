@@ -140,8 +140,8 @@ developmentserver
 images
 metadatauploader
 docker-compose.yaml
-debug.log
 *
+debug.log
 main
 .vscode
 database.sql
