@@ -308,6 +308,7 @@ configuration/.env
 files/
 login.htm
 settings.php
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .docker/config.json
 .env.txt
@@ -321,7 +322,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php

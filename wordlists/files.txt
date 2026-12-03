@@ -199,13 +199,13 @@ sdk
 .env.sandbox
 files
 login.htm
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.test.local
 .env.txt
 .travis.yml
 api.ipinfo.io:443
 hello.world
 icanhazip.com:443
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 test.hello
 ws
 db.php

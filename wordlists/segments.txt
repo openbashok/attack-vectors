@@ -361,6 +361,7 @@ workspace
 V2
 configuration
 login.htm
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 $(pwd)
 .env.test.local
 .env.txt
@@ -370,7 +371,6 @@ bdd
 downloads
 hello.world
 icanhazip.com:443
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 test.hello
 yii
 zend
