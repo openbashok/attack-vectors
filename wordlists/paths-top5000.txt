@@ -49,9 +49,9 @@ sse
 config.js
 .env.testing
 test.php
+developmentserver/metadatauploader
 prod/.env
 secrets.json
-developmentserver/metadatauploader
 docker-compose.yaml
 html/.env
 api/.git/config

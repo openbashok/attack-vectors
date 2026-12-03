@@ -47,8 +47,8 @@ sse
 config.js
 core/.env
 .env.testing
-prod/.env
 developmentserver/metadatauploader
+prod/.env
 html/.env
 secrets.json
 test.php
