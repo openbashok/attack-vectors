@@ -194,6 +194,7 @@ static/.env
 v3/.env
 .env.save.1
 .env.stage
+admin/config.php
 cache/.env
 developer/.env
 erp/.env
@@ -201,7 +202,6 @@ logs/.env
 wp-config.php.backup
 .env.development.local
 .json
-admin/config.php
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -270,8 +270,8 @@ version
 .env.swp
 .htaccess
 .ssh/id_rsa
-owa/auth/logon.aspx
 Dr0v
+owa/auth/logon.aspx
 app/.git/config
 boaform/adminformLogout//boaform/admin/login.asp
 index.html
