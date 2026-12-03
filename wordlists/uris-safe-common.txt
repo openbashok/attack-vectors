@@ -39,13 +39,13 @@ mcp
 server/.env
 .well-known/security.txt
 admin/.env
+mcp/
 site/.env
 www/.env
-mcp/
 security.txt
+sse
 config.js
 core/.env
-sse
 .env.testing
 prod/.env
 developmentserver/metadatauploader

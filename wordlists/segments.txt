@@ -124,10 +124,10 @@ geoserver
 new
 secrets.json
 dashboard
+sse
 uploads
 application.yml
 home
-sse
 .env.testing
 application
 data

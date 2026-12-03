@@ -51,8 +51,8 @@ credentials.json
 settings.json
 secrets.json
 web
-application.yml
 sse
+application.yml
 .env.testing
 terraform.tfstate
 test.php

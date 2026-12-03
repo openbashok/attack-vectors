@@ -36,14 +36,14 @@ frontend/.env
 public/.env
 wp-config.php
 _profiler/phpinfo
-server/.env
 mcp
+server/.env
 .well-known/security.txt
 admin/.env
 site/.env
 www/.env
-core/.env
 mcp/
+core/.env
 security.txt
 config.js
 sse
@@ -56,9 +56,9 @@ docker-compose.yaml
 html/.env
 api/.git/config
 storage/.env
+api/mcp
 credentials.json
 storage/logs/laravel.log
-api/mcp
 .svn/entries
 .env.orig
 config.php.bak
