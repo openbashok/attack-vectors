@@ -94,9 +94,9 @@ package.json
 .env.production.local
 application.yml
 application/.env
+sitemap.xml
 yarn.lock
 config.env
-sitemap.xml
 terraform.tfstate
 secrets.yml
 staging/.env

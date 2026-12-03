@@ -79,9 +79,9 @@ application.properties
 package-lock.json
 package.json
 sendgrid.env
+sitemap.xml
 yarn.lock
 .env.stage
-sitemap.xml
 aaa9
 parameters.yml
 open

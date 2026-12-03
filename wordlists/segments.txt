@@ -177,10 +177,10 @@ package.json
 sendgrid.env
 apis
 fixtures
+sitemap.xml
 yarn.lock
 .docker
 .env.stage
-sitemap.xml
 .claude
 store
 aaa9

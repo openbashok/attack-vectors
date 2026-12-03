@@ -89,12 +89,12 @@ wp-config.php.bak
 package-lock.json
 dashboard/.env
 package.json
+sitemap.xml
 yarn.lock
 .env.production.local
 application.yml
 application/.env
 backup/.env
-sitemap.xml
 config.env
 staging/.env
 terraform.tfstate
