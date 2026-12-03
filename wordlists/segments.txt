@@ -63,10 +63,10 @@ docker
 backup
 env
 info
-.env.backup
-default
 get
 ip.cypher.rest:443
+.env.backup
+default
 index.html
 .env.test
 staging
@@ -355,12 +355,12 @@ index
 production
 .s3cfg
 LICENSE
+manager
 workspace
 .env.sandbox
 V2
 configuration
 login.htm
-manager
 $(pwd)
 .env.test.local
 .env.txt

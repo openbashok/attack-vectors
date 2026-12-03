@@ -8,9 +8,9 @@ index.php
 .env.bak
 .env.local
 app/.env
-.env.save
 get
 ip.cypher.rest:443
+.env.save
 .aws/credentials
 api/.env
 .env.old
@@ -443,6 +443,7 @@ auth.html
 boaform/admin/formLogin
 compose/.env
 instance/config.py
+manager/html
 register
 server-status
 service-account.json
@@ -467,7 +468,6 @@ docker/compose/withPostgres/.env
 ecosystem.config.js
 laravel/.env.example
 logon/LogonPoint/tmindex.html
-manager/html
 openapi.json
 sftp.json
 sonicui/7/sslvpn-portal/

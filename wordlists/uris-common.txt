@@ -7,9 +7,9 @@ robots.txt
 .env.bak
 .env.local
 app/.env
-.env.save
 get
 ip.cypher.rest:443
+.env.save
 api/.env
 .aws/credentials
 .env.old
@@ -448,6 +448,7 @@ auth.html
 compose/.env
 docker-compose.override.yml
 instance/config.py
+manager/html
 register
 var/www/.env
 .env_1
@@ -465,7 +466,6 @@ docker/compose/withPostgres/.env
 ecosystem.config.js
 laravel/.env.example
 logon/LogonPoint/tmindex.html
-manager/html
 server-status
 service-account.json
 sftp.json
@@ -1203,6 +1203,7 @@ images/logo.png
 images/transparentpix.gif
 img/.env
 includes/.env
+index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 info.asp
 infra/.env
 internal/.env

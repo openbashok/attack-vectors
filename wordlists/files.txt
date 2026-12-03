@@ -26,9 +26,9 @@ phpinfo.php
 .env.old
 secrets.yaml
 test
-.env.backup
 get
 ip.cypher.rest:443
+.env.backup
 index.html
 .env.test
 laravel.log
@@ -267,6 +267,7 @@ app.js
 auth.html
 diag_Form
 formLogin
+html
 server-status
 .env.prod.local
 .env_1
@@ -280,7 +281,6 @@ console
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
-html
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
 sslvpn-portal
