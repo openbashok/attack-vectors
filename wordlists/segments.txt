@@ -138,8 +138,8 @@ test.php
 boaform
 htdocs
 user
-images
 *
+images
 docker-compose.yaml
 debug.log
 main

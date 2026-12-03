@@ -66,8 +66,8 @@ entries
 .env.orig
 config.php.bak
 site.zip
-dump.sql
 *
+dump.sql
 appsettings.json
 backup.sql
 db.sql
