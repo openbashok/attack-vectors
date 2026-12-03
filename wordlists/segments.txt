@@ -51,8 +51,8 @@ security.txt
 app_dev.php
 phpinfo.php
 dev
-.env.dist
 cgi-bin
+.env.dist
 .env.prod
 .env.old
 lib
@@ -509,6 +509,7 @@ kyc
 libraries
 list
 lms
+luci
 mifs
 nc
 nc_gina_ver.txt
@@ -532,7 +533,6 @@ environment
 javascript
 login.esp
 login.php
-luci
 mail
 main.js
 marketing

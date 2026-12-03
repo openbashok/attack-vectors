@@ -2568,6 +2568,7 @@ centreon/api/latest/platform/versions
 cgi-bin/admin.cgi
 cgi-bin/config.exp
 cgi-bin/luci
+cgi-bin/luci/
 cgi-bin/luci/;stok=/api/xqsystem/init_info
 cgi-bin/luci/api/xqsystem/init_info
 cgi-bin/luci/web
@@ -4131,7 +4132,6 @@ cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/account_mgr.cgi
 cgi-bin/cstecgi.cgi
-cgi-bin/luci/
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin

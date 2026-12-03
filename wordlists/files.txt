@@ -718,6 +718,7 @@ login.do
 login_psw.csp
 logo.gif
 logo.png
+luci
 magento_version
 main.pl
 manifest.json
@@ -895,7 +896,6 @@ logfile
 login_auth.csp
 login_up.php
 logout
-luci
 manage.php
 master
 mcp.yaml
