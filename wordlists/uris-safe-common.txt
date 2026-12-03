@@ -87,9 +87,9 @@ site.zip
 wp-config.php.bak
 .kube/config
 package-lock.json
+sitemap.xml
 dashboard/.env
 package.json
-sitemap.xml
 yarn.lock
 .env.production.local
 aaa9
@@ -263,13 +263,13 @@ login.html
 .htpasswd
 configuration.php
 .svn/wc.db
+version
 wp-config.php.save
 .env.config
 .env.dev.local
 .env.uat
 .htaccess
 owa/auth/logon.aspx
-version
 .env.swp
 .ssh/id_rsa
 Dr0v

@@ -46,8 +46,8 @@ config.php
 v2
 core
 .env.save
-storage
 security.txt
+storage
 app_dev.php
 phpinfo.php
 dev
@@ -73,8 +73,8 @@ staging
 laravel.log
 config.env
 .env.development
-HEAD
 .well-known
+HEAD
 debug
 ..
 settings.py
@@ -175,9 +175,9 @@ application.properties
 package-lock.json
 package.json
 sendgrid.env
+sitemap.xml
 apis
 fixtures
-sitemap.xml
 yarn.lock
 .docker
 .env.stage
@@ -270,11 +270,11 @@ php_errors.log
 pos
 readme.md
 twilio.env
+version
 .env.preprod
 aab8
 id_rsa
 sftp.json
-version
 .env.staging.local
 %00.env
 +CSCOE+

@@ -153,10 +153,10 @@ aab8
 id_rsa
 sftp.json
 .env.staging.local
+version
 %00.env
 .npmrc
 logon.html
-version
 .env.template
 v1
 config.py

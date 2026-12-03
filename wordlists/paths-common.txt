@@ -91,10 +91,10 @@ backup/.env
 dashboard/.env
 package-lock.json
 package.json
+sitemap.xml
 .env.production.local
 application.yml
 application/.env
-sitemap.xml
 yarn.lock
 aaa9
 config.env
@@ -264,13 +264,13 @@ login.html
 configuration.php
 wp-config.php.save
 .env.uat
+version
 .env.config
 .env.dev.local
 .env.swp
 .htaccess
 .ssh/id_rsa
 owa/auth/logon.aspx
-version
 Dr0v
 app/.git/config
 index.html
