@@ -218,6 +218,7 @@ wp-config.php.old
 .claude/.env
 .env/.env
 Application/.env
+aab8
 api/test
 app.log
 beta/
@@ -247,7 +248,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-aab8
 .env.staging.local
 +CSCOE+/logon.html
 .env.live
@@ -372,6 +372,7 @@ src/.git/config
 wp-config.bak
 .env.1
 .well-known/pki-validation/update
+aab9
 api/
 app/.env.production
 conf/.env
@@ -379,7 +380,6 @@ config.py
 config/aws.json
 public_html/.env
 .env.test.local
-aab9
 backup/.git/config
 static../.git/config
 assets../.git/config
@@ -391,6 +391,7 @@ core/.git/config
 data/.git/config
 dev/.git/config
 downloads/
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 files/.git/config
 media../.git/config
 media/.git/config
@@ -401,7 +402,6 @@ api/.env.local
 autodiscover/autodiscover.json
 backup.zip
 deploy/.env
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 local_settings.py
 secrets.py
 .circleci/config.yml
@@ -665,6 +665,7 @@ wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
 +CSCOT+/oem-customization
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .docker/laravel/app/.env
 .env-example
 .env-sample
@@ -769,7 +770,6 @@ webui
 webui/
 wp-content/uploads/pentest_proof_6c9f30.php
 www.tar.gz
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockercfg
 .well-known/robots.txt
 __tests__/test-become/.env
@@ -1239,6 +1239,8 @@ ise/img/rm-logo_small.png
 jasperserver-pro/login.html
 jasperserver/login.html
 jasperserverTest/login.html
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 js/NewWindow_2_all.js
 js/config.js
 key.pem
@@ -1740,8 +1742,6 @@ inventory.ini
 ip.ifconfig.dpdns.org:443
 items/.env
 jenkins/.env
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 js-plugin/.env
 js/config.json
 keys/config.json
