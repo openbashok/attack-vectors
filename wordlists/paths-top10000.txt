@@ -184,6 +184,7 @@ download/.env
 saas/.env
 temp/.env
 tmp/.env
+admin/config.php
 bedrock.env
 content/.env
 credentials.xml
@@ -194,7 +195,6 @@ static/.env
 v3/.env
 .env.save.1
 .env.stage
-admin/config.php
 cache/.env
 developer/.env
 erp/.env

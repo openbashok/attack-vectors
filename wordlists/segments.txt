@@ -41,8 +41,8 @@ logs
 auth
 %%32%65%%32%65
 frontend
-server
 config.php
+server
 v2
 core
 .env.save
