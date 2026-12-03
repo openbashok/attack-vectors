@@ -66,11 +66,11 @@ env
 settings.py
 client/.env
 database.sql
+geoserver/web/
 login
 old/.env
 crm/.env
 dev/.env
-geoserver/web/
 settings/.env
 database.yml
 dump.sql

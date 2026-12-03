@@ -119,8 +119,8 @@ js
 media
 administrator
 compose
-settings
 geoserver
+settings
 new
 secrets.json
 dashboard

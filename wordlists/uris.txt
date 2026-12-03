@@ -62,11 +62,11 @@ storage/logs/laravel.log
 env
 .env.orig
 config.php.bak
+geoserver/web/
 old/.env
 settings.py
 client/.env
 database.sql
-geoserver/web/
 settings/.env
 database.yml
 dev/.env

@@ -49,8 +49,8 @@ database.yml
 secrets.yml
 credentials.json
 settings.json
-secrets.json
 web
+secrets.json
 sse
 application.yml
 .env.testing
