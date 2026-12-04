@@ -95,11 +95,11 @@ var
 docker-compose.yml
 sendgrid
 apps
+actuator
 portal
 prod
 tmp
 .gitlab-ci.yml
-actuator
 old
 wp-content
 log
@@ -183,9 +183,9 @@ yarn.lock
 .env.stage
 aaa9
 .claude
+health
 store
 bot
-health
 open
 owa
 parameters.yml

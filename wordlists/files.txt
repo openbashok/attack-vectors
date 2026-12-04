@@ -113,9 +113,9 @@ configuration.json
 env-config.js
 server.key
 app.log
+health
 .json
 credentials.xml
-health
 login.asp
 requirements.txt
 .env.sample

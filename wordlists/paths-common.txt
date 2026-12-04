@@ -288,11 +288,11 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php~
 .env.ci
 .env.secret
+actuator/health
 admin/.git/config
 login.jsp
 server/.git/config
 .env.sample
-actuator/health
 config/app.php
 containers/json
 database/.env

@@ -287,12 +287,12 @@ config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.ci
 .git-credentials
+actuator/health
 admin/.git/config
 login.jsp
 server/.git/config
 wp-config.php~
 .env.secret
-actuator/health
 config/app.php
 database/.env
 sdk
