@@ -45,8 +45,8 @@ config.php
 server
 v2
 core
-.env.save
 security.txt
+.env.save
 storage
 app_dev.php
 phpinfo.php
@@ -117,9 +117,9 @@ blog
 site
 js
 media
+geoserver
 administrator
 compose
-geoserver
 settings
 new
 secrets.json
@@ -631,6 +631,7 @@ lara
 local.py
 login.aspx
 manifest
+models
 php.php
 rdx
 rdx_en.json.gz
@@ -656,7 +657,6 @@ include
 install
 management
 metrics
-models
 node_modules
 openai.json
 picture
@@ -927,6 +927,7 @@ cdn-cgi
 clientes
 colors
 com
+completions
 composer
 config.toml
 configuration.php.bak
@@ -1019,7 +1020,6 @@ c
 cert.pem
 charts
 checkout
-completions
 components
 compose.yml
 config.xml
@@ -1028,6 +1028,7 @@ connect.cgi
 credentials.db
 custom
 design
+embeddings
 en-GB
 en-GB.xml
 filesystems.php
@@ -1220,7 +1221,6 @@ dockers
 dqgqoeCXckuwPtxov
 drupal-test
 ecommerce
-embeddings
 env-config
 environment.json
 errorFE.aspx

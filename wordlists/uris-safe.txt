@@ -60,9 +60,9 @@ credentials.json
 storage/logs/laravel.log
 .svn/entries
 env
+geoserver/web/
 .env.orig
 config.php.bak
-geoserver/web/
 old/.env
 settings.py
 _
@@ -754,6 +754,7 @@ solr/
 sources/.env
 sslvpn_logon.shtml
 tests/.env
+v1/models
 vpn/pluginlist.xml
 web/login
 webapps/login
@@ -816,7 +817,6 @@ site.sql
 swagger-ui.html
 telescope
 user/.env.staging
-v1/models
 var/www/html/.env
 vendor/laravel/.env
 website/.env
@@ -972,6 +972,8 @@ symfony/.env
 template/.env
 terraform/.env
 users/.env
+v1/completions
+v1/embeddings
 vpnsvc/connect.cgi
 web/.env.bak
 web/.env.dev
@@ -1348,8 +1350,6 @@ tos/index.php_user/login
 ubuntu/.env
 upload/.env
 user
-v1/completions
-v1/embeddings
 v1/statement
 var/.env
 var/task/amplify.yaml

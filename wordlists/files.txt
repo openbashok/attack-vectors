@@ -18,8 +18,8 @@ login
 robots.txt
 credentials
 config.php
-.env.save
 security.txt
+.env.save
 phpinfo.php
 .env.dist
 .env.prod
@@ -383,6 +383,7 @@ check.js
 i.php
 liveliness
 main
+models
 owa
 php_info.php
 rdweb
@@ -405,7 +406,6 @@ firebase-adminsdk.json
 index.htm
 mail.php
 main.yml
-models
 remote
 shell
 sign_in
@@ -534,6 +534,7 @@ backups
 bedrock.yml
 bucket
 code
+completions
 config.toml
 configuration.php.bak
 db.py
@@ -581,13 +582,13 @@ aws.php
 bedrock.config
 buckets
 cert.pem
-completions
 compose.yml
 config.xml
 connect.cgi
 credentials.db
 dana-na
 dump
+embeddings
 en-GB.xml
 filesystems.php
 gcloud-credentials.json
@@ -682,7 +683,6 @@ dev.env
 device.rsp
 dns-query
 dqgqoeCXckuwPtxov
-embeddings
 environment
 environment.json
 errorFE.aspx

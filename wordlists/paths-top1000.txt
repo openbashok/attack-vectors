@@ -63,11 +63,11 @@ storage/logs/laravel.log
 .env.orig
 config.php.bak
 env
+geoserver/web/
 login
 settings.py
 client/.env
 database.sql
-geoserver/web/
 old/.env
 *
 crm/.env
@@ -760,6 +760,7 @@ sources/.env
 sslvpn_logon.shtml
 swagger-ui.html
 tests/.env
+v1/models
 vpn/pluginlist.xml
 web/login
 webapps/login
@@ -821,7 +822,6 @@ site.sql
 swagger/v1/swagger.json
 telescope
 user/.env.staging
-v1/models
 var/www/html/.env
 vendor/laravel/.env
 wp-json/
@@ -985,6 +985,8 @@ symfony/.env
 template/.env
 terraform/.env
 upload/.env
+v1/completions
+v1/embeddings
 var/.env
 vpnsvc/connect.cgi
 web/.env.bak
@@ -996,5 +998,3 @@ web/.env.staging
 wp-json/batch/v1
 $(pwd)/*.auto.tfvars
 $(pwd)/.terraform/terraform.tfstate
-$(pwd)/terraform.tfstate
-$(pwd)/terraform.tfvars
