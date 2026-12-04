@@ -59,14 +59,14 @@ api/.git/config
 storage/.env
 credentials.json
 storage/logs/laravel.log
-.svn/entries
 login
+.svn/entries
+geoserver/web/
+*
 .env.orig
 config.php.bak
 env
-geoserver/web/
 settings.py
-*
 client/.env
 database.sql
 old/.env
@@ -214,6 +214,7 @@ node/.env
 sandbox/.env
 user/.env
 wp-config.php.old
++CSCOE+/logon.html
 .aws/.env
 .bedrock/.env
 .claude/.env
@@ -248,7 +249,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-+CSCOE+/logon.html
 .env.staging.local
 .env.live
 .npmrc
@@ -467,6 +467,7 @@ dana-na/nc/nc_gina_ver.txt
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
+global-protect/login.esp
 laravel/.env.example
 logon/LogonPoint/tmindex.html
 openapi.json
@@ -482,10 +483,10 @@ cgi-bin/authLogin.cgi
 client/.env.local
 credentials.py
 current/.env
-global-protect/login.esp
 owa/auth/x.js
 terraform.tfvars
 vendor/.env
+vpn/index.html
 web/
 wp-config.old
 .env.bak~
@@ -503,7 +504,6 @@ frontend/.env.local
 protected/.env
 raw
 socket.io/
-vpn/index.html
 wp-config.txt
 wp-content/debug.log
 .boto
@@ -527,6 +527,7 @@ docker/compose/withRedis/.env
 env/.env
 id_rsa
 livewire/update
+logon/LogonPoint/index.html
 mailer/.env
 myapp/settings.py
 php/.env
@@ -554,7 +555,6 @@ health/liveliness
 hudson
 human.aspx
 local.py
-logon/LogonPoint/index.html
 private/.env
 production/.env
 showLogin.cc
@@ -570,6 +570,7 @@ wp-config.php.txt
 127.0.0.1:801
 _static/.env
 admin/
+admin/login
 api/.env.production
 api/session/properties
 api/settings
@@ -593,7 +594,6 @@ xmlrpc.php
 .vscode/.env
 Public/home/js/check.js
 _profiler
-admin/login
 api
 api/metrics/run
 app/config.php
@@ -616,6 +616,7 @@ owa/
 panel/.env
 php_info.php
 root/.aws/credentials
+sonicui/7/login/
 tools/.env
 wp-admin/
 wp-config.php.gz
@@ -636,6 +637,7 @@ api/config.php
 appsettings.Production.json
 appsettings.production.json
 auth.json
+auth1.html
 aws/credentials
 connect.php
 core/app/.env
@@ -651,9 +653,9 @@ releases/.env
 shell
 sitemaps/.env
 sites/default/settings.php
-sonicui/7/login/
 sslvpn/Login/Login
 sslvpnLogin.html
+sslvpn_logon.shtml
 studioserver/.git/config
 users/sign_in
 v2/_catalog
@@ -700,7 +702,6 @@ appliance
 auth
 auth/admin
 auth/admin/master/console/
-auth1.html
 authorization.do
 awstats/.env
 backend/.env.production
@@ -758,7 +759,6 @@ setup.cgi
 setup.php
 solr/
 sources/.env
-sslvpn_logon.shtml
 swagger-ui.html
 tests/.env
 vpn/pluginlist.xml
@@ -1053,6 +1053,7 @@ FIRST_CONFIG/.env
 IPCamDesc.xml
 OA_HTML/AppsLocalLogin.jsp
 Passportjs/.env
+RDWeb/
 Remote
 Telerik.Web.UI.WebResource.axd
 Web/Auth
@@ -1486,7 +1487,6 @@ Kubernetes/.env
 MyAdmin/index.php
 PMA/index.php
 Pipfile
-RDWeb/
 README.md
 Socketio/.env
 Thumbs.db
@@ -1537,6 +1537,7 @@ api/graphql
 api/hyper.Index/config
 api/login
 api/route
+api/sonicos/is-sslvpn-enabled
 api/swagger-ui.html
 api/v1/
 api/v1/auto_login
@@ -2439,7 +2440,6 @@ api/docs/
 api/json
 api/phpinfo.php
 api/sendgrid.env
-api/sonicos/is-sslvpn-enabled
 api/swagger.json
 api/system/system/error_reporting_enabled
 api/v1/Accounts
@@ -3795,6 +3795,7 @@ Procfile
 Properties/launchSettings.json
 RDWeb/Pages/login.aspx
 RDWeb/Pages/ru-RU/login.aspx
+RDWeb/webclient/index.html
 RNyC
 RSC/R/0u0h8k9qqz6q4wr.txt
 RSC/cbu8y1xolsftybm.txt
@@ -4995,4 +4996,3 @@ settings.zip
 shared/config/config.js
 site-backup.zip
 site/env
-site/wp-includes/wlwmanifest.xml

@@ -25,11 +25,11 @@ phpinfo.php
 .env.prod
 .env.old
 secrets.yaml
-test
 get
 ip.cypher.rest:443
-.env.backup
+test
 index.html
+.env.backup
 .env.test
 laravel.log
 config.env
@@ -63,9 +63,9 @@ login.html
 database.sql
 aws.yml
 entries
+*
 .env.orig
 config.php.bak
-*
 site.zip
 dump.sql
 appsettings.json
@@ -141,6 +141,7 @@ dev
 env.example
 infos
 log
+logon.html
 php_error.log
 php_errors.log
 readme.md
@@ -153,7 +154,6 @@ twilio.env
 id_rsa
 sftp.json
 .env.staging.local
-logon.html
 version
 %00.env
 .npmrc
@@ -218,11 +218,11 @@ docker-compose.prod.yml
 pub
 wp-config.bak
 .env.1
+RDWeb
 aab9
 backup.tar.gz
 id_ed25519
 register
-RDWeb
 auth
 downloads
 id_dsa
@@ -281,6 +281,7 @@ console
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
+login.esp
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
 sslvpn-portal
@@ -293,7 +294,6 @@ authLogin.cgi
 credentials.py
 deploy.yml
 list
-login.esp
 login.php
 uploads
 wp-config.old
@@ -400,6 +400,7 @@ adminer.sql
 airflow.cfg
 appsettings.Production.json
 appsettings.production.json
+auth1.html
 connect.php
 docs
 firebase-adminsdk.json
@@ -410,6 +411,7 @@ remote
 shell
 sign_in
 sslvpnLogin.html
+sslvpn_logon.shtml
 version.php
 wp-blog-header.php
 wp-config.php.zip
@@ -439,7 +441,6 @@ amplify.yml
 ansible.cfg
 app.min.js
 appliance
-auth1.html
 authorization.do
 backup
 backup.tar
@@ -475,7 +476,6 @@ setup.cgi
 setup.php
 smtp.env
 solr
-sslvpn_logon.shtml
 start.htm
 telescope
 tfa
@@ -887,6 +887,7 @@ init.json
 install.exe
 installed.json
 inventory.ini
+is-sslvpn-enabled
 jirasoapservice-v2
 keys
 llms.txt
@@ -1207,7 +1208,6 @@ indice.jhtml
 indices
 info%252ephp
 ip-api.com:80
-is-sslvpn-enabled
 jolokia
 jupyter_server_config.json
 key.json
