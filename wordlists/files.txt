@@ -71,8 +71,8 @@ dump.sql
 appsettings.json
 backup.sql
 db.sql
-.env.json
 sitemap.xml
+.env.json
 .env.production.local
 sendgrid.env
 error.log
@@ -172,6 +172,7 @@ json
 settings.php
 wc.db
 wp-config.php.save
+Dr0v
 api
 config.yml
 logon.aspx
@@ -180,7 +181,6 @@ welcome.cgi
 .env.config
 .env.dev.local
 .htaccess
-Dr0v
 %252eenv
 aws.json
 swagger.json

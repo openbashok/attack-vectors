@@ -78,11 +78,11 @@ dump.sql
 v1/.env
 appsettings.json
 backup.sql
+sitemap.xml
 v2/.env
 .env.json
 db.sql
 htdocs/.env
-sitemap.xml
 .env.dist
 site.zip
 .env.php
@@ -264,6 +264,7 @@ login.html
 configuration.php
 wp-config.php.save
 .env.uat
+Dr0v
 owa/auth/logon.aspx
 version
 .env.config
@@ -271,7 +272,6 @@ version
 .env.swp
 .htaccess
 .ssh/id_rsa
-Dr0v
 index.html
 app/.git/config
 boaform/adminformLogout//boaform/admin/login.asp

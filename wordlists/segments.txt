@@ -161,9 +161,9 @@ db.sql
 .env:80
 docs
 service
+sitemap.xml
 .env.json
 node
-sitemap.xml
 .env.production.local
 db
 files
@@ -310,6 +310,7 @@ LogonPoint
 logon
 wc.db
 wp-config.php.save
+Dr0v
 config.yml
 logon.aspx
 packages
@@ -320,7 +321,6 @@ wp-includes
 .env.config
 .env.dev.local
 .htaccess
-Dr0v
 account
 %252eenv
 adminformLogout

@@ -74,13 +74,13 @@ database.yml
 dev/.env
 crm/.env
 dump.sql
+sitemap.xml
 v1/.env
 v2/.env
 .env.json
 appsettings.json
 backup.sql
 htdocs/.env
-sitemap.xml
 db.sql
 .env.dist
 .env.php
@@ -263,6 +263,7 @@ login.html
 .htpasswd
 configuration.php
 .svn/wc.db
+Dr0v
 owa/auth/logon.aspx
 version
 wp-config.php.save
@@ -270,7 +271,6 @@ wp-config.php.save
 .env.dev.local
 .env.uat
 .htaccess
-Dr0v
 .env.swp
 .ssh/id_rsa
 app/.git/config
