@@ -4465,6 +4465,7 @@ es/_cluster/health
 eshccklq8l0hpe
 etc/passwd
 events/.env
+example.com:443
 export/backup.zip
 export/db.sql.gz
 exports/.env
@@ -4995,4 +4996,3 @@ reconx-cf19e009375d
 recordings/
 redfish/v1
 redis
-redis.conf

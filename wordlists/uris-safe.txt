@@ -4785,6 +4785,7 @@ eshccklq8l0hpe
 etc/.env_v=18e6211f56d690ca
 etc/passwd
 events/.env
+example.com:443
 export/backup.zip
 export/db.sql.gz
 exports/.env
