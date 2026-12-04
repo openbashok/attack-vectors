@@ -196,10 +196,10 @@ app.php
 index
 sdk
 .s3cfg
+files
 login.htm
 .env.sandbox
 api.ipinfo.io:443
-files
 icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.test.local
@@ -286,6 +286,7 @@ nc_gina_ver.txt
 pentest_proof_6c9f30.php
 sslvpn-portal
 tmindex.html
+uploads
 webui
 wsman
 x.js
@@ -296,7 +297,6 @@ credentials.py
 deploy.yml
 list
 login.php
-uploads
 wp-config.old
 .env.bak~
 .env.new
@@ -330,6 +330,9 @@ wp-config.txt
 .pypirc
 ReportServer
 _profiler
+autodiscover.xml
+exchange.asmx
+hudson
 login.aspx
 redlion
 system
@@ -339,7 +342,6 @@ wp-admin
 wp-config.php.swp
 wp-json
 administrator
-autodiscover.xml
 ci.yml
 client
 config.inc.php.bak
@@ -348,10 +350,8 @@ cores
 db.sql.gz
 deployment.yaml
 environment.rb
-exchange.asmx
 gcp-credentials.json
 heapdump
-hudson
 human.aspx
 id_ecdsa
 index.cgi

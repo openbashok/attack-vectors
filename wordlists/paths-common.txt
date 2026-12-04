@@ -302,12 +302,12 @@ admin/index.html
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/database.yml
 docker/.env
+files/
 login.htm
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
 api.ipinfo.io:443
 configuration/.env
-files/
 icanhazip.com:443
 settings.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
@@ -520,12 +520,15 @@ ReportServer
 api/v1/.env
 app/settings.py
 audio/.env
+autodiscover/autodiscover.xml
 config.yml
 development/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env/.env
+ews/exchange.asmx
+hudson
 id_rsa
 livewire/update
 logon/LogonPoint/index.html
@@ -541,7 +544,6 @@ wp-content/uploads/
 .github/workflows/ci.yml
 actuator/heapdump
 application-prod.yml
-autodiscover/autodiscover.xml
 backend/.git/config
 cgi-bin/.env
 config.inc.php.bak
@@ -550,9 +552,7 @@ config/environment.rb
 credentials.yml
 cron/.env
 django/settings.py
-ews/exchange.asmx
 health/liveliness
-hudson
 human.aspx
 local.py
 private/.env
@@ -1976,6 +1976,7 @@ tiedostot/.env
 tile.vf
 typo3/.env
 ui/.env
+uploads/
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v2/api-docs

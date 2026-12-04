@@ -302,6 +302,7 @@ sdk
 admin/index.html
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 containers/json
+files/
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 login.htm
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -310,7 +311,6 @@ api.ipinfo.io:443
 config/database.yml
 configuration/.env
 docker/.env
-files/
 icanhazip.com:443
 settings.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
@@ -520,11 +520,14 @@ HNAP1/
 ReportServer
 api/v1/.env
 audio/.env
+autodiscover/autodiscover.xml
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
+ews/exchange.asmx
 frontend/.env.local
+hudson
 index.php
 livewire/update
 logon/LogonPoint/index.html
@@ -541,7 +544,6 @@ wp-content/uploads/
 .github/workflows/ci.yml
 .pypirc
 app/settings.py
-autodiscover/autodiscover.xml
 backend/.git/config
 cgi-bin/.env
 config.inc.php.bak
@@ -550,9 +552,7 @@ config.yml
 config/environment.rb
 development/.env
 django/settings.py
-ews/exchange.asmx
 health/liveliness
-hudson
 id_rsa
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 local.py
@@ -1952,6 +1952,7 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 typo3/.env
+uploads/
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v2/api-docs
