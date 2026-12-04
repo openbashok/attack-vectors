@@ -80,8 +80,8 @@ v2/.env
 appsettings.json
 backup.sql
 htdocs/.env
-db.sql
 sitemap.xml
+db.sql
 .env.dist
 .env.php
 site.zip

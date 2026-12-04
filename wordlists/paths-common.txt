@@ -82,9 +82,9 @@ v2/.env
 .env.json
 db.sql
 htdocs/.env
+sitemap.xml
 .env.dist
 site.zip
-sitemap.xml
 .env.php
 .kube/config
 backup/.env

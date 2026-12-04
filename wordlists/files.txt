@@ -72,9 +72,9 @@ appsettings.json
 backup.sql
 db.sql
 .env.json
+sitemap.xml
 .env.production.local
 sendgrid.env
-sitemap.xml
 error.log
 application.properties
 package-lock.json

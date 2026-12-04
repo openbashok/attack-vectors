@@ -163,11 +163,11 @@ docs
 service
 .env.json
 node
+sitemap.xml
 .env.production.local
 db
 files
 sendgrid.env
-sitemap.xml
 .kube
 apis
 bin
