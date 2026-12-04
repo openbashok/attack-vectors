@@ -560,6 +560,7 @@ showLogin.cc
 sites/all/libraries/mailchimp/.env
 solr/admin/cores
 solr/admin/info/system
+v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
 wp-config.php.txt
@@ -760,7 +761,6 @@ sources/.env
 sslvpn_logon.shtml
 swagger-ui.html
 tests/.env
-v1/models
 vpn/pluginlist.xml
 web/login
 webapps/login
