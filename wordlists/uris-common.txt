@@ -32,8 +32,8 @@ src/.env
 web/.env
 frontend/.env
 .git/HEAD
-public/.env
 mcp
+public/.env
 wp-config.php
 _profiler/phpinfo
 server/.env
