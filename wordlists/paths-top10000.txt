@@ -471,6 +471,7 @@ global-protect/login.esp
 laravel/.env.example
 logon/LogonPoint/tmindex.html
 openapi.json
+owa/auth/x.js
 sftp.json
 sonicui/7/sslvpn-portal/
 src/.env.local
@@ -483,7 +484,6 @@ cgi-bin/authLogin.cgi
 client/.env.local
 credentials.py
 current/.env
-owa/auth/x.js
 terraform.tfvars
 vendor/.env
 vpn/index.html
@@ -2478,6 +2478,7 @@ api/api-docs
 api/app/.env
 api/auth/session
 api/auth/validate-sso/..%2f..%2f..%2fproxy/users/api/v2/ucs/update/latest_package
+api/casino/categories
 api/config.dev.env
 api/config.js
 api/config/.env

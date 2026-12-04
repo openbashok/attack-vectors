@@ -288,6 +288,7 @@ sslvpn-portal
 tmindex.html
 webui
 wsman
+x.js
 .dockerenv
 adminer.php
 authLogin.cgi
@@ -297,7 +298,6 @@ list
 login.php
 uploads
 wp-config.old
-x.js
 .env.bak~
 .env.new
 .env.old~
@@ -1169,6 +1169,7 @@ bin.arm5
 bin.arm6
 bin.sh4
 bun.lock
+categories
 client_secret.json
 cluster_credentials.json
 config.dev.env

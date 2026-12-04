@@ -468,6 +468,7 @@ ecosystem.config.js
 global-protect/login.esp
 laravel/.env.example
 logon/LogonPoint/tmindex.html
+owa/auth/x.js
 server-status
 service-account.json
 sftp.json
@@ -486,7 +487,6 @@ config/settings.py
 credentials.py
 current/.env
 openapi.json
-owa/auth/x.js
 vpn/index.html
 web/
 wp-config.old
@@ -2460,6 +2460,7 @@ api/api-docs
 api/app/.env
 api/auth/session
 api/auth/validate-sso/..%2f..%2f..%2fproxy/users/api/v2/ucs/update/latest_package
+api/casino/categories
 api/config.dev.env
 api/config/.env
 api/core/.env

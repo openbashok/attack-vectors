@@ -188,9 +188,9 @@ store
 .env.stage
 back
 open
+owa
 parameters.yml
 erp
-owa
 remote
 web.config
 secrets.env
@@ -525,6 +525,7 @@ webpages
 withMongo
 withPostgres
 wsman
+x.js
 .dockerenv
 WebInterface
 adminer.php
@@ -542,7 +543,6 @@ product
 self
 session
 wp-config.old
-x.js
 .env.bak~
 .env.new
 .env.old~
@@ -2115,7 +2115,9 @@ boot
 bun.lock
 busybox$%7BIFS%7Dwget$%7BIFS%7D-qO.y$%7BIFS%7Dhttp:
 caches
+casino
 catalog
+categories
 centreon
 ch6a-mytodo
 ch7-mytodo
