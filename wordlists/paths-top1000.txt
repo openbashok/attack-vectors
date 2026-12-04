@@ -66,10 +66,10 @@ env
 geoserver/web/
 login
 settings.py
+*
 client/.env
 database.sql
 old/.env
-*
 crm/.env
 dev/.env
 settings/.env
@@ -153,6 +153,7 @@ config/.env.php
 google-services.json
 info/
 library/.env
+phpinfo
 phpinfo/
 sendgrid/.env
 sendgrid/.env.php
@@ -162,7 +163,6 @@ twilio/.env.php
 var/.env.local.php
 bot/.env
 env.json
-phpinfo
 store/.env
 uploads/.env
 api/v2/.env
@@ -549,6 +549,7 @@ credentials.yml
 cron/.env
 django/settings.py
 ews/exchange.asmx
+health/liveliness
 hudson
 human.aspx
 local.py
@@ -605,7 +606,6 @@ docker/app/.env
 env.js
 files/.env
 health
-health/liveliness
 i.php
 kyc/.env
 laravel/core/.env

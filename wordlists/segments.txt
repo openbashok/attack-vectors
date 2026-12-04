@@ -136,9 +136,9 @@ developmentserver
 metadatauploader
 terraform.tfstate
 test.php
+*
 htdocs
 user
-*
 images
 docker-compose.yaml
 debug.log
@@ -178,12 +178,12 @@ package.json
 sendgrid.env
 apis
 fixtures
+health
 yarn.lock
 .docker
 .env.stage
 aaa9
 .claude
-health
 store
 bot
 open
@@ -628,6 +628,7 @@ human.aspx
 id_ecdsa
 index.cgi
 lara
+liveliness
 local.py
 login.aspx
 manifest
@@ -686,7 +687,6 @@ end
 front
 i.php
 icons
-liveliness
 php_info.php
 rails
 rdweb
@@ -1261,6 +1261,7 @@ info.xml
 init_info
 internal
 internal_forms_authentication
+ip.ifconfig.dpdns.org:443
 ise
 jasperserver
 jasperserver-pro
@@ -1575,7 +1576,6 @@ init.json
 install.exe
 installed.json
 inventory.ini
-ip.ifconfig.dpdns.org:443
 items
 jirasoapservice-v2
 joomla

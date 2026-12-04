@@ -65,8 +65,8 @@ aws.yml
 entries
 .env.orig
 config.php.bak
-site.zip
 *
+site.zip
 dump.sql
 appsettings.json
 backup.sql
@@ -353,6 +353,7 @@ hudson
 human.aspx
 id_ecdsa
 index.cgi
+liveliness
 local.py
 login.aspx
 manifest
@@ -381,7 +382,6 @@ application.properties.bak
 application_default_credentials.json
 check.js
 i.php
-liveliness
 main
 models
 owa
@@ -707,6 +707,7 @@ info.cgi
 info.xml
 init_info
 internal_forms_authentication
+ip.ifconfig.dpdns.org:443
 joomla.xml
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
@@ -886,7 +887,6 @@ init.json
 install.exe
 installed.json
 inventory.ini
-ip.ifconfig.dpdns.org:443
 jirasoapservice-v2
 keys
 llms.txt
