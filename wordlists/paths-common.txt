@@ -162,13 +162,13 @@ twilio/.env.php
 var/.env.local.php
 bot/.env
 env.json
+phpinfo
 store/.env
 uploads/.env
 api/v2/.env
 aws.env
 aws.yml
 docs/.env
-phpinfo
 server.js
 administrator/.env
 back/.env

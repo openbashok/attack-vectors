@@ -168,13 +168,13 @@ api/v2/.env
 aws.env
 bot/.env
 docs/.env
+phpinfo
 administrator/.env
 aws.yml
 back/.env
 configuration.json
 data/.env
 env-config.js
-phpinfo
 server.js
 services/.env
 assets/config.json
