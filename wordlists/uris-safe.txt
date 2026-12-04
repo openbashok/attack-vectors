@@ -847,6 +847,7 @@ aws/s3/env.env
 aws/ses/smtp.env
 bitbucket-pipelines.yml
 boaform/admin/formLogin_username=admin_psd=admin
+boaform/admin/formLogin_username=adminisp_psd=adminisp
 cdn-cgi/trace
 config/.env.local
 configuration.php.bak
@@ -918,7 +919,6 @@ authorized_keys
 aws-exports.js
 backup/
 backups/
-boaform/admin/formLogin_username=adminisp_psd=adminisp
 checkout/.env
 ci/.env
 cloud/.env

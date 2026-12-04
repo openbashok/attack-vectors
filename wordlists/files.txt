@@ -246,6 +246,7 @@ auth.json
 composer.json
 composer.lock
 config.yaml
+formLogin
 terraform.tfstate.backup
 terraform.tfvars
 .env.copy
@@ -257,7 +258,6 @@ abc7
 configprops
 docker-compose.override.yml
 env.php
-formLogin
 graphql
 mcp.json
 settings
