@@ -32,8 +32,8 @@ config.json
 mcp
 laravel
 www
-.env.dev
 robots.txt
+.env.dev
 v1
 credentials
 backend
@@ -166,12 +166,12 @@ service
 .env.json
 bin
 files
+sitemap.xml
 wp-config.php.bak
 .kube
 error.log
 examples
 node
-sitemap.xml
 application.properties
 package-lock.json
 package.json

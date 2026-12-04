@@ -14,8 +14,8 @@ config.json
 .env.bak
 mcp
 login
-.env.dev
 robots.txt
+.env.dev
 credentials
 config.php
 security.txt
@@ -73,9 +73,9 @@ backup.sql
 db.sql
 .env.production.local
 .env.json
+sitemap.xml
 wp-config.php.bak
 error.log
-sitemap.xml
 application.properties
 package-lock.json
 package.json

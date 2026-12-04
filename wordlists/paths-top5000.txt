@@ -84,10 +84,10 @@ v2/.env
 db.sql
 htdocs/.env
 site.zip
+sitemap.xml
 wp-config.php.bak
 .env.php
 .kube/config
-sitemap.xml
 backup/.env
 dashboard/.env
 package-lock.json

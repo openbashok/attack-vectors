@@ -82,9 +82,9 @@ appsettings.json
 backup.sql
 htdocs/.env
 db.sql
+sitemap.xml
 .env.php
 site.zip
-sitemap.xml
 wp-config.php.bak
 .kube/config
 package-lock.json
