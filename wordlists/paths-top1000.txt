@@ -84,9 +84,9 @@ db.sql
 htdocs/.env
 .env.dist
 site.zip
+sitemap.xml
 .env.php
 .kube/config
-sitemap.xml
 backup/.env
 dashboard/.env
 package-lock.json
@@ -516,6 +516,7 @@ wp-content/debug.log
 .env_prod
 .pypirc
 HNAP1/
+ReportServer
 api/v1/.env
 app/settings.py
 audio/.env
@@ -538,7 +539,6 @@ wp-config.php.swp
 wp-content/uploads/
 .env.prod.local
 .github/workflows/ci.yml
-ReportServer
 actuator/heapdump
 application-prod.yml
 autodiscover/autodiscover.xml

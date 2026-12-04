@@ -81,10 +81,10 @@ appsettings.json
 backup.sql
 htdocs/.env
 db.sql
+sitemap.xml
 .env.dist
 .env.php
 site.zip
-sitemap.xml
 .kube/config
 package-lock.json
 aaa9
@@ -517,6 +517,7 @@ vendor/.env
 .ssh/id_dsa
 Dockerfile
 HNAP1/
+ReportServer
 api/v1/.env
 audio/.env
 docker/compose/.env
@@ -539,7 +540,6 @@ wp-content/uploads/
 .env.prod.local
 .github/workflows/ci.yml
 .pypirc
-ReportServer
 app/settings.py
 autodiscover/autodiscover.xml
 backend/.git/config

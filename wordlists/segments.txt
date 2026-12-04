@@ -166,12 +166,12 @@ node
 .env.production.local
 db
 sendgrid.env
+sitemap.xml
 .kube
 apis
 bin
 error.log
 files
-sitemap.xml
 application.properties
 package-lock.json
 package.json
@@ -585,6 +585,7 @@ wp-config.txt
 .env_prod
 .pypirc
 1
+ReportServer
 audio
 azure
 batch
@@ -609,7 +610,6 @@ xampp
 1.0
 127.0.0.1:8099
 Public
-ReportServer
 applinks
 autodiscover.xml
 b
