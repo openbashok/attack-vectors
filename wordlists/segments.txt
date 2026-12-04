@@ -32,8 +32,8 @@ config.json
 mcp
 .env.dev
 laravel
-www
 robots.txt
+www
 v1
 credentials
 logs
@@ -46,9 +46,9 @@ config.php
 v2
 core
 .env.dist
+security.txt
 storage
 app_dev.php
-security.txt
 .env.save
 phpinfo.php
 dev
@@ -75,8 +75,8 @@ laravel.log
 .env.development
 tests
 debug
-HEAD
 .well-known
+HEAD
 ..
 settings.py
 config.js
@@ -133,11 +133,11 @@ home
 application
 boaform
 user
+developmentserver
+metadatauploader
 terraform.tfstate
 test.php
-developmentserver
 htdocs
-metadatauploader
 *
 images
 docker-compose.yaml
@@ -158,10 +158,10 @@ dump.sql
 appsettings.json
 backup.sql
 db.sql
+sitemap.xml
 .env:80
 docs
 service
-sitemap.xml
 .env.json
 node
 .env.production.local

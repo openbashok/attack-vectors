@@ -48,8 +48,8 @@ security.txt
 sse
 config.js
 .env.testing
-test.php
 developmentserver/metadatauploader
+test.php
 prod/.env
 secrets.json
 docker-compose.yaml
@@ -75,10 +75,10 @@ dev/.env
 settings/.env
 database.yml
 dump.sql
+sitemap.xml
 v1/.env
 appsettings.json
 backup.sql
-sitemap.xml
 v2/.env
 .env.json
 db.sql

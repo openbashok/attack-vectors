@@ -72,9 +72,9 @@ login
 settings/.env
 database.yml
 dev/.env
+sitemap.xml
 crm/.env
 dump.sql
-sitemap.xml
 v1/.env
 v2/.env
 .env.json
