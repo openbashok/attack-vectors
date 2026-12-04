@@ -602,6 +602,7 @@ gcp-credentials.json
 graphql
 health
 i.php
+index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 lib/.env
 mail/.env
 nginx/.env
@@ -644,7 +645,6 @@ frontend/.git/config
 inc/config.php
 includes/config.php
 index.htm
-index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 kyc/.env
 laravel/core/.env
 new/.env.local
