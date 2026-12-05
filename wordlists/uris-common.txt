@@ -562,6 +562,7 @@ showLogin.cc
 sites/all/libraries/mailchimp/.env
 solr/admin/cores?action=STATUS&wt=json
 solr/admin/info/system
+static/admin/javascript/hetong.js
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
@@ -570,6 +571,7 @@ xmlrpc.php
 .gitignore
 .yarnrc.yml
 127.0.0.1:801
+Public/home/js/check.js
 _static/.env
 actuator/heapdump
 admin/
@@ -584,11 +586,9 @@ database.php
 env/.env
 manager/text/list
 private/.env
-static/admin/javascript/hetong.js
 wp-config.php.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .environment
-Public/home/js/check.js
 api
 api/.env.production
 api/metrics/run

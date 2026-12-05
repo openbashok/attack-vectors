@@ -562,6 +562,7 @@ showLogin.cc
 sites/all/libraries/mailchimp/.env
 solr/admin/cores
 solr/admin/info/system
+static/admin/javascript/hetong.js
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.txt
@@ -569,6 +570,7 @@ wp-config.php.txt
 .gitignore
 .yarnrc.yml
 127.0.0.1:801
+Public/home/js/check.js
 _static/.env
 admin/
 admin/login
@@ -585,14 +587,12 @@ mail/.env
 manager/text/list
 nginx/.env
 php.php
-static/admin/javascript/hetong.js
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws
 .env.qa
 .environment
 .vscode/.env
-Public/home/js/check.js
 _profiler
 api
 api/metrics/run

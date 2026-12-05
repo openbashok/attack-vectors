@@ -150,10 +150,10 @@ twilio.env
 .env.swp
 wp-config.php.old
 logon.html
+version
 .env.preprod
 id_rsa
 sftp.json
-version
 .env.staging.local
 %00.env
 .npmrc
@@ -354,6 +354,7 @@ deployment.yaml
 environment.rb
 gcp-credentials.json
 heapdump
+hetong.js
 human.aspx
 id_ecdsa
 index.cgi
@@ -369,7 +370,7 @@ wp-config.php.txt
 .yarnrc.yml
 127.0.0.1:801
 application-prod.properties
-hetong.js
+check.js
 id_rsa.pub
 openai.json
 swagger-ui.html
@@ -381,7 +382,6 @@ wp-config.php.dist
 actuator
 application.properties.bak
 application_default_credentials.json
-check.js
 i.php
 main
 owa
