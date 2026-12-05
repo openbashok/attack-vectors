@@ -532,6 +532,7 @@ hudson
 index.php
 livewire/update
 logon/LogonPoint/index.html
+manager/text/list
 myapp/settings.py
 php/.env
 webpages/login.html
@@ -557,7 +558,6 @@ id_rsa
 index.php_columns=id%2Cname_ctrl=frontentityselect_entity=list_join=none_offset=0_option=com_acym_perCalls=1_task=loadEntityFront
 local.py
 mailer/.env
-manager/text/list
 production/.env
 showLogin.cc
 sites/all/libraries/mailchimp/.env

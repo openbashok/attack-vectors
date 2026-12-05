@@ -534,6 +534,7 @@ id_rsa
 livewire/update
 logon/LogonPoint/index.html
 mailer/.env
+manager/text/list
 myapp/settings.py
 php/.env
 webpages/login.html
@@ -556,7 +557,6 @@ django/settings.py
 health/liveliness
 human.aspx
 local.py
-manager/text/list
 private/.env
 production/.env
 showLogin.cc

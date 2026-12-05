@@ -342,13 +342,13 @@ config.inc.php
 console
 livewire
 login.cgi
+manager
 modules
 mysql
 solr
 wp-config.php~
 .env.secret
 drupal
-manager
 sdk
 V2
 app.php
@@ -477,6 +477,7 @@ env.php
 enviroments
 global-protect
 instance
+list
 mcp.json
 wordpress
 .env.yaml
@@ -489,7 +490,6 @@ app.js
 auth.html
 default_settings
 diag_Form
-list
 marketing
 server-status
 .env.prod.local
@@ -607,6 +607,7 @@ react
 shell
 sslvpn
 status
+text
 tools
 withMySQL
 withRedis
@@ -645,7 +646,6 @@ rdx
 rdx_en.json.gz
 script
 showLogin.cc
-text
 vue
 wp-config.php.txt
 .env.local.backup

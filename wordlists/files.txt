@@ -268,6 +268,7 @@ admin-ajax.php
 app.js
 auth.html
 diag_Form
+list
 server-status
 .env.prod.local
 .env_1
@@ -281,7 +282,6 @@ console
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
-list
 login.esp
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
