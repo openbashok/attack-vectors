@@ -69,11 +69,11 @@ client/.env
 database.sql
 geoserver/web/
 old/.env
+sitemap.xml
 *
 crm/.env
 dev/.env
 settings/.env
-sitemap.xml
 database.yml
 dump.sql
 v1/.env

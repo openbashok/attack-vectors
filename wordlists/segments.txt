@@ -26,8 +26,8 @@ _profiler
 .env.php
 .env.bak
 .env.staging
-public
 config.json
+public
 .env.example
 mcp
 .env.dev
@@ -154,8 +154,8 @@ config.php.bak
 local
 shop
 site.zip
-dump.sql
 sitemap.xml
+dump.sql
 appsettings.json
 backup.sql
 db.sql

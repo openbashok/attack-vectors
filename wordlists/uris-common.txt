@@ -65,12 +65,12 @@ config.php.bak
 geoserver/web/
 old/.env
 settings.py
+sitemap.xml
 *
 client/.env
 database.sql
 login
 settings/.env
-sitemap.xml
 database.yml
 dev/.env
 crm/.env

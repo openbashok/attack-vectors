@@ -66,9 +66,9 @@ entries
 .env.orig
 config.php.bak
 site.zip
+sitemap.xml
 *
 dump.sql
-sitemap.xml
 appsettings.json
 backup.sql
 db.sql
