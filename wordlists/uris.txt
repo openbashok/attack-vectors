@@ -86,8 +86,8 @@ db.sql
 .env.php
 site.zip
 .kube/config
-package-lock.json
 aaa9
+package-lock.json
 dashboard/.env
 package.json
 wp-config.php.bak
@@ -192,6 +192,7 @@ login/.env
 static/.env
 tmp/.env
 .env.save.1
+aab8
 cache/.env
 content/.env
 developer/.env
@@ -200,7 +201,6 @@ logs/.env
 requirements.txt
 v3/.env
 .json
-aab8
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -947,6 +947,7 @@ google-credentials.json
 graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
+images/transparentpix.gif
 k8s/.env
 lambda/.env
 language/en-GB/en-GB.xml
@@ -1207,7 +1208,6 @@ identity/jsLibs/IdmBrandingBar.js
 image_data/.env
 images/logo.gif
 images/logo.png
-images/transparentpix.gif
 img/.env
 includes/.env
 info.asp

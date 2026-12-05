@@ -76,11 +76,11 @@ db.sql
 .env.production.local
 sendgrid.env
 error.log
+aaa9
 application.properties
 package-lock.json
 package.json
 wp-config.php.bak
-aaa9
 yarn.lock
 .env.stage
 parameters.yml
@@ -118,11 +118,11 @@ app.log
 credentials.xml
 requirements.txt
 .env.save.1
+aab8
 health
 login.asp
 logs
 wp-config.php.backup
-aab8
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -613,6 +613,7 @@ service_account.json
 settings.local.json
 site-profile.json
 terraform.tfvars.json
+transparentpix.gif
 user
 v2
 www.google.com:443
@@ -760,7 +761,6 @@ sugar_version.json
 swagger-ui
 team-provider-info.json
 template.yaml
-transparentpix.gif
 updates
 userInfos
 values.yaml

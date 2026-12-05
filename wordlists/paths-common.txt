@@ -87,12 +87,12 @@ htdocs/.env
 site.zip
 .env.php
 .kube/config
+aaa9
 backup/.env
 dashboard/.env
 package-lock.json
 package.json
 wp-config.php.bak
-aaa9
 application.yml
 application/.env
 yarn.lock
@@ -194,13 +194,13 @@ requirements.txt
 static/.env
 v3/.env
 .env.save.1
+aab8
 cache/.env
 developer/.env
 erp/.env
 logs/.env
 wp-config.php.backup
 .json
-aab8
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -954,6 +954,7 @@ graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
 id_ed25519
+images/transparentpix.gif
 infra/.env
 k8s/.env
 keys.json
@@ -1234,7 +1235,6 @@ identity/jsLibs/IdmBrandingBar.js
 image_data/.env
 images/logo.gif
 images/logo.png
-images/transparentpix.gif
 img/.env
 includes/.env
 info.asp

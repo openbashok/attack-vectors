@@ -138,8 +138,8 @@ metadatauploader
 terraform.tfstate
 test.php
 htdocs
-*
 images
+*
 docker-compose.yaml
 debug.log
 main
@@ -172,11 +172,11 @@ sendgrid.env
 apis
 bin
 error.log
+aaa9
 application.properties
 package-lock.json
 package.json
 wp-config.php.bak
-aaa9
 examples
 yarn.lock
 bot
@@ -245,9 +245,9 @@ rest
 .env.save.1
 .github
 Application
+aab8
 login.asp
 wp-config.php.backup
-aab8
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -1077,6 +1077,7 @@ setup
 site-profile.json
 terraform.tfvars.json
 test-network
+transparentpix.gif
 usr
 utils
 vpnsvc
@@ -1368,7 +1369,6 @@ thumbs
 tos
 traefik
 translation
-transparentpix.gif
 universalresolver
 updates
 userInfos
