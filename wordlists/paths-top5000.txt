@@ -40,12 +40,12 @@ _profiler/phpinfo
 server/.env
 .well-known/security.txt
 admin/.env
+mcp/
 site/.env
 www/.env
-mcp/
+sse
 core/.env
 security.txt
-sse
 config.js
 .env.testing
 developmentserver/metadatauploader
@@ -55,8 +55,8 @@ secrets.json
 docker-compose.yaml
 html/.env
 api/.git/config
-storage/.env
 api/mcp
+storage/.env
 credentials.json
 storage/logs/laravel.log
 sitemap.xml
@@ -4239,6 +4239,7 @@ cgi-bin/cstecgi.cgi
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin
+challenge
 chart/values.yaml
 charts/values.yaml
 chatbot/.env
@@ -4750,6 +4751,7 @@ manage
 management/admindatabase.aspx
 management/configprops
 manager/.env
+mapi.a1net.online:443
 marketplace/.env
 master.zip
 mdm/checkin
@@ -4994,5 +4996,3 @@ r09pfxa2iztjq3
 rails.zip
 rails/info/routes
 railway.json
-rb0wve4pioi4if
-rclone.conf

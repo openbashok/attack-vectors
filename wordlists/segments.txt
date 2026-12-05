@@ -1025,6 +1025,7 @@ bedrock.config
 buckets
 c
 cert.pem
+challenge
 charts
 checkout
 components
@@ -1198,7 +1199,6 @@ cgi
 cgiChkMasterPwd.exe
 ch6-mytodo
 ch8b-mytodo
-challenge
 check-version
 chiminey
 ckeditor

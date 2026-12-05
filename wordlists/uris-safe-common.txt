@@ -32,8 +32,8 @@ src/.env
 web/.env
 frontend/.env
 .git/HEAD
-public/.env
 mcp
+public/.env
 wp-config.php
 _profiler/phpinfo
 server/.env
@@ -41,9 +41,9 @@ server/.env
 admin/.env
 mcp/
 site/.env
+sse
 www/.env
 security.txt
-sse
 config.js
 core/.env
 .env.testing
@@ -53,9 +53,9 @@ html/.env
 secrets.json
 test.php
 api/.git/config
+api/mcp
 docker-compose.yaml
 storage/.env
-api/mcp
 credentials.json
 sitemap.xml
 storage/logs/laravel.log

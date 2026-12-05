@@ -40,12 +40,12 @@ _profiler/phpinfo
 server/.env
 .well-known/security.txt
 admin/.env
+mcp/
 site/.env
 www/.env
-mcp/
+sse
 core/.env
 security.txt
-sse
 config.js
 .env.testing
 developmentserver/metadatauploader
@@ -55,8 +55,8 @@ secrets.json
 docker-compose.yaml
 html/.env
 api/.git/config
-storage/.env
 api/mcp
+storage/.env
 credentials.json
 storage/logs/laravel.log
 sitemap.xml
