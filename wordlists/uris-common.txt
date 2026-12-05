@@ -951,6 +951,7 @@ graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
 images/transparentpix.gif
+ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 k8s/.env
@@ -1218,7 +1219,6 @@ info.asp
 infra/.env
 internal/.env
 internal_forms_authentication
-ip.ifconfig.dpdns.org:443
 ise/img/rm-logo_small.png
 jasperserver-pro/login.html
 jasperserver/login.html

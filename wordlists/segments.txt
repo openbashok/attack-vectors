@@ -1057,6 +1057,7 @@ helper
 http
 i18n
 index.js.map
+ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 kitchensink
@@ -1279,7 +1280,6 @@ info.xml
 init_info
 internal
 internal_forms_authentication
-ip.ifconfig.dpdns.org:443
 ise
 jasperserver
 jasperserver-pro

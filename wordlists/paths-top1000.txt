@@ -959,6 +959,7 @@ horizon
 id_ed25519
 images/transparentpix.gif
 infra/.env
+ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 k8s/.env
@@ -997,4 +998,3 @@ vpnsvc/connect.cgi
 web/.env.bak
 web/.env.dev
 web/.env.dist
-web/.env.example
