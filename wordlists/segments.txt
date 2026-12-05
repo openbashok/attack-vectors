@@ -322,9 +322,9 @@ wp-includes
 .env.dev.local
 .htaccess
 account
+autodiscover
 %252eenv
 adminformLogout
-autodiscover
 aws.json
 production
 register
@@ -348,13 +348,13 @@ solr
 wp-config.php~
 .env.secret
 drupal
+manager
 sdk
 V2
 app.php
 etc
 includes
 index
-manager
 .s3cfg
 LICENSE
 api.ipinfo.io:443
@@ -410,6 +410,7 @@ static..
 vue-heroes
 Current
 assets..
+autodiscover.json
 dist
 ecp
 environments
@@ -424,7 +425,6 @@ wp-login.php
 .env.2
 .env.docker
 _next
-autodiscover.json
 docker-compose
 graphql
 local_settings.py
@@ -485,6 +485,7 @@ app.js
 auth.html
 default_settings
 diag_Form
+list
 secrets
 server-status
 .env.prod.local
@@ -508,7 +509,6 @@ javascript
 jsp
 kyc
 libraries
-list
 lms
 login.esp
 luci
@@ -641,6 +641,7 @@ rdx
 rdx_en.json.gz
 script
 showLogin.cc
+text
 vue
 wp-config.php.txt
 .env.local.backup
@@ -666,7 +667,6 @@ picture
 refs
 swagger-ui.html
 telescope
-text
 themes
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -1957,6 +1957,7 @@ xx-final
 08-performance
 10-subscriptions
 11-transactions
+127.0.0.1:80
 1_md
 2.0
 3-sequelize

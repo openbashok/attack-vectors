@@ -224,6 +224,7 @@ auth
 backup.tar.gz
 id_ed25519
 register
+autodiscover.json
 downloads
 id_dsa
 microsoft.exchange.ediscovery.exporttool.application
@@ -232,7 +233,6 @@ wp-login.php
 .env.2
 .env.docker
 Login
-autodiscover.json
 local_settings.py
 secrets.py
 index.js
@@ -281,6 +281,7 @@ console
 credentials.yml.enc
 ecosystem.config.js
 error.aspx
+list
 login.esp
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
@@ -295,7 +296,6 @@ adminer.php
 authLogin.cgi
 credentials.py
 deploy.yml
-list
 login.php
 wp-config.old
 .env.bak~
@@ -1110,6 +1110,7 @@ wp-config.php-backup
 .production.env
 .secret.env
 .wp-config.php.swp
+127.0.0.1:80
 9
 Accounts
 Default.aspx

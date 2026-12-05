@@ -392,6 +392,7 @@ conf/.env
 static../.git/config
 RDWeb
 assets../.git/config
+autodiscover/autodiscover.json?@zdi/Powershell
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -404,7 +405,6 @@ media../.git/config
 media/.git/config
 project/.git/config
 .env.2
-autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 config/aws.yml
 secrets.py
@@ -557,6 +557,7 @@ id_rsa
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 local.py
 mailer/.env
+manager/text/list
 production/.env
 showLogin.cc
 sites/all/libraries/mailchimp/.env
@@ -584,7 +585,6 @@ credentials.yml
 cron/.env
 database.php
 env/.env
-manager/text/list
 private/.env
 wp-config.php.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -2204,6 +2204,7 @@ $(pwd)/.env.staging
 .vercel/output/static/.env
 .well-known/.env
 08-routing/begin/vue-heroes/.env
+127.0.0.1:80
 3-sequelize/final/.env
 ?<script>/etc/passwd../cmd.exe
 ?etc/passwd../cmd.exe

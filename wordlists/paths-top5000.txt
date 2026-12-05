@@ -384,6 +384,7 @@ backup/.git/config
 static../.git/config
 RDWeb
 assets../.git/config
+autodiscover/autodiscover.json
 backup.tar.gz
 cms/.git/config
 config/.git/config
@@ -400,7 +401,6 @@ project/.git/config
 swagger.json
 .env.2
 api/.env.local
-autodiscover/autodiscover.json
 backup.zip
 deploy/.env
 local_settings.py
@@ -556,6 +556,7 @@ django/settings.py
 health/liveliness
 human.aspx
 local.py
+manager/text/list
 private/.env
 production/.env
 showLogin.cc
@@ -584,7 +585,6 @@ gcp-credentials.json
 graphql
 lib/.env
 mail/.env
-manager/text/list
 nginx/.env
 php.php
 wp-config.php.dist
@@ -2232,6 +2232,7 @@ $(pwd)/.env.staging
 .well-known/.env
 .wp-config.php.swp
 08-routing/begin/vue-heroes/.env
+127.0.0.1:80
 3-sequelize/final/.env
 @fs/app/.env
 @fs/root/.env
@@ -4995,4 +4996,3 @@ quote/
 r
 r09pfxa2iztjq3
 rails.zip
-rails/info/routes
