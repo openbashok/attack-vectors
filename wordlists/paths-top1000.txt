@@ -496,6 +496,7 @@ wp-config.old
 .remote-sync.json
 .ssh/id_dsa
 Dockerfile
+HNAP1/
 app.json
 dist/.env
 druid/index.html
@@ -516,7 +517,6 @@ wp-content/debug.log
 .env_dev
 .env_prod
 .pypirc
-HNAP1/
 ReportServer
 api/v1/.env
 app/settings.py

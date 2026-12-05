@@ -297,9 +297,9 @@ wp-json
 json
 php
 vpn
+HNAP1
 database
 panel
-HNAP1
 configuration.php
 .htpasswd
 Login

@@ -497,6 +497,7 @@ wp-config.old
 .github/workflows/deploy.yml
 .remote-sync.json
 .ssh/config
+HNAP1/
 adminer.php
 app.json
 dist/.env
@@ -517,7 +518,6 @@ vendor/.env
 .env_prod
 .ssh/id_dsa
 Dockerfile
-HNAP1/
 ReportServer
 api/v1/.env
 audio/.env
@@ -1712,6 +1712,7 @@ home/ec2-user/.aws/credentials
 home/ubuntu/.aws/credentials
 host_vars/
 htdocs/.git/config
+html/index.html
 htpasswd.txt
 hubspot.config
 hubspot.json
@@ -2939,7 +2940,6 @@ home/.aws/credentials
 horde/.env
 host/.env
 hotpot-app-frontend/.env
-html/index.html
 http/.env
 httpboot/.env
 httpdocs/.env
