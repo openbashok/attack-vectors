@@ -58,6 +58,7 @@ storage/.env
 api/mcp
 credentials.json
 storage/logs/laravel.log
+*
 .svn/entries
 env
 .env.orig
@@ -66,7 +67,6 @@ geoserver/web/
 old/.env
 settings.py
 sitemap.xml
-*
 client/.env
 database.sql
 login
@@ -5979,4 +5979,5 @@ yii.zip
 yoenrmvpo5lqyq
 zabbix/
 zzj7o3d11ltwob
+~/api/loginSrp1
 ~site.zip

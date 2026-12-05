@@ -59,6 +59,7 @@ api/mcp
 credentials.json
 storage/logs/laravel.log
 .svn/entries
+_
 env
 .env.orig
 config.php.bak
@@ -66,7 +67,6 @@ geoserver/web/
 old/.env
 settings.py
 sitemap.xml
-_
 client/.env
 database.sql
 login
@@ -4036,6 +4036,7 @@ _%64%65%62%75%67_v=tVP7D
 _%70%72%6f%66%69%6c%65%72/%69%6e%66%6f_v=vHWoC
 _%70%72%6f%66%69%6c%65%72/%73%65%61%72%63%68_v=lj7oq
 _%70%72%6f%66%69%6c%65%72_v=hjcqU
+_/api/loginSrp1
 __%70%68%70%69%6e%66%6f.%70%68%70_v=VH7cY
 ___kubio-site-edit-iframe-preview=1___kubio-site-edit-iframe-classic-template=../../../../../../../../etc/passwd
 __debug__/render_panel/_panel_id=SettingsPanel

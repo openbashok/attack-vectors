@@ -88,8 +88,8 @@ client
 view
 .svn
 crm
-.env.local.php
 info.php
+.env.local.php
 sendgrid
 var
 docker-compose.yml
@@ -133,13 +133,13 @@ home
 application
 boaform
 user
+*
 developmentserver
 metadatauploader
 terraform.tfstate
 test.php
 htdocs
 images
-*
 docker-compose.yaml
 debug.log
 main
@@ -456,6 +456,7 @@ swagger
 terraform.tfstate.backup
 terraform.tfvars
 wp
+~
 .env.copy
 .env.tmp
 .env.yml
@@ -474,7 +475,6 @@ instance
 market
 mcp.json
 wordpress
-~
 .env.yaml
 .netrc
 GponForm

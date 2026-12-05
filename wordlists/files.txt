@@ -38,8 +38,8 @@ HEAD
 settings.py
 config.js
 info
-.env.local.php
 info.php
+.env.local.php
 view
 env
 docker-compose.yml
@@ -63,11 +63,11 @@ database.sql
 login.html
 aws.yml
 entries
+*
 .env.orig
 config.php.bak
 site.zip
 sitemap.xml
-*
 dump.sql
 appsettings.json
 backup.sql

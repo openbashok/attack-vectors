@@ -60,6 +60,7 @@ api/mcp
 credentials.json
 storage/logs/laravel.log
 .svn/entries
+*
 .env.orig
 config.php.bak
 env
@@ -70,7 +71,6 @@ database.sql
 geoserver/web/
 old/.env
 sitemap.xml
-*
 crm/.env
 dev/.env
 settings/.env
@@ -5431,4 +5431,5 @@ yii.zip
 yoenrmvpo5lqyq
 zabbix/
 zzj7o3d11ltwob
+~/api/loginSrp1
 ~site.zip

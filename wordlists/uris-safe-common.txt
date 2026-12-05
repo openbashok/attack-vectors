@@ -59,6 +59,7 @@ api/mcp
 credentials.json
 storage/logs/laravel.log
 .svn/entries
+_
 env
 .env.orig
 config.php.bak
@@ -66,7 +67,6 @@ geoserver/web/
 old/.env
 settings.py
 sitemap.xml
-_
 client/.env
 database.sql
 login
