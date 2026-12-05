@@ -56,8 +56,8 @@ api/.git/config
 docker-compose.yaml
 storage/.env
 api/mcp
-credentials.json
 sitemap.xml
+credentials.json
 storage/logs/laravel.log
 .svn/entries
 env

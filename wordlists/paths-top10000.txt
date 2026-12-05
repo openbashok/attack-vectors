@@ -48,8 +48,8 @@ security.txt
 sse
 config.js
 .env.testing
-test.php
 developmentserver/metadatauploader
+test.php
 prod/.env
 secrets.json
 docker-compose.yaml
@@ -58,8 +58,8 @@ api/.git/config
 storage/.env
 api/mcp
 credentials.json
-storage/logs/laravel.log
 sitemap.xml
+storage/logs/laravel.log
 .svn/entries
 .env.orig
 config.php.bak

@@ -54,13 +54,13 @@ secrets.json
 sse
 application.yml
 .env.testing
+metadatauploader
 terraform.tfstate
 test.php
-metadatauploader
 docker-compose.yaml
 debug.log
-database.sql
 sitemap.xml
+database.sql
 aws.yml
 entries
 .env.orig
