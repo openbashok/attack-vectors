@@ -68,10 +68,10 @@ config.php.bak
 site.zip
 *
 dump.sql
+sitemap.xml
 appsettings.json
 backup.sql
 db.sql
-sitemap.xml
 .env.json
 .env.production.local
 sendgrid.env

@@ -73,9 +73,9 @@ old/.env
 crm/.env
 dev/.env
 settings/.env
+sitemap.xml
 database.yml
 dump.sql
-sitemap.xml
 v1/.env
 appsettings.json
 backup.sql

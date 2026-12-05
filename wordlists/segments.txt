@@ -31,8 +31,8 @@ config.json
 .env.example
 mcp
 .env.dev
-laravel
 robots.txt
+laravel
 www
 v1
 credentials
@@ -155,10 +155,10 @@ local
 shop
 site.zip
 dump.sql
+sitemap.xml
 appsettings.json
 backup.sql
 db.sql
-sitemap.xml
 .env:80
 docs
 service

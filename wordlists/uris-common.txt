@@ -70,9 +70,9 @@ client/.env
 database.sql
 login
 settings/.env
+sitemap.xml
 database.yml
 dev/.env
-sitemap.xml
 crm/.env
 dump.sql
 v1/.env
