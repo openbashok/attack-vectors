@@ -133,9 +133,9 @@ home
 .env.testing
 application
 boaform
-user
 developmentserver
 metadatauploader
+user
 terraform.tfstate
 test.php
 htdocs
