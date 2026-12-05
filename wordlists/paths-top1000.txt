@@ -58,8 +58,8 @@ api/.git/config
 api/mcp
 storage/.env
 credentials.json
-storage/logs/laravel.log
 sitemap.xml
+storage/logs/laravel.log
 .svn/entries
 *
 .env.orig
@@ -262,10 +262,10 @@ login.html
 .htpasswd
 .svn/wc.db
 configuration.php
+owa/auth/logon.aspx
 wp-config.php.save
 .env.uat
 Dr0v
-owa/auth/logon.aspx
 version
 .env.config
 .env.dev.local
@@ -860,6 +860,7 @@ db.py
 deployment/.env
 dev/.env.local
 django/.env
+dqgqoeCXckuwPtxov
 email/verify
 engine/.env
 fedex/.env
@@ -888,6 +889,7 @@ sellers.json
 sites/.env
 ssl.key
 stag/.env
+status
 storage/.env.local
 templates/.env
 two-factor-challenge
@@ -983,7 +985,6 @@ serverless.yaml
 serverless.yml
 service_account.json
 stats/.env
-status
 symfony/.env
 template/.env
 terraform/.env
@@ -997,4 +998,3 @@ web/.env.dev
 web/.env.dist
 web/.env.example
 web/.env.old
-web/.env.production
