@@ -350,6 +350,7 @@ lib/phpunit/src/Util/PHP/eval-stdin.php
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
+pub/
 public/.git/config
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -369,7 +370,6 @@ actuator/env
 app/.env.local
 docker-compose.prod.yml
 evox/about
-pub/
 src/.git/config
 wp-config.bak
 .env.1

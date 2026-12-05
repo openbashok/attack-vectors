@@ -335,6 +335,7 @@ about
 containers
 manage
 plugins
+pub
 .%65%6e%76
 .git-credentials
 config.inc.php
@@ -343,7 +344,6 @@ livewire
 login.cgi
 modules
 mysql
-pub
 solr
 wp-config.php~
 .env.secret

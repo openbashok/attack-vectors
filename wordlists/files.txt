@@ -211,13 +211,13 @@ ws
 RDWeb
 db.php
 master.key
+pub
 sftp-config.json
 wp-config.php.orig
 .env.qa
 aab9
 authorized_keys
 docker-compose.prod.yml
-pub
 wp-config.bak
 .env.1
 backup.tar.gz

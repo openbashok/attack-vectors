@@ -357,6 +357,7 @@ lib/phpunit/src/Util/PHP/eval-stdin.php
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
+pub/
 public/.git/config
 public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -372,7 +373,6 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 aab9
 config/master.key
 evox/about
-pub/
 src/.git/config
 wp-config.php.orig
 .env.1
