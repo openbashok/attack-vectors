@@ -61,9 +61,9 @@ docker-compose.yaml
 debug.log
 database.sql
 login.html
+sitemap.xml
 aws.yml
 entries
-sitemap.xml
 *
 .env.orig
 config.php.bak
@@ -74,9 +74,9 @@ backup.sql
 db.sql
 .env.json
 .env.production.local
+aaa9
 sendgrid.env
 error.log
-aaa9
 application.properties
 package-lock.json
 package.json
@@ -106,6 +106,7 @@ google-services.json
 update
 .env.jpg
 server.js
+aab8
 admin
 bedrock.env
 configuration.json
@@ -115,11 +116,10 @@ server.key
 app.log
 .env.development.local
 .json
-aab8
 credentials.xml
+health
 requirements.txt
 .env.save.1
-health
 login.asp
 logs
 wp-config.php.backup
@@ -220,10 +220,10 @@ authorized_keys
 docker-compose.prod.yml
 wp-config.bak
 .env.1
+auth
 backup.tar.gz
 id_ed25519
 register
-auth
 downloads
 id_dsa
 microsoft.exchange.ediscovery.exporttool.application
@@ -341,6 +341,7 @@ wlwmanifest.xml
 wp-admin
 wp-config.php.swp
 wp-json
+xmlrpc.php
 administrator
 ci.yml
 client
@@ -373,7 +374,6 @@ id_rsa.pub
 openai.json
 swagger-ui.html
 wp-config.php.dist
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws
 .env.project
@@ -927,6 +927,7 @@ pinfo.php
 prelogin.esp
 prod.decrypt.private.php
 proxy
+redirect.php
 requests
 route
 rsc
@@ -1284,6 +1285,7 @@ proxy.php
 public
 rclone.conf
 readiness
+redirect
 redis
 redoc
 refs

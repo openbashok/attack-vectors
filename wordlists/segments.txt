@@ -99,8 +99,8 @@ apps
 tmp
 prod
 .gitlab-ci.yml
-log
 actuator
+log
 old
 wp-content
 temp
@@ -116,8 +116,8 @@ settings.json
 blog
 site
 media
-administrator
 geoserver
+administrator
 js
 settings
 compose
@@ -145,9 +145,9 @@ debug.log
 main
 database.sql
 login.html
+sitemap.xml
 aws.yml
 entries
-sitemap.xml
 ws
 .env.orig
 .vscode
@@ -165,6 +165,7 @@ service
 .env.json
 node
 .env.production.local
+aaa9
 db
 files
 sendgrid.env
@@ -172,7 +173,6 @@ sendgrid.env
 apis
 bin
 error.log
-aaa9
 application.properties
 package-lock.json
 package.json
@@ -180,9 +180,9 @@ wp-config.php.bak
 examples
 yarn.lock
 bot
+health
 .claude
 fixtures
-health
 store
 .docker
 .env.stage
@@ -227,6 +227,7 @@ platform
 developer
 kubernetes
 server.js
+aab8
 bak
 bedrock.env
 configuration.json
@@ -239,7 +240,6 @@ saas
 sql
 .env.development.local
 .json
-aab8
 credentials.xml
 requirements.txt
 rest
@@ -610,6 +610,7 @@ withRedis
 wlwmanifest.xml
 wp-config.php.swp
 xampp
+xmlrpc.php
 ..;
 1.0
 127.0.0.1:8099
@@ -667,7 +668,6 @@ telescope
 text
 themes
 wp-config.php.dist
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 ....
 .env.aws
@@ -960,6 +960,7 @@ local.settings.json
 locale
 locally
 mysqlmanager
+next
 next.config.js
 onboarding
 pages
@@ -1057,7 +1058,6 @@ magento
 meta
 middleware
 monitoring
-next
 nuxt
 openapi.yaml
 opt
@@ -1325,6 +1325,7 @@ private.pem
 production.json
 progs
 proxy
+r
 r-seenet
 react-app
 redfish
@@ -1704,8 +1705,9 @@ prod.decrypt.private.php
 profile
 program
 prx
-r
 rabbitmq
+redirect
+redirect.php
 registry
 requests
 results
