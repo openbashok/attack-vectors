@@ -60,9 +60,9 @@ config.env
 assets
 demo
 lib
-info
 get
 ip.cypher.rest:443
+info
 backup
 env
 docker
@@ -80,8 +80,8 @@ HEAD
 ..
 settings.py
 config.js
-cms
 html
+cms
 static
 beta
 client
@@ -93,8 +93,8 @@ info.php
 sendgrid
 var
 docker-compose.yml
-.ssh
 portal
+.ssh
 apps
 tmp
 prod
@@ -354,10 +354,10 @@ app.php
 etc
 includes
 index
+manager
 .s3cfg
 LICENSE
 login.htm
-manager
 workspace
 .env.sandbox
 api.ipinfo.io:443
@@ -571,6 +571,7 @@ proc
 properties
 protected
 raw
+redlion
 run
 socket.io
 stg
@@ -601,7 +602,6 @@ myadmin
 myapp
 nginx
 react
-redlion
 shell
 sslvpn
 status

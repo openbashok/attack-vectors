@@ -431,6 +431,7 @@ Gemfile.lock
 abc7
 docker-compose.override.yml
 docker-compose/.env
+manager/html
 server/.env.local
 shared/.env
 web/.env.local
@@ -443,7 +444,6 @@ actuator/configprops
 auth.html
 compose/.env
 instance/config.py
-manager/html
 register
 server-status
 service-account.json
@@ -501,6 +501,7 @@ dist/.env
 druid/index.html
 env.txt
 frontend/.env.local
+portal/redlion
 protected/.env
 raw
 socket.io/
@@ -535,7 +536,6 @@ logon/LogonPoint/index.html
 mailer/.env
 myapp/settings.py
 php/.env
-portal/redlion
 webpages/login.html
 wp-admin/.env
 wp-config.php.swp

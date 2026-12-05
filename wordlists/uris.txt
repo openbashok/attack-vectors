@@ -436,6 +436,7 @@ www.zip
 Gemfile.lock
 abc7
 docker-compose/.env
+manager/html
 server/.env.local
 shared/.env
 terraform.tfstate.backup
@@ -448,7 +449,6 @@ auth.html
 compose/.env
 docker-compose.override.yml
 instance/config.py
-manager/html
 register
 var/www/.env
 .env_1
@@ -501,6 +501,7 @@ adminer.php
 app.json
 dist/.env
 druid/index.html
+portal/redlion
 protected/.env
 raw
 remote/login?lang=en
@@ -533,7 +534,6 @@ livewire/update
 logon/LogonPoint/index.html
 myapp/settings.py
 php/.env
-portal/redlion
 webpages/login.html
 wp-admin/.env
 wp-config.txt

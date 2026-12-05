@@ -259,6 +259,7 @@ configprops
 docker-compose.override.yml
 env.php
 graphql
+html
 mcp.json
 settings
 .env.yaml
@@ -267,7 +268,6 @@ admin-ajax.php
 app.js
 auth.html
 diag_Form
-html
 server-status
 .env.prod.local
 .env_1
@@ -317,6 +317,7 @@ main.js
 models
 properties
 raw
+redlion
 socket.io
 wp-config.txt
 .env.prev
@@ -334,7 +335,6 @@ autodiscover.xml
 exchange.asmx
 hudson
 login.aspx
-redlion
 status
 system
 users
