@@ -58,6 +58,7 @@ storage/.env
 api/mcp
 credentials.json
 storage/logs/laravel.log
+sitemap.xml
 *
 .svn/entries
 env
@@ -66,7 +67,6 @@ config.php.bak
 geoserver/web/
 old/.env
 settings.py
-sitemap.xml
 client/.env
 database.sql
 login
@@ -184,6 +184,7 @@ download/.env
 saas/.env
 server.key
 temp/.env
+aab8
 admin/config.php
 bedrock.env
 credentials.xml
@@ -192,7 +193,6 @@ login/.env
 static/.env
 tmp/.env
 .env.save.1
-aab8
 cache/.env
 content/.env
 developer/.env
@@ -369,6 +369,7 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+aab9
 config/master.key
 evox/about
 pub/
@@ -377,7 +378,6 @@ wp-config.php.orig
 .env.1
 .git/logs/HEAD
 .well-known/pki-validation/update
-aab9
 actuator/env
 app/.env.local
 config.py
@@ -948,6 +948,8 @@ graphiql
 helpdesk/WebObjects/Helpdesk.woa
 horizon
 images/transparentpix.gif
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 k8s/.env
 lambda/.env
 language/en-GB/en-GB.xml
@@ -1219,8 +1221,6 @@ ise/img/rm-logo_small.png
 jasperserver-pro/login.html
 jasperserver/login.html
 jasperserverTest/login.html
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 js/NewWindow_2_all.js
 js/config.js
 keys.json
@@ -4040,6 +4040,7 @@ Jenkinsfile?v=18e6211db1861e73
 LAPI/V1.0/PTZ/CustomProtocal/Configuration?TaskID=1
 MagicInfo/config.js
 Main_Login.asp
+NGTt
 OA_HTML/AppsTCFServer
 PHPUnit/src/Util/PHP/eval-stdin.php
 PHPUnit/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -4243,6 +4244,7 @@ api/query
 api/redis
 api/remote
 api/rsc
+api/server/version
 api/shared/.env?v=18e62111871b4846
 api/shared/config.env?v=18e6211183b12856
 api/shared/config/.env?v=18e62111851a9e11
@@ -5699,6 +5701,7 @@ system/config.php
 system/info.php
 systembc/password.php
 t4
+tWY8
 task/.env
 tasks/.env
 telnyx.env

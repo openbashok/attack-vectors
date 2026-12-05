@@ -60,6 +60,7 @@ api/mcp
 credentials.json
 storage/logs/laravel.log
 .svn/entries
+sitemap.xml
 *
 .env.orig
 config.php.bak
@@ -70,7 +71,6 @@ client/.env
 database.sql
 geoserver/web/
 old/.env
-sitemap.xml
 crm/.env
 dev/.env
 settings/.env
@@ -184,6 +184,7 @@ download/.env
 saas/.env
 temp/.env
 tmp/.env
+aab8
 admin/config.php
 bedrock.env
 content/.env
@@ -194,7 +195,6 @@ requirements.txt
 static/.env
 v3/.env
 .env.save.1
-aab8
 cache/.env
 developer/.env
 erp/.env
@@ -364,6 +364,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .git/logs/HEAD
+aab9
 actuator/env
 app/.env.local
 docker-compose.prod.yml
@@ -373,7 +374,6 @@ src/.git/config
 wp-config.bak
 .env.1
 .well-known/pki-validation/update
-aab9
 app/.env.production
 conf/.env
 config.py
@@ -956,6 +956,8 @@ horizon
 id_ed25519
 images/transparentpix.gif
 infra/.env
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 k8s/.env
 keys.json
 language/en-GB/en-GB.xml
@@ -996,5 +998,3 @@ web/.env.dist
 web/.env.example
 web/.env.old
 web/.env.production
-web/.env.staging
-wp-json/batch/v1

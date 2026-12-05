@@ -74,8 +74,8 @@ staging
 laravel.log
 .env.development
 tests
-debug
 .well-known
+debug
 HEAD
 ..
 settings.py
@@ -147,6 +147,7 @@ database.sql
 login.html
 aws.yml
 entries
+sitemap.xml
 ws
 .env.orig
 .vscode
@@ -154,7 +155,6 @@ config.php.bak
 local
 shop
 site.zip
-sitemap.xml
 dump.sql
 appsettings.json
 backup.sql
@@ -239,13 +239,13 @@ saas
 sql
 .env.development.local
 .json
+aab8
 credentials.xml
 requirements.txt
 rest
 .env.save.1
 .github
 Application
-aab8
 login.asp
 wp-config.php.backup
 client_secrets.json
@@ -270,10 +270,10 @@ pos
 readme.md
 twilio.env
 .env.swp
+version
 wp-config.php.old
 +CSCOE+
 logon.html
-version
 .env.preprod
 id_rsa
 sftp.json
@@ -386,13 +386,13 @@ sftp-config.json
 wp-config.php.orig
 .circleci
 .env.qa
+aab9
 authorized_keys
 docker-compose.prod.yml
 evox
 phpmyadmin
 wp-config.bak
 .env.1
-aab9
 backup.tar.gz
 css
 id_ed25519
@@ -1047,6 +1047,8 @@ helpdesk
 http
 i18n
 index.js.map
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 kitchensink
 language
 lcomernbootcamp
@@ -1277,8 +1279,6 @@ jasperserver-pro
 jasperserverTest
 jolokia
 joomla.xml
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 jsLibs
 key.pem
 kibana
