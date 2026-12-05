@@ -62,9 +62,9 @@ debug.log
 sitemap.xml
 database.sql
 login.html
+*
 aws.yml
 entries
-*
 .env.orig
 config.php.bak
 site.zip
@@ -196,11 +196,11 @@ app.php
 index
 sdk
 .s3cfg
+api.ipinfo.io:443
 files
+icanhazip.com:443
 login.htm
 .env.sandbox
-api.ipinfo.io:443
-icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.test.local
 .env.txt

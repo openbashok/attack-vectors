@@ -115,8 +115,8 @@ credentials.json
 settings.json
 blog
 site
-media
 geoserver
+media
 administrator
 js
 settings
@@ -129,11 +129,11 @@ dashboard
 application.yml
 data
 home
+*
 .env.testing
 application
 boaform
 user
-*
 developmentserver
 metadatauploader
 terraform.tfstate
@@ -357,12 +357,12 @@ index
 manager
 .s3cfg
 LICENSE
+api.ipinfo.io:443
+icanhazip.com:443
 login.htm
 workspace
 .env.sandbox
-api.ipinfo.io:443
 configuration
-icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 $(pwd)
 .env.test.local
