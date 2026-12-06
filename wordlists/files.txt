@@ -61,9 +61,9 @@ docker-compose.yaml
 debug.log
 database.sql
 sitemap.xml
+*
 aws.yml
 entries
-*
 .env.orig
 config.php.bak
 login.html

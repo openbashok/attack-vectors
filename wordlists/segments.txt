@@ -49,8 +49,8 @@ config.php
 %%32%65%%32%65
 core
 dev
-app_dev.php
 security.txt
+app_dev.php
 storage
 .env.save
 .env.prod
@@ -76,8 +76,8 @@ tests
 debug
 .env.development
 static
-HEAD
 .well-known
+HEAD
 ..
 settings.py
 config.js
@@ -130,10 +130,10 @@ dashboard
 .env.testing
 application.yml
 data
+*
 application
 test.php
 user
-*
 developmentserver
 images
 metadatauploader

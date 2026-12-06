@@ -2,8 +2,8 @@
 favicon.ico
 SDK/webLanguage
 .git/config
-robots.txt
 index.php
+robots.txt
 .env.production
 .env.bak
 .env.local
@@ -60,9 +60,9 @@ storage/logs/laravel.log
 api/mcp
 credentials.json
 sitemap.xml
+*
 .svn/entries
 env
-*
 .env.orig
 config.php.bak
 database.sql

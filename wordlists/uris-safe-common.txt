@@ -36,8 +36,8 @@ public/.env
 mcp
 wp-config.php
 _profiler/phpinfo
-server/.env
 .well-known/security.txt
+server/.env
 admin/.env
 mcp/
 site/.env
@@ -59,9 +59,9 @@ api/mcp
 sitemap.xml
 storage/logs/laravel.log
 credentials.json
+_
 env
 .svn/entries
-_
 geoserver/web/
 old/.env
 .env.orig
@@ -401,6 +401,7 @@ data/.git/config
 dev/.git/config
 downloads/
 files/.git/config
+index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 media../.git/config
 media/.git/config
 project/.git/config
@@ -737,6 +738,7 @@ iam/login
 include/config.php
 includes/db.php
 index.do
+index.php_option=com_ajax_plugin=helix3_format=json
 infophp.php
 jira/secure/Dashboard.jspa
 jsp/index.jsp
