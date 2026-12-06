@@ -43,8 +43,8 @@ auth
 server
 frontend
 config.env
-%%32%65%%32%65
 config.php
+%%32%65%%32%65
 v2
 core
 app_dev.php
@@ -360,10 +360,10 @@ LICENSE
 api.ipinfo.io:443
 icanhazip.com:443
 login.htm
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 workspace
 .env.sandbox
 configuration
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 $(pwd)
 .env.test.local
 .env.txt

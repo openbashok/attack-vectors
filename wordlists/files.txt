@@ -200,8 +200,8 @@ api.ipinfo.io:443
 files
 icanhazip.com:443
 login.htm
-.env.sandbox
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
+.env.sandbox
 .env.test.local
 .env.txt
 .travis.yml

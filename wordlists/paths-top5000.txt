@@ -185,6 +185,7 @@ saas/.env
 temp/.env
 tmp/.env
 aab8
+admin/config.php
 bedrock.env
 content/.env
 credentials.xml
@@ -200,7 +201,6 @@ erp/.env
 logs/.env
 wp-config.php.backup
 .json
-admin/config.php
 client_secrets.json
 config.ini
 crossdomain.xml
@@ -306,11 +306,11 @@ docker/.env
 files/
 icanhazip.com:443
 login.htm
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sandbox
 configuration/.env
 settings.php
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .docker/config.json
 .env.txt
