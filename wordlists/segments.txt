@@ -142,8 +142,8 @@ boaform
 htdocs
 docker-compose.yaml
 debug.log
-main
 sitemap.xml
+main
 database.sql
 aws.yml
 entries
@@ -946,6 +946,7 @@ bedrock.yml
 bucket
 cdn-cgi
 cgi
+challenge
 clientes
 colors
 com
@@ -1042,7 +1043,6 @@ buckets
 bundle.js
 c
 cert.pem
-challenge
 charts
 checkout
 components
@@ -1158,6 +1158,7 @@ App_Themes
 AppsLocalLogin.jsp
 Archipel
 Assignment4
+Bin
 CFIDE
 CHANGELOG.txt
 Default
@@ -1173,6 +1174,7 @@ Nosto
 PTZOptics_powerby.png
 Passportjs
 Remote
+ScreenConnect.ClientSetup.msi
 Staging
 Tagging
 Telerik.Web.UI.WebResource.axd
@@ -2031,7 +2033,6 @@ BACKEND
 BE
 BackEnd
 Be
-Bin
 CMSPages
 CORE
 CodeGolf.Web
@@ -2068,7 +2069,6 @@ Production
 Pulumi.yaml
 RPC2_Login
 RSC
-ScreenConnect.ClientSetup.msi
 Search.cgi
 Serve_time_server
 Server_with_db
@@ -2378,6 +2378,7 @@ main.asp
 main.aspx
 main.cfm
 main.shtml
+mapi.a1net.online:443
 mappings
 mariadb-test
 mdm

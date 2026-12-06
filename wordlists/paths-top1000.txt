@@ -54,9 +54,9 @@ prod/.env
 secrets.json
 docker-compose.yaml
 html/.env
+sitemap.xml
 api/.git/config
 api/mcp
-sitemap.xml
 storage/.env
 storage/logs/laravel.log
 credentials.json

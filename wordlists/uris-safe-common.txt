@@ -53,9 +53,9 @@ test.php
 docker-compose.yaml
 html/.env
 secrets.json
+sitemap.xml
 api/.git/config
 api/mcp
-sitemap.xml
 storage/.env
 storage/logs/laravel.log
 _
@@ -1040,6 +1040,7 @@ Api/.env
 App_Themes/Default/Images/favicon.ico
 Archipel/.env
 Assignment4/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 CFIDE/componentutils/
 CHANGELOG.txt
 ClientApp/.env

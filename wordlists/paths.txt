@@ -54,9 +54,9 @@ prod/.env
 secrets.json
 docker-compose.yaml
 html/.env
+sitemap.xml
 api/.git/config
 api/mcp
-sitemap.xml
 storage/.env
 storage/logs/laravel.log
 credentials.json
@@ -1061,6 +1061,7 @@ Api/.env
 App_Themes/Default/Images/favicon.ico
 Archipel/.env
 Assignment4/.env
+Bin/ScreenConnect.ClientSetup.msi
 CFIDE/componentutils/
 CHANGELOG.txt
 ClientApp/.env
@@ -2302,7 +2303,6 @@ BACKEND/.env
 BE/.env
 BackEnd/.env
 Be/.env
-Bin/ScreenConnect.ClientSetup.msi
 CMSPages/Staging/SyncServer.asmx
 CORE/.env
 CodeGolf.Web/ClientApp/.env
@@ -2733,6 +2733,7 @@ cgi-bin/printenv
 ch6a-mytodo/.env
 ch7-mytodo/.env
 ch7a-mytodo/.env
+challenge
 challenges/.env
 chat-client/.env
 ci-cd/.env
@@ -3142,6 +3143,7 @@ main.pl
 main.shtml
 manage/env
 management
+mapi.a1net.online:443
 market/.env
 market/.env.bak
 market/.env.dev
@@ -4441,7 +4443,6 @@ cgi-bin/vitogate.cgi
 cgi-bin/webapi
 cgi/bin;/board.cgi
 cgi/networkDiag.cgi
-challenge
 chart/values.yaml
 charts/values.yaml
 chatbot/.env
@@ -4944,7 +4945,6 @@ management/admindatabase.aspx
 management/configprops
 manager/.env
 manager_dev_ping_t
-mapi.a1net.online:443
 marketplace/.env
 master.zip
 mdm/checkin

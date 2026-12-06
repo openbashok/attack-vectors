@@ -667,6 +667,7 @@ Login.htm
 NewWindow_2_all.js
 PTZOptics_powerby.png
 Remote
+ScreenConnect.ClientSetup.msi
 Telerik.Web.UI.WebResource.axd
 UI_String.js
 access.log
@@ -1154,7 +1155,6 @@ OEM.js
 Ping
 Pulumi.yaml
 RPC2_Login
-ScreenConnect.ClientSetup.msi
 Search.cgi
 SyncServer.asmx
 ViewUserInfo.php
@@ -1216,6 +1216,7 @@ bin.sh4
 bun.lock
 bundle.js.map
 categories
+challenge
 chunk-vendors.js
 client_secret.json
 cluster_credentials.json
@@ -1305,6 +1306,7 @@ main.aspx
 main.cfm
 main.shtml
 management
+mapi.a1net.online:443
 mappings
 menu.aspx
 menu.jsa
