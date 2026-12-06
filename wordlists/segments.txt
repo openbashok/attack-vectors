@@ -43,9 +43,10 @@ auth
 server
 frontend
 config.env
-phpinfo.php
 v2
+phpinfo.php
 config.php
+cgi-bin
 %%32%65%%32%65
 core
 dev
@@ -53,7 +54,6 @@ security.txt
 app_dev.php
 storage
 .env.save
-cgi-bin
 .env.prod
 secrets.yaml
 assets
@@ -74,11 +74,11 @@ docker
 laravel.log
 tests
 debug
+..
 .env.development
 static
 .well-known
 HEAD
-..
 settings.py
 config.js
 html
@@ -142,8 +142,8 @@ boaform
 htdocs
 docker-compose.yaml
 debug.log
-database.sql
 main
+database.sql
 sitemap.xml
 aws.yml
 entries
@@ -164,10 +164,10 @@ appsettings.json
 .env.json
 docs
 sendgrid.env
-node
-.env:80
 API
 bin
+node
+.env:80
 .env.production.local
 .kube
 aaa9
@@ -196,8 +196,8 @@ fixtures
 web.config
 remote
 secrets.env
-v3
 update
+v3
 env.json
 k8s
 stage
@@ -207,6 +207,7 @@ mysql.sql
 twilio
 .env.live
 base
+sh
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -222,7 +223,6 @@ google-services.json
 library
 login.jsp
 platform
-sh
 dana-na
 kubernetes
 server.js
@@ -277,8 +277,8 @@ logon.html
 .env.preprod
 id_rsa
 sftp.json
-.env.staging.local
 users
+.env.staging.local
 workflows
 .npmrc
 build
@@ -324,6 +324,7 @@ welcome.cgi
 .env.dev.local
 .htaccess
 autodiscover
+manager
 plugins
 swagger.json
 %252eenv
@@ -333,19 +334,18 @@ adminformLogout
 aws.json
 console
 manage
+modules
 register
 sites
 containers
 includes
 login.cgi
-modules
 pub
 wp-config.php~
 .%65%6e%76
 .git-credentials
 config.inc.php
 livewire
-manager
 mysql
 sdk
 solr
@@ -365,6 +365,8 @@ workspace
 .env.sandbox
 configuration
 doc
+yii
+zend
 $(pwd)
 .env.test.local
 .env.txt
@@ -377,8 +379,6 @@ hello.world
 master.key
 sonicui
 test.hello
-yii
-zend
 7
 _next
 backups
@@ -443,6 +443,7 @@ website
 admin-ajax.php
 composer.json
 lang
+luci
 main.js
 private
 service-account.json
@@ -450,12 +451,14 @@ url_default
 webclient
 www.zip
 .env.yml
+GponForm
 Pages
 abc6
 abc8
 auth.json
 composer.lock
 config.yaml
+diag_Form
 formLogin
 master
 pma
@@ -486,12 +489,10 @@ mcp.json
 models
 wordpress
 .netrc
-GponForm
 __tests__
 amp_conf
 auth.html
 default_settings
-diag_Form
 marketing
 server-status
 .env.prod.local
@@ -511,6 +512,7 @@ code
 config.php.old
 config.php~
 credentials.yml.enc
+druid
 ecosystem.config.js
 error.aspx
 javascript
@@ -519,7 +521,6 @@ kyc
 libraries
 lms
 login.esp
-luci
 mifs
 nc
 nc_gina_ver.txt
@@ -562,7 +563,6 @@ application-prod.yml
 bedrock
 cgi-mod
 credentials.yml
-druid
 env.js
 env.txt
 environ
@@ -578,6 +578,7 @@ protected
 raw
 redlion
 run
+shell
 socket.io
 tools
 wp-config.txt
@@ -609,7 +610,6 @@ myapp
 nginx
 php.php
 react
-shell
 sslvpn
 status
 text
@@ -640,14 +640,17 @@ heapdump
 hetong.js
 human.aspx
 id_ecdsa
+include
 index.cgi
 liveliness
 local.py
+management
 manifest
 metrics
 nodeapi
 rdx
 rdx_en.json.gz
+rpc
 script
 showLogin.cc
 swagger-ui.html
@@ -661,13 +664,12 @@ _static
 application-prod.properties
 check.js
 develop
+dqgqoeCXckuwPtxov
 en
 i.php
 id_rsa.pub
 inc
-include
 install
-management
 node_modules
 openai.json
 php_info.php
@@ -712,6 +714,7 @@ wp-config.php.gz
 .env.zip
 .gitmodules
 .npmrc._default
+;stok=
 _catalog
 adminer.sql
 admins
@@ -724,12 +727,14 @@ boxes
 cloud
 firebase-adminsdk.json
 functions
+goform
 iam
 index.htm
 install.php
 localhost
 mail.php
 oracle-vagrant-boxes
+pages
 phpmyadmin3
 phpmyadmin4
 phpmyadmin5
@@ -737,7 +742,7 @@ projbackend
 redmine
 releases
 reports
-rpc
+setup.cgi
 setup.php
 sign_in
 sitemaps
@@ -752,6 +757,7 @@ wp-blog-header.php
 wp-config.php.zip
 wp-load.php
 wp-settings.php
+xml
 +CSCOT+
 ..%2f..%2f..%2f..%2f.env
 .env-example
@@ -759,7 +765,6 @@ wp-settings.php
 .env.docker.dev
 .js.map
 09-managing-state
-;stok=
 AHT
 AHT_UI
 CACHE
@@ -828,7 +833,6 @@ login.action
 mftp
 oem-customization
 officescan
-pages
 plugin-qiankun
 pluginlist.xml
 private.key
@@ -839,7 +843,6 @@ s3.json
 sdesktop
 secret
 secrets.toml
-setup.cgi
 smtp.env
 start.htm
 stats
@@ -852,7 +855,6 @@ webconsole
 wiki
 wso112233
 www.tar.gz
-xml
 zld_product_spec.js
 ztp_gate.php
 .bitcoin
@@ -860,6 +862,7 @@ ztp_gate.php
 .env.js
 .env.private
 07-accessing-data
+127.0.0.1
 WEB-INF
 aws-ses.json
 backup.bak
@@ -892,6 +895,7 @@ keys.json
 kubeconfig
 legacy
 license.txt
+locale
 login.js
 member
 mysql.php
@@ -911,6 +915,7 @@ vertex.json
 views
 wallet.dat
 %252f
+%2e%2e
 .azure
 .codex
 .env.development.sample
@@ -940,6 +945,7 @@ backup.sql.gz
 bedrock.yml
 bucket
 cdn-cgi
+cgi
 clientes
 colors
 com
@@ -950,7 +956,6 @@ controllers
 db.py
 deployment
 django_project_path
-dqgqoeCXckuwPtxov
 engine
 env.env
 env.prod.js
@@ -969,8 +974,8 @@ index.js.map
 infra
 keys
 lambda
+language
 local.settings.json
-locale
 locally
 mysqlmanager
 next
@@ -1045,6 +1050,7 @@ compose.yml
 config.xml
 confluence
 connect.cgi
+controller
 credentials.db
 custom
 debug.php
@@ -1067,7 +1073,7 @@ ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 kitchensink
-language
+kylin
 lcomernbootcamp
 local.xml
 magento
@@ -1083,6 +1089,7 @@ pbxapi
 persistence
 pi.php
 prisma
+proxy
 query
 redis
 repo
@@ -1182,6 +1189,7 @@ accounts
 acme
 acme-challenge
 active-coins
+admin.cgi
 agc
 allversions
 alpha
@@ -1214,7 +1222,6 @@ bucoffea
 busybox$%7BIFS%7Dwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7Dhttp:
 cdw-backend
 cf_scripts
-cgi
 cgiChkMasterPwd.exe
 ch6-mytodo
 ch8b-mytodo
@@ -1233,10 +1240,10 @@ config.dev.json
 config.development.json
 config.prod.json
 contact-form-7
-controller
 credentials.env
 credentials.tfrc.json
 cslu
+cstecgi.cgi
 customer
 deploymentscripts
 dev-env
@@ -1304,7 +1311,6 @@ key.pem
 kibana
 known_hosts
 kube-system
-kylin
 lemonldap-ng-doc
 libs
 list.query
@@ -1346,7 +1352,6 @@ preview
 private.pem
 production.json
 progs
-proxy
 r
 r-seenet
 react-app
@@ -1406,6 +1411,7 @@ vod_installer
 vpntunnel
 wallets
 web_shell_cmd.gch
+webdav
 webfig
 webroot
 wicket
@@ -1453,7 +1459,6 @@ zxtm
 .vs
 000
 09-production
-127.0.0.1
 127.0.0.1:23413
 1phpmyadmin
 2phpmyadmin
@@ -1469,6 +1474,7 @@ CHANGELOG.md
 COMMIT_EDITMSG
 CVS
 Chai
+Collector
 EasyConnectInstaller.exe
 FileZilla.xml
 HUNIV_migration
@@ -1495,7 +1501,6 @@ _phpinfo.php
 _phpmyadmin
 _phpmyadmin_
 a56f1a4933ad0bca
-admin.cgi
 agent
 agora
 amplifyconfiguration.json
@@ -1515,6 +1520,7 @@ as-alias
 authenticate
 auto_login
 aws-secret.yaml
+backupmgt
 bitcoind
 blocks
 bootstrap.yml
@@ -1588,10 +1594,10 @@ gemini.config
 gitlab-ci
 gitlab-ci.yml
 global.asa
-goform
 google-ai.json
 group_vars
 gunicorn.conf.py
+handler
 havoc
 help
 helper.js
@@ -1616,6 +1622,7 @@ joomla
 js-plugin
 k
 kubepi
+latest_package
 leafer-app
 linux
 llms.txt
@@ -1658,6 +1665,7 @@ nsepa_setup.exe
 nuxt.config.js
 oauth1-credential
 oauth2-credential
+objects
 op
 openai.config
 openai.js
@@ -1725,6 +1733,7 @@ processor
 prod-env
 prod.decrypt.private.php
 profile
+prog.cgi
 program
 prx
 rabbitmq
@@ -1772,9 +1781,11 @@ token
 typeScriptProject
 typeScriptVisualizeProject
 typo3
+ucs
 urlmem-app
 userportal
 v11.0
+validate-sso
 vault.yml
 version.json
 vertex-ai-credentials.json
@@ -1788,7 +1799,6 @@ web-dist
 web.xml
 webapi
 webapp
-webdav
 webpack.config.js
 wfs
 win
@@ -1800,6 +1810,7 @@ wp-file-manager
 wp-pma-mod
 wwwroot
 xx-final
+ztp
 %00.aws
 %00backup.tar.gz
 %00config
@@ -2082,6 +2093,7 @@ _wdt
 a.php
 about.js
 accessTokens.json
+account_mgr.cgi
 acme.json
 acme_challenges
 actions
@@ -2121,6 +2133,7 @@ application-production.properties
 application-production.yml
 application-staging.properties
 application-staging.yml
+apply
 archives
 aries-js-worker
 assembly
@@ -2222,6 +2235,7 @@ dependencies
 dev.secret.exs
 dev_env
 development%252eyml
+device
 device_service
 did-method-rest
 did-rest
@@ -2280,6 +2294,7 @@ fm
 font-icons
 formcraft
 forminator
+forms
 frontendfinaltest
 gemini.yml
 get_log_file
@@ -2296,7 +2311,6 @@ graphapi
 graylog
 grems-api
 gui
-handler
 hellopress
 helpers
 hgs-static
@@ -2319,6 +2333,7 @@ import-underscore
 index.cfm
 index.php.old
 index.shtml
+indexer
 indice.asp
 indice.cgi
 indice.jhtml
@@ -2344,7 +2359,6 @@ kolab-syncroton
 kubesec.yml
 l53
 laravel_inbox
-latest_package
 layout
 ledger_sync
 legal
@@ -2353,6 +2367,7 @@ letsencrypt
 library-backend-gql
 local.properties
 local.yml
+localJob.php
 localstart.cgi
 localstart.html
 localstart.jsp
@@ -2384,6 +2399,7 @@ model_hub
 momentum-fe
 monerod
 mongo
+monitor
 moodledata
 movies-main
 munki_repo
@@ -2511,6 +2527,7 @@ s%7C%7Cwget$%7BIFS%7D-qO.y$%7BIFS%7Dhttp:
 s3.js
 sEnDgRiD_EmAiL
 sample01
+sampler
 sbin:
 secret.env
 selfish-darling-backend
@@ -2522,6 +2539,7 @@ server-info
 server_info
 service-account-key.json
 service-worker.js
+setUsbUnload
 settings.gradle
 settings.xml
 settings.yml
@@ -2580,11 +2598,11 @@ ts
 twitter
 typeScriptIntegrationProject
 uat
-ucs
 unixtime
 unsplash-downloader
 upfiles
 upload.php
+user.cgi
 userfiles
 util
 v10.0
@@ -2593,7 +2611,6 @@ v7.0
 v8.0
 v9.0
 vagrant
-validate-sso
 validation
 vault
 vault.json
@@ -2639,5 +2656,4 @@ x.php
 xx.php
 xxx.php
 zmusic-frontend
-ztp
 ~admin

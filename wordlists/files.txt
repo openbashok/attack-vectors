@@ -90,6 +90,7 @@ secrets.env
 env.json
 mysql.sql
 .env.live
+sh
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -102,7 +103,6 @@ aws.env
 config.dev.php
 google-services.json
 login.jsp
-sh
 update
 server.js
 .env.jpg
@@ -205,6 +205,7 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.test.local
 .env.txt
 .travis.yml
+auth
 db.php
 hello.world
 master.key
@@ -220,7 +221,6 @@ authorized_keys
 docker-compose.prod.yml
 wp-config.bak
 .env.1
-auth
 backup.tar.gz
 id_ed25519
 register
@@ -250,6 +250,7 @@ abc8
 auth.json
 composer.lock
 config.yaml
+diag_Form
 formLogin
 main.js
 terraform.tfstate.backup
@@ -268,7 +269,6 @@ mcp.json
 settings
 .netrc
 auth.html
-diag_Form
 list
 server-status
 .env.prod.local
@@ -372,6 +372,7 @@ wp-config.php.txt
 127.0.0.1:801
 application-prod.properties
 check.js
+dqgqoeCXckuwPtxov
 i.php
 id_rsa.pub
 openai.json
@@ -392,6 +393,7 @@ main.yml
 owa
 rdweb
 run
+shell
 welcome
 wp-config.php.gz
 .env.production.backup
@@ -411,8 +413,8 @@ index.htm
 install.php
 mail.php
 remote
+setup.cgi
 setup.php
-shell
 sign_in
 sslvpnLogin.html
 sslvpn_logon.shtml
@@ -478,7 +480,6 @@ private.key
 runtime-env.js
 s3.json
 secrets.toml
-setup.cgi
 smtp.env
 solr
 start.htm
@@ -514,6 +515,7 @@ gemini.json
 keys.json
 kubeconfig
 license.txt
+locale
 login.js
 mysql.php
 reset
@@ -545,7 +547,6 @@ config.toml
 configuration.php.bak
 db.py
 download
-dqgqoeCXckuwPtxov
 env.env
 env.prod.js
 env.production.js
@@ -555,7 +556,6 @@ graphiql
 home.tar.gz
 index.js.map
 local.settings.json
-locale
 next.config.js
 onboarding
 pma
@@ -671,6 +671,7 @@ Telerik.Web.UI.WebResource.axd
 UI_String.js
 access.log
 active-coins
+admin.cgi
 allversions
 app
 app_dev.php
@@ -695,6 +696,7 @@ config.development.json
 config.prod.json
 credentials.env
 credentials.tfrc.json
+cstecgi.cgi
 data
 db
 device.rsp
@@ -835,7 +837,6 @@ Thumbs.db
 __ENV.js
 _next
 _phpinfo.php
-admin.cgi
 adminer
 adminpanel
 amplifyconfiguration.json
@@ -888,6 +889,7 @@ gitlab-ci.yml
 global.asa
 google-ai.json
 gunicorn.conf.py
+handler
 havoc
 helper.js
 home.action
@@ -907,6 +909,7 @@ inventory.ini
 is-sslvpn-enabled
 jirasoapservice-v2
 keys
+latest_package
 llms.txt
 local.env
 localsettings.php.bak
@@ -915,6 +918,7 @@ login_auth.csp
 login_up.php
 logout
 manage.php
+manager
 master
 mcp.yaml
 mcp.yml
@@ -939,6 +943,7 @@ phpinfo.php.bak
 pinfo.php
 prelogin.esp
 prod.decrypt.private.php
+prog.cgi
 proxy
 redirect.php
 requests
@@ -1164,6 +1169,7 @@ _wdt
 a.php
 about.js
 accessTokens.json
+account_mgr.cgi
 acme.json
 admin.cfm
 admin.html
@@ -1181,6 +1187,7 @@ application-production.properties
 application-production.yml
 application-staging.properties
 application-staging.yml
+apply
 autoload.php
 aws-bedrock.config
 aws-bedrock.env
@@ -1261,7 +1268,6 @@ go.sum
 google-ai.yml
 gql
 group_vars
-handler
 hibernate.cfg.xml
 home
 home.asp
@@ -1285,10 +1291,10 @@ key.json
 key.txt
 kubesec.yml
 latest
-latest_package
 lib
 local.properties
 local.yml
+localJob.php
 localstart.cgi
 localstart.html
 localstart.jsp
@@ -1351,6 +1357,7 @@ resolve
 runtime-config.js
 runtime~main.js
 s3.js
+sampler
 secret.env
 sendgrid.env.jpg
 sendgrid.yml
@@ -1360,6 +1367,7 @@ server-info
 server_info
 service-account-key.json
 service-worker.js
+setUsbUnload
 settings.gradle
 settings.xml
 settings.yml
@@ -1379,6 +1387,7 @@ test.php.bak
 testphp.php
 token
 upload.php
+user.cgi
 userfiles
 vault.json
 vcs
