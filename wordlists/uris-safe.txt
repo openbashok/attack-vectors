@@ -6,9 +6,9 @@ robots.txt
 .env.production
 .env.bak
 .env.local
-app/.env
 get
 ip.cypher.rest:443
+app/.env
 .env.save
 api/.env
 .aws/credentials
@@ -542,6 +542,7 @@ webpages/login.html
 wp-admin/.env
 wp-config.txt
 wp-content/uploads/
+xmlrpc.php
 .boto
 .env.prod.local
 .github/workflows/ci.yml
@@ -572,7 +573,6 @@ solr/admin/info/system
 static/admin/javascript/hetong.js
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
-xmlrpc.php
 .env.local.backup
 .gitignore
 .yarnrc.yml
@@ -4654,6 +4654,7 @@ cgi-bin/cstecgi.cgi
 cgi-bin/nas_sharing.cgi_user=messagebus_passwd=_cmd=15_system=aWQ=
 cgi-bin/network_tools
 cgi-bin/userLogin
+cgi-bin/webapi
 challenge_nonce=926f4ab286ff7a9835f624936948a7dc
 chart/values.yaml
 charts/values.yaml_v=18e6211fa9d09365

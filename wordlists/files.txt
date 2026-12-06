@@ -320,6 +320,7 @@ raw
 redlion
 socket.io
 wp-config.txt
+xmlrpc.php
 .env.prev
 .env.saved
 .env.temp
@@ -343,7 +344,6 @@ wlwmanifest.xml
 wp-admin
 wp-config.php.swp
 wp-json
-xmlrpc.php
 administrator
 ci.yml
 client

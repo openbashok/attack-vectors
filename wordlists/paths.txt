@@ -510,6 +510,7 @@ protected/.env
 raw
 socket.io/
 wp-config.txt
+xmlrpc.php
 .boto
 .env.prev
 .env.saved
@@ -544,7 +545,6 @@ webpages/login.html
 wp-admin/.env
 wp-config.php.swp
 wp-content/uploads/
-xmlrpc.php
 .env.prod.local
 .github/workflows/ci.yml
 actuator/heapdump
@@ -4402,6 +4402,7 @@ cgi-bin/cstecgi.cgi
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin
+cgi-bin/webapi
 challenge
 chart/values.yaml
 charts/values.yaml
