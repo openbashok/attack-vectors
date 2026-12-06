@@ -143,8 +143,8 @@ htdocs
 docker-compose.yaml
 debug.log
 main
-database.sql
 sitemap.xml
+database.sql
 aws.yml
 entries
 login.html
@@ -285,9 +285,9 @@ build
 root
 %00.env
 .env.template
+HNAP1
 RDWeb
 .env~
-HNAP1
 wp-json
 config.py
 testing
@@ -1194,6 +1194,7 @@ agc
 allversions
 alpha
 anaconda
+api.ipify.org:443
 api1
 apiv1
 app1-static
@@ -1505,7 +1506,6 @@ agent
 agora
 amplifyconfiguration.json
 angular
-api.ipify.org:443
 api_keys.env
 apiconfig.json
 apikey.txt

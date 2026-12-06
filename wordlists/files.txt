@@ -59,8 +59,8 @@ metadatauploader
 terraform.tfstate
 docker-compose.yaml
 debug.log
-database.sql
 sitemap.xml
+database.sql
 *
 aws.yml
 entries
@@ -158,8 +158,8 @@ version
 .npmrc
 %00.env
 .env.template
-.env~
 HNAP1
+.env~
 v1
 config.py
 .env.default
@@ -673,6 +673,7 @@ access.log
 active-coins
 admin.cgi
 allversions
+api.ipify.org:443
 app
 app_dev.php
 appsettings.Development.json
@@ -840,7 +841,6 @@ _phpinfo.php
 adminer
 adminpanel
 amplifyconfiguration.json
-api.ipify.org:443
 api_keys.env
 apiconfig.json
 apikey.txt

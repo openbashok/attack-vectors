@@ -55,8 +55,8 @@ html/.env
 secrets.json
 api/.git/config
 api/mcp
-storage/.env
 sitemap.xml
+storage/.env
 storage/logs/laravel.log
 _
 credentials.json
@@ -447,6 +447,7 @@ terraform.tfstate.backup
 web/.env.local
 .env.docker
 .env_old
+HNAP1/
 admin/login.asp
 auth.html
 compose/.env
@@ -458,7 +459,6 @@ var/www/.env
 .ftpconfig
 .netrc
 .yarnrc
-HNAP1/
 _layouts/15/error.aspx
 actuator/configprops
 app/config/.env
@@ -1084,6 +1084,7 @@ alpha/.env
 amplify/team-provider-info.json
 anaconda/.env
 ansible/.env
+api.ipify.org:443
 api/.env.bak
 api/.env.dev
 api/.env.dist
@@ -1536,7 +1537,6 @@ amplifyconfiguration.json
 angular/config.json
 ansible/vault.yml
 api-docs/
-api.ipify.org:443
 api/actuator/env
 api/graphql
 api/hyper.Index/config

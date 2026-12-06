@@ -56,10 +56,10 @@ docker-compose.yaml
 html/.env
 api/.git/config
 api/mcp
+sitemap.xml
 storage/.env
 storage/logs/laravel.log
 credentials.json
-sitemap.xml
 *
 .svn/entries
 env
@@ -441,6 +441,7 @@ web/.env.local
 .env.docker
 .env_old
 .netrc
+HNAP1/
 actuator/configprops
 admin/login.asp
 auth.html
@@ -455,7 +456,6 @@ var/www/.env
 .env_backup
 .ftpconfig
 .yarnrc
-HNAP1/
 _layouts/15/error.aspx
 adminer.php
 app/config/.env
