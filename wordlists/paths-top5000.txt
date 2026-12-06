@@ -84,8 +84,8 @@ appsettings.json
 db.sql
 aaa9
 htdocs/.env
-.env.php
 site.zip
+.env.php
 .env.dist
 .kube/config
 package.json

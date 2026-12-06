@@ -46,8 +46,8 @@ docker-compose.yml
 .gitlab-ci.yml
 wp-config.php
 database.yml
-secrets.yml
 settings.json
+secrets.yml
 credentials.json
 web
 sse
@@ -67,8 +67,8 @@ entries
 login.html
 .env.orig
 config.php.bak
-dump.sql
 site.zip
+dump.sql
 backup.sql
 db.sql
 appsettings.json
