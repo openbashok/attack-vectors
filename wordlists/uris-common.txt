@@ -260,8 +260,8 @@ config.php
 login.html
 .env_sample
 .env~
-Dr0v
 owa/auth/logon.aspx
+Dr0v
 .htpasswd
 configuration.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -839,6 +839,7 @@ www.tar.gz
 .envs
 .github/.env
 .gitlab-ci/.env
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
@@ -1049,7 +1050,6 @@ Api/.env
 App_Themes/Default/Images/favicon.ico
 Archipel/.env
 Assignment4/.env
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 CFIDE/componentutils/
 CHANGELOG.txt
 ClientApp/.env

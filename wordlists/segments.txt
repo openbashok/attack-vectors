@@ -190,8 +190,8 @@ download
 erp
 examples
 health
-web.config
 owa
+web.config
 secrets.env
 .docker
 .env.stage
@@ -301,12 +301,12 @@ json
 panel
 vpn
 configuration.php
+logon.aspx
 .htpasswd
 Dr0v
 Login
 backup.zip
 conf
-logon.aspx
 public_html
 settings.php
 wp-includes
@@ -935,10 +935,12 @@ wallet.dat
 .gitlab-ci
 .openai
 Auth
+Bin
 ContainerRegistry
 Datavase
 Final_Project
 PMA
+ScreenConnect.ClientSetup.msi
 _nuxt
 ai
 api-gateway
@@ -1162,7 +1164,6 @@ App_Themes
 AppsLocalLogin.jsp
 Archipel
 Assignment4
-Bin
 CFIDE
 CHANGELOG.txt
 Default
@@ -1178,7 +1179,6 @@ Nosto
 PTZOptics_powerby.png
 Passportjs
 Remote
-ScreenConnect.ClientSetup.msi
 Staging
 Tagging
 Telerik.Web.UI.WebResource.axd

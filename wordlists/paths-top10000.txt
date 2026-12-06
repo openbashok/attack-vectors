@@ -259,9 +259,9 @@ config.php
 login.html
 .env_sample
 .env~
+owa/auth/logon.aspx
 .htpasswd
 Dr0v
-owa/auth/logon.aspx
 .svn/wc.db
 configuration.php
 index.html
@@ -838,6 +838,7 @@ wp-json/
 .envs
 .github/.env
 .gitlab-ci/.env
+Bin/ScreenConnect.ClientSetup.msi
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
@@ -1064,7 +1065,6 @@ Api/.env
 App_Themes/Default/Images/favicon.ico
 Archipel/.env
 Assignment4/.env
-Bin/ScreenConnect.ClientSetup.msi
 CFIDE/componentutils/
 CHANGELOG.txt
 ClientApp/.env

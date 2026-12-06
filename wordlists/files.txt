@@ -166,11 +166,11 @@ config.py
 database.php
 .env_sample
 configuration.php
+logon.aspx
 .htpasswd
 Dr0v
 backup.zip
 json
-logon.aspx
 settings.php
 wc.db
 wp-config.php.save
@@ -534,6 +534,7 @@ wallet.dat
 .env_copy
 .envs
 Auth
+ScreenConnect.ClientSetup.msi
 api_key.txt
 application.yaml
 aws-exports.js
@@ -669,7 +670,6 @@ Login.htm
 NewWindow_2_all.js
 PTZOptics_powerby.png
 Remote
-ScreenConnect.ClientSetup.msi
 Telerik.Web.UI.WebResource.axd
 UI_String.js
 access.log

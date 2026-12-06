@@ -259,9 +259,9 @@ config.php
 login.html
 .env_sample
 .env~
+owa/auth/logon.aspx
 .htpasswd
 Dr0v
-owa/auth/logon.aspx
 .svn/wc.db
 configuration.php
 index.html
@@ -838,6 +838,7 @@ wp-json/
 .envs
 .github/.env
 .gitlab-ci/.env
+Bin/ScreenConnect.ClientSetup.msi
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
@@ -997,4 +998,3 @@ service_account.json
 stats/.env
 symfony/.env
 template/.env
-terraform/.env
