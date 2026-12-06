@@ -192,9 +192,9 @@ login.cgi
 wp-config.php~
 .env.secret
 about
+sdk
 app.php
 index
-sdk
 .s3cfg
 api.ipinfo.io:443
 files
@@ -224,10 +224,10 @@ auth
 backup.tar.gz
 id_ed25519
 register
+microsoft.exchange.ediscovery.exporttool.application
 autodiscover.json
 downloads
 id_dsa
-microsoft.exchange.ediscovery.exporttool.application
 wp-login.php
 .boto
 .env.2
