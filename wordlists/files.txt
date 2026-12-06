@@ -150,10 +150,10 @@ twilio.env
 .env.uat
 logon.html
 wp-config.php.old
+version
 .env.preprod
 id_rsa
 sftp.json
-version
 .env.staging.local
 .npmrc
 %00.env
@@ -206,12 +206,12 @@ ws
 .env.test.local
 .env.txt
 .travis.yml
+RDWeb
 auth
 db.php
 hello.world
 master.key
 test.hello
-RDWeb
 pub
 sftp-config.json
 wp-config.php.orig
@@ -242,6 +242,8 @@ openapi.json
 secrets.py
 admin-ajax.php
 composer.json
+diag_Form
+formLogin
 service-account.json
 www.zip
 .env.yml
@@ -250,8 +252,6 @@ abc8
 auth.json
 composer.lock
 config.yaml
-diag_Form
-formLogin
 main.js
 terraform.tfstate.backup
 terraform.tfvars
@@ -401,6 +401,7 @@ wp-config.php.gz
 .git
 .gitmodules
 .npmrc._default
+Pages
 _catalog
 adminer.sql
 airflow.cfg
@@ -436,7 +437,6 @@ HostCheckerInstaller.osx
 Login.aspx
 Login.jsp
 Login.xhtml
-Pages
 Panels.txt
 RASHTML5Gateway
 WebServers.xml
