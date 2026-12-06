@@ -32,8 +32,8 @@ src/.env
 .git/HEAD
 web/.env
 frontend/.env
-public/.env
 mcp
+public/.env
 wp-config.php
 _profiler/phpinfo
 .well-known/security.txt
@@ -49,11 +49,11 @@ core/.env
 .env.testing
 developmentserver/metadatauploader
 prod/.env
+sitemap.xml
 test.php
 docker-compose.yaml
 html/.env
 secrets.json
-sitemap.xml
 api/.git/config
 api/mcp
 storage/.env

@@ -54,12 +54,12 @@ secrets.json
 sse
 .env.testing
 application.yml
-test.php
 metadatauploader
+test.php
 terraform.tfstate
 docker-compose.yaml
-debug.log
 sitemap.xml
+debug.log
 database.sql
 *
 aws.yml

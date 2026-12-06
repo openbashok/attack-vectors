@@ -48,13 +48,13 @@ sse
 config.js
 security.txt
 .env.testing
-test.php
 developmentserver/metadatauploader
+test.php
 prod/.env
 secrets.json
 docker-compose.yaml
-html/.env
 sitemap.xml
+html/.env
 api/.git/config
 api/mcp
 storage/.env
