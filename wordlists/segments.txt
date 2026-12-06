@@ -117,8 +117,8 @@ shared
 site
 blog
 administrator
-media
 geoserver
+media
 settings
 compose
 home
@@ -287,8 +287,8 @@ root
 .env.template
 RDWeb
 .env~
-wp-json
 HNAP1
+wp-json
 config.py
 testing
 .env.default

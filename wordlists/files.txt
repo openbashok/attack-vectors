@@ -159,8 +159,8 @@ version
 %00.env
 .env.template
 .env~
-v1
 HNAP1
+v1
 config.py
 .env.default
 database.php

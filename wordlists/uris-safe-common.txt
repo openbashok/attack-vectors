@@ -61,8 +61,8 @@ storage/logs/laravel.log
 _
 credentials.json
 env
-.svn/entries
 geoserver/web/
+.svn/entries
 old/.env
 .env.orig
 config.php.bak
@@ -458,6 +458,7 @@ var/www/.env
 .ftpconfig
 .netrc
 .yarnrc
+HNAP1/
 _layouts/15/error.aspx
 actuator/configprops
 app/config/.env
@@ -481,7 +482,6 @@ wsman
 .dockerenv
 .env.bak_
 .env.old_
-HNAP1/
 adminer.php
 backups/.env
 cgi-bin/authLogin.cgi

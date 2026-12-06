@@ -63,10 +63,10 @@ sitemap.xml
 *
 .svn/entries
 env
+geoserver/web/
 .env.orig
 config.php.bak
 database.sql
-geoserver/web/
 old/.env
 settings.py
 client/.env
@@ -455,6 +455,7 @@ var/www/.env
 .env_backup
 .ftpconfig
 .yarnrc
+HNAP1/
 _layouts/15/error.aspx
 adminer.php
 app/config/.env
@@ -484,7 +485,6 @@ wsman
 .env.old~
 .github/workflows/deploy.yml
 .ssh/config
-HNAP1/
 cgi-bin/authLogin.cgi
 client/.env.local
 credentials.py
