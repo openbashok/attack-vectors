@@ -57,9 +57,9 @@ storage
 .env.prod
 secrets.yaml
 assets
-.env.old
 get
 ip.cypher.rest:443
+.env.old
 demo
 info
 lib
@@ -338,6 +338,7 @@ modules
 register
 sdk
 sites
+solr
 containers
 includes
 login.cgi
@@ -348,7 +349,6 @@ wp-config.php~
 config.inc.php
 livewire
 mysql
-solr
 .env.secret
 drupal
 etc
@@ -600,6 +600,7 @@ azure
 batch
 bins
 bootstrap
+cores
 ews
 exchange.asmx
 gcloud
@@ -630,7 +631,6 @@ b
 ci.yml
 config.inc.php.bak
 config.php.save
-cores
 db.sql.gz
 dbadmin
 deployment.yaml

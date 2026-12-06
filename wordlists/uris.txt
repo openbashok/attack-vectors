@@ -537,6 +537,8 @@ logon/LogonPoint/index.html
 manager/text/list
 myapp/settings.py
 php/.env
+solr/admin/cores?action=STATUS&wt=json
+solr/admin/info/system
 v1/models
 webpages/login.html
 wp-admin/.env
@@ -568,8 +570,6 @@ production/.env
 root/.aws/credentials
 showLogin.cc
 sites/all/libraries/mailchimp/.env
-solr/admin/cores?action=STATUS&wt=json
-solr/admin/info/system
 static/admin/javascript/hetong.js
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
