@@ -2,8 +2,8 @@
 favicon.ico
 SDK/webLanguage
 .git/config
-index.php
 robots.txt
+index.php
 .env.production
 .env.bak
 .env.local
@@ -52,8 +52,8 @@ developmentserver/metadatauploader
 test.php
 prod/.env
 secrets.json
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 api/mcp
 html/.env
 api/.git/config

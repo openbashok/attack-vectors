@@ -140,8 +140,8 @@ images
 terraform.tfstate
 boaform
 htdocs
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 debug.log
 main
 database.sql
