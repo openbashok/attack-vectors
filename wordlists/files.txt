@@ -50,8 +50,8 @@ secrets.yml
 settings.json
 credentials.json
 web
-secrets.json
 sse
+secrets.json
 .env.testing
 application.yml
 metadatauploader
@@ -148,8 +148,8 @@ twilio.env
 .env.sample
 .env.swp
 .env.uat
-wp-config.php.old
 logon.html
+wp-config.php.old
 .env.preprod
 id_rsa
 sftp.json
@@ -185,8 +185,8 @@ swagger.json
 %252eenv
 Jenkinsfile
 aws.json
-about
 login.cgi
+about
 sdk
 wp-config.php~
 .%65%6e%76
