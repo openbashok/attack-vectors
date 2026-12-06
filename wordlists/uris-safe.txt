@@ -41,9 +41,9 @@ server/.env
 admin/.env
 mcp/
 site/.env
+sse
 www/.env
 security.txt
-sse
 config.js
 core/.env
 .env.testing
@@ -54,8 +54,8 @@ docker-compose.yaml
 html/.env
 secrets.json
 api/.git/config
-storage/.env
 api/mcp
+storage/.env
 sitemap.xml
 storage/logs/laravel.log
 credentials.json
@@ -260,10 +260,10 @@ config.php
 login.html
 .env_sample
 .env_
+owa/auth/logon.aspx
 .htpasswd
 Dr0v
 configuration.php
-owa/auth/logon.aspx
 .svn/wc.db
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 version
@@ -2271,6 +2271,7 @@ BACKEND/.env
 BE/.env
 BackEnd/.env
 Be/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 CMSPages/Staging/SyncServer.asmx
 CORE/.env
 CodeGolf.Web/ClientApp/.env

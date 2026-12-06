@@ -187,12 +187,12 @@ parameters.yml
 store
 health
 open
+owa
 .docker
 .env.stage
 download
 erp
 fixtures
-owa
 web.config
 remote
 secrets.env
@@ -305,13 +305,13 @@ configuration.php
 Login
 backup.zip
 conf
+logon.aspx
 public_html
 settings.php
 wp-includes
 Dr0v
 LogonPoint
 logon
-logon.aspx
 wc.db
 wp-config.php.save
 .env.ci
@@ -2020,6 +2020,7 @@ BACKEND
 BE
 BackEnd
 Be
+Bin
 CMSPages
 CORE
 CodeGolf.Web
@@ -2056,6 +2057,7 @@ Production
 Pulumi.yaml
 RPC2_Login
 RSC
+ScreenConnect.ClientSetup.msi
 Search.cgi
 Serve_time_server
 Server_with_db
