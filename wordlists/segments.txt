@@ -66,9 +66,9 @@ lib
 env
 default
 backup
+index.html
 staging
 docker
-index.html
 .env.backup
 .env.test
 laravel.log
@@ -147,10 +147,10 @@ main
 sitemap.xml
 aws.yml
 entries
+login.html
 .env.orig
 config.php.bak
 local
-login.html
 shop
 .vscode
 dump.sql
@@ -194,9 +194,9 @@ erp
 fixtures
 owa
 web.config
+remote
 secrets.env
 v3
-remote
 update
 env.json
 k8s
@@ -220,9 +220,9 @@ aws.env
 config.dev.php
 google-services.json
 library
+login.jsp
 platform
 sh
-login.jsp
 dana-na
 kubernetes
 server.js
@@ -250,6 +250,7 @@ wp-config.php.backup
 client_secrets.json
 config.ini
 crossdomain.xml
+login.asp
 rest
 sandbox
 .bedrock
@@ -261,7 +262,6 @@ database.config
 env.example
 facturacion
 infos
-login.asp
 php_error.log
 php_errors.log
 pos
@@ -273,9 +273,9 @@ twilio.env
 version
 wp-config.php.old
 +CSCOE+
+logon.html
 .env.preprod
 id_rsa
-logon.html
 sftp.json
 .env.staging.local
 users
@@ -315,6 +315,7 @@ logon.aspx
 wc.db
 wp-config.php.save
 .env.ci
+account
 config.yml
 packages
 production
@@ -322,7 +323,6 @@ welcome.cgi
 .env.config
 .env.dev.local
 .htaccess
-account
 autodiscover
 plugins
 swagger.json
@@ -332,11 +332,12 @@ about
 adminformLogout
 aws.json
 console
+manage
 register
 sites
 containers
 includes
-manage
+login.cgi
 modules
 pub
 wp-config.php~
@@ -344,7 +345,6 @@ wp-config.php~
 .git-credentials
 config.inc.php
 livewire
-login.cgi
 manager
 mysql
 sdk
@@ -356,14 +356,15 @@ etc
 V2
 app.php
 index
+login.htm
 LICENSE
 api.ipinfo.io:443
 icanhazip.com:443
-login.htm
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 workspace
 .env.sandbox
 configuration
+doc
 $(pwd)
 .env.test.local
 .env.txt
@@ -371,7 +372,6 @@ $(pwd)
 bdd
 current
 db.php
-doc
 downloads
 hello.world
 master.key
@@ -644,6 +644,7 @@ index.cgi
 liveliness
 local.py
 manifest
+metrics
 nodeapi
 rdx
 rdx_en.json.gz
@@ -667,7 +668,6 @@ inc
 include
 install
 management
-metrics
 node_modules
 openai.json
 php_info.php
