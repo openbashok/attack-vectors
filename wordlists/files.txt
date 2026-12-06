@@ -56,8 +56,8 @@ secrets.json
 application.yml
 metadatauploader
 test.php
-terraform.tfstate
 sitemap.xml
+terraform.tfstate
 docker-compose.yaml
 debug.log
 database.sql
@@ -119,12 +119,12 @@ requirements.txt
 %2eenv
 .env.development.local
 .env.save.1
+health
 logs
 wp-config.php.backup
 client_secrets.json
 config.ini
 crossdomain.xml
-health
 login.asp
 beta
 claude.env
@@ -1145,6 +1145,7 @@ wp-config.php-backup
 5.js
 9
 Accounts
+Configuration
 Default.aspx
 Gemfile
 GetPhpInfo.php
