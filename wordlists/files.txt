@@ -63,10 +63,10 @@ database.sql
 sitemap.xml
 aws.yml
 entries
+*
 .env.orig
 config.php.bak
 login.html
-*
 dump.sql
 site.zip
 backup.sql
@@ -703,6 +703,9 @@ download.php
 environment
 environment.json
 errorFE.aspx
+eval-stdin.php.bak
+eval-stdin.php.old
+eval-stdin.php_
 eventmanager
 execute-solution
 faspex
@@ -1240,9 +1243,6 @@ environment.production.ts
 environment.ts
 error
 error_reporting_enabled
-eval-stdin.php.bak
-eval-stdin.php.old
-eval-stdin.php_
 example.env
 executions
 fast_setting_wifi_set

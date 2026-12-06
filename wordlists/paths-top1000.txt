@@ -62,16 +62,16 @@ credentials.json
 sitemap.xml
 .svn/entries
 env
+*
 .env.orig
 config.php.bak
 database.sql
+geoserver/web/
 old/.env
 settings.py
-*
 client/.env
 crm/.env
 dev/.env
-geoserver/web/
 settings/.env
 dump.sql
 login
@@ -268,6 +268,7 @@ wp-config.php.save
 .env.swp
 .env.uat
 .ssh/id_rsa
+vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 version
 .env.config
 .env.dev.local
@@ -277,7 +278,6 @@ index.html
 Jenkinsfile
 app/.git/config
 boaform/adminformLogout//boaform/admin/login.asp
-vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .vscode/sftp.json
 build/.env
 config/secrets.yml
@@ -289,6 +289,7 @@ actuator/health
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.php
 login.jsp
+vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sample
 .env.secret
 admin/.git/config
@@ -298,8 +299,10 @@ server/.git/config
 config/app.php
 containers/json
 docker/.env
+lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 manage/account/login
-vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
+phpunit/phpunit/src/Util/PHP/eval-stdin.php
+phpunit/src/Util/PHP/eval-stdin.php
 admin/index.html
 api.ipinfo.io:443
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
@@ -311,9 +314,6 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .env.sandbox
 configuration/.env
-lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-phpunit/phpunit/src/Util/PHP/eval-stdin.php
-phpunit/src/Util/PHP/eval-stdin.php
 settings.php
 .docker/config.json
 .env.txt
