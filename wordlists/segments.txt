@@ -5,9 +5,9 @@ api
 .git
 src
 eval-stdin.php
+favicon.ico
 PHP
 Util
-favicon.ico
 vendor
 index.php
 admin
@@ -60,9 +60,9 @@ secrets.yaml
 get
 ip.cypher.rest:443
 .env.old
+info
 demo
 env
-info
 lib
 backup
 default
@@ -103,9 +103,9 @@ tmp
 apps
 portal
 prod
+system
 temp
 .gitlab-ci.yml
-system
 settings.json
 old
 actuator
@@ -135,9 +135,9 @@ home
 secrets.json
 new
 application.yml
+sitemap.xml
 compose
 database.sql
-sitemap.xml
 test.php
 .env.testing
 terraform.tfstate
@@ -321,6 +321,7 @@ packages
 production
 public_html
 settings.php
+solr
 wp-includes
 .env.dev.local
 LogonPoint
@@ -331,7 +332,6 @@ logon
 about
 mysql
 sites
-solr
 welcome.cgi
 .env.config
 .htaccess
@@ -571,6 +571,7 @@ WebInterface
 all
 authLogin.cgi
 bootstrap
+cores
 credentials.py
 db.sqlite
 db.sqlite3
@@ -595,7 +596,6 @@ bedrock
 cgi-mod
 ci.yml
 config.php.save
-cores
 db.sql.gz
 deployment
 deployment.yaml
@@ -1044,6 +1044,7 @@ controllers
 db.py
 development.log
 django_project_path
+dns-query
 engine
 env.env
 errors
@@ -1385,10 +1386,10 @@ developerslv
 device.rsp
 directories
 dniapi
-dns-query
 docker-compose.production.yml
 docker-node-mongo-redis
 dockers
+doh
 download.php
 drupal-test
 dump.bak
@@ -1516,6 +1517,7 @@ react-app
 redfish
 release
 repos
+resolve
 rm-logo_small.png
 robomongo.json
 robots
@@ -2648,7 +2650,6 @@ document
 documentation
 documents
 dodoswap-client
-doh
 domain
 domcfg.nsf
 dotenv-files
@@ -3050,7 +3051,6 @@ reminder.sh
 renderer
 repository
 requirements
-resolve
 resourcesync
 restapi
 rollup.config.js

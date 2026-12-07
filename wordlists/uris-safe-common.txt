@@ -45,8 +45,8 @@ security.txt
 config.js
 site/.env
 www/.env
-core/.env
 sitemap.xml
+core/.env
 .env.testing
 test.php
 api/mcp
@@ -501,6 +501,8 @@ current/.env
 druid/index.html
 index.php
 php/.env
+solr/admin/cores_action=STATUS_wt=json
+solr/admin/info/system
 vpn/index.html
 wp-config.old
 .env.new
@@ -523,8 +525,6 @@ protected/.env
 raw
 remote/login_lang=en
 socket.io/_EIO=4_transport=websocket
-solr/admin/cores_action=STATUS_wt=json
-solr/admin/info/system
 wp-content/debug.log
 xmlrpc.php
 .env.prev
@@ -1764,6 +1764,7 @@ delivery/.env
 demo-app/.env
 deploy.json
 devops/.env
+dns-query
 doc/page/login.asp
 docker-compose/platform/.env
 docker-elk/.env

@@ -56,8 +56,8 @@ debug.log
 error.log
 secrets.json
 application.yml
-database.sql
 sitemap.xml
+database.sql
 test.php
 .env.testing
 terraform.tfstate
@@ -305,6 +305,7 @@ models
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
 sslvpn-portal
+system
 tmindex.html
 uploads
 webui
@@ -316,11 +317,11 @@ x.js
 .env.www
 .pypirc
 authLogin.cgi
+cores
 credentials.py
 db.sqlite
 db.sqlite3
 php.php
-system
 wp-config.old
 xmlrpc.php
 .env.new
@@ -332,7 +333,6 @@ ReportServer
 application-prod.yml
 ci.yml
 config.php.save
-cores
 db.sql.gz
 deployment.yaml
 env.txt
@@ -610,6 +610,7 @@ configs.json
 configuration.yml
 db.py
 development.log
+dns-query
 download
 env.env
 gcp.json
@@ -795,8 +796,8 @@ database.sql.gz
 db
 db_backup.sql
 device.rsp
-dns-query
 docker-compose.production.yml
+doh
 download.php
 dump.bak
 dump.tar.gz
@@ -870,6 +871,7 @@ pods
 properties.ini
 pubspec.yaml
 redirect
+resolve
 rm-logo_small.png
 robomongo.json
 runtime-config.js
@@ -1557,7 +1559,6 @@ docker-compose.dev.yml
 docker-compose.env
 docker-compose.staging.yml
 docker.yml
-doh
 domcfg.nsf
 downloader.log
 dump.7z
@@ -1782,7 +1783,6 @@ refs
 release.yaml
 release.yml
 reminder.sh
-resolve
 rollup.config.js
 rsync.sh
 run.sh

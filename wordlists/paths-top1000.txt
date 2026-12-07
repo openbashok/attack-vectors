@@ -497,6 +497,8 @@ credentials.py
 current/.env
 druid/index.html
 php/.env
+solr/admin/cores
+solr/admin/info/system
 vpn/index.html
 wp-config.old
 wp-content/debug.log
@@ -523,8 +525,6 @@ portal/redlion
 protected/.env
 raw
 socket.io/
-solr/admin/cores
-solr/admin/info/system
 wp-config.txt
 .boto
 .env.prev
@@ -901,6 +901,7 @@ debug
 deployment/.env
 dev/.env.local
 django/.env
+dns-query
 email/verify
 engine/.env
 fedex/.env
@@ -997,4 +998,3 @@ config/databases.yml
 config/env.js
 config/filesystems.php
 config/openai.json
-config/production.json

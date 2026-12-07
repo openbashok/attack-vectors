@@ -497,6 +497,8 @@ credentials.py
 current/.env
 druid/index.html
 php/.env
+solr/admin/cores
+solr/admin/info/system
 vpn/index.html
 wp-config.old
 wp-content/debug.log
@@ -523,8 +525,6 @@ portal/redlion
 protected/.env
 raw
 socket.io/
-solr/admin/cores
-solr/admin/info/system
 wp-config.txt
 .boto
 .env.prev
@@ -901,6 +901,7 @@ debug
 deployment/.env
 dev/.env.local
 django/.env
+dns-query
 email/verify
 engine/.env
 fedex/.env
@@ -1284,9 +1285,9 @@ device.rsp
 directories/.env
 django_project_path/.env
 dniapi/userInfos
-dns-query
 docker-compose.production.yml
 docker-node-mongo-redis/.env
+doh
 dump.tar.gz
 ecommerce/.env
 elmah.axd
@@ -1420,6 +1421,7 @@ r-seenet/index.php
 rails/.env
 release/.env
 repos/.env
+resolve
 robots/.env
 root/.boto
 routes
@@ -3441,7 +3443,6 @@ docker/postgres/.env
 docs/.env.example
 document/.env
 dodoswap-client/.env
-doh
 domcfg.nsf
 download
 download.php
@@ -4109,7 +4110,6 @@ reminder.sh
 remote/.env
 repository/.env
 requirements/requirements.txt
-resolve
 resources/docker/.env
 resources/docker/mysql/.env
 resources/docker/phpmyadmin/.env
