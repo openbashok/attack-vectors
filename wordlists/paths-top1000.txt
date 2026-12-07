@@ -13,10 +13,10 @@ app/.env
 .env.save
 .aws/credentials
 api/.env
-.env.dev
 .env.old
-.env.prod
 config/.env
+.env.dev
+.env.prod
 phpinfo.php
 config.json
 .env.backup
@@ -27,8 +27,8 @@ backend/.env
 laravel/.env
 docker-compose.yml
 .env.development
-.gitlab-ci.yml
 info.php
+.gitlab-ci.yml
 .git/HEAD
 mcp
 public/.env
@@ -177,12 +177,12 @@ favicon.ico/
 server.js
 back/.env
 data/.env
+phpinfo
 requirements.txt
 services/.env
 bak/.env
 beta/.env
 download/.env
-phpinfo
 saas/.env
 temp/.env
 tmp/.env
@@ -497,6 +497,7 @@ config.yml
 credentials.py
 current/.env
 druid/index.html
+php.php
 php/.env
 solr/admin/cores
 solr/admin/info/system
@@ -521,7 +522,8 @@ django/settings.py
 env.txt
 env/.env
 frontend/.env.local
-php.php
+i.php
+php_info.php
 portal/redlion
 protected/.env
 raw
@@ -545,14 +547,12 @@ docker/compose/withRedis/.env
 ews/exchange.asmx
 graphql
 hudson
-i.php
 id_rsa
 livewire/update
 logon/LogonPoint/index.html
 mailer/.env
 manager/text/list
 myapp/settings.py
-php_info.php
 private/.env
 v1/models
 wp-admin/.env
@@ -772,6 +772,7 @@ new/.env.production
 next.config.js
 php/login.php
 php/ztp_gate.php/.js.map
+pi.php
 portal/webclient/index.html
 private.key
 psnlink/.env
@@ -803,6 +804,7 @@ RDWeb/Pages/
 RDWeb/Pages/en-US/login.aspx
 __tests__/test-become/.env
 admin.php
+admin/info.php
 api/.env.staging
 api/config
 app/.env.example
@@ -838,7 +840,7 @@ mysql.php
 node_modules/.env
 parameters.yml
 password/reset
-pi.php
+phpversion.php
 proc/self/environ
 public/.env.local
 public/.env.production
@@ -869,8 +871,8 @@ wp-json/
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/info.php
 admin/login/livewire/update
+admin/phpinfo.php
 api/.env.example
 api/config.json
 api/health
@@ -924,7 +926,7 @@ manager
 master/.env
 onboarding
 php-info.php
-phpversion.php
+pinfo.php
 pom.xml
 private.pem
 product/.env.staging
@@ -968,7 +970,6 @@ __ENV.js
 _netrc
 _profiler/phpinfo.php
 access.log
-admin/phpinfo.php
 ai/site-profile.json
 angular/config.json
 api/client/update
@@ -984,6 +985,7 @@ app/.env.dist
 app/.env.sample
 app/.env.save
 app/.env.staging
+app/phpinfo.php
 auth/config.json
 authorized_keys
 aws/config.json
@@ -996,5 +998,3 @@ cert.pem
 checkout/.env
 cloud/.env
 cloud/config.json
-components/.env
-conf.json

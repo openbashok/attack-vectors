@@ -13,10 +13,10 @@ app/.env
 .env.save
 .aws/credentials
 api/.env
-.env.dev
 .env.old
-.env.prod
 config/.env
+.env.dev
+.env.prod
 phpinfo.php
 config.json
 .env.backup
@@ -27,8 +27,8 @@ backend/.env
 laravel/.env
 docker-compose.yml
 .env.development
-.gitlab-ci.yml
 info.php
+.gitlab-ci.yml
 .git/HEAD
 mcp
 public/.env
@@ -177,12 +177,12 @@ favicon.ico/
 server.js
 back/.env
 data/.env
+phpinfo
 requirements.txt
 services/.env
 bak/.env
 beta/.env
 download/.env
-phpinfo
 saas/.env
 temp/.env
 tmp/.env
@@ -497,6 +497,7 @@ config.yml
 credentials.py
 current/.env
 druid/index.html
+php.php
 php/.env
 solr/admin/cores
 solr/admin/info/system
@@ -521,7 +522,8 @@ django/settings.py
 env.txt
 env/.env
 frontend/.env.local
-php.php
+i.php
+php_info.php
 portal/redlion
 protected/.env
 raw
@@ -545,14 +547,12 @@ docker/compose/withRedis/.env
 ews/exchange.asmx
 graphql
 hudson
-i.php
 id_rsa
 livewire/update
 logon/LogonPoint/index.html
 mailer/.env
 manager/text/list
 myapp/settings.py
-php_info.php
 private/.env
 v1/models
 wp-admin/.env
@@ -772,6 +772,7 @@ new/.env.production
 next.config.js
 php/login.php
 php/ztp_gate.php/.js.map
+pi.php
 portal/webclient/index.html
 private.key
 psnlink/.env
@@ -803,6 +804,7 @@ RDWeb/Pages/
 RDWeb/Pages/en-US/login.aspx
 __tests__/test-become/.env
 admin.php
+admin/info.php
 api/.env.staging
 api/config
 app/.env.example
@@ -838,7 +840,7 @@ mysql.php
 node_modules/.env
 parameters.yml
 password/reset
-pi.php
+phpversion.php
 proc/self/environ
 public/.env.local
 public/.env.production
@@ -869,8 +871,8 @@ wp-json/
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/info.php
 admin/login/livewire/update
+admin/phpinfo.php
 api/.env.example
 api/config.json
 api/health
@@ -924,7 +926,7 @@ manager
 master/.env
 onboarding
 php-info.php
-phpversion.php
+pinfo.php
 pom.xml
 private.pem
 product/.env.staging
@@ -968,7 +970,6 @@ __ENV.js
 _netrc
 _profiler/phpinfo.php
 access.log
-admin/phpinfo.php
 ai/site-profile.json
 angular/config.json
 api/client/update
@@ -984,6 +985,7 @@ app/.env.dist
 app/.env.sample
 app/.env.save
 app/.env.staging
+app/phpinfo.php
 auth/config.json
 authorized_keys
 aws/config.json
@@ -1049,7 +1051,6 @@ openapi.yaml
 p.php
 packages/.env
 phpmyadmin/config.inc.php
-pinfo.php
 portal/
 public/.env.bak
 public/.env.dev
@@ -1064,6 +1065,8 @@ s3/config.json
 secret/.env
 secret/config.json
 secrets/config.json
+server-info.php
+server.php
 service-account-credentials.json
 service_account.json
 stats/.env
@@ -1181,6 +1184,7 @@ api/.env.save
 api/active-coins
 api/docs
 api/graphql
+api/phpinfo.php
 api/shared/.env
 api/shared/config.env
 api/v1.0/environment
@@ -1198,7 +1202,6 @@ app/amplify.yaml
 app/amplify.yml
 app/code/community/Nosto/Tagging/.env
 app/frontend/.env
-app/phpinfo.php
 app/terraform.tfstate
 app1-static/.env
 app2-static/.env
@@ -1246,6 +1249,7 @@ cdw-backend/.env
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
 cgi-bin/info.cgi
 cgi-bin/param.cgi
+cgi-bin/phpinfo.php
 cgi-mod/header_logo.cgi
 ch6-mytodo/.env
 ch8b-mytodo/.env
@@ -1278,6 +1282,7 @@ dashboard/favicon.ico
 database.sql.gz
 db/.env
 db_backup.sql
+debug/phpinfo.php
 demo/.env.local
 demo/.env.production
 demo/.env.staging
@@ -1443,8 +1448,6 @@ sample.env
 samples/docker/deploymentscripts/.env
 scripts/fvt/.env
 serve-browserbench/.env
-server-info.php
-server.php
 server/.env.staging
 server/config/.env
 service/.env.local
@@ -1654,7 +1657,6 @@ api-docs/
 api/actuator/env
 api/hyper.Index/config
 api/login
-api/phpinfo.php
 api/route
 api/sonicos/is-sslvpn-enabled
 api/swagger-ui.html
@@ -1704,6 +1706,7 @@ babel-plugin-dotenv/test/fixtures/prod-env/.env
 backend/.aws/credentials
 backend/.env.example
 backend/config/.env
+backend/phpinfo.php
 backup.7z
 bedrock.config
 bedrock.json
@@ -1718,7 +1721,6 @@ buildspec.yml
 cardea/backend/.env
 cdn/.env
 cgi-bin/account_mgr.cgi
-cgi-bin/phpinfo.php
 ch2-mytodo/.env
 ch8-mytodo/.env
 ch8a-mytodo/.env
@@ -1789,7 +1791,6 @@ db/webdb/index.php
 db/websql/index.php
 dbadmin/index.php
 debug/default/view.html
-debug/phpinfo.php
 default.asp
 default/.env
 delivery/.env
@@ -1915,6 +1916,7 @@ nginx.conf
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 old/
+old/phpinfo.php
 onvif/device_service
 op/1_md/1/1/1/1/9
 openai.config
@@ -1927,6 +1929,7 @@ pages/.env
 pbxapi/authenticate
 php-my-admin/index.php
 php-myadmin/index.php
+php/info.php
 phpMyAdmin-3/index.php
 phpMyAdmin-4.9.10-all-languages/index.php
 phpMyAdmin-4.9.7/index.php
@@ -3038,7 +3041,6 @@ backend/admin/.env
 backend/app/.env
 backend/config.env
 backend/config.json
-backend/phpinfo.php
 backendfinaltest/.env
 backup.sh
 backup/.env.bak
@@ -3155,6 +3157,7 @@ ch7a-mytodo/.env
 challenge
 challenges/.env
 chat-client/.env
+check.php
 ci-cd/.env
 ci/phpci.yml
 ckeditor/.travis.yml
@@ -3950,7 +3953,6 @@ old/.env.bak
 old/.env.dev
 old/.env.dist
 old/config.env
-old/phpinfo.php
 old_phpinfo.php
 oldsanta/.env
 opcache-status/opcache.php
@@ -4009,10 +4011,10 @@ php.php5
 php.php7
 php/ViewUserInfo.php
 php/info%252ephp
-php/info.php
 php/model/sql.php
 php2.php
 php8.php
+php_version.php
 phpci.yml
 phpcs.xml
 phpi.php
@@ -4020,6 +4022,7 @@ phpinfo.old
 phpinfo1.php
 phpinfo2.php
 phpmyadmin.php
+phpmyadmin/phpinfo.php
 phpspec.yml
 phpstan.neon
 phpunit.xml
@@ -4626,6 +4629,7 @@ winscp.ini
 wordpress/.git/config
 wordpress/wp-json/batch/v1
 worker/.env
+wp-admin/phpinfo.php
 wp-app.log
 wp-cli.yml
 wp-config.php.original
@@ -5403,7 +5407,6 @@ cgi-bin/webapi
 chart/values.yaml
 charts/values.yaml
 chatbot/.env
-check.php
 ci.zip
 ci/%252eenv
 claude-config.json
@@ -6024,12 +6027,10 @@ perplexity/.env
 photo/webapi/query.php
 php%252ephp
 php/phpinfo.php
-php_version.php
 phpinf.php
 phpinfo.php.txt
 phpinfo.php3
 phpmyadmin/
-phpmyadmin/phpinfo.php
 pipeline.zip
 platform/%2eenv
 playground
@@ -6424,7 +6425,6 @@ workflow/%2eenv
 workflow/.env
 workplace/
 wp-admin.zip
-wp-admin/phpinfo.php
 wp-config
 wp-config-sample.php
 wp-config.orig

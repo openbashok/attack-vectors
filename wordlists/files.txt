@@ -17,9 +17,9 @@ mcp
 robots.txt
 login
 credentials
+phpinfo.php
 .env.dist
 config.env
-phpinfo.php
 config.php
 security.txt
 .env.save
@@ -27,8 +27,8 @@ get
 ip.cypher.rest:443
 secrets.yaml
 .env.prod
-test
 .env.old
+test
 index.html
 laravel.log
 .env.backup
@@ -38,8 +38,8 @@ settings.py
 HEAD
 config.js
 info
-.env.local.php
 info.php
+.env.local.php
 auth.json
 view
 env
@@ -57,14 +57,14 @@ debug.log
 error.log
 secrets.json
 application.yml
-database.sql
 test.php
+database.sql
 .env.testing
 terraform.tfstate
 metadatauploader
 docker-compose.yaml
-dump.sql
 *
+dump.sql
 backup.sql
 config.php.bak
 aws.yml
@@ -305,6 +305,7 @@ login.esp
 models
 nc_gina_ver.txt
 pentest_proof_6c9f30.php
+php.php
 sslvpn-portal
 system
 tmindex.html
@@ -322,7 +323,6 @@ cores
 credentials.py
 db.sqlite
 db.sqlite3
-php.php
 wp-config.old
 xmlrpc.php
 .env.new
@@ -338,7 +338,9 @@ db.sql.gz
 deployment.yaml
 env.txt
 environ
+i.php
 index.jsp
+php_info.php
 production.db
 properties
 raw
@@ -359,9 +361,7 @@ _profiler
 autodiscover.xml
 exchange.asmx
 hudson
-i.php
 login.aspx
-php_info.php
 users
 wlwmanifest.xml
 wp-admin
@@ -528,6 +528,7 @@ mftp
 next.config.js
 oem-customization
 ovh-backups.json
+pi.php
 pluginlist.xml
 private.key
 s3.json
@@ -571,7 +572,7 @@ keys.json
 license.txt
 login.js
 mysql.php
-pi.php
+phpversion.php
 readme.html
 reset
 serverless.yaml
@@ -625,7 +626,7 @@ key.pem
 manager
 onboarding
 php-info.php
-phpversion.php
+pinfo.php
 pma
 pom.xml
 production.json
@@ -706,13 +707,14 @@ p.php
 parameters.yml.dist
 passwd
 phpmyadmin
-pinfo.php
 portal
 query
 routes
 s3_config.json
 sample.env
 secrets
+server-info.php
+server.php
 service_account.json
 settings.js
 site-profile.json
@@ -887,8 +889,6 @@ salesforce.js
 sam-template.yaml
 sampler
 sendgrid.json
-server-info.php
-server.php
 services.php
 settings.env
 settings.ini
@@ -1488,6 +1488,7 @@ categories
 cfcache.map
 challenge
 channel.php
+check.php
 chunk-vendors.js
 ci-daily.yml
 ci-generated.yml
@@ -1761,6 +1762,7 @@ php.php5
 php.php7
 php2.php
 php8.php
+php_version.php
 phpcs.xml
 phpi.php
 phpinfo.old
