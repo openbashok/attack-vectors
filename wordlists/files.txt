@@ -61,8 +61,8 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
-docker-compose.yaml
 metadatauploader
+docker-compose.yaml
 dump.sql
 *
 backup.sql

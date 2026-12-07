@@ -125,8 +125,8 @@ settings
 administrator
 shared
 workflows
-media
 geoserver
+media
 sse
 dashboard
 debug.log
@@ -142,12 +142,12 @@ test.php
 *
 .env.testing
 terraform.tfstate
-main
-user
 developmentserver
+main
+metadatauploader
+user
 docker-compose.yaml
 images
-metadatauploader
 boaform
 htdocs
 .vscode
