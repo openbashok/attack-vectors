@@ -51,10 +51,10 @@ config.php
 core
 %%32%65%%32%65
 dev
+security.txt
 app_dev.php
 .env.save
 assets
-security.txt
 secrets.yaml
 .env.prod
 get
@@ -77,8 +77,8 @@ tests
 log
 debug
 .env.development
-settings.py
 .well-known
+settings.py
 HEAD
 wp-content
 ..
@@ -132,8 +132,8 @@ debug.log
 error.log
 home
 secrets.json
-new
 sse
+new
 application.yml
 compose
 database.sql
@@ -579,6 +579,7 @@ react
 self
 session
 wp-config.old
+xmlrpc.php
 .env.new
 .env.save~
 .environment
@@ -614,10 +615,10 @@ shell
 socket.io
 sqlite.db
 sqlite3.db
+status
 tools
 vue
 wp-config.txt
-xmlrpc.php
 .env.prev
 .env.saved
 .env.temp
@@ -645,7 +646,6 @@ myapp
 nginx
 php_info.php
 sslvpn
-status
 text
 withMySQL
 withRedis
@@ -2893,6 +2893,7 @@ nagios4
 netlify
 news-app
 newsletter
+nginx_status
 niffler-frontend
 nmaplowercheck1795228276
 noVNC
@@ -3133,6 +3134,7 @@ static_prod
 static_root
 static_user
 strapi
+stub_status
 styled-ui-docs
 styles
 styles.css

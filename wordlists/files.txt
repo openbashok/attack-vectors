@@ -21,8 +21,8 @@ credentials
 config.env
 phpinfo.php
 config.php
-.env.save
 security.txt
+.env.save
 secrets.yaml
 .env.prod
 get
@@ -321,6 +321,7 @@ db.sqlite
 db.sqlite3
 php.php
 wp-config.old
+xmlrpc.php
 .env.new
 .env.save~
 .environment
@@ -341,9 +342,9 @@ redlion
 socket.io
 sqlite.db
 sqlite3.db
+status
 system
 wp-config.txt
-xmlrpc.php
 .env.prev
 .env.saved
 .env.temp
@@ -360,7 +361,6 @@ hudson
 i.php
 login.aspx
 php_info.php
-status
 users
 wlwmanifest.xml
 wp-admin
@@ -1693,6 +1693,7 @@ mysql.initial.sql
 mysqlbackup.sh
 mysqldump.bak
 mysqldump.sql
+nginx_status
 nmaplowercheck1795228276
 node_modules
 noncollapsed.php
@@ -1826,6 +1827,7 @@ staging.env.js
 start.jsp
 start.php
 startup.sh
+stub_status
 styles.css
 svnserve.conf
 svs-path-check-nonexistent

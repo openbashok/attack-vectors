@@ -40,12 +40,12 @@ server/.env
 wp-config.php
 .well-known/security.txt
 admin/.env
-config.js
 mcp/
+config.js
 site/.env
+sse
 www/.env
 core/.env
-sse
 security.txt
 test.php
 .env.testing
@@ -55,10 +55,10 @@ docker-compose.yaml
 prod/.env
 sitemap.xml
 storage/logs/laravel.log
+api/mcp
 credentials.json
 html/.env
 api/.git/config
-api/mcp
 storage/.env
 config.php.bak
 database.sql
@@ -500,6 +500,7 @@ php/.env
 vpn/index.html
 wp-config.old
 wp-content/debug.log
+xmlrpc.php
 .env.new
 .env.prod.local
 .env.save~
@@ -522,7 +523,6 @@ protected/.env
 raw
 socket.io/
 wp-config.txt
-xmlrpc.php
 .boto
 .env.prev
 .env.saved
@@ -846,6 +846,7 @@ script/.env
 server/.env.production
 serverless.yaml
 serverless.yml
+status
 swagger/v1/swagger.json
 telescope
 user/.env.staging
@@ -932,7 +933,6 @@ sellers.json
 sites/.env
 ssl.key
 stag/.env
-status
 storage/.env.local
 templates/.env
 two-factor-challenge
@@ -3857,6 +3857,7 @@ nbproject/project.properties
 nest/.env
 netlify/.env
 news-app/.env
+nginx_status
 niffler-frontend/.env
 nmaplowercheck1795228276
 noVNC/.env
@@ -4353,6 +4354,7 @@ store/app/etc/local.xml
 strapi/.env
 stripe/.env.jpg
 stripe/webhook_secret.env
+stub_status
 style/.env
 styles/.env
 support/.env
@@ -5900,7 +5902,6 @@ nexmo.env
 next
 nextjs.zip
 ng/
-nginx_status
 ni7O
 nice%20ports%2C/Tri%6Eity.txt%2ebak
 nmaplowercheck1794128390
@@ -6282,7 +6283,6 @@ storage/v1/bucket
 store/%252eenv
 streamlit/secrets.toml
 stripe/%2eenv
-stub_status
 submit/
 suitecrm/.env
 support/
