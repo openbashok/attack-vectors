@@ -13,9 +13,9 @@ app/.env
 .env.save
 .aws/credentials
 api/.env
+.env.dev
 .env.old
 config/.env
-.env.dev
 .env.prod
 phpinfo.php
 config.json

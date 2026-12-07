@@ -28,10 +28,10 @@ _profiler
 .%2e
 public
 .env.staging
-mcp
 .env.example
-logs
+mcp
 .env.dev
+logs
 robots.txt
 v1
 www
@@ -52,8 +52,8 @@ core
 security.txt
 %%32%65%%32%65
 dev
-app_dev.php
 .env.save
+app_dev.php
 assets
 get
 ip.cypher.rest:443

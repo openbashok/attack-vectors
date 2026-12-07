@@ -11,8 +11,8 @@ phpinfo
 .env.bak
 .env.php
 .env.staging
-mcp
 .env.example
+mcp
 .env.dev
 robots.txt
 login

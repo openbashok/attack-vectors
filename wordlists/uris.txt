@@ -12,9 +12,9 @@ app/.env
 .env.save
 api/.env
 .aws/credentials
+.env.dev
 .env.old
 config/.env
-.env.dev
 .env.prod
 phpinfo.php
 config.json
