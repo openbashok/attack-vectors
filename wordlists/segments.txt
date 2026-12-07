@@ -516,6 +516,7 @@ auth.html
 database.sqlite
 default_settings
 deploy.yml
+dqgqoeCXckuwPtxov
 druid
 environment
 login.php
@@ -635,7 +636,6 @@ autodiscover.xml
 azure
 batch
 bins
-dqgqoeCXckuwPtxov
 ews
 exchange.asmx
 hudson

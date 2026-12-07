@@ -286,6 +286,7 @@ settings
 auth.html
 database.sqlite
 deploy.yml
+dqgqoeCXckuwPtxov
 list
 login.php
 server-status
@@ -356,7 +357,6 @@ wp-config.txt
 .env_prod
 _profiler
 autodiscover.xml
-dqgqoeCXckuwPtxov
 exchange.asmx
 hudson
 i.php

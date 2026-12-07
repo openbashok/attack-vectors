@@ -460,6 +460,7 @@ compose/.env
 config.php.old
 config.yaml
 config/credentials.yml.enc
+dqgqoeCXckuwPtxov
 instance/config.py
 register
 var/www/.env
@@ -543,7 +544,6 @@ credentials.yml
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
-dqgqoeCXckuwPtxov
 env.txt
 ews/exchange.asmx
 frontend/.env.local
