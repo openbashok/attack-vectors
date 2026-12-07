@@ -195,9 +195,9 @@ about
 sdk
 .%65%6e%76
 .s3cfg
+auth
 config.inc.php
 .env.secret
-auth
 login.htm
 api.ipinfo.io:443
 app.php
@@ -463,6 +463,7 @@ install.php
 kubeconfig
 local.xml
 mail.php
+redirect.php
 remote
 setup.php
 sign_in
@@ -634,7 +635,7 @@ production.log
 prog.cgi
 putty.ppk
 readme.txt
-redirect.php
+redirect
 s3cmd.ini
 schema.rb
 secret_token.rb
@@ -877,7 +878,6 @@ pnpm-lock.yaml
 pods
 properties.ini
 pubspec.yaml
-redirect
 resolve
 rm-logo_small.png
 robomongo.json
@@ -1020,6 +1020,7 @@ gaukingo
 gcp-key.json
 gemini.config
 global.asa
+go
 go.mod
 google-ai.json
 havoc
@@ -1058,6 +1059,7 @@ me
 modern
 mysql
 nbproject
+next
 nginx.conf
 nmaplowercheck1792956439
 nmaplowercheck1792956465
@@ -1067,6 +1069,7 @@ openai.config
 openai.js
 openai.yml
 opencode.json
+out.php
 ows
 parameters.php
 phpinfo.php.bak
@@ -1075,6 +1078,8 @@ prod.decrypt.private.php
 proxy
 public_html.zip
 pyproject.toml
+r
+redirect-to
 redis.conf
 requests
 route
@@ -1102,7 +1107,9 @@ superset_config.py
 system.php
 temp.php
 test_smtp.py
+testdomain.com
 tile.vf
+url
 vault.yml
 vercel.json
 version.json
@@ -1625,7 +1632,6 @@ getpwd
 getsamplebacklog
 glimpse.axd
 global.asax
-go
 go.sum
 google-ai.yml
 gql
@@ -1730,7 +1736,6 @@ mysqlbackup.sh
 mysqldump.bak
 mysqldump.sql
 networkDiag.cgi
-next
 nginx_status
 nmaplowercheck1795228276
 node_modules
@@ -1747,7 +1752,6 @@ openai.config.js
 openai.ts
 openaikey
 options.py
-out.php
 pa
 pandora_console
 pantheon.upstream.yml
@@ -1812,12 +1816,10 @@ public_html.tgz
 publish.yml
 push.yml
 query.cgi
-r
 rclone.conf
 readiness
 readycloud_control.cgi
 recentservers.xml
-redirect-to
 redis
 redoc
 refs
@@ -1900,7 +1902,6 @@ test.php.bak
 test.sh
 test.yaml
 test.yml
-testdomain.com
 testphp.php
 tests.yaml
 tests.yml
@@ -1919,7 +1920,6 @@ updater.log
 updater_partner.log
 upload.php
 upload.sh
-url
 usbinteract.cgi
 user.ini
 user.xml

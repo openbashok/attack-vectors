@@ -1564,9 +1564,11 @@ $(pwd)/.env.production
 ?a=%3Cscript%3Ealert%28%22XSS%22%29%3B%3C%2Fscript%3E&b=UNION+SELECT+ALL+FROM+information_schema+AND+%27+or+SLEEP%285%29+or+%27&c=..%2F..%2F..%2F..%2Fetc%2Fpasswd
 ?id=<script>alert(1)</script>
 ?nx=@@
+?redirect=http://testdomain.com
 ?rest_route=%2Fbatch%2Fv1
 ?rest_route=/batch%2Fv1
 ?rest_route=/batch/v1
+?url=http://testdomain.com
 @fs/.env?raw??
 Admin_Files/
 AndroidManifest.xml
@@ -1662,6 +1664,7 @@ assets/app.js
 assets/configs.json
 assets/index.min.js
 assets/other/service-account-credentials.json
+auth?url=http://testdomain.com
 aws-codecommit
 azure-pipelines.yml
 azure.yaml
@@ -1812,6 +1815,7 @@ gemini.json
 gitlab-ci/.env
 global.asa
 go.mod
+go?url=http://testdomain.com
 goform/setUsbUnload
 google-ai.json
 google/service-account.json
@@ -1884,6 +1888,7 @@ name/.env
 nbproject/
 netlify.toml
 new-js/.env
+next?next=http://testdomain.com
 nginx.conf
 nmaplowercheck1792956439
 nmaplowercheck1792956465
@@ -1896,6 +1901,7 @@ openai.config
 opencart/.env
 opencode.json
 orientdb-client/.env
+out.php?url=http://testdomain.com
 packages/web/.env
 pages/.env
 pbxapi/authenticate
@@ -1978,9 +1984,17 @@ public/.env.test
 public/.env.uat
 public/config.js
 public/static/favicon.png
+r?url=http://testdomain.com
 rails/info/properties
 readme.html
 redfish/v1/
+redirect-to?url=http://testdomain.com
+redirect.php?goto=http://testdomain.com
+redirect.php?u=http://testdomain.com
+redirect.php?url=http://testdomain.com
+redirect///testdomain.com
+redirect/?url=http://testdomain.com
+redirect?url=http://testdomain.com
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout
@@ -2072,6 +2086,7 @@ themes/.env
 tiedostot/.env
 typo3/.env
 uploads/
+url?url=//testdomain.com
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v1/graphql

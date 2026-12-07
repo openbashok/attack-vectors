@@ -811,6 +811,8 @@ phpmyadmin4
 phpmyadmin5
 prisma
 projbackend
+redirect
+redirect.php
 releases
 reports
 setup.php
@@ -910,6 +912,7 @@ local.settings.json
 locale
 login.action
 mftp
+next
 next.config.js
 oem-customization
 officescan
@@ -981,7 +984,6 @@ license.txt
 login.js
 member
 mysql.php
-next
 password
 phpversion.php
 por
@@ -1091,9 +1093,8 @@ production.log
 prog.cgi
 proxy
 putty.ppk
+r
 readme.txt
-redirect
-redirect.php
 roundcube
 s3cmd.ini
 samples
@@ -1215,7 +1216,6 @@ passwd
 pbxapi
 persistence
 query
-r
 redis
 repo
 s3_config.json
@@ -1783,6 +1783,7 @@ gemini
 gemini.config
 gitlab-ci
 global.asa
+go
 go.mod
 google-ai.json
 group_vars
@@ -1862,6 +1863,7 @@ opencode.json
 org
 orientdb-client
 other
+out.php
 output
 ows
 pMA
@@ -1922,6 +1924,7 @@ prx
 public_html.zip
 pyproject.toml
 rabbitmq
+redirect-to
 redis.conf
 registry
 requests
@@ -1963,6 +1966,7 @@ system.php
 temp.php
 test_smtp.py
 testdata
+testdomain.com
 tiedostot
 tile.vf
 todo-react
@@ -1970,6 +1974,7 @@ token
 typeScriptProject
 typeScriptVisualizeProject
 typo3
+url
 urlmem-app
 userportal
 v11.0
@@ -2763,7 +2768,6 @@ glimpse.axd
 global.asax
 glpi
 glpi2
-go
 go.sum
 gobuffalo
 google-ai.yml
@@ -2979,7 +2983,6 @@ options.py
 original
 os
 out
-out.php
 outputs
 override-value
 pAyMeNt
@@ -3101,7 +3104,6 @@ react_todo
 readiness
 readycloud_control.cgi
 recentservers.xml
-redirect-to
 redis-commander
 rediscommander
 redoc
@@ -3236,7 +3238,6 @@ test.php.bak
 test.sh
 test.yaml
 test.yml
-testdomain.com
 testfiles
 testphp.php
 tests.yaml
@@ -3273,7 +3274,6 @@ updater_partner.log
 upfiles
 upload.php
 upload.sh
-url
 usbinteract.cgi
 user-backup-code
 user.ini

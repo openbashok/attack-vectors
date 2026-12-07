@@ -592,6 +592,7 @@ api/settings
 app/etc/env.php
 application-prod.properties
 appsettings.Production.json
+auth
 auth.json
 database.php
 db.php
@@ -618,7 +619,6 @@ api/metrics/run
 app.js
 app/config.php
 application.properties.bak
-auth
 cgi-bin/welcome
 cgi-mod/index.cgi
 config
@@ -670,6 +670,7 @@ includes/config.php
 index.htm
 install.php
 rdweb
+redirect.php
 redmine/.env
 releases/.env
 setup.php
@@ -931,7 +932,6 @@ pom.xml
 private.pem
 product/.env.staging
 react/.env
-redirect.php
 register/livewire/update
 resources/.env
 root/.s3cfg
@@ -1841,6 +1841,7 @@ gemini.config
 gemini.json
 gitlab-ci/.env
 global.asa
+go
 go.mod
 goform/setUsbUnload
 google-ai.json
@@ -1912,6 +1913,7 @@ mysqlmanager/index.php
 name/.env
 nbproject/
 new-js/.env
+next
 nginx.conf
 nmaplowercheck1792956439
 nmaplowercheck1792956465
@@ -1924,6 +1926,7 @@ opencart/.env
 opencode.json
 order/.env
 orientdb-client/.env
+out.php
 packages/web/.env
 pages/.env
 pbxapi/authenticate
@@ -2006,9 +2009,14 @@ public/static/favicon.png
 public_html.zip
 pyproject.toml
 query
+r
 rails/info/properties
 readme.html
 redfish/v1/
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout
@@ -2105,6 +2113,7 @@ tile.vf
 typo3/.env
 ui/.env
 uploads/
+url
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v1/graphql
@@ -3610,7 +3619,6 @@ glimpse.axd
 global.asax
 glpi/status.php
 glpi2/status.php
-go
 go.sum
 goform/WriteFacMac
 goform/exeCommand
@@ -3913,7 +3921,6 @@ nbproject/project.properties
 nest/.env
 netlify/.env
 news-app/.env
-next
 nginx_status
 niffler-frontend/.env
 nmaplowercheck1795228276
@@ -3962,7 +3969,6 @@ opencart/system/storage/logs/error.log
 ops/vagrant/.env
 option/.env
 order/%252eenv
-out.php
 out/.env
 outputs/.env
 ovh-backups.json
@@ -4139,7 +4145,6 @@ qa/config.env
 qsr_server/device/getThumbnail
 question2/.env
 qv-frontend/.env
-r
 rEaCt/.EnV
 rabbitmq-cluster/.env
 radio/application/configs/application.ini
@@ -4152,10 +4157,6 @@ react/.env.jpg
 react_todo/.env
 readme.txt
 recentservers.xml
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 redmine/config/configuration.yml
 redmine/config/environment.rb
 redmine/config/initializers/secret_token.rb
@@ -4530,7 +4531,6 @@ update.sh
 upfiles/.env
 upload.sh
 uploads/auth.json
-url
 user.ini
 user/.env.bak
 user/.env.dev

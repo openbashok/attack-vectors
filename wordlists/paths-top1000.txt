@@ -592,6 +592,7 @@ api/settings
 app/etc/env.php
 application-prod.properties
 appsettings.Production.json
+auth
 auth.json
 database.php
 db.php
@@ -618,7 +619,6 @@ api/metrics/run
 app.js
 app/config.php
 application.properties.bak
-auth
 cgi-bin/welcome
 cgi-mod/index.cgi
 config
@@ -670,6 +670,7 @@ includes/config.php
 index.htm
 install.php
 rdweb
+redirect.php
 redmine/.env
 releases/.env
 setup.php
@@ -931,7 +932,6 @@ pom.xml
 private.pem
 product/.env.staging
 react/.env
-redirect.php
 register/livewire/update
 resources/.env
 root/.s3cfg
