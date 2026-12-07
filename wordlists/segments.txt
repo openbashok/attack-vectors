@@ -28,10 +28,10 @@ _profiler
 .%2e
 public
 .env.staging
+mcp
 .env.example
 logs
 .env.dev
-mcp
 robots.txt
 www
 v1
@@ -49,9 +49,9 @@ storage
 v2
 config.php
 core
+security.txt
 %%32%65%%32%65
 dev
-security.txt
 app_dev.php
 .env.save
 assets
@@ -75,9 +75,9 @@ docker
 static
 tests
 log
+.well-known
 debug
 .env.development
-.well-known
 settings.py
 HEAD
 wp-content
@@ -127,12 +127,12 @@ shared
 workflows
 media
 geoserver
+sse
 dashboard
 debug.log
 error.log
 home
 secrets.json
-sse
 new
 application.yml
 compose
