@@ -69,12 +69,12 @@ config.php.bak
 *
 aws.yml
 entries
+login.html
 site.zip
 .env.orig
 db.sql
 sendgrid.env
 appsettings.json
-login.html
 .env.json
 aaa9
 package.json
@@ -107,11 +107,11 @@ aws.env
 config.dev.php
 aab8
 configuration.json
+login.jsp
 server.key
 sh
-login.jsp
-server.js
 update
+server.js
 bedrock.env
 .env.jpg
 .json
@@ -138,6 +138,7 @@ env.example
 health
 infos
 log
+login.asp
 php_error.log
 readme.md
 sftp.json
@@ -146,13 +147,12 @@ temp
 tests
 tmp
 twilio.env
-login.asp
 wp-config.php.old
 .env.sample
+logon.html
 .env.swp
 .env.uat
 id_rsa
-logon.html
 version
 .env.preprod
 .npmrc
@@ -183,13 +183,13 @@ api
 welcome.cgi
 .env.config
 .htaccess
+login.cgi
 swagger.json
 wp-config.php~
 %252eenv
 .git-credentials
 Jenkinsfile
 aws.json
-login.cgi
 .travis.yml
 about
 sdk
@@ -197,12 +197,12 @@ sdk
 .s3cfg
 config.inc.php
 .env.secret
+login.htm
 api.ipinfo.io:443
 app.php
 files
 icanhazip.com:443
 index
-login.htm
 routes.ini
 master.key
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
@@ -247,6 +247,7 @@ www.zip
 .env.docker
 Login
 composer.lock
+formLogin
 main.js
 openapi.json
 secrets.py
@@ -257,7 +258,6 @@ admin-ajax.php
 diag_Form
 docker-compose.override.yml
 env.js
-formLogin
 mcp.json
 .env.yml
 .netrc
@@ -356,6 +356,7 @@ wp-config.txt
 .env_prod
 _profiler
 autodiscover.xml
+dqgqoeCXckuwPtxov
 exchange.asmx
 hudson
 i.php
@@ -398,7 +399,6 @@ airflow.cfg
 application-prod.properties
 appsettings.Production.json
 check.js
-dqgqoeCXckuwPtxov
 firebase-adminsdk.json
 id_rsa.pub
 openai.json
@@ -994,6 +994,7 @@ default.asp
 default.json
 deploy.json
 development.yml
+device_service
 docker.env
 docker_compose.yml
 env.backup
@@ -1551,7 +1552,6 @@ dev2local.sh
 development%252eyml
 development.json
 development.sphinx.conf
-device_service
 dnsmasq.conf
 docker-cloud.yml
 docker-compose-dev.yml
