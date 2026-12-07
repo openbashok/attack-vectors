@@ -50,10 +50,10 @@ core/.env
 test.php
 .env.testing
 secrets.json
+sitemap.xml
 developmentserver/metadatauploader
 docker-compose.yaml
 prod/.env
-sitemap.xml
 api/mcp
 storage/logs/laravel.log
 credentials.json
@@ -615,6 +615,7 @@ api/metrics/run
 app.js
 app/config.php
 application.properties.bak
+auth
 cgi-bin/welcome
 cgi-mod/index.cgi
 config
@@ -653,7 +654,6 @@ adminer.sql
 administrator/
 api/config.php
 appsettings.production.json
-auth
 auth1.html
 aws/credentials
 backup.bak
@@ -924,6 +924,7 @@ pom.xml
 private.pem
 product/.env.staging
 react/.env
+redirect.php
 register/livewire/update
 resources/.env
 root/.s3cfg
@@ -1994,7 +1995,6 @@ query
 rails/info/properties
 readme.html
 redfish/v1/
-redirect.php
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout
@@ -3568,6 +3568,7 @@ glimpse.axd
 global.asax
 glpi/status.php
 glpi2/status.php
+go
 go.sum
 goform/fast_setting_wifi_set
 goform/setUsbUnload
@@ -3857,6 +3858,7 @@ nbproject/project.properties
 nest/.env
 netlify/.env
 news-app/.env
+next
 nginx_status
 niffler-frontend/.env
 nmaplowercheck1795228276
@@ -3906,6 +3908,7 @@ opencart/system/storage/logs/error.log
 ops/vagrant/.env
 option/.env
 order/%252eenv
+out.php
 out/.env
 outputs/.env
 ovh-backups.json
@@ -4077,6 +4080,7 @@ qa/.env.dist
 qa/config.env
 question2/.env
 qv-frontend/.env
+r
 rEaCt/.EnV
 rabbitmq-cluster/.env
 radio/application/configs/application.ini
@@ -4089,6 +4093,10 @@ react/.env.jpg
 react_todo/.env
 readme.txt
 recentservers.xml
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 redmine/config/configuration.yml
 redmine/config/environment.rb
 redmine/config/initializers/secret_token.rb
@@ -4460,6 +4468,7 @@ update.sh
 upfiles/.env
 upload.sh
 uploads/auth.json
+url
 user.cgi
 user.ini
 user/.env.bak
@@ -4988,12 +4997,3 @@ zmusic-frontend/.env
 7e1f3a58f1d54d0a931c6154d08013c1ab75d0c9117a4638bcb70c225f891edc1837edf89ea049edb875a058cbdcee4f
 7wx7
 883tj2os3bvh38
-8gmwm8tx2ygymm
-8nmI
-8xy8vkl103g5b5
-94a3a23a-f114-4b25-b93f-7478f47c5cc6.html
-9i67bxvxh13d89
-9pjogjtapltej3
-@fs/..%252f..%252f..%252f..%252f..%252fproc/self/environ
-@fs/..%252f..%252f..%252f..%252f..%252froot/.env
-@fs/..%2f..%2f..%2f..%2f..%2fapp/.env

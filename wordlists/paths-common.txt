@@ -50,10 +50,10 @@ core/.env
 test.php
 .env.testing
 secrets.json
+sitemap.xml
 developmentserver/metadatauploader
 docker-compose.yaml
 prod/.env
-sitemap.xml
 api/mcp
 storage/logs/laravel.log
 credentials.json
@@ -615,6 +615,7 @@ api/metrics/run
 app.js
 app/config.php
 application.properties.bak
+auth
 cgi-bin/welcome
 cgi-mod/index.cgi
 config
@@ -653,7 +654,6 @@ adminer.sql
 administrator/
 api/config.php
 appsettings.production.json
-auth
 auth1.html
 aws/credentials
 backup.bak
@@ -924,6 +924,7 @@ pom.xml
 private.pem
 product/.env.staging
 react/.env
+redirect.php
 register/livewire/update
 resources/.env
 root/.s3cfg
@@ -1994,7 +1995,6 @@ query
 rails/info/properties
 readme.html
 redfish/v1/
-redirect.php
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout

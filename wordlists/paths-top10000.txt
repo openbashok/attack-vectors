@@ -50,10 +50,10 @@ core/.env
 test.php
 .env.testing
 secrets.json
+sitemap.xml
 developmentserver/metadatauploader
 docker-compose.yaml
 prod/.env
-sitemap.xml
 api/mcp
 storage/logs/laravel.log
 credentials.json
@@ -615,6 +615,7 @@ api/metrics/run
 app.js
 app/config.php
 application.properties.bak
+auth
 cgi-bin/welcome
 cgi-mod/index.cgi
 config
@@ -653,7 +654,6 @@ adminer.sql
 administrator/
 api/config.php
 appsettings.production.json
-auth
 auth1.html
 aws/credentials
 backup.bak
@@ -924,6 +924,7 @@ pom.xml
 private.pem
 product/.env.staging
 react/.env
+redirect.php
 register/livewire/update
 resources/.env
 root/.s3cfg
@@ -1994,7 +1995,6 @@ query
 rails/info/properties
 readme.html
 redfish/v1/
-redirect.php
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout
@@ -3568,6 +3568,7 @@ glimpse.axd
 global.asax
 glpi/status.php
 glpi2/status.php
+go
 go.sum
 goform/fast_setting_wifi_set
 goform/setUsbUnload
@@ -3857,6 +3858,7 @@ nbproject/project.properties
 nest/.env
 netlify/.env
 news-app/.env
+next
 nginx_status
 niffler-frontend/.env
 nmaplowercheck1795228276
@@ -3906,6 +3908,7 @@ opencart/system/storage/logs/error.log
 ops/vagrant/.env
 option/.env
 order/%252eenv
+out.php
 out/.env
 outputs/.env
 ovh-backups.json
@@ -4077,6 +4080,7 @@ qa/.env.dist
 qa/config.env
 question2/.env
 qv-frontend/.env
+r
 rEaCt/.EnV
 rabbitmq-cluster/.env
 radio/application/configs/application.ini
@@ -4089,6 +4093,10 @@ react/.env.jpg
 react_todo/.env
 readme.txt
 recentservers.xml
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 redmine/config/configuration.yml
 redmine/config/environment.rb
 redmine/config/initializers/secret_token.rb
@@ -4460,6 +4468,7 @@ update.sh
 upfiles/.env
 upload.sh
 uploads/auth.json
+url
 user.cgi
 user.ini
 user/.env.bak
@@ -5615,7 +5624,6 @@ global-protect/getconfig.esp
 global-protect/prelogin.esp
 global/.env
 globals.php
-go
 goautodial-agent/astguiclient.php
 goautodial/
 goform/WriteFacMac
@@ -5899,7 +5907,6 @@ n7y65ghab4c88s
 netmri/config/userAdmin/login.tdf
 news/wp-includes/wlwmanifest.xml
 nexmo.env
-next
 nextjs.zip
 ng/
 ni7O
@@ -5985,7 +5992,6 @@ opensearch
 opensearch.xml
 opt/app/.env
 orders/.env
-out.php
 output/.env
 ows
 p91qzvtg54713g
@@ -6073,7 +6079,6 @@ qo6r1am4xibw3y
 qsr_server/device/getThumbnail
 queues/.env
 quote/
-r
 r09pfxa2iztjq3
 rails.zip
 rails/info/routes
@@ -6085,10 +6090,6 @@ react.zip
 reconx-cf19e009375d
 recordings/
 redfish/v1
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 redis
 redis/.env
 redis/info
@@ -6346,7 +6347,6 @@ uploads/%2eenv
 uploads/backup.tar.gz
 uploads/backup.zip
 upnp/control/basicevent1
-url
 user/%2eenv
 user/config/config.js
 user/controllers/index.js

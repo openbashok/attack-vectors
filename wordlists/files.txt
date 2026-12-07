@@ -60,9 +60,9 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
+sitemap.xml
 docker-compose.yaml
 metadatauploader
-sitemap.xml
 dump.sql
 backup.sql
 config.php.bak
@@ -207,12 +207,12 @@ icanhazip.com:443
 master.key
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .env.sandbox
+auth
 sftp-config.json
 ws
 .env.test.local
 .env.txt
 RDWeb
-auth
 db.php
 docker-compose.prod.yml
 hello.world
@@ -628,6 +628,7 @@ production.json
 production.log
 putty.ppk
 readme.txt
+redirect.php
 s3cmd.ini
 schema.rb
 secret_token.rb
@@ -868,6 +869,7 @@ pnpm-lock.yaml
 pods
 properties.ini
 pubspec.yaml
+redirect
 rm-logo_small.png
 robomongo.json
 runtime-config.js
@@ -1064,7 +1066,6 @@ prog.cgi
 proxy
 public_html.zip
 pyproject.toml
-redirect.php
 redis.conf
 requests
 route
@@ -1595,6 +1596,7 @@ gemini.yml
 getpwd
 glimpse.axd
 global.asax
+go
 go.sum
 google-ai.yml
 gql
@@ -1693,6 +1695,7 @@ mysql.initial.sql
 mysqlbackup.sh
 mysqldump.bak
 mysqldump.sql
+next
 nginx_status
 nmaplowercheck1795228276
 node_modules
@@ -1708,6 +1711,7 @@ opcache.php
 openai.config.js
 openai.ts
 openaikey
+out.php
 pa
 pandora_console
 pantheon.upstream.yml
@@ -1767,10 +1771,11 @@ public_html.tgz
 publish.yml
 push.yml
 query.cgi
+r
 rclone.conf
 readiness
 recentservers.xml
-redirect
+redirect-to
 redis
 redoc
 refs
@@ -1844,6 +1849,7 @@ test.php.bak
 test.sh
 test.yaml
 test.yml
+testdomain.com
 testphp.php
 tests.yaml
 tests.yml
@@ -1859,6 +1865,7 @@ updater.log
 updater_partner.log
 upload.php
 upload.sh
+url
 user.cgi
 user.ini
 user.xml

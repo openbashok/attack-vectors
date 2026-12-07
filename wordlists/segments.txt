@@ -140,6 +140,7 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
+sitemap.xml
 user
 *
 developmentserver
@@ -147,7 +148,6 @@ docker-compose.yaml
 images
 main
 metadatauploader
-sitemap.xml
 htdocs
 boaform
 .vscode
@@ -973,6 +973,7 @@ locale
 login.js
 member
 mysql.php
+next
 password
 pi.php
 por
@@ -1064,7 +1065,6 @@ language
 libs
 locally
 mysqlmanager
-next
 onboarding
 payment
 php-info.php
@@ -1082,6 +1082,8 @@ production.json
 production.log
 putty.ppk
 readme.txt
+redirect
+redirect.php
 roundcube
 s3cmd.ini
 samples
@@ -1205,6 +1207,7 @@ persistence
 pinfo.php
 proxy
 query
+r
 redis
 repo
 s3_config.json
@@ -1507,7 +1510,6 @@ preview
 progs
 properties.ini
 pubspec.yaml
-r
 r-seenet
 radio
 react-app
@@ -1903,8 +1905,6 @@ prx
 public_html.zip
 pyproject.toml
 rabbitmq
-redirect
-redirect.php
 redis.conf
 registry
 requests
@@ -2724,6 +2724,7 @@ glimpse.axd
 global.asax
 glpi
 glpi2
+go
 go.sum
 gobuffalo
 google-ai.yml
@@ -2925,6 +2926,7 @@ ops
 option
 original
 out
+out.php
 outputs
 override-value
 pAyMeNt
@@ -3038,6 +3040,7 @@ react-scripts
 react_todo
 readiness
 recentservers.xml
+redirect-to
 redis-commander
 rediscommander
 redoc
@@ -3159,6 +3162,7 @@ test.php.bak
 test.sh
 test.yaml
 test.yml
+testdomain.com
 testfiles
 testphp.php
 tests.yaml
@@ -3188,6 +3192,7 @@ updater_partner.log
 upfiles
 upload.php
 upload.sh
+url
 user.cgi
 user.ini
 user.xml
