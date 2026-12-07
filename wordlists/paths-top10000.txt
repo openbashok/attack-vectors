@@ -6,9 +6,9 @@ robots.txt
 index.php
 .env.production
 .env.bak
-.env.local
 get
 ip.cypher.rest:443
+.env.local
 app/.env
 .env.save
 .aws/credentials
@@ -381,13 +381,13 @@ backup.tar.gz
 conf/.env
 config.py
 config/aws.json
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 .env.test.local
 backup.zip
 backup/.git/config
 downloads/
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 local_settings.py
 swagger.json
 .circleci/config.yml
@@ -810,6 +810,7 @@ aws-ses.json
 aws.json
 aws/.env
 build.gradle
+cdn-cgi/trace
 cgi-bin/luci/;stok=/locale
 compose.yml
 config.xml
@@ -884,7 +885,6 @@ aws.env.json
 aws/s3/env.env
 aws/ses/smtp.env
 backup.sql.gz
-cdn-cgi/trace
 ci/.env
 config.dev.json
 config.development.json

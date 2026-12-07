@@ -55,8 +55,8 @@ sse
 debug.log
 error.log
 secrets.json
-application.yml
 sitemap.xml
+application.yml
 database.sql
 test.php
 .env.testing
@@ -229,12 +229,12 @@ authorized_keys
 wp-config.bak
 .env.1
 composer.json
+microsoft.exchange.ediscovery.exporttool.application
 register
 config.yaml
 downloads
 index.js
 local_settings.py
-microsoft.exchange.ediscovery.exporttool.application
 api-docs
 autodiscover.json
 graphql
@@ -577,6 +577,7 @@ serverless.yaml
 serverless.yml
 settings.local.json
 signin
+trace
 vars
 vertex.json
 wallet.dat
@@ -641,7 +642,6 @@ ssl.key
 status.cgi
 status.php
 swagger
-trace
 two-factor-challenge
 verify
 versions

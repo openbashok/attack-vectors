@@ -44,8 +44,8 @@ sse
 security.txt
 config.js
 site/.env
-www/.env
 sitemap.xml
+www/.env
 core/.env
 .env.testing
 test.php
@@ -385,6 +385,7 @@ app/.env.local
 assets../.git/config
 config.py
 config/aws.json
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 wp-config.bak
@@ -394,7 +395,6 @@ backup.tar.gz
 backup/.git/config
 conf/.env
 downloads/
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 .vscode/settings.json
 RDWeb
 autodiscover/autodiscover.json?@zdi/Powershell
@@ -809,6 +809,7 @@ backup.tar
 boaform/admin/formLogin?username=admin&psd=admin
 boaform/admin/formLogin?username=adminisp&psd=adminisp
 build.gradle
+cdn-cgi/trace
 compose.yml
 config.xml
 config/mail.php
@@ -877,7 +878,6 @@ aws.env.json
 aws/.env
 aws/s3/env.env
 aws/ses/smtp.env
-cdn-cgi/trace
 config.dev.json
 config.development.json
 config.prod.json
