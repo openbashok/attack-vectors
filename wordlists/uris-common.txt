@@ -606,6 +606,7 @@ wp-config.php.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .environment
 .idea/WebServers.xml
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 ansible.cfg
 api
 api/.env.production
@@ -703,7 +704,6 @@ www.tar.gz
 .env_example
 .vscode/ftp-sync.json
 AHT/AHT_UI/public/js/app.min.js
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
 Guest.aspx

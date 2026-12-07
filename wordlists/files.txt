@@ -412,6 +412,7 @@ wp-config.php.dist
 .env.project
 .env1
 .npmignore
+ScreenConnect.ClientSetup.msi
 WebServers.xml
 actuator
 ansible.cfg
@@ -488,7 +489,6 @@ Login.jsp
 Login.xhtml
 Panels.txt
 RASHTML5Gateway
-ScreenConnect.ClientSetup.msi
 admin.php
 admin_login.html
 ads.txt

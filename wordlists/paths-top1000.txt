@@ -610,6 +610,7 @@ wp-config.php.dist
 .environment
 .idea/WebServers.xml
 .vscode/.env
+Bin/ScreenConnect.ClientSetup.msi
 _profiler
 ansible.cfg
 api
@@ -702,7 +703,6 @@ wp-settings.php
 .env_example
 .vscode/ftp-sync.json
 AHT/AHT_UI/public/js/app.min.js
-Bin/ScreenConnect.ClientSetup.msi
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
 Guest.aspx

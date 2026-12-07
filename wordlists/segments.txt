@@ -731,8 +731,10 @@ wp-config.php.dist
 .env1
 .npmignore
 ;stok=
+Bin
 ClientApp
 Model
+ScreenConnect.ClientSetup.msi
 WebServers.xml
 __fixtures__
 admin-app
@@ -839,7 +841,6 @@ wp-settings.php
 09-managing-state
 AHT
 AHT_UI
-Bin
 CACHE
 EndUserPortal.jsp
 Guest.aspx
@@ -851,7 +852,6 @@ Login.xhtml
 Orion
 Panels.txt
 RASHTML5Gateway
-ScreenConnect.ClientSetup.msi
 Web
 _ignition
 admin.php
