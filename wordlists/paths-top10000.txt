@@ -261,10 +261,10 @@ login.html
 .env~
 .htpasswd
 .svn/wc.db
+Dr0v
 owa/auth/logon.aspx
 wp-config.php.save
 .ssh/id_rsa
-Dr0v
 index.html
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.dev.local
@@ -296,17 +296,17 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.sample
 .env.secret
 admin/.git/config
+api.ipinfo.io:443
 config/database.yml
 database/.env
+icanhazip.com:443
 login.htm
 server/.git/config
-api.ipinfo.io:443
 cgi-bin/login.cgi
 config/app.php
 containers/json
 docker/.env
 files/
-icanhazip.com:443
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -571,6 +571,7 @@ human.aspx
 local.py
 production/.env
 root/.aws/credentials
+setup.cgi
 showLogin.cc
 sites/all/libraries/mailchimp/.env
 static/admin/javascript/hetong.js
@@ -602,7 +603,6 @@ gcp-credentials.json
 lib/.env
 mail/.env
 nginx/.env
-setup.cgi
 shell
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd

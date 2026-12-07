@@ -170,10 +170,10 @@ wc.db
 .htpasswd
 backup.zip
 config.yml
+Dr0v
 configuration.php
 logon.aspx
 wp-config.php.save
-Dr0v
 json
 settings.php
 .env.dev.local
@@ -198,11 +198,11 @@ sdk
 auth
 config.inc.php
 .env.secret
-login.htm
 api.ipinfo.io:443
+icanhazip.com:443
+login.htm
 app.php
 files
-icanhazip.com:443
 index
 routes.ini
 master.key
@@ -388,6 +388,7 @@ manifest
 private.pem
 production.sqlite
 rdx_en.json.gz
+setup.cgi
 showLogin.cc
 swagger-ui.html
 wp-config.php.txt
@@ -402,7 +403,6 @@ check.js
 firebase-adminsdk.json
 id_rsa.pub
 openai.json
-setup.cgi
 shell
 storage.yml
 wp-config.php.dist

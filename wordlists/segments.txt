@@ -310,12 +310,12 @@ wc.db
 backup.zip
 conf
 config.yml
+Dr0v
 configuration.php
 etc
 logon.aspx
 modules
 wp-config.php.save
-Dr0v
 Login
 account
 manager
@@ -359,14 +359,14 @@ livewire
 routes
 .config
 .env.secret
+api.ipinfo.io:443
 drupal
+icanhazip.com:443
 login.htm
 V2
-api.ipinfo.io:443
 app.php
 backups
 configuration
-icanhazip.com:443
 index
 routes.ini
 LICENSE
@@ -691,6 +691,7 @@ rdx
 rdx_en.json.gz
 script
 secret
+setup.cgi
 showLogin.cc
 swagger-ui.html
 wp-config.php.txt
@@ -718,7 +719,6 @@ openai.json
 picture
 refs
 route
-setup.cgi
 storage.yml
 telescope
 themes
