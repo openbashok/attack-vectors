@@ -25,9 +25,9 @@ config.php
 security.txt
 secrets.yaml
 .env.prod
-test
 get
 ip.cypher.rest:443
+test
 .env.old
 index.html
 laravel.log
@@ -57,8 +57,8 @@ application.yml
 test.php
 metadatauploader
 terraform.tfstate
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 debug.log
 database.sql
 aws.yml
@@ -105,11 +105,11 @@ sh
 login.jsp
 server.js
 update
+aab8
 bedrock.env
 configuration.json
 env-config.js
 server.key
-aab8
 app.log
 .env.jpg
 .json
@@ -395,6 +395,7 @@ main.yml
 owa
 rdweb
 run
+setup.cgi
 shell
 welcome
 wp-config.php.gz
@@ -416,7 +417,6 @@ index.htm
 install.php
 mail.php
 remote
-setup.cgi
 setup.php
 sign_in
 sslvpnLogin.html

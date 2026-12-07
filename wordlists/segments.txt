@@ -139,9 +139,9 @@ images
 metadatauploader
 terraform.tfstate
 htdocs
+sitemap.xml
 boaform
 docker-compose.yaml
-sitemap.xml
 debug.log
 main
 database.sql
@@ -167,8 +167,8 @@ bin
 .env.json
 docs
 node
-.kube
 aaa9
+.kube
 error.log
 package.json
 .env:80
@@ -225,13 +225,13 @@ sh
 kubernetes
 login.jsp
 server.js
+aab8
 bak
 bedrock.env
 configuration.json
 content
 env-config.js
 server.key
-aab8
 app.log
 dana-na
 saas
@@ -709,6 +709,7 @@ main.yml
 rails
 rdweb
 routes
+setup.cgi
 stag
 template
 ubuntu
@@ -748,7 +749,6 @@ projbackend
 redmine
 releases
 reports
-setup.cgi
 setup.php
 sign_in
 sitemaps

@@ -5,9 +5,9 @@ SDK/webLanguage
 robots.txt
 .env.production
 .env.bak
-.env.local
 get
 ip.cypher.rest:443
+.env.local
 app/.env
 .env.save
 api/.env
@@ -169,6 +169,7 @@ bot/.env
 docs/.env
 favicon.ico/
 .aws/config
+aab8
 aws.yml
 back/.env
 configuration.json
@@ -176,7 +177,6 @@ data/.env
 env-config.js
 server.js
 services/.env
-aab8
 assets/config.json
 bak/.env
 beta/.env

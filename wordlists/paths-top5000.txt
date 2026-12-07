@@ -52,8 +52,8 @@ test.php
 developmentserver/metadatauploader
 prod/.env
 secrets.json
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 html/.env
 api/.git/config
 api/mcp
@@ -84,9 +84,9 @@ appsettings.json
 db.sql
 htdocs/.env
 .env.php
+aaa9
 site.zip
 .kube/config
-aaa9
 package.json
 backup/.env
 dashboard/.env
@@ -170,13 +170,13 @@ aws.yml
 docs/.env
 favicon.ico/
 server.js
+aab8
 back/.env
 configuration.json
 data/.env
 env-config.js
 server.key
 services/.env
-aab8
 assets/config.json
 bak/.env
 beta/.env
@@ -618,6 +618,7 @@ new/.env.local
 new/.env.staging
 owa/
 panel/.env
+setup.cgi
 shell
 sonicui/7/login/
 tools/.env
@@ -655,7 +656,6 @@ install.php
 rdweb
 redmine/.env
 releases/.env
-setup.cgi
 setup.php
 sitemaps/.env
 sites/default/settings.php
