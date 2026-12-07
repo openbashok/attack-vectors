@@ -391,13 +391,13 @@ public_html/.env
 wp-config.bak
 .env.test.local
 app/.env.production
+autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 backup/.git/config
 conf/.env
 downloads/
 .vscode/settings.json
 RDWeb
-autodiscover/autodiscover.json?@zdi/Powershell
 backup.zip
 cms/.git/config
 composer.json
@@ -521,6 +521,7 @@ config.yml
 config/environment.rb
 dist/.env
 django/settings.py
+hudson
 i.php
 php.php
 php_info.php
@@ -550,7 +551,6 @@ docker/compose/withRedis/.env
 env.txt
 ews/exchange.asmx
 frontend/.env.local
-hudson
 livewire/update
 logon/LogonPoint/index.html
 manager/text/list

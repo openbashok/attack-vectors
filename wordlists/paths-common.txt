@@ -385,6 +385,7 @@ ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 .env.test.local
+autodiscover/autodiscover.json
 backup.zip
 backup/.git/config
 downloads/
@@ -395,7 +396,6 @@ swagger.json
 .vscode/settings.json
 GponForm/diag_Form
 RDWeb
-autodiscover/autodiscover.json
 cms/.git/config
 composer.json
 config/.git/config
@@ -522,6 +522,7 @@ django/settings.py
 env.txt
 env/.env
 frontend/.env.local
+hudson
 i.php
 php_info.php
 portal/redlion
@@ -546,7 +547,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 ews/exchange.asmx
 graphql
-hudson
 id_rsa
 livewire/update
 logon/LogonPoint/index.html

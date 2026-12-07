@@ -231,12 +231,12 @@ wp-config.bak
 composer.json
 microsoft.exchange.ediscovery.exporttool.application
 register
+autodiscover.json
 config.yaml
 downloads
 index.js
 local_settings.py
 api-docs
-autodiscover.json
 diag_Form
 graphql
 id_dsa
@@ -338,6 +338,7 @@ db.sql.gz
 deployment.yaml
 env.txt
 environ
+hudson
 i.php
 index.jsp
 php_info.php
@@ -360,7 +361,6 @@ wp-config.txt
 _profiler
 autodiscover.xml
 exchange.asmx
-hudson
 login.aspx
 users
 wlwmanifest.xml

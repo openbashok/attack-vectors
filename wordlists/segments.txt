@@ -331,13 +331,13 @@ logon
 .EnV
 .env.ci
 about
+autodiscover
 manage
 mysql
 sites
 welcome.cgi
 .env.config
 .htaccess
-autodiscover
 login.cgi
 swagger.json
 wp-config.php~
@@ -428,6 +428,7 @@ protected
 qa
 scripts
 webui
+autodiscover.json
 config.yaml
 index.js
 local_settings.py
@@ -440,7 +441,6 @@ website
 wp
 GponForm
 api-docs
-autodiscover.json
 common
 diag_Form
 environments
@@ -606,6 +606,7 @@ deployment.yaml
 env.txt
 environ
 function
+hudson
 i.php
 img
 index.jsp
@@ -642,7 +643,6 @@ batch
 bins
 ews
 exchange.asmx
-hudson
 inc
 login.aspx
 management
