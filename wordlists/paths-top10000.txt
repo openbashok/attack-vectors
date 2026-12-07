@@ -1021,6 +1021,7 @@ drupal/.env
 dump/
 env.php
 error_log
+eventmanager
 export/.env
 gcloud-credentials.json
 git/.env
@@ -1308,7 +1309,6 @@ environments/production/.env
 error/.env
 errors/.env
 etc/boto.cfg
-eventmanager
 example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env

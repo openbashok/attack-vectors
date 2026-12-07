@@ -1175,6 +1175,7 @@ en-GB.xml
 env.dev.js
 env.development.js
 error_log
+eventmanager
 filesystems.php
 gcloud-credentials.json
 gcp
@@ -1411,7 +1412,6 @@ errorFE.aspx
 eval-stdin.php.bak
 eval-stdin.php.old
 eval-stdin.php_
-eventmanager
 execute-solution
 faspex
 fastcgi.conf
