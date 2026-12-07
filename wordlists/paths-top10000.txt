@@ -105,11 +105,11 @@ staging/.env
 web.config
 .env.production.local
 application.properties
+debug/default/view
 error.log
 settings.json
 shop/.env
 .env.local.php
-debug/default/view
 portal/.env
 test/.env
 ../.env
@@ -558,6 +558,7 @@ v1/models
 wp-admin/.env
 wp-config.php.swp
 wp-content/uploads/
+Bin/ScreenConnect.ClientSetup.msi
 actuator/heapdump
 application-prod.yml
 backend/.git/config
@@ -611,7 +612,6 @@ wp-config.php.dist
 .environment
 .idea/WebServers.xml
 .vscode/.env
-Bin/ScreenConnect.ClientSetup.msi
 _profiler
 ansible.cfg
 api
@@ -1724,6 +1724,7 @@ cgi-bin/account_mgr.cgi
 ch2-mytodo/.env
 ch8-mytodo/.env
 ch8a-mytodo/.env
+challenge
 claude.json
 client/src/.env
 clientaccesspolicy.xml
@@ -1888,6 +1889,7 @@ manage.php
 management/env
 manifest.json
 manual/.env
+mapi.a1net.online:443
 mcp.yaml
 mcp.yml
 mcp_config.json
@@ -3163,7 +3165,6 @@ cgi/networkDiag.cgi
 ch6a-mytodo/.env
 ch7-mytodo/.env
 ch7a-mytodo/.env
-challenge
 challenges/.env
 chat-client/.env
 check.php
@@ -3861,7 +3862,6 @@ manage/env
 management
 manager_dev_ping_t
 manual/style/build.properties
-mapi.a1net.online:443
 market/.env
 market/.env.bak
 market/.env.dev

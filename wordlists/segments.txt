@@ -64,8 +64,8 @@ info
 demo
 env
 lib
-backup
 default
+backup
 index.html
 staging
 laravel.log
@@ -74,8 +74,8 @@ docker
 .env.test
 static
 tests
-log
 debug
+log
 ..
 .env.development
 .well-known
@@ -141,10 +141,10 @@ test.php
 compose
 database.sql
 .env.testing
-terraform.tfstate
 developmentserver
-main
 metadatauploader
+terraform.tfstate
+main
 user
 docker-compose.yaml
 images
@@ -659,7 +659,9 @@ xampp
 ..;
 1.0
 127.0.0.1:8099
+Bin
 PHPUnit
+ScreenConnect.ClientSetup.msi
 access.log
 adm
 adminer
@@ -731,10 +733,8 @@ wp-config.php.dist
 .env1
 .npmignore
 ;stok=
-Bin
 ClientApp
 Model
-ScreenConnect.ClientSetup.msi
 WebServers.xml
 __fixtures__
 admin-app
@@ -958,6 +958,7 @@ bucket.env
 build.gradle
 bundle.js
 cdn-cgi
+challenge
 clients
 completions
 compose.yml
@@ -1036,7 +1037,6 @@ backupmgt
 bedrock.yml
 bucket
 build.properties
-challenge
 ckeditor
 clientes
 collibra.properties
@@ -1826,6 +1826,7 @@ mailgun.env
 mailman
 main_user
 manage.php
+mapi.a1net.online:443
 mcp.yaml
 mcp.yml
 mcp_config.json
@@ -2901,7 +2902,6 @@ mainfunction.cgi
 makecvs.php
 manage.py
 manager_dev_ping_t
-mapi.a1net.online:443
 mappings
 mariadb-test
 matomo
