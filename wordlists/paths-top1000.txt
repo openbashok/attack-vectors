@@ -47,10 +47,10 @@ security.txt
 site/.env
 www/.env
 core/.env
+sitemap.xml
 test.php
 .env.testing
 secrets.json
-sitemap.xml
 developmentserver/metadatauploader
 docker-compose.yaml
 prod/.env
@@ -303,6 +303,7 @@ api.ipinfo.io:443
 config/app.php
 containers/json
 docker/.env
+files/
 icanhazip.com:443
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 login.htm
@@ -314,7 +315,6 @@ HNAP1
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/login.cgi
 config/master.key
-files/
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .env.sandbox
@@ -332,6 +332,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .git/logs/HEAD
 docker-compose.prod.yml
 hello.world
+pub/
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -355,7 +356,6 @@ lib/phpunit/src/Util/PHP/eval-stdin.php
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
-pub/
 public/.git/config
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -386,6 +386,7 @@ public_html/.env
 .env.test.local
 backup.zip
 backup/.git/config
+downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 local_settings.py
 swagger.json
@@ -401,7 +402,6 @@ config/aws.yml
 core/.git/config
 data/.git/config
 dev/.git/config
-downloads/
 files/.git/config
 media/.git/config
 project/.git/config
@@ -507,6 +507,7 @@ xmlrpc.php
 .github/workflows/ci.yml
 .ssh/id_dsa
 Dockerfile
+ReportServer
 api/v1/.env
 app.json
 config.php.save
@@ -522,6 +523,8 @@ portal/redlion
 protected/.env
 raw
 socket.io/
+solr/admin/cores
+solr/admin/info/system
 wp-config.txt
 .boto
 .env.prev
@@ -531,7 +534,6 @@ wp-config.txt
 .env_dev
 .env_prod
 .gitignore
-ReportServer
 audio/.env
 autodiscover/autodiscover.xml
 development/.env
@@ -550,8 +552,6 @@ manager/text/list
 myapp/settings.py
 php_info.php
 private/.env
-solr/admin/cores
-solr/admin/info/system
 v1/models
 webpages/login.html
 wp-admin/.env
