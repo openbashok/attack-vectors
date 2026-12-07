@@ -41,8 +41,8 @@ wp-config.php
 .well-known/security.txt
 admin/.env
 mcp/
-sse
 sitemap.xml
+sse
 config.js
 security.txt
 site/.env

@@ -40,8 +40,8 @@ _profiler/phpinfo
 server/.env
 admin/.env
 mcp/
-sse
 sitemap.xml
+sse
 security.txt
 config.js
 site/.env

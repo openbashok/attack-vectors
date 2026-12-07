@@ -127,13 +127,13 @@ shared
 workflows
 geoserver
 media
+sitemap.xml
 sse
 dashboard
 debug.log
 error.log
 home
 secrets.json
-sitemap.xml
 new
 application.yml
 compose

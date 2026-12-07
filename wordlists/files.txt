@@ -51,11 +51,11 @@ credentials.json
 database.yml
 wp-config.php
 web
+sitemap.xml
 sse
 debug.log
 error.log
 secrets.json
-sitemap.xml
 application.yml
 database.sql
 test.php
