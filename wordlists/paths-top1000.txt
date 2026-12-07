@@ -63,9 +63,9 @@ storage/.env
 config.php.bak
 database.sql
 settings.py
+*
 .svn/entries
 env
-*
 .env.orig
 dump.sql
 old/.env
@@ -82,12 +82,12 @@ login
 v1/.env
 v2/.env
 .env.json
+aaa9
 site.zip
 .kube/config
 htdocs/.env
 package.json
 .env.php
-aaa9
 package-lock.json
 application.yml
 yarn.lock
@@ -159,6 +159,7 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+aab8
 bot/.env
 configuration.json
 env-config.js
@@ -174,7 +175,6 @@ aws.yml
 docs/.env
 favicon.ico/
 server.js
-aab8
 back/.env
 data/.env
 requirements.txt
@@ -299,9 +299,11 @@ admin/index.html
 config/database.yml
 database/.env
 server/.git/config
+api.ipinfo.io:443
 config/app.php
 containers/json
 docker/.env
+icanhazip.com:443
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 login.htm
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -309,12 +311,10 @@ phpunit/src/Util/PHP/eval-stdin.php
 .docker/config.json
 .travis.yml
 HNAP1
-api.ipinfo.io:443
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/login.cgi
 config/master.key
 files/
-icanhazip.com:443
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .env.sandbox
@@ -702,6 +702,7 @@ wp-settings.php
 .env_example
 .vscode/ftp-sync.json
 AHT/AHT_UI/public/js/app.min.js
+Bin/ScreenConnect.ClientSetup.msi
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
 Guest.aspx
@@ -863,7 +864,6 @@ wp-json/
 .gitlab-ci/.env
 .pgpass
 .streamlit/secrets.toml
-Bin/ScreenConnect.ClientSetup.msi
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
