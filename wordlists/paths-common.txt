@@ -45,9 +45,9 @@ sse
 config.js
 security.txt
 site/.env
+sitemap.xml
 www/.env
 core/.env
-sitemap.xml
 test.php
 .env.testing
 secrets.json
@@ -60,21 +60,21 @@ credentials.json
 html/.env
 api/.git/config
 storage/.env
+*
 config.php.bak
 database.sql
 settings.py
-*
 .svn/entries
 env
 .env.orig
 dump.sql
+geoserver/web/
 old/.env
 backup.sql
 client/.env
 crm/.env
 database.yml
 dev/.env
-geoserver/web/
 login
 settings/.env
 appsettings.json
@@ -266,9 +266,9 @@ wp-config.php.save
 .ssh/id_rsa
 Dr0v
 index.html
+vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.dev.local
 configuration.php
-vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 version
 .env.swp
 .env.uat
@@ -315,18 +315,18 @@ phpunit/src/Util/PHP/eval-stdin.php
 HNAP1
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/master.key
+laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
+yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .docker/.env
 .env.sandbox
 configuration/.env
 evox/about
-laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 settings.php
 sftp-config.json
 ws
-yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.txt
 .git/index
 .git/logs/HEAD
@@ -393,6 +393,7 @@ swagger.json
 .circleci/config.yml
 .s3cfg
 .vscode/settings.json
+GponForm/diag_Form
 RDWeb
 autodiscover/autodiscover.json
 cms/.git/config
@@ -417,7 +418,6 @@ secrets.py
 terraform.tfstate.backup
 .ssh/authorized_keys
 Gemfile.lock
-GponForm/diag_Form
 backend/.env.local
 config/config.php
 dana-na/auth/url_default/welcome.cgi
@@ -436,6 +436,7 @@ v1
 .env.yaml
 .env_1
 .ftpconfig
+HNAP1/
 abc7
 admin/login.asp
 config.php.old
@@ -452,7 +453,6 @@ web/.env.local
 .env.docker
 .env_old
 .github/workflows/deploy.yml
-HNAP1/
 actuator/configprops
 auth.html
 compose/.env
@@ -601,6 +601,8 @@ gcp-credentials.json
 lib/.env
 mail/.env
 nginx/.env
+setup.cgi
+shell
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws
@@ -633,8 +635,6 @@ new/.env.local
 new/.env.staging
 owa/
 panel/.env
-setup.cgi
-shell
 sonicui/7/login/
 tools/.env
 wp-admin/
@@ -733,6 +733,7 @@ backend/.env.production
 backup.tar
 blogs/.env
 bootstrap/.env
+cgi-bin/luci/;stok=/locale
 client
 config/db.php
 configuration.php.bak
@@ -811,7 +812,7 @@ aws.json
 aws/.env
 build.gradle
 cdn-cgi/trace
-cgi-bin/luci/;stok=/locale
+cgi-bin/cstecgi.cgi
 compose.yml
 config.xml
 config/.env.local
@@ -885,6 +886,8 @@ aws.env.json
 aws/s3/env.env
 aws/ses/smtp.env
 backup.sql.gz
+cgi-bin/luci/rpc/auth
+cgi-bin/prog.cgi
 ci/.env
 config.dev.json
 config.development.json
@@ -917,6 +920,7 @@ laravel/.env.production
 laravel/.env.staging
 login/livewire/update
 logs/error.log
+manager
 master/.env
 onboarding
 php-info.php
@@ -1219,6 +1223,7 @@ back-end/app/.env
 backend/.env.staging
 backend/api/.env
 backend/src/.env
+backupmgt/localJob.php
 backups/database.sql
 base_dir/.env
 basic-network/.env
@@ -1239,7 +1244,6 @@ bundle.js.map
 c/login
 cdw-backend/.env
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
-cgi-bin/cstecgi.cgi
 cgi-bin/info.cgi
 cgi-bin/param.cgi
 cgi-mod/header_logo.cgi
@@ -1288,6 +1292,7 @@ dniapi/userInfos
 docker-compose.production.yml
 docker-node-mongo-redis/.env
 doh
+druid/indexer/v1/sampler
 dump.tar.gz
 ecommerce/.env
 elmah.axd
@@ -1482,6 +1487,7 @@ themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php
 ubuntu/.env
 user
+user.cgi
 v1/statement
 v2/api-docs
 var/task/amplify.yaml
@@ -1517,6 +1523,7 @@ xml
 xml/info.xml
 xmldata
 zabbix/favicon.ico
+ztp/cgi-bin/handler
 ~/.aws/config
 ~/.aws/credentials
 ~/.boto
@@ -1620,6 +1627,7 @@ _phpmyadmin/index.php
 _phpmyadmin_/index.php
 account/.env
 actuator/logfile
+admin.cgi
 admin/db/index.php
 admin/index.php
 admin/phpMyAdmin/index.php
@@ -1709,9 +1717,8 @@ boxes/oracle-vagrant-boxes/OLCNE/.env
 buildspec.yml
 cardea/backend/.env
 cdn/.env
-cgi-bin/luci/rpc/auth
+cgi-bin/account_mgr.cgi
 cgi-bin/phpinfo.php
-cgi-bin/prog.cgi
 ch2-mytodo/.env
 ch8-mytodo/.env
 ch8a-mytodo/.env
@@ -1834,6 +1841,7 @@ gemini.json
 gitlab-ci/.env
 global.asa
 go.mod
+goform/setUsbUnload
 google-ai.json
 google/service-account.json
 havoc/
@@ -1876,7 +1884,6 @@ mailman/.env
 main_user/.env
 manage.php
 management/env
-manager
 manifest.json
 manual/.env
 mcp.yaml
@@ -2153,4 +2160,3 @@ www/.env.test
 www/.env.uat
 wwwroot.zip
 xx-final/vue-heroes/.env
-ztp/cgi-bin/handler
