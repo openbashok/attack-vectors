@@ -293,6 +293,7 @@ database.sqlite
 deploy.yml
 dqgqoeCXckuwPtxov
 list
+login.esp
 server-status
 .env_backup
 .remote-sync.json
@@ -305,7 +306,6 @@ console
 database.db
 ecosystem.config.js
 error.aspx
-login.esp
 manifest
 models
 pentest_proof_6c9f30.php

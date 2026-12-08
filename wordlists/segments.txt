@@ -483,6 +483,7 @@ abc8
 druid
 environment
 gcloud
+global-protect
 include
 pma
 redmine
@@ -508,7 +509,6 @@ env.php
 enviroments
 environment.rb
 errors.log
-global-protect
 img
 instance
 javascript
@@ -528,6 +528,7 @@ database.sqlite
 default_settings
 deploy.yml
 dqgqoeCXckuwPtxov
+login.esp
 marketing
 node_modules
 server-status
@@ -556,7 +557,6 @@ error.aspx
 jsp
 kyc
 libraries
-login.esp
 manifest
 mifs
 pentest_proof_6c9f30.php

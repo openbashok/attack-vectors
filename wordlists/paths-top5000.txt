@@ -461,6 +461,7 @@ auth.html
 cgi-bin/authLogin.cgi
 compose/.env
 dqgqoeCXckuwPtxov
+global-protect/login.esp
 instance/config.py
 server-status
 terraform.tfvars
@@ -478,7 +479,6 @@ config/settings.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
-global-protect/login.esp
 laravel/.env.example
 logon/LogonPoint/tmindex.html
 owa/auth/x.js
