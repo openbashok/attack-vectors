@@ -12,8 +12,8 @@ phpinfo
 .env.php
 .env.staging
 .env.dev
-.env.example
 mcp
+.env.example
 robots.txt
 login
 credentials
@@ -296,6 +296,7 @@ dqgqoeCXckuwPtxov
 list
 login.esp
 server-status
+x.js
 .env.new
 .env_backup
 .remote-sync.json
@@ -317,7 +318,6 @@ system
 tmindex.html
 uploads
 wsman
-x.js
 .dockerenv
 .env.bak~
 .env.old~

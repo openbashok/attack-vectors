@@ -29,9 +29,9 @@ _profiler
 public
 .env.staging
 .env.dev
+mcp
 .env.example
 logs
-mcp
 robots.txt
 v1
 laravel
@@ -187,9 +187,9 @@ store
 .env:80
 back
 bot
+owa
 v3
 developer
-owa
 update
 web.config
 wp-config.php.bak
@@ -241,12 +241,12 @@ bedrock.env
 content
 dana-na
 saas
+version
 .json
 client_secrets.json
 config.ini
 credentials.xml
 crossdomain.xml
-version
 .env.save.1
 Application
 php_errors.log
@@ -535,6 +535,7 @@ marketing
 node_modules
 server-status
 webpages
+x.js
 .env.new
 .env_backup
 .remote-sync.json
@@ -575,7 +576,6 @@ versions
 withMongo
 withPostgres
 wsman
-x.js
 .dockerenv
 .env.bak~
 .env.old~

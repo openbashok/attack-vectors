@@ -32,9 +32,9 @@ info.php
 .git/HEAD
 public/.env
 src/.env
+mcp
 web/.env
 frontend/.env
-mcp
 _profiler/phpinfo
 server/.env
 wp-config.php
@@ -42,10 +42,10 @@ wp-config.php
 admin/.env
 mcp/
 sitemap.xml
+sse
 config.js
 security.txt
 site/.env
-sse
 www/.env
 core/.env
 test.php
@@ -54,8 +54,8 @@ secrets.json
 developmentserver/metadatauploader
 docker-compose.yaml
 prod/.env
-storage/logs/laravel.log
 api/mcp
+storage/logs/laravel.log
 credentials.json
 html/.env
 api/.git/config
@@ -267,9 +267,9 @@ owa/auth/logon.aspx
 wp-config.php.save
 .ssh/id_rsa
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+version
 .env.dev.local
 configuration.php
-version
 .env.swp
 .env.uat
 .env.config
@@ -423,6 +423,7 @@ backend/.env.local
 config/config.php
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
+v1
 wp-admin/admin-ajax.php
 wp-content/.env
 .env.yml
@@ -431,7 +432,6 @@ abc6
 abc8
 register
 service-account.json
-v1
 .env.copy
 .env.tmp
 .env.yaml
@@ -463,6 +463,7 @@ compose/.env
 dqgqoeCXckuwPtxov
 global-protect/login.esp
 instance/config.py
+owa/auth/x.js
 server-status
 terraform.tfvars
 var/www/.env
@@ -483,7 +484,6 @@ ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
 logon/LogonPoint/tmindex.html
-owa/auth/x.js
 sonicui/7/sslvpn-portal/
 src/.env.local
 wsman
