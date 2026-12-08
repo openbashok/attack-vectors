@@ -141,9 +141,9 @@ test.php
 database.sql
 main
 user
+*
 .env.testing
 terraform.tfstate
-*
 compose
 developmentserver
 docker-compose.yaml

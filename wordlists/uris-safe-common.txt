@@ -192,6 +192,7 @@ credentials.xml
 crossdomain.xml
 images/.env
 login/.env
+phpinfo
 static/.env
 tmp/.env
 .env.save.1
@@ -203,7 +204,6 @@ developer/.env
 erp/.env
 logs/.env
 php_errors.log
-phpinfo
 v3/.env
 .json
 frontend/web/debug/default/view

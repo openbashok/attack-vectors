@@ -65,10 +65,10 @@ docker-compose.yaml
 metadatauploader
 dump.sql
 login.html
+*
 backup.sql
 config.php.bak
 sendgrid.env
-*
 aws.yml
 entries
 site.zip

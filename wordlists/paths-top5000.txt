@@ -60,11 +60,11 @@ credentials.json
 html/.env
 api/.git/config
 storage/.env
+*
 config.php.bak
 database.sql
 login
 settings.py
-*
 .svn/entries
 env
 geoserver/web/
@@ -182,6 +182,7 @@ bak/.env
 beta/.env
 download/.env
 favicon.ico/
+phpinfo
 saas/.env
 temp/.env
 tmp/.env
@@ -193,7 +194,6 @@ credentials.xml
 crossdomain.xml
 images/.env
 login/.env
-phpinfo
 static/.env
 v3/.env
 .env.save.1
