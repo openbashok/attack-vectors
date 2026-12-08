@@ -270,8 +270,8 @@ twilio.env
 .env.jpg
 rest
 +CSCOE+
-login.asp
 logon.html
+login.asp
 %2eenv
 .env~
 sftp.json
@@ -608,8 +608,10 @@ xmlrpc.php
 .hg
 .terraform
 Auth
+Bin
 Dockerfile
 ReportServer
+ScreenConnect.ClientSetup.msi
 application-prod.yml
 awstats
 bedrock
@@ -674,9 +676,7 @@ xampp
 ..;
 .env.gz
 127.0.0.1:8099
-Bin
 PHPUnit
-ScreenConnect.ClientSetup.msi
 access.log
 adm
 adminer

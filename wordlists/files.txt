@@ -144,9 +144,9 @@ twilio.env
 .env.jpg
 health
 admin
+logon.html
 version
 login.asp
-logon.html
 %2eenv
 .env~
 sftp.json
@@ -337,6 +337,7 @@ xmlrpc.php
 .envrc
 Dockerfile
 ReportServer
+ScreenConnect.ClientSetup.msi
 application-prod.yml
 ci.yml
 config.php.save
@@ -375,7 +376,6 @@ wp-admin
 wp-config.php.swp
 wp-json
 .env.gz
-ScreenConnect.ClientSetup.msi
 access.log
 administrator
 application_default_credentials.json

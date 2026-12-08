@@ -520,6 +520,7 @@ xmlrpc.php
 .env.save~
 .github/workflows/ci.yml
 .ssh/id_dsa
+Bin/ScreenConnect.ClientSetup.msi
 Dockerfile
 ReportServer
 api/v1/.env
@@ -570,7 +571,6 @@ v1/models
 wp-config.php.swp
 wp-content/uploads/
 .env.gz
-Bin/ScreenConnect.ClientSetup.msi
 actuator/heapdump
 admin/login
 application-prod.yml

@@ -520,6 +520,7 @@ wp-config.old
 .github/workflows/ci.yml
 .pypirc
 .ssh/config
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 ReportServer
 api/v1/.env
 app.json
@@ -572,7 +573,6 @@ wp-config.txt
 wp-content/uploads/
 .boto
 .env.gz
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 admin/login
 backend/.git/config
 config
