@@ -30,8 +30,8 @@ public
 .env.staging
 .env.dev
 logs
-.env.example
 mcp
+.env.example
 robots.txt
 v1
 laravel
@@ -50,8 +50,8 @@ storage
 core
 assets
 .env.save
-app_dev.php
 config.php
+app_dev.php
 dev
 security.txt
 %%32%65%%32%65
@@ -135,8 +135,8 @@ error.log
 home
 sitemap.xml
 docker-compose.yaml
-new
 sse
+new
 images
 test.php
 database.sql
@@ -477,6 +477,7 @@ docker-compose.override.yml
 env.js
 login.php
 mcp.json
+status
 url_default
 webclient
 .env.yml
@@ -491,7 +492,6 @@ include
 pma
 redmine
 sonicos
-status
 swagger
 ~
 .env.copy

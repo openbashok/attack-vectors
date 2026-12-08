@@ -12,8 +12,8 @@ phpinfo
 .env.php
 .env.staging
 .env.dev
-.env.example
 mcp
+.env.example
 robots.txt
 login
 credentials
@@ -263,12 +263,12 @@ docker-compose.override.yml
 env.js
 login.php
 mcp.json
+status
 webui
 .env.yml
 .netrc
 abc6
 abc8
-status
 .env.copy
 .env.prod.local
 .env.tmp
