@@ -275,6 +275,7 @@ configuration.php
 .env.config
 .htaccess
 .vscode/sftp.json
+boaform/adminformLogout//boaform/admin/login.asp
 config/secrets.yml
 sdk
 wp-config.php~
@@ -282,7 +283,6 @@ wp-config.php~
 .git-credentials
 Jenkinsfile
 app/.git/config
-boaform/adminformLogout//boaform/admin/login.asp
 login.jsp
 manage/account/login
 actuator/health
@@ -677,6 +677,7 @@ index.do
 index.htm
 install.php
 login.php
+portal/
 rdweb
 redirect.php
 redmine/.env
@@ -851,7 +852,6 @@ node_modules/.env
 onboarding
 parameters.yml
 phpversion.php
-portal/
 proc/self/environ
 public/.env.local
 public/.env.production

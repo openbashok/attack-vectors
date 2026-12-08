@@ -276,10 +276,10 @@ configuration.php
 .env.uat
 .htaccess
 .vscode/sftp.json
+boaform/adminformLogout//boaform/admin/login.asp
 sdk
 .env.preprod
 app/.git/config
-boaform/adminformLogout//boaform/admin/login.asp
 config/secrets.yml
 login.jsp
 manage/account/login
@@ -675,6 +675,7 @@ laravel/core/.env
 login.php
 new/.env.local
 new/.env.staging
+portal/
 rdweb
 redmine/.env
 releases/.env
@@ -848,7 +849,6 @@ next.config.js
 onboarding
 parameters.yml
 phpversion.php
-portal/
 private.key
 proc/self/environ
 public/.env.local
@@ -6619,6 +6619,7 @@ portal/%252eenv
 portal/%2eenv?v=jb2Rn
 portal/.env?v=18e621122ebe23ae
 portal/api/.env
+portal/login.jsp
 portal/loginpage.aspx
 portalapi/actuator
 portalapi/v1/roles/option;%2fv1%2fping
