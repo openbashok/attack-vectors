@@ -55,10 +55,10 @@ dev
 security.txt
 .env.save
 %%32%65%%32%65
-secrets.yaml
-.env.prod
 get
 ip.cypher.rest:443
+secrets.yaml
+.env.prod
 .env.old
 info
 default
