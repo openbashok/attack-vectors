@@ -67,12 +67,12 @@ geoserver/web/
 settings.py
 site.zip
 .svn/entries
+login
 old/.env
 .env.orig
 backup.sql
 database.yml
 dump.sql
-login
 settings/.env
 application.yml
 appsettings.json
@@ -457,6 +457,7 @@ config.php~
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
 manager/html
+openapi.json
 server/.env.local
 service-account.json
 sftp.json
@@ -470,7 +471,6 @@ config.php.old
 config/credentials.yml.enc
 global-protect/login.esp
 instance/config.py
-openapi.json
 owa/auth/x.js
 var/www/.env
 web/
@@ -543,6 +543,7 @@ private/.env
 production/.env
 remote/login?lang=en
 sites/all/libraries/mailchimp/.env
+v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
 wp-content/debug.log
@@ -565,10 +566,10 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
 ews/exchange.asmx
+health
 logon/LogonPoint/index.html
 manager/text/list
 myapp/settings.py
-v1/models
 wp-config.txt
 wp-content/uploads/
 .boto
@@ -580,7 +581,6 @@ config.inc.php.bak
 env.js
 env/.env
 graphql
-health
 health/liveliness
 id_rsa
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
@@ -729,6 +729,7 @@ admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
 ads.txt
+api/config
 api/sonicos/auth
 api/sonicos/tfa
 api/v2/cmdb/system/admin
@@ -812,7 +813,6 @@ admin/info.php
 admin/login/livewire/update
 api-docs
 api/.env.staging
-api/config
 api/config.env
 app/.env.example
 application.yaml
@@ -1223,6 +1223,7 @@ api/.environment
 api/active-coins
 api/docs
 api/phpinfo.php
+api/v1/auto_login
 api/v1/pods
 api/v3/meta
 app
@@ -1658,7 +1659,6 @@ api/shared/config.env
 api/sonicos/is-sslvpn-enabled
 api/swagger-ui.html
 api/v1/
-api/v1/auto_login
 api/v1/config
 api/v1/member/root/exist
 api/v2/

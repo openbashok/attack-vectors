@@ -62,13 +62,13 @@ api/.git/config
 storage/.env
 config.php.bak
 database.sql
+login
 settings.py
 site.zip
 *
 .svn/entries
 env
 geoserver/web/
-login
 .env.orig
 backup.sql
 dump.sql
@@ -436,6 +436,7 @@ wp-admin/admin-ajax.php
 .netrc
 abc6
 abc8
+openapi.json
 register
 service-account.json
 .env.copy
@@ -453,7 +454,6 @@ config/credentials.yml.enc
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
 manager/html
-openapi.json
 server/.env.local
 sftp.json
 web/.env.local
@@ -543,6 +543,7 @@ owa/
 php_info.php
 production/.env
 sites/all/libraries/mailchimp/.env
+v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
 wp-config.txt
@@ -561,13 +562,13 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 ews/exchange.asmx
 graphql
+health
 id_rsa
 logon/LogonPoint/index.html
 mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
-v1/models
 wp-config.php.swp
 wp-content/uploads/
 .env.gz
@@ -579,7 +580,6 @@ config
 config.inc.php.bak
 db.sql.gz
 env.js
-health
 health/liveliness
 local.py
 root/.aws/credentials
@@ -730,6 +730,7 @@ admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
 ads.txt
 api-docs
+api/config
 api/config.env
 api/sonicos/auth
 api/sonicos/tfa
@@ -819,7 +820,6 @@ admin.php
 admin/info.php
 admin/login/livewire/update
 api/.env.staging
-api/config
 app/.env.example
 auth/register
 aws-ses.json
@@ -1244,6 +1244,7 @@ api/graphql
 api/phpinfo.php
 api/shared/.env
 api/shared/config.env
+api/v1/auto_login
 api/v1/pods
 api/v3/meta
 app
@@ -1685,7 +1686,6 @@ api/route
 api/sonicos/is-sslvpn-enabled
 api/swagger-ui.html
 api/v1/
-api/v1/auto_login
 api/v1/config
 api/v1/member/root/exist
 api/v2/
@@ -2943,6 +2943,7 @@ api/docs/
 api/download
 api/download/file
 api/json
+api/ping
 api/sendgrid.env
 api/server/version
 api/swagger.json
@@ -3729,6 +3730,7 @@ group_vars/
 happyaxis.jsp
 haproxy.cfg
 health/readiness
+healthz
 helm/values.yaml
 helper.js
 helper/.env
@@ -5364,23 +5366,32 @@ api/openapi.json
 api/opencode/config.js
 api/openrouter/config.js
 api/org
-api/ping
+api/public/health
 api/query
 api/redis
 api/remote
 api/rsc
+api/settings/
 api/status
+api/statuses
 api/swagger
 api/user
+api/v0/run_sql
 api/v1/auth/status
+api/v1/chatflows
+api/v1/config/
+api/v1/flows
 api/v1/health
 api/v1/info
 api/v1/login
 api/v1/markdown/link:metadata
+api/v1/options/models
 api/v1/phpinfo.php
+api/v1/private/traces
 api/v1/provisioning/contact-points
 api/v1/secrets
 api/v1/swagger.json
+api/v2/app/version
 api/v2/phpinfo.php
 api/v2/weather/en-US/48.208/16.373
 api/v3/.env
@@ -5429,6 +5440,7 @@ appsettings.json.txt
 archive.tar.gz
 archives/backup.zip
 archives/site.zip
+arize_phoenix_version
 artifact.zip
 artifacts.zip
 artisan/.env
@@ -5783,7 +5795,6 @@ graphql/console
 groq/.env
 hall/api/hyper.Index/config
 haloocom_connect4/astguiclient.php
-healthz
 helm.zip
 helper/EmailHelper.js
 helpers/.env
@@ -5929,6 +5940,7 @@ lib/openai.ts
 lib/opencode.js
 lib/openrouter.js
 libraries.zip
+list_models
 litellm/config.yaml
 livewire/livewire.js.map
 ljge88dw9ua8ft
@@ -6444,6 +6456,7 @@ tmp/%2eenv
 tmp/backup.zip
 tmp/site.zip
 together/.env
+token
 token/.env
 tools/%2eenv
 tplus/
@@ -6483,8 +6496,10 @@ v1.40/containers/json
 v1/agent/self
 v1/catalog/services
 v1/config
+v1/health
 v1/kv/
 v1/mapOverlay
+v1/pipelines
 v1/system/status
 v1/system/version
 v2/graphql
