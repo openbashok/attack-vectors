@@ -37,12 +37,12 @@ frontend/.env
 mcp
 _profiler/phpinfo
 server/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 config.js
+sitemap.xml
 mcp/
 security.txt
-sitemap.xml
 docker-compose.yaml
 secrets.json
 site/.env
@@ -194,6 +194,7 @@ login/.env
 static/.env
 tmp/.env
 .env.save.1
+admin/config.php
 app.log
 cache/.env
 content/.env
@@ -217,7 +218,6 @@ wp-config.php.backup
 .claude/.env
 .env/.env
 Application/.env
-admin/config.php
 api/test
 beta/
 claude.env
@@ -419,6 +419,7 @@ terraform.tfvars
 .circleci/config.yml
 .env.2
 .s3cfg
+GponForm/diag_Form_images/
 composer.lock
 config/aws.yml
 doc/index.html
@@ -426,7 +427,6 @@ secrets.py
 wp-content/.env
 .ssh/id_ed25519
 Gemfile.lock
-GponForm/diag_Form_images/
 admin
 api/.env.local
 backend/.env.local
@@ -955,6 +955,7 @@ kylin/
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
+llms.txt
 lms/db
 login.aspx
 login/login.html
@@ -1091,7 +1092,6 @@ key.pem
 keys/config.json
 kubepi/fav.png
 lambda/.env
-llms.txt
 local.settings.json
 logs/error.log
 magento/.env

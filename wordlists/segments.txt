@@ -133,8 +133,8 @@ workflows
 debug.log
 error.log
 home
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 new
 sse
 images
@@ -436,7 +436,9 @@ pki-validation
 private
 qa
 scripts
+GponForm
 autodiscover.json
+diag_Form
 index.js
 local_settings.py
 mailer
@@ -446,9 +448,7 @@ resources
 vue-heroes
 website
 wp
-GponForm
 api-docs
-diag_Form
 environments
 formLogin
 framework
@@ -1118,6 +1118,7 @@ key.pem
 lambda
 libs
 list.query
+llms.txt
 localization.js
 locally
 logo.gif
@@ -1256,7 +1257,6 @@ kubepi
 launchSettings.json
 lcomernbootcamp
 litellm_config.yaml
-llms.txt
 magento
 manual
 middleware

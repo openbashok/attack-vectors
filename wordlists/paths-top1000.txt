@@ -42,11 +42,11 @@ admin/.env
 .well-known/security.txt
 config.js
 secrets.json
+sitemap.xml
 docker-compose.yaml
 mcp/
 security.txt
 site/.env
-sitemap.xml
 www/.env
 core/.env
 sse
@@ -195,6 +195,7 @@ login/.env
 static/.env
 v3/.env
 .env.save.1
+admin/config.php
 app.log
 cache/.env
 developer/.env
@@ -217,7 +218,6 @@ user/.env
 .claude/.env
 .env/.env
 Application/.env
-admin/config.php
 api/test
 beta/
 claude.env
@@ -389,6 +389,7 @@ ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 .env.test.local
+GponForm/diag_Form
 autodiscover/autodiscover.json
 backup/.git/config
 downloads/
@@ -398,7 +399,6 @@ terraform.tfvars
 .circleci/config.yml
 .s3cfg
 .vscode/settings.json
-GponForm/diag_Form
 RDWeb
 boaform/admin/formLogin
 cms/.git/config
@@ -968,6 +968,7 @@ lambda/.env
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
+llms.txt
 lms/db
 login.aspx
 login/login.html
@@ -997,4 +998,3 @@ stag/.env
 storage/.env.local
 templates/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
-tos/index.php
