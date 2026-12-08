@@ -171,6 +171,7 @@ service
 .env.production.local
 apis
 node
+ws
 .env.json
 .kube
 docs
@@ -178,7 +179,6 @@ aaa9
 application.properties
 files
 package.json
-ws
 package-lock.json
 wp-config.php.bak
 database
@@ -245,11 +245,11 @@ client_secrets.json
 config.ini
 credentials.xml
 crossdomain.xml
+version
 .env.save.1
 Application
 dana-na
 php_errors.log
-version
 wp-config.php.backup
 sandbox
 wp-admin
@@ -312,6 +312,7 @@ wc.db
 .EnV
 .git-credentials
 .htpasswd
+Dr0v
 Login
 account
 config.yml
@@ -319,7 +320,6 @@ logon.aspx
 production
 sites
 .env.dev.local
-Dr0v
 configuration.php
 etc
 login.cgi
@@ -571,7 +571,9 @@ mifs
 pentest_proof_6c9f30.php
 php.php
 phpMyAdmin
+raw
 self
+socket.io
 sources
 sslvpn-portal
 stg
@@ -632,11 +634,9 @@ metrics
 php_info.php
 production.db
 properties
-raw
 rdx
 rdx_en.json.gz
 run
-socket.io
 sqlite.db
 sqlite3.db
 tools
@@ -1212,6 +1212,7 @@ adminpanel
 agc
 ajax
 angular
+api.ipify.org:443
 apiconfig.json
 app.config.json
 app.env
@@ -1384,7 +1385,6 @@ am_bin
 amlogin
 anaconda
 anonymous-cli-metrics.json
-api.ipify.org:443
 api1
 apiv1
 aplicacao

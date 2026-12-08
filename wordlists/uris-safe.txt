@@ -261,14 +261,14 @@ login.html
 .env_sample
 .env.default
 index.html
+Dr0v
 owa/auth/logon.aspx
 .env.dev.local
 .git-credentials
 .htpasswd
-Dr0v
+version
 .svn/wc.db
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-version
 wp-config.php.save
 .ssh/id_rsa
 configuration.php
@@ -308,6 +308,7 @@ config/database.yml
 database/.env
 docker/.env
 server/.git/config
+ws
 .docker/.env
 .env.secret
 config/app.php
@@ -324,7 +325,6 @@ index.php_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
-ws
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
@@ -425,6 +425,7 @@ config/aws.yml
 config/config.php
 doc/index.html
 secrets.py
+v1
 wp-content/.env
 .ssh/id_ed25519
 Gemfile.lock
@@ -435,7 +436,6 @@ dana-na/auth/url_default/welcome.cgi
 deploy/.env
 shared/.env
 terraform.tfstate.backup
-v1
 .env.yml
 .ssh/authorized_keys
 abc6
@@ -489,7 +489,9 @@ index.php
 laravel/.env.example
 logon/LogonPoint/tmindex.html
 protected/.env
+raw
 server-status
+socket.io/_EIO=4_transport=websocket
 sonicui/7/sslvpn-portal/
 src/.env.local
 wsman
@@ -539,10 +541,8 @@ php.php
 php_info.php
 private/.env
 production/.env
-raw
 remote/login_lang=en
 sites/all/libraries/mailchimp/.env
-socket.io/_EIO=4_transport=websocket
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
 wp-content/debug.log
@@ -1020,6 +1020,7 @@ _profiler/phpinfo.php
 access.log
 ai/site-profile.json
 angular/config.json
+api.ipify.org:443
 api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/shared/config/.env
 api/shared/config/config.env
@@ -1218,7 +1219,6 @@ am_bin/amlogin
 amplify/team-provider-info.json
 anaconda/.env
 ansible/.env
-api.ipify.org:443
 api/.env.bak
 api/.env.dev
 api/.env.dist
