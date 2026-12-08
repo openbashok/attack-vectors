@@ -5,9 +5,9 @@ SDK/webLanguage
 robots.txt
 .env.production
 .env.bak
-.env.local
 get
 ip.cypher.rest:443
+.env.local
 app/.env
 .env.save
 .aws/credentials
