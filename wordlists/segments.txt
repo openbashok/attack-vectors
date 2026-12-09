@@ -61,8 +61,8 @@ ip.cypher.rest:443
 secrets.yaml
 .env.old
 env
-info
 default
+info
 demo
 staging
 backup
@@ -641,6 +641,7 @@ rdx_en.json.gz
 run
 sqlite.db
 sqlite3.db
+themes
 tools
 vue
 wp-config.txt
@@ -669,7 +670,6 @@ nginx
 reports
 sslvpn
 text
-themes
 withMySQL
 withRedis
 wlwmanifest.xml

@@ -6532,6 +6532,7 @@ terraform.zip
 test.zip
 test/%2eenv
 test/wp-includes/wlwmanifest.xml
+themes/default/css.php
 themes/tenant/images/
 tls/.env
 tmp/%2eenv
