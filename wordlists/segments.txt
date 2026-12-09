@@ -171,13 +171,13 @@ apis
 node
 .env.json
 .kube
+aaa9
 bin
 docs
 .env.production.local
 application.properties
 package.json
 ws
-aaa9
 files
 package-lock.json
 database
@@ -226,13 +226,13 @@ aws.env
 config.dev.php
 examples
 remote
+aab8
 configuration.json
 server.key
 aws
 fixtures
 kubernetes
 .env.live
-aab8
 bak
 bedrock.env
 content
@@ -472,8 +472,10 @@ secrets.py
 secure
 terraform.tfstate.backup
 .env_1
+Bin
 Gemfile.lock
 Pages
+ScreenConnect.ClientSetup.msi
 admin-ajax.php
 docker-compose.override.yml
 env.js
@@ -486,8 +488,6 @@ url_default
 webclient
 .env.yml
 .netrc
-Bin
-ScreenConnect.ClientSetup.msi
 abc6
 abc8
 druid
@@ -1084,6 +1084,7 @@ config.prod.json
 config.rb
 configs.json
 configuration.yml
+connect.cgi
 controller
 controllers
 cslu
@@ -1177,6 +1178,7 @@ v1.0
 vRNIUI
 versa
 vip
+vpnsvc
 webapi
 webdb
 webmail
@@ -1230,7 +1232,6 @@ charts
 checkout
 components
 conf.json
-connect.cgi
 custom
 debug.php
 design
@@ -1297,7 +1298,6 @@ test-network
 transparentpix.gif
 usr
 utils
-vpnsvc
 webdav
 webpack.config.js
 wp-config.php-backup

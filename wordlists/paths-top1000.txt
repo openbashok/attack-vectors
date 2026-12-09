@@ -85,10 +85,10 @@ v1/.env
 v2/.env
 .env.json
 .kube/config
+aaa9
 htdocs/.env
 package.json
 .env.php
-aaa9
 package-lock.json
 yarn.lock
 backup/.env
@@ -159,6 +159,7 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+aab8
 bot/.env
 configuration.json
 env-config.js
@@ -173,7 +174,6 @@ aws.env
 aws.yml
 docs/.env
 .aws/config
-aab8
 back/.env
 data/.env
 requirements.txt
@@ -424,6 +424,7 @@ secrets.py
 terraform.tfstate.backup
 .env_1
 .ssh/authorized_keys
+Bin/ScreenConnect.ClientSetup.msi
 Gemfile.lock
 admin
 backend/.env.local
@@ -434,7 +435,6 @@ vendor/.env
 wp-admin/admin-ajax.php
 .env.yml
 .netrc
-Bin/ScreenConnect.ClientSetup.msi
 abc6
 abc8
 openapi.json
