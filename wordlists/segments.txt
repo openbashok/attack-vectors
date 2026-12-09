@@ -334,10 +334,10 @@ register
 settings.php
 solr
 LogonPoint
+autodiscover
 livewire
 logon
 .env.ci
-autodiscover
 mysql
 sdk
 welcome.cgi
@@ -426,6 +426,7 @@ wp-config.bak
 Current
 GponForm
 assets..
+autodiscover.json
 common
 composer.json
 diag_Form
@@ -439,7 +440,6 @@ microsoft.exchange.ediscovery.exporttool.application
 pki-validation
 qa
 scripts
-autodiscover.json
 index.js
 local_settings.py
 mailer

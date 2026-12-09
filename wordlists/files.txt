@@ -234,13 +234,13 @@ wp-config.php.orig
 aab9
 authorized_keys
 wp-config.bak
+autodiscover.json
 composer.json
 diag_Form
 downloads
 formLogin
 microsoft.exchange.ediscovery.exporttool.application
 Login
-autodiscover.json
 index.js
 local_settings.py
 openapi.json

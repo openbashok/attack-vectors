@@ -383,6 +383,7 @@ wp-config.bak
 GponForm/diag_Form
 app/.env.production
 assets../.git/config
+autodiscover/autodiscover.json
 boaform/admin/formLogin
 config.py
 config.yaml
@@ -392,7 +393,6 @@ ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 .env.test.local
-autodiscover/autodiscover.json
 backup/.git/config
 local_settings.py
 swagger.json

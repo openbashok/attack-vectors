@@ -388,6 +388,7 @@ wp-config.php.orig
 .well-known/pki-validation/update
 app/.env.local
 assets../.git/config
+autodiscover/autodiscover.json_@zdi/Powershell
 config.py
 config/aws.json
 downloads/
@@ -397,7 +398,6 @@ public_html/.env
 wp-config.bak
 .env.test.local
 app/.env.production
-autodiscover/autodiscover.json_@zdi/Powershell
 backup/.git/config
 config.yaml
 .env_1
