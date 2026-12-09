@@ -23,9 +23,9 @@ config.env
 config.php
 .env.save
 security.txt
-.env.prod
 get
 ip.cypher.rest:443
+.env.prod
 secrets.yaml
 .env.old
 test
@@ -107,9 +107,9 @@ aws.env
 config.dev.php
 update
 .env.live
+aab8
 configuration.json
 server.key
-aab8
 login.jsp
 bedrock.env
 sh
@@ -306,6 +306,7 @@ x.js
 .remote-sync.json
 .yarnrc
 Dashboard.jspa
+ScreenConnect.ClientSetup.msi
 adminer.php
 app.db
 app.json
@@ -340,7 +341,6 @@ xmlrpc.php
 .envrc
 Dockerfile
 ReportServer
-ScreenConnect.ClientSetup.msi
 application-prod.yml
 ci.yml
 config.php.save

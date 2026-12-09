@@ -60,9 +60,9 @@ api/mcp
 html/.env
 api/.git/config
 storage/.env
+login
 config.php.bak
 database.sql
-login
 settings.py
 site.zip
 *
@@ -160,6 +160,7 @@ test/.env.php
 twilio/.env.php
 var/.env.local.php
 .aws/config
+aab8
 bot/.env
 configuration.json
 env-config.js
@@ -167,7 +168,6 @@ env.json
 server.key
 store/.env
 uploads/.env
-aab8
 administrator/.env
 api/v2/.env
 assets/config.json
@@ -475,6 +475,7 @@ web/
 .env_backup
 .remote-sync.json
 .yarnrc
+Bin/ScreenConnect.ClientSetup.msi
 _layouts/15/error.aspx
 adminer.php
 app.js
@@ -522,7 +523,6 @@ xmlrpc.php
 .env.save~
 .github/workflows/ci.yml
 .ssh/id_dsa
-Bin/ScreenConnect.ClientSetup.msi
 Dockerfile
 ReportServer
 api/v1/.env
