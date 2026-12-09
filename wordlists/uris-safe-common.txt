@@ -19,9 +19,9 @@ config.json
 .env.dev
 config/.env
 .env.example
+.env.backup
 .env.staging
 backend/.env
-.env.backup
 .env.test
 docker-compose.yml
 laravel/.env
@@ -59,6 +59,7 @@ api/.git/config
 developmentserver/metadatauploader
 storage/.env
 api/mcp
+boaform/adminformLogout//boaform/admin/login.asp
 config.php.bak
 database.sql
 env
@@ -102,7 +103,6 @@ debug.log
 web.config
 wp-config.php.bak
 application.properties
-boaform/adminformLogout//boaform/admin/login.asp
 shop/.env
 .env.local.php
 .env.production.local
