@@ -577,6 +577,7 @@ php.php
 phpMyAdmin
 raw
 self
+shell
 socket.io
 sources
 sslvpn-portal
@@ -608,7 +609,6 @@ proc
 react
 redlion
 rpc
-shell
 wp-config.old
 xmlrpc.php
 .env.save~

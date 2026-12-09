@@ -585,6 +585,7 @@ health/liveliness
 local.py
 root/.aws/credentials
 setup.cgi
+shell
 showLogin.cc
 static/admin/javascript/hetong.js
 webui
@@ -612,7 +613,6 @@ gcp-credentials.json
 lib/.env
 nginx/.env
 releases/.env
-shell
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.aws

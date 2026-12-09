@@ -394,6 +394,7 @@ main.yml
 private.pem
 production.sqlite
 setup.cgi
+shell
 showLogin.cc
 swagger-ui.html
 wp-config.php.txt
@@ -409,7 +410,6 @@ firebase-adminsdk.json
 id_rsa.pub
 main
 openai.json
-shell
 storage.yml
 wp-config.php.dist
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
