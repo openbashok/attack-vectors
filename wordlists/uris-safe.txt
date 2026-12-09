@@ -307,13 +307,13 @@ admin/.git/config
 config/database.yml
 database/.env
 docker/.env
+files/
 server/.git/config
 ws
 .docker/.env
 .env.secret
 config/app.php
 evox/about
-files/
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -331,6 +331,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .travis.yml
 config/master.key
 configuration/.env
+pub/
 settings.php
 sftp-config.json
 .env.txt
@@ -340,7 +341,6 @@ _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 dqgqoeCXckuwPtxov
 hello.world_%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php_-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
-pub/
 test.hello_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -390,6 +390,7 @@ app/.env.local
 assets../.git/config
 config.py
 config/aws.json
+downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
@@ -399,7 +400,6 @@ app/.env.production
 autodiscover/autodiscover.json_@zdi/Powershell
 backup/.git/config
 config.yaml
-downloads/
 .env_1
 .vscode/settings.json
 RDWeb

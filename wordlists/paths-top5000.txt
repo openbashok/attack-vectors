@@ -306,6 +306,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 HNAP1
 admin/.git/config
 database/.env
+files/
 server/.git/config
 ws
 .docker/.env
@@ -314,7 +315,6 @@ backup.zip
 config/app.php
 containers/json
 evox/about
-files/
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -330,6 +330,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .git/index
 .git/logs/HEAD
 configuration/.env
+pub/
 settings.php
 sftp-config.json
 www.zip
@@ -337,7 +338,6 @@ www.zip
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
 hello.world
-pub/
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -385,6 +385,7 @@ assets../.git/config
 config.py
 config.yaml
 config/aws.json
+downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
@@ -392,7 +393,6 @@ public_html/.env
 GponForm/diag_Form
 autodiscover/autodiscover.json
 backup/.git/config
-downloads/
 local_settings.py
 swagger.json
 terraform.tfvars

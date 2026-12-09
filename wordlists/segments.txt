@@ -178,9 +178,9 @@ application.properties
 package.json
 ws
 aaa9
+files
 package-lock.json
 database
-files
 parameters.yml
 yarn.lock
 wp-config.php.bak
@@ -345,13 +345,13 @@ welcome.cgi
 .htaccess
 adminformLogout
 development
+pub
 swagger.json
 wp-config.php~
 %252eenv
 .idea
 Jenkinsfile
 aws.json
-pub
 routes
 .travis.yml
 containers
@@ -382,6 +382,7 @@ webui
 LICENSE
 config.yaml
 doc
+downloads
 master.key
 workspace
 yii
@@ -389,7 +390,6 @@ zend
 .env.sandbox
 cron
 css
-downloads
 sftp-config.json
 www.zip
 $(pwd)
