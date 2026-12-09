@@ -29,11 +29,11 @@ public
 logs
 .env.staging
 .%2e
+boaform
 .env.dev
 mcp
 .env.example
 robots.txt
-boaform
 v1
 credentials
 laravel
@@ -72,6 +72,7 @@ index.html
 laravel.log
 debug
 lib
+login.asp
 log
 .env.backup
 .env.test
@@ -84,7 +85,6 @@ config.js
 ..
 docker
 settings.py
-login.asp
 view
 data
 beta
@@ -92,6 +92,7 @@ client
 info.php
 html
 .env.local.php
+adminformLogout
 sendgrid
 tmp
 var
@@ -104,7 +105,6 @@ home
 apps
 portal
 temp
-adminformLogout
 auth.json
 system
 prod
@@ -454,6 +454,8 @@ vue-heroes
 website
 wp
 .env.docker
+Bin
+ScreenConnect.ClientSetup.msi
 api-docs
 django
 environments
@@ -476,10 +478,8 @@ secure
 terraform.tfstate.backup
 .env_1
 @fs
-Bin
 Gemfile.lock
 Pages
-ScreenConnect.ClientSetup.msi
 admin-ajax.php
 docker-compose.override.yml
 druid

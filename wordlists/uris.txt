@@ -18,6 +18,7 @@ phpinfo.php
 config.json
 .env.dev
 config/.env
+boaform/adminformLogout//boaform/admin/login.asp
 .env.example
 .env.backup
 .env.staging
@@ -26,7 +27,6 @@ backend/.env
 docker-compose.yml
 laravel/.env
 info.php
-boaform/adminformLogout//boaform/admin/login.asp
 .env.development
 .git/HEAD
 .gitlab-ci.yml
@@ -401,6 +401,7 @@ app/.env.production
 backup/.git/config
 config.yaml
 .vscode/settings.json
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 GponForm/diag_Form?images/
 RDWeb
 cms/.git/config
@@ -428,7 +429,6 @@ secrets.py
 wp-content/.env
 .env_1
 .ssh/id_ed25519
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 Gemfile.lock
 admin
 api/.env.local

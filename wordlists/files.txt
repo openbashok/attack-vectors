@@ -31,6 +31,7 @@ test
 .env.old
 index.html
 laravel.log
+login.asp
 .env.backup
 .env.test
 HEAD
@@ -38,7 +39,6 @@ HEAD
 config.js
 settings.py
 info
-login.asp
 info.php
 .env.local.php
 view
@@ -245,6 +245,7 @@ index.js
 local_settings.py
 openapi.json
 .env.docker
+ScreenConnect.ClientSetup.msi
 api-docs
 graphql
 id_dsa
@@ -259,7 +260,6 @@ secrets.py
 terraform.tfstate.backup
 .env_1
 Gemfile.lock
-ScreenConnect.ClientSetup.msi
 admin-ajax.php
 docker-compose.override.yml
 env.js

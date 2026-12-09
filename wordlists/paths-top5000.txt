@@ -19,6 +19,7 @@ phpinfo.php
 config.json
 .env.dev
 config/.env
+boaform/adminformLogout//boaform/admin/login.asp
 .env.example
 .env.backup
 .env.staging
@@ -28,7 +29,6 @@ docker-compose.yml
 laravel/.env
 info.php
 .env.development
-boaform/adminformLogout//boaform/admin/login.asp
 .git/HEAD
 .gitlab-ci.yml
 wp-config.php
@@ -400,6 +400,7 @@ terraform.tfvars
 .circleci/config.yml
 .s3cfg
 .vscode/settings.json
+Bin/ScreenConnect.ClientSetup.msi
 RDWeb
 cms/.git/config
 composer.json
@@ -424,7 +425,6 @@ secrets.py
 terraform.tfstate.backup
 .env_1
 .ssh/authorized_keys
-Bin/ScreenConnect.ClientSetup.msi
 Gemfile.lock
 admin
 backend/.env.local
