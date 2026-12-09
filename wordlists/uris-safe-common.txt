@@ -64,10 +64,10 @@ config.php.bak
 database.sql
 env
 geoserver/web/
+login
 settings.py
 site.zip
 .svn/entries
-login
 old/.env
 .env.orig
 backup.sql
@@ -486,6 +486,7 @@ _layouts/15/error.aspx
 actuator/configprops
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
+druid/index.html
 ecosystem.config.js
 index.php
 laravel/.env.example
@@ -509,7 +510,6 @@ config/application.yml
 config/settings.py
 credentials.py
 current/.env
-druid/index.html
 frontend/.env.local
 livewire/update
 php/.env

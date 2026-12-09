@@ -23,9 +23,9 @@ config.env
 .env.save
 config.php
 security.txt
-.env.prod
 get
 ip.cypher.rest:443
+.env.prod
 secrets.yaml
 .env.old
 test
@@ -62,8 +62,8 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
-site.zip
 metadatauploader
+site.zip
 dump.sql
 backup.sql
 config.php.bak

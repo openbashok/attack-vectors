@@ -60,9 +60,9 @@ html/.env
 api/.git/config
 api/mcp
 storage/.env
+login
 config.php.bak
 database.sql
-login
 settings.py
 site.zip
 *
@@ -485,6 +485,7 @@ config/application.yml
 config/settings.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
+druid/index.html
 ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
@@ -507,7 +508,6 @@ config.yml
 credentials.py
 current/.env
 development/.env
-druid/index.html
 livewire/update
 php.php
 php/.env
