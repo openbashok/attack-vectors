@@ -33,6 +33,7 @@ logs
 mcp
 .env.example
 robots.txt
+boaform
 v1
 credentials
 laravel
@@ -43,7 +44,6 @@ backend
 phpinfo.php
 frontend
 v2
-boaform
 config.env
 storage
 .env.dist
@@ -75,8 +75,8 @@ lib
 log
 .env.backup
 .env.test
-.well-known
 HEAD
+.well-known
 static
 tests
 .env.development
@@ -84,6 +84,7 @@ config.js
 ..
 docker
 settings.py
+login.asp
 view
 data
 beta
@@ -103,9 +104,9 @@ home
 apps
 portal
 temp
+adminformLogout
 auth.json
 system
-login.asp
 prod
 .gitlab-ci.yml
 .ssh
@@ -132,7 +133,6 @@ dashboard
 media
 application.yml
 images
-adminformLogout
 debug.log
 error.log
 shared

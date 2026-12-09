@@ -38,13 +38,13 @@ HEAD
 config.js
 settings.py
 info
+login.asp
 info.php
 .env.local.php
 view
 env
 docker-compose.yml
 auth.json
-login.asp
 .gitlab-ci.yml
 credentials.json
 wp-config.php

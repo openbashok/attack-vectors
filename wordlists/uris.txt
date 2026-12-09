@@ -26,6 +26,7 @@ backend/.env
 docker-compose.yml
 laravel/.env
 info.php
+boaform/adminformLogout//boaform/admin/login.asp
 .env.development
 .git/HEAD
 .gitlab-ci.yml
@@ -40,7 +41,6 @@ server/.env
 admin/.env
 .well-known/security.txt
 config.js
-boaform/adminformLogout//boaform/admin/login.asp
 security.txt
 sitemap.xml
 docker-compose.yaml
