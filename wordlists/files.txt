@@ -141,8 +141,8 @@ temp
 tests
 tmp
 twilio.env
-.env.development.local
 version
+.env.development.local
 .env.jpg
 admin
 logon.html
@@ -159,8 +159,8 @@ id_rsa
 .npmrc
 HNAP1
 .env.staging.local
-backup.zip
 v1
+backup.zip
 %00.env
 .env.template
 .env_sample
@@ -240,12 +240,12 @@ microsoft.exchange.ediscovery.exporttool.application
 Login
 autodiscover.json
 diag_Form
+formLogin
 index.js
 local_settings.py
 openapi.json
 .env.docker
 api-docs
-formLogin
 graphql
 id_dsa
 service-account.json
@@ -263,6 +263,7 @@ docker-compose.override.yml
 env.js
 login.php
 mcp.json
+properties
 status
 webui
 .env.yml
@@ -291,7 +292,6 @@ errors.log
 html
 models
 nc_gina_ver.txt
-properties
 .env.www
 .gitignore
 auth.html

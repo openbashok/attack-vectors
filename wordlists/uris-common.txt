@@ -263,10 +263,10 @@ login.html
 index.html
 Dr0v
 owa/auth/logon.aspx
+version
 .env.dev.local
 .git-credentials
 .htpasswd
-version
 .svn/wc.db
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
@@ -415,6 +415,7 @@ media/.git/config
 project/.git/config
 swagger.json
 terraform.tfvars
+v1
 .circleci/config.yml
 .env.2
 .s3cfg
@@ -424,7 +425,6 @@ config/aws.yml
 config/config.php
 doc/index.html
 secrets.py
-v1
 wp-content/.env
 .env_1
 .ssh/id_ed25519
@@ -465,6 +465,7 @@ sftp.json
 web/.env.local
 .env.www
 .env_old
+api/session/properties
 auth.html
 cgi-bin/authLogin.cgi
 compose/.env
@@ -500,7 +501,6 @@ wsman
 .env.bak~
 .env.old~
 adminer.php
-api/session/properties
 app.js
 audio/.env
 backups/.env

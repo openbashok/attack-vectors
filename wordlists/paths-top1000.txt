@@ -264,9 +264,9 @@ index.html
 .htpasswd
 Dr0v
 owa/auth/logon.aspx
+version
 .env.dev.local
 .svn/wc.db
-version
 wp-config.php.save
 .ssh/id_rsa
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -393,6 +393,7 @@ public_html/.env
 GponForm/diag_Form
 autodiscover/autodiscover.json
 backup/.git/config
+boaform/admin/formLogin
 local_settings.py
 swagger.json
 terraform.tfvars
@@ -400,7 +401,6 @@ terraform.tfvars
 .s3cfg
 .vscode/settings.json
 RDWeb
-boaform/admin/formLogin
 cms/.git/config
 composer.json
 config/.git/config
@@ -411,6 +411,7 @@ dev/.git/config
 files/.git/config
 media/.git/config
 project/.git/config
+v1
 wp-content/.env
 .env.2
 .ssh/id_ed25519
@@ -421,7 +422,6 @@ deploy/.env
 doc/index.html
 secrets.py
 terraform.tfstate.backup
-v1
 .env_1
 .ssh/authorized_keys
 Gemfile.lock
@@ -462,6 +462,7 @@ web/.env.local
 .env_old
 .github/workflows/deploy.yml
 actuator/configprops
+api/session/properties
 auth.html
 cgi-bin/authLogin.cgi
 compose/.env
@@ -499,7 +500,6 @@ wsman
 .env.old~
 .pypirc
 .ssh/config
-api/session/properties
 app/settings.py
 audio/.env
 client/.env.local

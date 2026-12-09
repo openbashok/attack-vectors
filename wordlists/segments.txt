@@ -149,8 +149,8 @@ htdocs
 site.zip
 developmentserver
 metadatauploader
-compose
 boaform
+compose
 dump.sql
 shop
 backup.sql
@@ -244,11 +244,11 @@ client_secrets.json
 config.ini
 credentials.xml
 crossdomain.xml
+version
 .env.save.1
 Application
 php_errors.log
 sh
-version
 wp-config.php.backup
 sandbox
 .bedrock
@@ -439,6 +439,7 @@ scripts
 GponForm
 autodiscover.json
 diag_Form
+formLogin
 index.js
 local_settings.py
 mailer
@@ -453,7 +454,6 @@ wp
 api-docs
 django
 environments
-formLogin
 framework
 id_dsa
 main.js
@@ -468,6 +468,7 @@ docker-compose
 product
 secrets.py
 secure
+session
 terraform.tfstate.backup
 .env_1
 Gemfile.lock
@@ -479,6 +480,7 @@ img
 login.php
 mcp.json
 models
+properties
 status
 url_default
 webclient
@@ -495,7 +497,6 @@ global-protect
 include
 pma
 redmine
-session
 sonicos
 swagger
 ~
@@ -525,7 +526,6 @@ list
 lms
 nc
 nc_gina_ver.txt
-properties
 wordpress
 .env.www
 .gitignore
