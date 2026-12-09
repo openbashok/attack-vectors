@@ -35,8 +35,8 @@ public/.env
 src/.env
 web/.env
 frontend/.env
-_profiler/phpinfo
 mcp
+_profiler/phpinfo
 server/.env
 .well-known/security.txt
 admin/.env
@@ -44,11 +44,11 @@ config.js
 secrets.json
 sitemap.xml
 docker-compose.yaml
+mcp/
 security.txt
 site/.env
 www/.env
 core/.env
-mcp/
 sse
 test.php
 credentials.json
@@ -58,8 +58,8 @@ developmentserver/metadatauploader
 storage/logs/laravel.log
 html/.env
 api/.git/config
-storage/.env
 api/mcp
+storage/.env
 config.php.bak
 database.sql
 login
@@ -322,6 +322,7 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .travis.yml
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/master.key
+dqgqoeCXckuwPtxov
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -336,7 +337,6 @@ sftp-config.json
 www.zip
 .env.txt
 docker-compose.prod.yml
-dqgqoeCXckuwPtxov
 hello.world
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
@@ -456,6 +456,7 @@ config/credentials.yml.enc
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
 manager/html
+owa/auth/x.js
 server/.env.local
 sftp.json
 web/.env.local
@@ -468,7 +469,6 @@ cgi-bin/authLogin.cgi
 compose/.env
 global-protect/login.esp
 instance/config.py
-owa/auth/x.js
 server-status
 var/www/.env
 web/

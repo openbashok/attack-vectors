@@ -137,9 +137,9 @@ docker-compose.yaml
 images
 workflows
 new
+sse
 database.sql
 main
-sse
 test.php
 user
 .env.testing
@@ -192,6 +192,7 @@ web.config
 .docker
 developer
 open
+owa
 secrets.env
 cache
 download
@@ -199,7 +200,6 @@ erp
 google-services.json
 health
 mysql.sql
-owa
 .env:80
 platform
 server.js
@@ -383,6 +383,7 @@ LICENSE
 config.yaml
 doc
 downloads
+dqgqoeCXckuwPtxov
 master.key
 workspace
 yii
@@ -400,7 +401,6 @@ bdd
 db.php
 dist
 docker-compose.prod.yml
-dqgqoeCXckuwPtxov
 hello.world
 sonicui
 terraform.tfvars
@@ -527,6 +527,7 @@ lms
 nc
 nc_gina_ver.txt
 wordpress
+x.js
 .env.www
 .gitignore
 __tests__
@@ -542,7 +543,6 @@ marketing
 node_modules
 server-status
 webpages
-x.js
 .env.new
 .env.zip
 .env_backup
