@@ -37,15 +37,15 @@ frontend/.env
 _profiler/phpinfo
 mcp
 server/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 config.js
+sitemap.xml
 security.txt
 docker-compose.yaml
 mcp/
 secrets.json
 site/.env
-sitemap.xml
 www/.env
 sse
 core/.env
@@ -845,6 +845,7 @@ images/
 js/.env
 language/en-GB/en-GB.xml
 license.txt
+llms.txt
 login/livewire/update
 mysql.php
 new/.env.production
@@ -956,7 +957,6 @@ kylin/
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
-llms.txt
 lms/db
 login.aspx
 login/login.html

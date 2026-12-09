@@ -81,8 +81,8 @@ docker
 config.js
 ..
 settings.py
-wp-content
 .well-known
+wp-content
 data
 client
 info.php
@@ -132,11 +132,11 @@ shared
 debug.log
 error.log
 home
+sitemap.xml
 docker-compose.yaml
 images
 workflows
 new
-sitemap.xml
 database.sql
 main
 sse
@@ -1004,6 +1004,7 @@ integration
 keys.json
 legacy
 license.txt
+llms.txt
 login.js
 member
 meta
@@ -1121,7 +1122,6 @@ key.pem
 lambda
 libs
 list.query
-llms.txt
 localization.js
 locally
 logo.gif

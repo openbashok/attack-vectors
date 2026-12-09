@@ -38,17 +38,17 @@ frontend/.env
 _profiler/phpinfo
 mcp
 server/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 config.js
 secrets.json
+sitemap.xml
 docker-compose.yaml
 security.txt
 site/.env
 www/.env
 core/.env
 mcp/
-sitemap.xml
 sse
 test.php
 credentials.json
@@ -848,6 +848,7 @@ images/
 infra/.env
 language/en-GB/en-GB.xml
 license.txt
+llms.txt
 login/livewire/update
 main.js
 mcp.json
@@ -969,7 +970,6 @@ lambda/.env
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
-llms.txt
 lms/db
 login.aspx
 login/login.html

@@ -55,8 +55,8 @@ web
 application.yml
 debug.log
 error.log
-docker-compose.yaml
 sitemap.xml
+docker-compose.yaml
 database.sql
 sse
 test.php
@@ -581,6 +581,7 @@ favicon
 gemini.json
 keys.json
 license.txt
+llms.txt
 login.js
 meta
 mysql.php
@@ -660,7 +661,6 @@ joomla.xml
 key.pem
 kylin
 list.query
-llms.txt
 localization.js
 logo.gif
 logo.png
