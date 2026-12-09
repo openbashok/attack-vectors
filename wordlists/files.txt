@@ -12,8 +12,8 @@ phpinfo
 .env.php
 .env.staging
 .env.dev
-.env.example
 mcp
+.env.example
 robots.txt
 login
 credentials
@@ -235,12 +235,12 @@ aab9
 authorized_keys
 wp-config.bak
 composer.json
+diag_Form
 downloads
+formLogin
 microsoft.exchange.ediscovery.exporttool.application
 Login
 autodiscover.json
-diag_Form
-formLogin
 index.js
 local_settings.py
 openapi.json

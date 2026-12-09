@@ -68,10 +68,10 @@ site.zip
 *
 .svn/entries
 env
+geoserver/web/
 .env.orig
 backup.sql
 dump.sql
-geoserver/web/
 old/.env
 application.yml
 appsettings.json
@@ -380,8 +380,10 @@ static../.git/config
 wp-config.bak
 .env.1
 .well-known/pki-validation/update
+GponForm/diag_Form
 app/.env.production
 assets../.git/config
+boaform/admin/formLogin
 config.py
 config.yaml
 config/aws.json
@@ -390,10 +392,8 @@ ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 media../.git/config
 public_html/.env
 .env.test.local
-GponForm/diag_Form
 autodiscover/autodiscover.json
 backup/.git/config
-boaform/admin/formLogin
 local_settings.py
 swagger.json
 terraform.tfvars

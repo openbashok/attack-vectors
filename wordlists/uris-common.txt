@@ -34,8 +34,8 @@ public/.env
 src/.env
 web/.env
 frontend/.env
-_profiler/phpinfo
 mcp
+_profiler/phpinfo
 server/.env
 .well-known/security.txt
 admin/.env
@@ -63,10 +63,10 @@ api/mcp
 config.php.bak
 database.sql
 env
+geoserver/web/
 settings.py
 site.zip
 .svn/entries
-geoserver/web/
 login
 old/.env
 .env.orig
@@ -401,6 +401,7 @@ autodiscover/autodiscover.json?@zdi/Powershell
 backup/.git/config
 config.yaml
 .vscode/settings.json
+GponForm/diag_Form?images/
 RDWeb
 cms/.git/config
 composer.json
@@ -419,7 +420,6 @@ v1
 .circleci/config.yml
 .env.2
 .s3cfg
-GponForm/diag_Form?images/
 composer.lock
 config/aws.yml
 config/config.php
@@ -1049,6 +1049,7 @@ aws/credentials.json
 backup.sql.gz
 backup/
 backups/
+boaform/admin/formLogin?username=user&psd=user
 bootstrap/cache/config.php
 checkout/.env
 ci/.env
@@ -1270,7 +1271,6 @@ blankon/.env
 blob/.env
 blog/wp-login.php
 blue/.env
-boaform/admin/formLogin?username=user&psd=user
 bootstrap.yml
 boxes/oracle-vagrant-boxes/ContainerRegistry/.env
 bucoffea/.env
