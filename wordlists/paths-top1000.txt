@@ -12,10 +12,10 @@ ip.cypher.rest:443
 app/.env
 .env.save
 .aws/credentials
+boaform/adminformLogout//boaform/admin/login.asp
 .env.old
 .env.prod
 api/.env
-boaform/adminformLogout//boaform/admin/login.asp
 phpinfo.php
 config.json
 .env.dev
@@ -36,8 +36,8 @@ public/.env
 src/.env
 web/.env
 frontend/.env
-_profiler/phpinfo
 mcp
+_profiler/phpinfo
 server/.env
 .well-known/security.txt
 admin/.env

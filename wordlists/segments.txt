@@ -30,8 +30,8 @@ public
 logs
 .env.staging
 .%2e
-.env.dev
 mcp
+.env.dev
 .env.example
 robots.txt
 v1
@@ -62,15 +62,16 @@ get
 ip.cypher.rest:443
 .env.old
 env
+login.asp
 default
 info
 demo
-login.asp
 staging
 backup
 wp-content
 index.html
 laravel.log
+adminformLogout
 debug
 lib
 .well-known
@@ -83,7 +84,6 @@ tests
 .env.development
 config.js
 ..
-adminformLogout
 docker
 settings.py
 view
@@ -139,10 +139,10 @@ shared
 docker-compose.yaml
 sitemap.xml
 new
+sse
 user
 database.sql
 main
-sse
 test.php
 workflows
 .env.testing

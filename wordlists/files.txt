@@ -11,8 +11,8 @@ phpinfo
 .env.php
 .env.bak
 .env.staging
-.env.dev
 mcp
+.env.dev
 .env.example
 robots.txt
 login
@@ -58,8 +58,8 @@ debug.log
 error.log
 docker-compose.yaml
 sitemap.xml
-database.sql
 sse
+database.sql
 test.php
 .env.testing
 terraform.tfstate
