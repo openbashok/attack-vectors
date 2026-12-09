@@ -64,6 +64,7 @@ env
 default
 info
 demo
+boaform
 staging
 backup
 wp-content
@@ -88,14 +89,13 @@ data
 beta
 client
 info.php
-.env.local.php
 html
+.env.local.php
 sendgrid
 tmp
 var
 cms
 docker-compose.yml
-boaform
 application
 .svn
 crm
@@ -145,6 +145,7 @@ workflows
 sse
 .env.testing
 terraform.tfstate
+login.asp
 *
 htdocs
 site.zip
@@ -192,7 +193,7 @@ v3
 web.config
 wp-config.php.bak
 developer
-login.asp
+adminformLogout
 open
 secrets.env
 .docker
@@ -269,7 +270,6 @@ twilio.env
 dana-na
 .env.development.local
 .env.jpg
-adminformLogout
 rest
 +CSCOE+
 logon.html
@@ -326,9 +326,9 @@ sites
 configuration.php
 etc
 login.cgi
+manager
 wp-config.php.save
 manage
-manager
 packages
 public_html
 register

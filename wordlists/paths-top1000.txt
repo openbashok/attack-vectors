@@ -104,6 +104,7 @@ web.config
 wp-config.php.bak
 application.properties
 .env.production.local
+boaform/adminformLogout//boaform/admin/login.asp
 debug/default/view
 error.log
 settings.json
@@ -245,7 +246,6 @@ tmp/
 twilio.env
 favicon.ico/
 phpinfo
-boaform/adminformLogout//boaform/admin/login.asp
 +CSCOE+/logon.html
 .env.stage
 .env.development.local
@@ -437,6 +437,7 @@ wp-admin/admin-ajax.php
 .netrc
 abc6
 abc8
+manager/html
 openapi.json
 register
 service-account.json
@@ -455,7 +456,6 @@ config.php~
 config/credentials.yml.enc
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
-manager/html
 owa/auth/x.js
 server/.env.local
 sftp.json
