@@ -41,6 +41,7 @@ server/.env
 admin/.env
 .well-known/security.txt
 config.js
+boaform/adminformLogout//boaform/admin/login.asp
 secrets.json
 docker-compose.yaml
 security.txt
@@ -65,7 +66,6 @@ database.sql
 settings.py
 site.zip
 .svn/entries
-boaform/adminformLogout//boaform/admin/login.asp
 env
 login
 .env.orig

@@ -44,13 +44,13 @@ view
 env
 docker-compose.yml
 auth.json
+login.asp
 .gitlab-ci.yml
 credentials.json
 wp-config.php
 settings.json
 secrets.yml
 database.yml
-login.asp
 secrets.json
 application.yml
 web
