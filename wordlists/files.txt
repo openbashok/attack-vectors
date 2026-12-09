@@ -24,9 +24,9 @@ config.env
 config.php
 security.txt
 .env.prod
-secrets.yaml
 get
 ip.cypher.rest:443
+secrets.yaml
 .env.old
 test
 index.html
@@ -53,9 +53,9 @@ database.yml
 secrets.json
 web
 application.yml
+sitemap.xml
 debug.log
 error.log
-sitemap.xml
 docker-compose.yaml
 sse
 database.sql
@@ -122,6 +122,7 @@ logs
 php_errors.log
 sh
 wp-config.php.backup
+health
 beta
 claude.env
 configuration.xml
@@ -131,7 +132,6 @@ database.config
 demo
 dev
 env.example
-health
 infos
 log
 php_error.log
@@ -201,11 +201,11 @@ auth
 backup.tar.gz
 config.inc.php
 icanhazip.com:443
+index
 .eNv
 .env.secret
 app.js
 files
-index
 ws
 app.php
 routes.ini

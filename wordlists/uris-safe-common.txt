@@ -261,9 +261,9 @@ login.html
 .env_sample
 .env.default
 index.html
+version
 Dr0v
 owa/auth/logon.aspx
-version
 .env.dev.local
 .git-credentials
 .htpasswd
@@ -277,13 +277,13 @@ configuration.php
 .env.uat
 .htaccess
 .vscode/sftp.json
+actuator/health
 boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 manage/account/login
 sdk
 .docker/config.json
 .env.preprod
-actuator/health
 admin/index.html
 app/.git/config
 config/secrets.yml
@@ -329,6 +329,7 @@ lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
+.git/index
 .travis.yml
 config/master.key
 configuration/.env
@@ -336,7 +337,6 @@ pub/
 settings.php
 sftp-config.json
 .env.txt
-.git/index
 .git/logs/HEAD
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 hello.world_%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input

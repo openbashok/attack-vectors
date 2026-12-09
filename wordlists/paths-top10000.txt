@@ -41,8 +41,8 @@ server/.env
 .well-known/security.txt
 admin/.env
 config.js
-secrets.json
 sitemap.xml
+secrets.json
 docker-compose.yaml
 mcp/
 security.txt
@@ -260,11 +260,11 @@ login.html
 .env_sample
 .env.default
 index.html
+version
 .git-credentials
 .htpasswd
 Dr0v
 owa/auth/logon.aspx
-version
 .env.dev.local
 .svn/wc.db
 wp-config.php.save
@@ -277,6 +277,7 @@ configuration.php
 .env.config
 .htaccess
 .vscode/sftp.json
+actuator/health
 boaform/adminformLogout//boaform/admin/login.asp
 build/.env
 config/secrets.yml
@@ -285,7 +286,6 @@ sdk
 wp-config.php~
 .env.preprod
 Jenkinsfile
-actuator/health
 admin/index.html
 app/.git/config
 login.jsp
@@ -319,6 +319,7 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
+.git/index
 .travis.yml
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/master.key
@@ -328,7 +329,6 @@ lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
-.git/index
 .git/logs/HEAD
 configuration/.env
 pub/
