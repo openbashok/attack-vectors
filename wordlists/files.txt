@@ -51,8 +51,8 @@ settings.json
 secrets.yml
 database.yml
 secrets.json
-application.yml
 web
+application.yml
 debug.log
 error.log
 docker-compose.yaml
@@ -68,13 +68,13 @@ dump.sql
 backup.sql
 config.php.bak
 sendgrid.env
+*
 aws.yml
 entries
 .env.orig
 appsettings.json
 db.sql
 login.html
-*
 .env.json
 .env.production.local
 application.properties
@@ -254,6 +254,7 @@ wp-login.php
 .env.2
 composer.lock
 main.js
+properties
 secrets.py
 terraform.tfstate.backup
 .env_1
@@ -263,7 +264,6 @@ docker-compose.override.yml
 env.js
 login.php
 mcp.json
-properties
 status
 webui
 .env.yml
@@ -453,6 +453,7 @@ zld_product_spec.js
 Pages
 _catalog
 adminer.sql
+app-ads.txt
 appsettings.production.json
 auth1.html
 backup.bak
@@ -506,7 +507,6 @@ admin_login.html
 ads.txt
 amplify.yaml
 amplify.yml
-app-ads.txt
 app.min.js
 appliance
 application.yaml

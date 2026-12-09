@@ -225,8 +225,8 @@ app.log
 aws.env
 config.dev.php
 examples
-configuration.json
 remote
+configuration.json
 server.key
 aws
 fixtures
@@ -459,6 +459,7 @@ id_dsa
 main.js
 market
 service-account.json
+session
 wp-login.php
 .boto
 .env.2
@@ -466,9 +467,9 @@ wp-login.php
 composer.lock
 docker-compose
 product
+properties
 secrets.py
 secure
-session
 terraform.tfstate.backup
 .env_1
 Gemfile.lock
@@ -480,7 +481,6 @@ img
 login.php
 mcp.json
 models
-properties
 status
 url_default
 webclient
@@ -805,6 +805,7 @@ OA_HTML
 _catalog
 adminer.sql
 amplify
+app-ads.txt
 appsettings.production.json
 auth1.html
 backup.bak
@@ -884,7 +885,6 @@ ads.txt
 amplify.yaml
 amplify.yml
 ansible
-app-ads.txt
 app.min.js
 appliance
 application.yaml
