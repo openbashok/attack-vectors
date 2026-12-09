@@ -500,6 +500,7 @@ wsman
 .env.bak~
 .env.old~
 adminer.php
+api/session/properties
 app.js
 audio/.env
 backups/.env
@@ -601,7 +602,6 @@ Public/home/js/check.js
 actuator/heapdump
 admin/
 airflow.cfg
-api/session/properties
 api/settings
 app/etc/env.php
 application-prod.yml

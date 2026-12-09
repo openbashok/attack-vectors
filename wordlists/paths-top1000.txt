@@ -499,6 +499,7 @@ wsman
 .env.old~
 .pypirc
 .ssh/config
+api/session/properties
 app/settings.py
 audio/.env
 client/.env.local
@@ -597,7 +598,6 @@ Public/home/js/check.js
 admin/
 airflow.cfg
 api/.env.production
-api/session/properties
 api/settings
 app/etc/env.php
 application-prod.properties

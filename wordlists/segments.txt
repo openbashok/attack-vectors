@@ -495,6 +495,7 @@ global-protect
 include
 pma
 redmine
+session
 sonicos
 swagger
 ~
@@ -524,6 +525,7 @@ list
 lms
 nc
 nc_gina_ver.txt
+properties
 wordpress
 .env.www
 .gitignore
@@ -606,7 +608,6 @@ proc
 react
 redlion
 rpc
-session
 shell
 wp-config.old
 xmlrpc.php
@@ -635,7 +636,6 @@ metadata
 metrics
 php_info.php
 production.db
-properties
 rdx
 rdx_en.json.gz
 run

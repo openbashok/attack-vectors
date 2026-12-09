@@ -291,6 +291,7 @@ errors.log
 html
 models
 nc_gina_ver.txt
+properties
 .env.www
 .gitignore
 auth.html
@@ -354,7 +355,6 @@ index.jsp
 owa
 php_info.php
 production.db
-properties
 rdx_en.json.gz
 sqlite.db
 sqlite3.db
