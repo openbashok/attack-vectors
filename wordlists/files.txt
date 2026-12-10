@@ -235,6 +235,7 @@ aab9
 authorized_keys
 microsoft.exchange.ediscovery.exporttool.application
 wp-config.bak
+ScreenConnect.ClientSetup.msi
 autodiscover.json
 composer.json
 diag_Form
@@ -245,7 +246,6 @@ index.js
 local_settings.py
 openapi.json
 .env.docker
-ScreenConnect.ClientSetup.msi
 api-docs
 graphql
 id_dsa

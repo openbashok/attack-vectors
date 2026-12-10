@@ -387,6 +387,7 @@ static../.git/config
 wp-config.php.orig
 .env.1
 .well-known/pki-validation/update
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 app/.env.local
 assets../.git/config
 autodiscover/autodiscover.json_@zdi/Powershell
@@ -402,7 +403,6 @@ backup/.git/config
 config.yaml
 .env_1
 .vscode/settings.json
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 GponForm/diag_Form_images/
 RDWeb
 cms/.git/config

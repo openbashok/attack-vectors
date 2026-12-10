@@ -18,8 +18,8 @@ webLanguage
 test
 web
 .env.production
-config.json
 boaform
+config.json
 phpinfo
 login
 .aws
@@ -63,9 +63,9 @@ ip.cypher.rest:443
 secrets.yaml
 .env.old
 env
+adminformLogout
 default
 info
-adminformLogout
 demo
 staging
 backup
@@ -429,7 +429,9 @@ private
 secrets
 static..
 wp-config.bak
+Bin
 GponForm
+ScreenConnect.ClientSetup.msi
 assets..
 autodiscover.json
 common
@@ -454,8 +456,6 @@ vue-heroes
 website
 wp
 .env.docker
-Bin
-ScreenConnect.ClientSetup.msi
 api-docs
 django
 environments
