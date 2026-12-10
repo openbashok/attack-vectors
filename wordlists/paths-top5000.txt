@@ -275,6 +275,7 @@ configuration.php
 .env.swp
 .env.uat
 manage/account/login
+sdk
 .docker/config.json
 .env.config
 .htaccess
@@ -284,7 +285,6 @@ admin/index.html
 build/.env
 config/secrets.yml
 login.jsp
-sdk
 wp-config.php~
 .env.preprod
 Jenkinsfile
@@ -296,6 +296,7 @@ cgi-bin/login.cgi
 config/database.php
 www/.git/config
 .env.ci
+HNAP1
 api.ipinfo.io:443
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.yml
@@ -305,16 +306,15 @@ icanhazip.com:443
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 ws
 .env.secret
-HNAP1
 admin/.git/config
 database/.env
+evox/about
 server/.git/config
 .docker/.env
 backup.tar.gz
 backup.zip
 config/app.php
 containers/json
-evox/about
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -493,6 +493,8 @@ logon/LogonPoint/tmindex.html
 protected/.env
 raw
 socket.io/
+solr/admin/cores
+solr/admin/info/system
 sonicui/7/sslvpn-portal/
 src/.env.local
 wsman
@@ -510,13 +512,12 @@ config.yml
 credentials.py
 current/.env
 development/.env
+hudson
 livewire/update
 php.php
 php/.env
 portal/redlion
 private/.env
-solr/admin/cores
-solr/admin/info/system
 vpn/index.html
 wp-admin/.env
 wp-config.old
@@ -538,7 +539,6 @@ dist/.env
 django/settings.py
 env.txt
 env/.env
-hudson
 human.aspx
 i.php
 owa/

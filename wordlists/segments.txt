@@ -65,8 +65,8 @@ ip.cypher.rest:443
 .env.old
 %%32%65%%32%65
 env
-default
 info
+default
 demo
 .well-known
 home
@@ -285,12 +285,12 @@ sql
 build
 wp-config.php.old
 .env.swp
-id_rsa
 about
+id_rsa
+HNAP1
 users
 .env.preprod
 .npmrc
-HNAP1
 .env.staging.local
 RDWeb
 console
@@ -326,6 +326,7 @@ login.cgi
 logon.aspx
 production
 sites
+solr
 .env.dev.local
 configuration.php
 etc
@@ -337,14 +338,13 @@ packages
 public_html
 register
 settings.php
-solr
 LogonPoint
 autodiscover
 livewire
 logon
+sdk
 mysql
 pub
-sdk
 welcome.cgi
 .env.config
 .htaccess
@@ -373,6 +373,7 @@ index
 .eNv
 .env.secret
 app.js
+evox
 mail
 workspace
 yii
@@ -381,7 +382,6 @@ app.php
 backups
 configuration
 downloads
-evox
 phpmyadmin
 routes.ini
 scripts
@@ -573,6 +573,7 @@ chunks
 cmdb
 code
 constantcontact
+cores
 database.db
 deployment
 ecosystem.config.js
@@ -607,12 +608,12 @@ xmlrpc.php
 WebInterface
 audio
 bootstrap
-cores
 credentials.py
 db.sqlite
 db.sqlite3
 environ
 goform
+hudson
 inc
 login.aspx
 management
@@ -640,7 +641,6 @@ dbadmin
 deployment.yaml
 env.txt
 fw
-hudson
 human.aspx
 i.php
 index.jsp
