@@ -262,8 +262,8 @@ config.php
 .env_sample
 .env.default
 version
-index.html
 Dr0v
+index.html
 owa/auth/logon.aspx
 .env.dev.local
 .git-credentials
@@ -444,6 +444,7 @@ abc6
 abc8
 docker-compose.override.yml
 manager/html
+owa/auth/x.js
 register
 vendor/.env
 .env.copy
@@ -460,7 +461,6 @@ app/config/.env
 config.php_
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
-owa/auth/x.js
 server/.env.local
 service-account.json
 sftp.json
@@ -885,6 +885,7 @@ App_Themes/Default/Images/favicon.ico
 CFIDE/componentutils/
 CHANGELOG.txt
 IPCamDesc.xml
+RDWeb/
 WebApp/js/UI_String.js
 admin/.env.local
 admin/.env.staging
@@ -1014,7 +1015,6 @@ xml/info.xml
 .streamlit/secrets.toml
 FileZilla.xml
 MagicInfo/config.js
-RDWeb/
 README.md
 Thumbs.db
 WebInterface/
@@ -7079,6 +7079,7 @@ opensearch.xml
 order/.env_v=9JYfS
 orders/.env
 output/.env
+owa/auth/logon.aspx_replaceCurrent=1_url=https://127.0.0.1:443/ecp
 ows_service=WFS_request=GetCapabilities
 p91qzvtg54713g
 package.json_v=18e6211e28c12b42

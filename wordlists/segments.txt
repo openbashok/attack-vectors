@@ -46,9 +46,9 @@ frontend
 storage
 v2
 phpinfo.php
+adminformLogout
 app_dev.php
 config.env
-adminformLogout
 assets
 server
 dev
@@ -212,6 +212,7 @@ wp-config.php.bak
 library
 twilio
 env-config.js
+owa
 wp-includes
 .config.yaml
 .docker
@@ -227,7 +228,6 @@ aws.env
 config.dev.php
 configuration.json
 health
-owa
 server.key
 kubernetes
 plugins
@@ -292,8 +292,8 @@ css
 users
 .env.preprod
 .npmrc
-.env.staging.local
 RDWeb
+.env.staging.local
 conf
 console
 includes
@@ -314,9 +314,10 @@ cloud
 json
 vpn
 .EnV
-solr
 Dr0v
+solr
 account
+logon.aspx
 modules
 wc.db
 .git-credentials
@@ -324,7 +325,6 @@ wc.db
 Login
 config.yml
 login.cgi
-logon.aspx
 production
 sites
 .env.dev.local
@@ -513,6 +513,7 @@ pma
 redmine
 sonicos
 swagger
+x.js
 ~
 .env.copy
 .env.prod.local
@@ -539,7 +540,6 @@ login.esp
 nc
 nc_gina_ver.txt
 wordpress
-x.js
 .env.www
 .gitignore
 __tests__
