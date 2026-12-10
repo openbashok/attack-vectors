@@ -39,8 +39,8 @@ credentials
 laravel
 www
 auth
-cgi-bin
 login.asp
+cgi-bin
 backend
 frontend
 storage
@@ -56,8 +56,8 @@ core
 .env.save
 .env.dist
 security.txt
-secrets.yaml
 config.php
+secrets.yaml
 wp-content
 .env.prod
 .env.old
@@ -158,11 +158,11 @@ workflows
 dump.sql
 backup.sql
 config.php.bak
-local
-aws.yml
 developmentserver
-entries
+local
 metadatauploader
+aws.yml
+entries
 .env.orig
 appsettings.json
 db.sql
@@ -378,6 +378,8 @@ app.js
 mail
 workspace
 yii
+Bin
+ScreenConnect.ClientSetup.msi
 V2
 app.php
 backups
@@ -394,8 +396,6 @@ dqgqoeCXckuwPtxov
 master.key
 zend
 .env.sandbox
-Bin
-ScreenConnect.ClientSetup.msi
 cron
 models
 sftp-config.json
@@ -532,6 +532,7 @@ env.php
 enviroments
 environment.rb
 errors.log
+favicon.png
 function
 instance
 list
@@ -551,7 +552,6 @@ cores
 database.sqlite
 default_settings
 deploy.yml
-favicon.png
 marketing
 node_modules
 server-status

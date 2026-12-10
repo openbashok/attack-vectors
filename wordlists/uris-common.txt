@@ -60,11 +60,11 @@ api/.git/config
 storage/.env
 config.php.bak
 database.sql
+developmentserver/metadatauploader
 env
 settings.py
 site.zip
 .svn/entries
-developmentserver/metadatauploader
 old/.env
 .env.orig
 backup.sql
@@ -313,6 +313,7 @@ docker/.env
 server/.git/config
 .docker/.env
 .env.secret
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 config/app.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -332,7 +333,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .git/index
 .travis.yml
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 api/
 config/master.key
 configuration/.env
@@ -670,6 +670,7 @@ db.zip
 docker/app/.env
 dump.sql.gz
 favicon
+favicon.png
 forgot-password
 frontend/.git/config
 inc/config.php
@@ -762,7 +763,6 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
-favicon.png
 fpui/jsp/login.jsp
 human.aspx
 iam/login

@@ -61,10 +61,10 @@ api/.git/config
 storage/.env
 config.php.bak
 database.sql
+developmentserver/metadatauploader
 settings.py
 site.zip
 .svn/entries
-developmentserver/metadatauploader
 env
 .env.orig
 backup.sql
@@ -242,8 +242,8 @@ tests/
 tmp/
 twilio.env
 aab8
-.aws/config
 admin/config.php
+.aws/config
 favicon.ico/
 phpinfo
 +CSCOE+/logon.html
@@ -311,6 +311,7 @@ admin/.git/config
 database/.env
 server/.git/config
 .docker/.env
+Bin/ScreenConnect.ClientSetup.msi
 backup.tar.gz
 backup.zip
 config/app.php
@@ -331,7 +332,6 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .git/logs/HEAD
-Bin/ScreenConnect.ClientSetup.msi
 api/
 configuration/.env
 settings.php
@@ -677,6 +677,7 @@ database.zip
 db.tar.gz
 db.zip
 favicon
+favicon.png
 forgot-password
 frontend/.git/config
 inc/config.php
@@ -764,7 +765,6 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
-favicon.png
 fpui/jsp/login.jsp
 functions/.env
 iam/login

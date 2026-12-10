@@ -23,8 +23,8 @@ config.env
 .env.save
 .env.dist
 security.txt
-secrets.yaml
 config.php
+secrets.yaml
 test
 .env.prod
 .env.old
@@ -68,9 +68,9 @@ site.zip
 dump.sql
 backup.sql
 config.php.bak
+metadatauploader
 aws.yml
 entries
-metadatauploader
 .env.orig
 appsettings.json
 db.sql
@@ -208,6 +208,7 @@ index
 .eNv
 .env.secret
 app.js
+ScreenConnect.ClientSetup.msi
 app.php
 routes.ini
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
@@ -217,7 +218,6 @@ master.key
 pub
 .env.sandbox
 RDWeb
-ScreenConnect.ClientSetup.msi
 sftp-config.json
 www.zip
 .env.test.local
@@ -295,6 +295,7 @@ credentials.yml.enc
 env.php
 environment.rb
 errors.log
+favicon.png
 login.esp
 models
 nc_gina_ver.txt
@@ -306,7 +307,6 @@ authLogin.cgi
 cores
 database.sqlite
 deploy.yml
-favicon.png
 list
 server-status
 .env.new

@@ -60,11 +60,11 @@ api/.git/config
 storage/.env
 config.php.bak
 database.sql
+developmentserver/metadatauploader
 env
 settings.py
 site.zip
 .svn/entries
-developmentserver/metadatauploader
 old/.env
 .env.orig
 backup.sql
@@ -313,6 +313,7 @@ docker/.env
 server/.git/config
 .docker/.env
 .env.secret
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 config/app.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -332,7 +333,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .git/index
 .travis.yml
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 api/
 config/master.key
 configuration/.env
@@ -670,6 +670,7 @@ db.zip
 docker/app/.env
 dump.sql.gz
 favicon
+favicon.png
 forgot-password
 frontend/.git/config
 inc/config.php
@@ -762,7 +763,6 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
-favicon.png
 fpui/jsp/login.jsp
 human.aspx
 iam/login
@@ -5815,6 +5815,7 @@ zmusic-frontend/.env
 2023.zip
 282e0cbf-646d-4559-875f-db08eb0178df.html
 351266c12c9c46ab84e037e5715abcce
+3NIbZGDvrhpMFoBiCsr72dV9G3p.aspx
 3oVd
 3q3l9ejvvcz9vd
 482533d605324e3580cd9d49e60e4e6470b7a5f8b6cd43f99d38791941d3be04a4caaaf3fa8a43c89f0e892e64948d84
