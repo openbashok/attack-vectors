@@ -5,10 +5,10 @@ SDK/webLanguage
 robots.txt
 index.php
 .env.production
+boaform/adminformLogout//boaform/admin/login.asp
 .env.bak
 get
 ip.cypher.rest:443
-boaform/adminformLogout//boaform/admin/login.asp
 .env.local
 app/.env
 .env.save
@@ -496,6 +496,7 @@ socket.io/
 sonicui/7/sslvpn-portal/
 src/.env.local
 wsman
+xmlrpc.php
 .dockerenv
 .env.bak~
 .env.old~
@@ -520,7 +521,6 @@ vpn/index.html
 wp-admin/.env
 wp-config.old
 wp-content/debug.log
-xmlrpc.php
 .env.prod.local
 .env.save~
 .github/workflows/ci.yml
@@ -570,6 +570,7 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
+shell
 static/admin/javascript/hetong.js
 wp-config.php.swp
 wp-content/uploads/
@@ -587,7 +588,6 @@ health/liveliness
 local.py
 root/.aws/credentials
 setup.cgi
-shell
 showLogin.cc
 webui
 wp-config.php.txt
@@ -1609,6 +1609,7 @@ $(pwd)/.env.production
 .ghc.environment
 .git/COMMIT_EDITMSG
 .git/credentials
+.git/refs/
 .git/refs/heads/master
 .github/
 .github/workflows/build.yaml

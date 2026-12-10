@@ -328,6 +328,7 @@ system
 tmindex.html
 uploads
 wsman
+xmlrpc.php
 .dockerenv
 .env.bak~
 .env.old~
@@ -340,8 +341,8 @@ db.sqlite3
 environ
 login.aspx
 redlion
+shell
 wp-config.old
-xmlrpc.php
 .env.save~
 .envrc
 Dockerfile
@@ -360,7 +361,6 @@ owa
 php_info.php
 production.db
 rdx_en.json.gz
-shell
 sqlite.db
 sqlite3.db
 wp-2019
@@ -1128,6 +1128,7 @@ query.php
 r
 redirect-to
 redis.conf
+refs
 requests
 route
 rsc
@@ -1954,7 +1955,6 @@ readycloud_control.cgi
 recentservers.xml
 redis
 redoc
-refs
 release.yaml
 release.yml
 reminder.sh

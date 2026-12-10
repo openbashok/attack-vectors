@@ -49,19 +49,19 @@ storage
 server
 .env.dist
 app_dev.php
+login.asp
 assets
 core
 dev
-login.asp
 security.txt
 .env.save
 config.php
+adminformLogout
 secrets.yaml
 .env.prod
 get
 ip.cypher.rest:443
 %%32%65%%32%65
-adminformLogout
 .env.old
 env
 default
@@ -503,6 +503,7 @@ include
 javascript
 pma
 redmine
+shell
 sonicos
 swagger
 ~
@@ -530,7 +531,6 @@ list
 lms
 nc
 nc_gina_ver.txt
-shell
 themes
 wordpress
 wso112233
@@ -594,6 +594,7 @@ versions
 withMongo
 withPostgres
 wsman
+xmlrpc.php
 .dockerenv
 .env.bak~
 .env.old~
@@ -616,7 +617,6 @@ react
 redlion
 rpc
 wp-config.old
-xmlrpc.php
 .env.save~
 .envrc
 .hg
@@ -672,6 +672,7 @@ hetong.js
 myadmin
 myapp
 nginx
+refs
 reports
 sslvpn
 text
@@ -708,7 +709,6 @@ nodeapi
 officescan
 private.pem
 production.sqlite
-refs
 script
 secret
 setup.cgi
