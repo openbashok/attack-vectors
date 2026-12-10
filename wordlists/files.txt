@@ -71,10 +71,10 @@ config.php.bak
 sendgrid.env
 aws.yml
 entries
+*
 .env.orig
 appsettings.json
 db.sql
-*
 .env.json
 login.html
 application.properties
@@ -292,6 +292,7 @@ credentials.yml.enc
 env.php
 environment.rb
 errors.log
+login.esp
 models
 nc_gina_ver.txt
 wso112233
@@ -303,7 +304,6 @@ authLogin.cgi
 database.sqlite
 deploy.yml
 list
-login.esp
 server-status
 .env.new
 .env.zip
@@ -598,6 +598,7 @@ onboarding
 phpversion.php
 readme.html
 routes
+sellers.json
 serverless.yaml
 serverless.yml
 settings.local.json
@@ -697,7 +698,6 @@ schema.rb
 secret_token.rb
 secrets.js
 security.yml
-sellers.json
 sphere1.png
 ssl.key
 status.cgi

@@ -65,6 +65,7 @@ database.sql
 env
 settings.py
 site.zip
+*
 .svn/entries
 old/.env
 .env.orig
@@ -73,14 +74,13 @@ database.yml
 dump.sql
 geoserver/web/
 settings/.env
-*
 application.yml
 appsettings.json
 client/.env
 dev/.env
+login
 crm/.env
 db.sql
-login
 v2/.env
 .env.json
 v1/.env
@@ -861,6 +861,7 @@ register/livewire/update
 rest/.env
 script/.env
 scripts/.env
+sellers.json
 server/.env.production
 telescope
 two-factor-challenge
@@ -979,7 +980,6 @@ routes
 s3/.env.bak
 s3/bucket.env
 s3cmd.ini
-sellers.json
 serverless.yaml
 serverless.yml
 sites/.env

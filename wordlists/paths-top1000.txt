@@ -67,9 +67,11 @@ site.zip
 .svn/entries
 api/mcp
 env
+*
 .env.orig
 backup.sql
 dump.sql
+login
 old/.env
 application.yml
 appsettings.json
@@ -78,9 +80,7 @@ crm/.env
 database.yml
 dev/.env
 geoserver/web/
-login
 settings/.env
-*
 db.sql
 v1/.env
 v2/.env
@@ -864,6 +864,7 @@ register/livewire/update
 rest/.env
 s3/bucket.env
 script/.env
+sellers.json
 server/.env.production
 serverless.yaml
 serverless.yml
@@ -992,7 +993,6 @@ root/.s3cfg
 routes
 s3/.env.bak
 s3cmd.ini
-sellers.json
 sites/.env
 ssl.key
 stag/.env
