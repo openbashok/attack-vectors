@@ -260,8 +260,8 @@ login.html
 .env.template
 .env_sample
 .env.default
-index.html
 version
+index.html
 Dr0v
 .git-credentials
 .htpasswd
@@ -300,13 +300,13 @@ cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 cgi-bin/login.cgi
 config/database.yml
 docker/.env
+files/
 icanhazip.com:443
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.secret
 HNAP1
 admin/.git/config
 database/.env
-files/
 server/.git/config
 ws
 .docker/.env
@@ -326,23 +326,24 @@ config/master.key
 dqgqoeCXckuwPtxov
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+pub/
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .git/logs/HEAD
+api/
 configuration/.env
-pub/
 settings.php
 sftp-config.json
 www.zip
 .env.txt
-api/
 docker-compose.prod.yml
 hello.world
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
+Bin/ScreenConnect.ClientSetup.msi
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -375,13 +376,13 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 aab9
 app/.env.local
+downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 src/.git/config
 static../.git/config
 wp-config.bak
 .env.1
 .well-known/pki-validation/update
-Bin/ScreenConnect.ClientSetup.msi
 GponForm/diag_Form
 app/.env.production
 assets../.git/config
@@ -390,7 +391,6 @@ boaform/admin/formLogin
 config.py
 config.yaml
 config/aws.json
-downloads/
 media../.git/config
 public_html/.env
 .env.test.local
@@ -421,6 +421,7 @@ composer.lock
 config/config.php
 deploy/.env
 doc/index.html
+openapi.json
 secrets.py
 terraform.tfstate.backup
 .env_1
@@ -430,7 +431,6 @@ admin
 backend/.env.local
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
-openapi.json
 shared/.env
 vendor/.env
 wp-admin/admin-ajax.php
@@ -2023,6 +2023,7 @@ phpinfo/index.php
 phpmy-admin/index.php
 phpmy/index.php
 phpmyAdmin/index.php
+phpmyadmin/
 phpmyadmin/index.php
 phpmyadmin1/index.php
 phpmyadmin2/index.php
@@ -3389,6 +3390,7 @@ cgi-bin/awstats/awstats.pl
 cgi-bin/cloud_update.cgi
 cgi-bin/config.exp
 cgi-bin/downloadFlile.cgi
+cgi-bin/home.tcl
 cgi-bin/kerbynet
 cgi-bin/luci/
 cgi-bin/luci/;stok=/api/xqsystem/init_info
@@ -4379,7 +4381,6 @@ phpinfo.old
 phpinfo1.php
 phpinfo2.php
 phpmyadmin.php
-phpmyadmin/
 phpmyadmin/.env
 phpmyadmin/phpinfo.php
 phpspec.yml
@@ -4669,6 +4670,7 @@ site/.env.save
 site/auth.json
 site_cg/application/configs/application.ini
 site_cg/routes/configs/routes.ini
+sitecore/login
 sitemanager.xml
 sites/auth.json
 sites/default/.env
@@ -4993,6 +4995,7 @@ webapi/query.cgi
 webapp/server/tests/test.env
 webclient
 webjars/swagger-ui/index.html
+weblogin.cgi
 webmail/.env
 webmail/logs/errors.log
 webmail/logs/sendmail.log
@@ -5807,7 +5810,6 @@ catalog/.env
 cert.zip
 cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
-cgi-bin/home.tcl
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin
@@ -6602,7 +6604,6 @@ site/env
 site/wp-includes/wlwmanifest.xml
 site_2025.zip
 site_2026.zip
-sitecore/login
 sites/%252eenv
 sites/%2eenv
 sites/default/%2eenv
@@ -6810,7 +6811,6 @@ web/wp-includes/wlwmanifest.xml
 web_2024.zip
 webapp/.env
 webclient/
-weblogin.cgi
 website/wp-includes/wlwmanifest.xml
 webvpn/
 wfs
