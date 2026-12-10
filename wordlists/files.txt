@@ -61,8 +61,8 @@ docker-compose.yaml
 database.sql
 test.php
 sitemap.xml
-terraform.tfstate
 sse
+terraform.tfstate
 site.zip
 dump.sql
 backup.sql
@@ -1775,6 +1775,7 @@ gql
 graph_realtime.php
 group_vars
 haproxy.cfg
+heads
 healthz
 hf_token.env
 hibernate.cfg.xml

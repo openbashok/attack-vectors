@@ -37,8 +37,8 @@ src/.env
 web/.env
 frontend/.env
 _profiler/phpinfo
-server/.env
 mcp
+server/.env
 admin/.env
 .well-known/security.txt
 config.js
@@ -67,10 +67,10 @@ site.zip
 .svn/entries
 env
 .env.orig
+api/mcp
 backup.sql
 dump.sql
 old/.env
-api/mcp
 application.yml
 appsettings.json
 client/.env

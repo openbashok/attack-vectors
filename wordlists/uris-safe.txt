@@ -65,9 +65,9 @@ env
 settings.py
 site.zip
 .svn/entries
+api/mcp
 old/.env
 .env.orig
-api/mcp
 backup.sql
 database.yml
 dump.sql
@@ -244,8 +244,8 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-.aws/config
 admin/config.php
+.aws/config
 favicon.ico/
 phpinfo
 +CSCOE+/logon.html
@@ -2502,6 +2502,7 @@ xx-final/vue-heroes/.env
 .gem/credentials
 .gem/credentials.yaml
 .git/COMMIT_EDITMSG
+.git/refs/heads/
 .git/refs/heads/master
 .gitattributes
 .github/workflows/.env
@@ -5609,7 +5610,6 @@ zmusic-frontend/.env
 .git/objects/pack.zip
 .git/packed-refs_v=18e6211dee32832d
 .git/reconx-d0d4c338608c
-.git/refs/heads/
 .git/refs/heads/main_v=18e6211dfeca0b67
 .git/refs/heads/master_v=18e6211dfd54a849
 .git/refs/remotes/

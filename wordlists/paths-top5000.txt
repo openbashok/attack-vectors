@@ -37,8 +37,8 @@ src/.env
 web/.env
 frontend/.env
 _profiler/phpinfo
-server/.env
 mcp
+server/.env
 admin/.env
 .well-known/security.txt
 config.js
@@ -67,10 +67,10 @@ site.zip
 .svn/entries
 env
 .env.orig
+api/mcp
 backup.sql
 dump.sql
 old/.env
-api/mcp
 application.yml
 appsettings.json
 client/.env
@@ -2539,6 +2539,7 @@ $(pwd)/.env.staging
 .gcloudignore
 .gem/credentials
 .gem/credentials.yaml
+.git/refs/heads/
 .gitattributes
 .github/workflows/.env
 .github/workflows/CI.yml
@@ -4996,4 +4997,3 @@ token.json
 tool/view/phpinfo.view.php
 tools/phpinfo.php
 tox.ini
-trade/.env

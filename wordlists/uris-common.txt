@@ -65,9 +65,9 @@ env
 settings.py
 site.zip
 .svn/entries
+api/mcp
 old/.env
 .env.orig
-api/mcp
 backup.sql
 database.yml
 dump.sql
@@ -244,8 +244,8 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-.aws/config
 admin/config.php
+.aws/config
 favicon.ico/
 phpinfo
 +CSCOE+/logon.html
