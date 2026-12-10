@@ -49,8 +49,8 @@ storage
 config.env
 app_dev.php
 server
-.env.dist
 adminformLogout
+.env.dist
 assets
 core
 dev
@@ -495,6 +495,7 @@ libraries
 login.php
 mcp.json
 miniconda
+shell
 status
 tools
 url_default
@@ -510,7 +511,6 @@ include
 javascript
 pma
 redmine
-shell
 sonicos
 swagger
 ~

@@ -544,6 +544,7 @@ i.php
 owa/
 php_info.php
 production/.env
+shell
 sites/all/libraries/mailchimp/.env
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -571,7 +572,6 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
-shell
 static/admin/javascript/hetong.js
 wp-config.php.swp
 wp-content/uploads/

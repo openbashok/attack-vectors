@@ -325,6 +325,7 @@ manifest
 pentest_proof_6c9f30.php
 php.php
 raw
+shell
 socket.io
 sslvpn-portal
 tmindex.html
@@ -344,7 +345,6 @@ environ
 hudson
 login.aspx
 redlion
-shell
 wp-config.old
 .env.save~
 .envrc
