@@ -16,8 +16,8 @@ index.php
 SDK
 webLanguage
 test
-web
 boaform
+web
 .env.production
 phpinfo
 config.json
@@ -45,8 +45,8 @@ frontend
 v2
 phpinfo.php
 storage
-config.env
 login.asp
+config.env
 app_dev.php
 server
 .env.dist
@@ -284,10 +284,10 @@ sql
 .env.uat
 build
 wp-config.php.old
-.env.swp
 about
-id_rsa
+.env.swp
 HNAP1
+id_rsa
 users
 .env.preprod
 .npmrc
@@ -313,6 +313,7 @@ testing
 json
 vpn
 .EnV
+solr
 Dr0v
 account
 cloud
@@ -326,7 +327,6 @@ login.cgi
 logon.aspx
 production
 sites
-solr
 .env.dev.local
 configuration.php
 etc
@@ -337,12 +337,12 @@ wp-config.php.save
 packages
 public_html
 register
+sdk
 settings.php
 LogonPoint
 autodiscover
 livewire
 logon
-sdk
 mysql
 pub
 welcome.cgi
@@ -367,13 +367,13 @@ drupal
 api.ipinfo.io:443
 backup.tar.gz
 config.inc.php
+evox
 icanhazip.com:443
 index
 .config
 .eNv
 .env.secret
 app.js
-evox
 mail
 workspace
 yii
@@ -394,6 +394,8 @@ dqgqoeCXckuwPtxov
 master.key
 zend
 .env.sandbox
+Bin
+ScreenConnect.ClientSetup.msi
 cron
 models
 sftp-config.json
@@ -412,8 +414,6 @@ terraform.tfvars
 test.hello
 .env.1
 7
-Bin
-ScreenConnect.ClientSetup.msi
 _next
 application.ini
 ec
@@ -547,6 +547,7 @@ all
 amp_conf
 auth.html
 authLogin.cgi
+cores
 database.sqlite
 default_settings
 deploy.yml
@@ -573,7 +574,6 @@ chunks
 cmdb
 code
 constantcontact
-cores
 database.db
 deployment
 ecosystem.config.js

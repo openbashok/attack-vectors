@@ -18,8 +18,8 @@ robots.txt
 login
 credentials
 phpinfo.php
-config.env
 login.asp
+config.env
 .env.dist
 security.txt
 .env.save
@@ -154,12 +154,12 @@ sftp.json
 .env.uat
 wp-config.php.old
 .env.swp
-id_rsa
 HNAP1
+id_rsa
 .env.preprod
 .npmrc
-.env.staging.local
 about
+.env.staging.local
 v1
 backup.zip
 %00.env
@@ -216,6 +216,7 @@ dqgqoeCXckuwPtxov
 master.key
 pub
 .env.sandbox
+ScreenConnect.ClientSetup.msi
 sftp-config.json
 www.zip
 .env.test.local
@@ -228,7 +229,6 @@ register
 terraform.tfvars
 test.hello
 .env.1
-ScreenConnect.ClientSetup.msi
 application.ini
 id_ed25519
 wp-config.php.orig
@@ -297,16 +297,17 @@ errors.log
 login.esp
 models
 nc_gina_ver.txt
+system
 x.js
 .env.www
 .gitignore
 auth.html
 authLogin.cgi
+cores
 database.sqlite
 deploy.yml
 list
 server-status
-system
 .env.new
 .env.zip
 .env_backup
@@ -317,7 +318,6 @@ adminer.php
 app.db
 app.json
 console
-cores
 database.db
 ecosystem.config.js
 error.aspx

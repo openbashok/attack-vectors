@@ -273,8 +273,8 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .ssh/id_rsa
 configuration.php
-manage/account/login
 sdk
+manage/account/login
 .env.config
 .env.swp
 .env.uat
@@ -291,16 +291,17 @@ config/secrets.yml
 login.htm
 remote/login
 wp-config.php~
+HNAP1
 Jenkinsfile
 cgi-bin/login.cgi
 config/database.php
 www/.git/config
 .env.ci
 .env.sample
-HNAP1
 actuator/env
 api.ipinfo.io:443
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
+evox/about
 files/
 icanhazip.com:443
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -309,7 +310,6 @@ admin/.git/config
 config/database.yml
 database/.env
 docker/.env
-evox/about
 server/.git/config
 .docker/.env
 .env.secret
@@ -332,6 +332,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .git/index
 .travis.yml
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 api/
 config/master.key
 configuration/.env
@@ -347,7 +348,6 @@ vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 www.zip
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -474,6 +474,8 @@ config.php.old
 config/credentials.yml.enc
 global-protect/login.esp
 instance/config.py
+solr/admin/cores?action=STATUS&wt=json
+solr/admin/info/system
 var/www/.env
 web/
 .env.new
@@ -495,8 +497,6 @@ protected/.env
 raw
 server-status
 socket.io/?EIO=4&transport=websocket
-solr/admin/cores?action=STATUS&wt=json
-solr/admin/info/system
 sonicui/7/sslvpn-portal/
 src/.env.local
 wsman
