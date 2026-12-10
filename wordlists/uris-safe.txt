@@ -66,13 +66,13 @@ env
 settings.py
 site.zip
 .svn/entries
+geoserver/web/
 old/.env
 .env.orig
 _
 backup.sql
 database.yml
 dump.sql
-geoserver/web/
 login
 settings/.env
 application.yml
@@ -593,6 +593,7 @@ showLogin.cc
 static/admin/javascript/hetong.js
 webui
 wp-config.php.swp
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.local.backup
 .github/workflows/main.yml
 .gitmodules
@@ -613,7 +614,6 @@ deployment.yaml
 firebase-adminsdk.json
 releases/.env
 wp-config.php.txt
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .environment
 .idea/WebServers.xml
 @vite/client
