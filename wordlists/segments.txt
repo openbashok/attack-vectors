@@ -16,8 +16,8 @@ index.php
 SDK
 webLanguage
 test
-web
 boaform
+web
 .env.production
 config.json
 phpinfo
@@ -55,8 +55,8 @@ core
 dev
 security.txt
 .env.save
-config.php
 adminformLogout
+config.php
 secrets.yaml
 get
 ip.cypher.rest:443
