@@ -764,6 +764,7 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
+favicon.png
 fpui/jsp/login.jsp
 functions/.env
 iam/login
@@ -997,4 +998,3 @@ s3cmd.ini
 sites/.env
 ssl.key
 stag/.env
-storage/.env.local

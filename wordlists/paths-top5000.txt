@@ -764,6 +764,7 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
+favicon.png
 fpui/jsp/login.jsp
 functions/.env
 iam/login
@@ -1093,7 +1094,6 @@ env.php
 error_log
 eventmanager
 export/.env
-favicon.png
 gcloud-credentials.json
 git/.env
 gitlab-ci.yml

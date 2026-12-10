@@ -5,9 +5,9 @@ SDK/webLanguage
 robots.txt
 boaform/adminformLogout//boaform/admin/login.asp
 .env.production
-.env.bak
 get
 ip.cypher.rest:443
+.env.bak
 .env.local
 app/.env
 .env.save
@@ -762,6 +762,7 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
+favicon.png
 fpui/jsp/login.jsp
 human.aspx
 iam/login
@@ -1085,7 +1086,6 @@ env.php
 error_log
 eventmanager
 export/.env
-favicon.png
 gcloud-credentials.json
 git/.env
 gitlab-ci.yml
@@ -5467,6 +5467,7 @@ zmusic-frontend/.env
 %77%70-%63%6f%6e%74%65%6e%74/.%65%6e%76_v=W51l2
 %77%70/.%65%6e%76_v=R8Xkc
 +CSCOSSLO/
++webvpn+/index.html
 .%63%69%72%63%6c%65%63%69/%63%6f%6e%66%69%67.%79%6d%6c_v=dlGSX
 ..%252f.env
 ..%2F.env

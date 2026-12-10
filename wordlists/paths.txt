@@ -764,6 +764,7 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
+favicon.png
 fpui/jsp/login.jsp
 functions/.env
 iam/login
@@ -1093,7 +1094,6 @@ env.php
 error_log
 eventmanager
 export/.env
-favicon.png
 gcloud-credentials.json
 git/.env
 gitlab-ci.yml
@@ -5414,6 +5414,7 @@ zmusic-frontend/.env
 %77%70-%63%6f%6e%74%65%6e%74/.%65%6e%76
 %77%70/.%65%6e%76
 +CSCOSSLO/
++webvpn+/index.html
 .%63%69%72%63%6c%65%63%69/%63%6f%6e%66%69%67.%79%6d%6c
 ..%252f.env
 ..%2f..%2f..%2f..%2f..%2f..%2fproc/self/environ

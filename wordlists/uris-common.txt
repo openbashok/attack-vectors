@@ -5,9 +5,9 @@ SDK/webLanguage
 robots.txt
 boaform/adminformLogout//boaform/admin/login.asp
 .env.production
-.env.bak
 get
 ip.cypher.rest:443
+.env.bak
 .env.local
 app/.env
 .env.save
@@ -762,6 +762,7 @@ database.php.bak
 dbconfig.php
 en/.env
 exapi/.env
+favicon.png
 fpui/jsp/login.jsp
 human.aspx
 iam/login
@@ -1085,7 +1086,6 @@ env.php
 error_log
 eventmanager
 export/.env
-favicon.png
 gcloud-credentials.json
 git/.env
 gitlab-ci.yml

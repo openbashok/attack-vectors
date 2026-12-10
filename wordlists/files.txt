@@ -16,8 +16,8 @@ mcp
 .env.example
 robots.txt
 login
-credentials
 login.asp
+credentials
 phpinfo.php
 config.env
 .env.save
@@ -31,8 +31,8 @@ test
 get
 ip.cypher.rest:443
 laravel.log
-.env.test
 index.html
+.env.test
 HEAD
 .env.backup
 .env.development
@@ -306,6 +306,7 @@ authLogin.cgi
 cores
 database.sqlite
 deploy.yml
+favicon.png
 list
 server-status
 .env.new
@@ -356,7 +357,6 @@ config.php.save
 db.sql.gz
 deployment.yaml
 env.txt
-favicon.png
 fw
 human.aspx
 i.php
