@@ -31,8 +31,8 @@ get
 ip.cypher.rest:443
 .env.old
 laravel.log
-.env.test
 index.html
+.env.test
 HEAD
 .env.backup
 .env.development
@@ -77,8 +77,8 @@ db.sql
 *
 .env.json
 application.properties
-package.json
 login.html
+package.json
 package-lock.json
 parameters.yml
 yarn.lock
@@ -145,8 +145,8 @@ version
 health
 .env.development.local
 .env.jpg
-admin
 logon.html
+admin
 %2eenv
 .env~
 sftp.json
@@ -174,10 +174,10 @@ wc.db
 .git-credentials
 .htpasswd
 config.yml
+login.cgi
 logon.aspx
 .env.dev.local
 configuration.php
-login.cgi
 wp-config.php.save
 .env.ci
 api
@@ -192,9 +192,9 @@ wp-config.php~
 %252eenv
 Jenkinsfile
 aws.json
-.travis.yml
 login.htm
 ws
+.travis.yml
 .%65%6e%76
 .s3cfg
 api.ipinfo.io:443
