@@ -13,8 +13,8 @@ phpinfo
 .env.staging
 mcp
 .env.dev
-.env.example
 robots.txt
+.env.example
 login
 credentials
 phpinfo.php
@@ -27,9 +27,9 @@ config.php
 secrets.yaml
 get
 ip.cypher.rest:443
+login.asp
 test
 .env.old
-login.asp
 index.html
 laravel.log
 .env.backup
@@ -233,13 +233,13 @@ wp-config.php.orig
 .env.qa
 aab9
 authorized_keys
+microsoft.exchange.ediscovery.exporttool.application
 wp-config.bak
 autodiscover.json
 composer.json
 diag_Form
 downloads
 formLogin
-microsoft.exchange.ediscovery.exporttool.application
 Login
 index.js
 local_settings.py
