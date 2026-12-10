@@ -64,10 +64,10 @@ database.sql
 settings.py
 site.zip
 .svn/entries
+developmentserver/metadatauploader
 env
 .env.orig
 backup.sql
-developmentserver/metadatauploader
 dump.sql
 old/.env
 application.yml
@@ -580,6 +580,7 @@ Public/home/js/check.js
 actuator/heapdump
 admin/login
 application-prod.yml
+auth
 backend/.git/config
 config
 config.inc.php.bak
@@ -587,6 +588,7 @@ db.sql.gz
 env.js
 health/liveliness
 local.py
+redirect.php
 root/.aws/credentials
 setup.cgi
 showLogin.cc
@@ -604,7 +606,6 @@ api/settings
 app/etc/env.php
 application-prod.properties
 appsettings.Production.json
-auth
 auth.json
 database.php
 db.php
@@ -685,7 +686,6 @@ install.php
 login.php
 portal/
 rdweb
-redirect.php
 redmine/.env
 setup.php
 site.sql

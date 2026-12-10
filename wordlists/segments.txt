@@ -160,12 +160,12 @@ backup.sql
 config.php.bak
 local
 aws.yml
+developmentserver
 entries
+metadatauploader
 .env.orig
 appsettings.json
 db.sql
-developmentserver
-metadatauploader
 .claude
 API
 service
@@ -641,6 +641,7 @@ db.sql.gz
 dbadmin
 deployment.yaml
 env.txt
+favicon.png
 fw
 human.aspx
 i.php
@@ -673,7 +674,6 @@ batch
 bins
 ews
 exchange.asmx
-favicon.png
 feature
 helper
 hetong.js
@@ -718,6 +718,8 @@ nodeapi
 officescan
 private.pem
 production.sqlite
+redirect
+redirect.php
 script
 secret
 setup.cgi
@@ -850,14 +852,13 @@ language
 local.xml
 localhost
 mail.php
+next
 oracle-vagrant-boxes
 phpmyadmin3
 phpmyadmin4
 phpmyadmin5
 prisma
 projbackend
-redirect
-redirect.php
 setup.php
 sign_in
 site.sql
@@ -949,7 +950,6 @@ leaf
 local.settings.json
 locale
 mftp
-next
 next.config.js
 oem-customization
 ovh-backups.json
@@ -1039,6 +1039,7 @@ onboarding
 opt
 phpversion.php
 por
+r
 readme.html
 sellers.json
 serverless.yaml
@@ -1182,7 +1183,6 @@ production.log
 prog.cgi
 proxy
 putty.ppk
-r
 r-seenet
 radio
 rm-logo_small.png
@@ -1516,6 +1516,7 @@ gemini.env
 get_access_token.json
 ghost
 github.com
+go
 grems-frontend
 handler
 happyaxis.jsp
@@ -1581,6 +1582,7 @@ nuget.config
 one.one.one.one:443
 op
 openrouter
+out.php
 owncloud
 packages.config
 packed-refs
@@ -1601,6 +1603,7 @@ projects
 properties.ini
 pubspec.yaml
 react-app
+redirect-to
 release
 repos
 resolve
@@ -1641,6 +1644,7 @@ support
 system.log
 team-provider-info.json
 template.yaml
+testdomain.com
 testfiles
 theme
 thumb
@@ -1652,6 +1656,7 @@ traefik
 twenty
 ucs
 universalresolver
+url
 user.cgi
 v13.0
 v4
@@ -1854,7 +1859,6 @@ gemini
 gemini.config
 gitlab-ci
 global.asa
-go
 go.mod
 google-ai.json
 group_vars
@@ -1934,7 +1938,6 @@ opencode.json
 org
 orientdb-client
 other
-out.php
 output
 ows
 pMA
@@ -1999,7 +2002,6 @@ pyproject.toml
 python
 query.php
 rabbitmq
-redirect-to
 redis.conf
 registry
 requests
@@ -2040,14 +2042,12 @@ system.php
 temp.php
 test_smtp.py
 testdata
-testdomain.com
 tiedostot
 tile.vf
 todo-react
 typeScriptProject
 typeScriptVisualizeProject
 typo3
-url
 urlmem-app
 userportal
 v0

@@ -64,10 +64,10 @@ database.sql
 settings.py
 site.zip
 .svn/entries
+developmentserver/metadatauploader
 env
 .env.orig
 backup.sql
-developmentserver/metadatauploader
 dump.sql
 old/.env
 application.yml
@@ -580,6 +580,7 @@ Public/home/js/check.js
 actuator/heapdump
 admin/login
 application-prod.yml
+auth
 backend/.git/config
 config
 config.inc.php.bak
@@ -587,6 +588,7 @@ db.sql.gz
 env.js
 health/liveliness
 local.py
+redirect.php
 root/.aws/credentials
 setup.cgi
 showLogin.cc
@@ -604,7 +606,6 @@ api/settings
 app/etc/env.php
 application-prod.properties
 appsettings.Production.json
-auth
 auth.json
 database.php
 db.php
@@ -685,7 +686,6 @@ install.php
 login.php
 portal/
 rdweb
-redirect.php
 redmine/.env
 setup.php
 site.sql
@@ -1093,6 +1093,7 @@ env.php
 error_log
 eventmanager
 export/.env
+favicon.png
 gcloud-credentials.json
 git/.env
 gitlab-ci.yml
@@ -1371,7 +1372,6 @@ example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env
 favicon-32x32.png
-favicon.png
 fileserver/.env
 films/.env
 firebase.json
@@ -1383,6 +1383,7 @@ ftp/.env
 ftpmaster/.env
 gcp/.env
 gemini.env
+go
 gradle.properties
 grems-frontend/.env
 hasura/.env
@@ -1436,6 +1437,7 @@ models/.env
 modules/.env
 netlify.toml
 newsite/.env
+next
 nginx-server/.env
 node/.env_example
 old/.env.local
@@ -1446,6 +1448,7 @@ one.one.one.one:443
 openai.json
 openai/.env
 opt/.env
+out.php
 owa/auth/errorFE.aspx
 packages/api/.env
 pandora_console/
@@ -1475,9 +1478,14 @@ qa/.env
 qa/.env.local
 qa/.env.production
 qa/.env.staging
+r
 rails/.env
 readme.txt
 redfish/v1/
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 release/.env
 repos/.env
 resolve
@@ -1536,6 +1544,7 @@ tests/default_settings/v13.0/.env
 tests/drupal-test/.env
 theme/.env
 ubuntu/.env
+url
 user.cgi
 v1/statement
 v2/api-docs
@@ -1890,7 +1899,6 @@ gemini.config
 gemini.json
 gitlab-ci/.env
 global.asa
-go
 go.mod
 goform/setUsbUnload
 google-ai.json
@@ -1971,7 +1979,6 @@ mysqlmanager/index.php
 name/.env
 nbproject/
 new-js/.env
-next
 nginx.conf
 nmaplowercheck1792956439
 nmaplowercheck1792956465
@@ -1986,7 +1993,6 @@ opencode.json
 opt/app/.env
 order/.env
 orientdb-client/.env
-out.php
 packages/web/.env
 pages/.env
 pbxapi/authenticate
@@ -2067,13 +2073,8 @@ public/config.js
 public_html.zip
 pyproject.toml
 query
-r
 rails/info/properties
 readme.html
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 redis.conf
 resources/docker/rabbitmq/.env
 rest/logout
@@ -2174,7 +2175,6 @@ tile.vf
 typo3/.env
 ui/.env
 uploads/
-url
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v1/graphql
