@@ -1314,6 +1314,7 @@ cgi-bin/luci
 cgi-bin/phpinfo.php
 ch6-mytodo/.env
 ch8b-mytodo/.env
+challenge
 challenge/.env
 charts/liveObjects/.env
 chiminey/.env
@@ -1423,6 +1424,7 @@ logging/.env
 login.do
 login/login
 main.js.map
+mapi.a1net.online:443
 market/.env.local
 market/.env.production
 market/.env.staging
@@ -1473,6 +1475,7 @@ qa/.env.production
 qa/.env.staging
 rails/.env
 readme.txt
+redfish/v1/
 release/.env
 repos/.env
 resolve
@@ -1762,7 +1765,6 @@ cgi-bin/account_mgr.cgi
 ch2-mytodo/.env
 ch8-mytodo/.env
 ch8a-mytodo/.env
-challenge
 claude.json
 client/src/.env
 clientaccesspolicy.xml
@@ -1940,7 +1942,6 @@ manage.php
 management/env
 manifest.json
 manual/.env
-mapi.a1net.online:443
 mcp.yaml
 mcp.yml
 mcp_config.json
@@ -2069,7 +2070,6 @@ query
 r
 rails/info/properties
 readme.html
-redfish/v1/
 redirect
 redirect-to
 redirect/

@@ -1394,6 +1394,7 @@ logging/.env
 login.do
 login/login
 main.js.map
+mapi.a1net.online:443
 market/.env.local
 market/.env.production
 market/.env.staging
@@ -1439,6 +1440,7 @@ qa/.env.production
 qa/.env.staging
 rails/.env
 readme.txt
+redfish/v1/
 release/.env
 repos/.env
 robots/.env
@@ -1912,7 +1914,6 @@ manage.php
 management/env
 manifest.json
 manual/.env
-mapi.a1net.online:443
 mcp.yaml
 mcp.yml
 mcp_config.json
@@ -2042,7 +2043,6 @@ public/config.js
 r?url=http://testdomain.com
 rails/info/properties
 readme.html
-redfish/v1/
 redirect-to?url=http://testdomain.com
 redirect.php?goto=http://testdomain.com
 redirect.php?u=http://testdomain.com
@@ -6209,6 +6209,7 @@ cgi-bin/network_tools
 cgi-bin/userLogin
 cgi-bin/webapi
 challenge?nonce=0ee326a234d2b30c6e24fc6d7f3fbc78
+challenge?nonce=8262afc320a7c9125eec73a2ee0e57c5
 challenge?nonce=926f4ab286ff7a9835f624936948a7dc
 challenge?nonce=a69dd5f5c971fbe3df5279d502e1a061
 chart/values.yaml

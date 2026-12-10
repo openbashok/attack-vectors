@@ -159,8 +159,8 @@ id_rsa
 .env.preprod
 .npmrc
 about
-.env.staging.local
 v1
+.env.staging.local
 backup.zip
 %00.env
 .env.template
@@ -834,6 +834,7 @@ batm
 bootstrap.properties
 boto.cfg
 bundle.js.map
+challenge
 ckeditor.js
 claude_desktop_config.json
 clients
@@ -896,6 +897,7 @@ login_psw.csp
 mailer.env
 main.pl
 manifest.json
+mapi.a1net.online:443
 metadata
 metrics
 my.ppk
@@ -1026,7 +1028,6 @@ backup.7z
 braintree.env
 build.yaml
 buildspec.yml
-challenge
 ci.yaml
 clientaccesspolicy.xml
 cline_mcp_settings.json
@@ -1098,7 +1099,6 @@ logout
 mailgun.env
 main.html
 manage.php
-mapi.a1net.online:443
 master
 mcp.yaml
 mcp.yml

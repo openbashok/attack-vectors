@@ -41,8 +41,8 @@ www
 cgi-bin
 auth
 backend
-frontend
 login.asp
+frontend
 v2
 phpinfo.php
 storage
@@ -50,10 +50,10 @@ config.env
 app_dev.php
 server
 .env.dist
+adminformLogout
 assets
 core
 dev
-adminformLogout
 security.txt
 .env.save
 config.php
@@ -915,6 +915,7 @@ bedrock.json
 blogs
 blue
 cacti.log
+challenge
 claude.json
 community
 composer
@@ -1002,7 +1003,6 @@ bucket.env
 bundle.js
 c
 cdn-cgi
-challenge
 clients
 completions
 compose.yml
@@ -1307,6 +1307,7 @@ pbxapi
 persistence
 previous
 query
+redfish
 redis
 repo
 s3_config.json
@@ -1560,6 +1561,7 @@ login_psw.csp
 mailer.env
 main.pl
 manifest.json
+mapi.a1net.online:443
 minimax
 misc
 moto
@@ -1595,7 +1597,6 @@ projects
 properties.ini
 pubspec.yaml
 react-app
-redfish
 release
 repos
 resolve
@@ -1895,7 +1896,6 @@ mailman
 main.html
 main_user
 manage.php
-mapi.a1net.online:443
 mcp.yaml
 mcp.yml
 mcp_config.json
