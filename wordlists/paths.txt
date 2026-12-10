@@ -4,8 +4,8 @@ SDK/webLanguage
 .git/config
 robots.txt
 index.php
-.env.production
 boaform/adminformLogout//boaform/admin/login.asp
+.env.production
 .env.bak
 get
 ip.cypher.rest:443
@@ -77,11 +77,11 @@ client/.env
 crm/.env
 database.yml
 dev/.env
+geoserver/web/
 login
 settings/.env
-db.sql
-geoserver/web/
 *
+db.sql
 v1/.env
 v2/.env
 .env.json
@@ -261,8 +261,8 @@ login.html
 .env_sample
 .env.default
 index.html
-Dr0v
 version
+Dr0v
 .git-credentials
 .htpasswd
 owa/auth/logon.aspx
@@ -336,6 +336,7 @@ settings.php
 sftp-config.json
 www.zip
 .env.txt
+api/
 docker-compose.prod.yml
 hello.world
 test.hello
@@ -344,7 +345,6 @@ vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-api/
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -430,6 +430,7 @@ admin
 backend/.env.local
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
+openapi.json
 shared/.env
 vendor/.env
 wp-admin/admin-ajax.php
@@ -438,7 +439,6 @@ wp-admin/admin-ajax.php
 abc6
 abc8
 manager/html
-openapi.json
 register
 service-account.json
 .env.copy
@@ -549,6 +549,7 @@ v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
 wp-config.txt
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .boto
 .env.prev
 .env.saved
@@ -591,7 +592,6 @@ setup.cgi
 showLogin.cc
 webui
 wp-config.php.txt
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.local.backup
 .github/workflows/main.yml
 .gitmodules
@@ -4379,6 +4379,7 @@ phpinfo.old
 phpinfo1.php
 phpinfo2.php
 phpmyadmin.php
+phpmyadmin/
 phpmyadmin/.env
 phpmyadmin/phpinfo.php
 phpspec.yml
@@ -5806,6 +5807,7 @@ catalog/.env
 cert.zip
 cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
+cgi-bin/home.tcl
 cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin
@@ -6430,7 +6432,6 @@ php/phpinfo.php
 phpinf.php
 phpinfo.php.txt
 phpinfo.php3
-phpmyadmin/
 ping.cgi
 pipeline.zip
 platform/%2eenv
@@ -6601,6 +6602,7 @@ site/env
 site/wp-includes/wlwmanifest.xml
 site_2025.zip
 site_2026.zip
+sitecore/login
 sites/%252eenv
 sites/%2eenv
 sites/default/%2eenv
@@ -6807,6 +6809,7 @@ web/wp-includes/wlwmanifest.xml
 web_2024.zip
 webapp/.env
 webclient/
+weblogin.cgi
 website/wp-includes/wlwmanifest.xml
 webvpn/
 wfs
