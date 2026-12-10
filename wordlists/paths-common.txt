@@ -8,8 +8,8 @@ index.php
 .env.bak
 get
 ip.cypher.rest:443
-.env.local
 boaform/adminformLogout//boaform/admin/login.asp
+.env.local
 app/.env
 .env.save
 .aws/credentials
@@ -570,9 +570,11 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
+static/admin/javascript/hetong.js
 wp-config.php.swp
 wp-content/uploads/
 .env.gz
+Public/home/js/check.js
 actuator/heapdump
 admin/login
 application-prod.yml
@@ -587,7 +589,6 @@ root/.aws/credentials
 setup.cgi
 shell
 showLogin.cc
-static/admin/javascript/hetong.js
 webui
 wp-config.php.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -596,7 +597,6 @@ wp-config.php.txt
 .gitmodules
 .yarnrc.yml
 127.0.0.1:801
-Public/home/js/check.js
 admin/
 airflow.cfg
 api/.env.production
@@ -1860,6 +1860,7 @@ env/template/.env
 environments/local/.env
 epa/scripts/win/nsepa_setup.exe
 etc/.env
+example.com:443
 examples/09-production/.env
 examples/vue-dashboard/backend/.env
 examples/web/.env
