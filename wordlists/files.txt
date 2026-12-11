@@ -62,8 +62,8 @@ web
 .env.testing
 database.sql
 test.php
-terraform.tfstate
 sitemap.xml
+terraform.tfstate
 site.zip
 sse
 dump.sql
@@ -237,10 +237,10 @@ wp-config.php.orig
 .env.qa
 aab9
 authorized_keys
+autodiscover.json
 downloads
 microsoft.exchange.ediscovery.exporttool.application
 wp-config.bak
-autodiscover.json
 composer.json
 diag_Form
 formLogin

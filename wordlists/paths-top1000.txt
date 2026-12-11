@@ -40,8 +40,8 @@ frontend/.env
 server/.env
 admin/.env
 mcp
-config.js
 .well-known/security.txt
+config.js
 security.txt
 secrets.json
 docker-compose.yaml
@@ -376,6 +376,7 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 aab9
 app/.env.local
+autodiscover/autodiscover.json
 downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 src/.git/config
@@ -386,7 +387,6 @@ wp-config.bak
 GponForm/diag_Form
 app/.env.production
 assets../.git/config
-autodiscover/autodiscover.json
 boaform/admin/formLogin
 config.py
 config.yaml

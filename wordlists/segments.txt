@@ -152,9 +152,9 @@ new
 database.sql
 test.php
 .github
+sitemap.xml
 terraform.tfstate
 shared
-sitemap.xml
 htdocs
 site.zip
 sse
@@ -341,12 +341,12 @@ manager
 sdk
 wp-config.php.save
 .env.ci
+autodiscover
 packages
 public_html
 register
 settings.php
 LogonPoint
-autodiscover
 livewire
 logon
 mysql
@@ -435,6 +435,7 @@ wp-config.php.orig
 Current
 aab9
 authorized_keys
+autodiscover.json
 ecp
 exporttool
 graphql
@@ -446,7 +447,6 @@ static..
 wp-config.bak
 GponForm
 assets..
-autodiscover.json
 common
 composer.json
 diag_Form

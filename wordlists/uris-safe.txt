@@ -381,6 +381,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 aab9
+autodiscover/autodiscover.json_@zdi/Powershell
 conf/.env
 downloads/
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -391,7 +392,6 @@ wp-config.php.orig
 .well-known/pki-validation/update
 app/.env.local
 assets../.git/config
-autodiscover/autodiscover.json_@zdi/Powershell
 config.py
 config/aws.json
 media../.git/config
