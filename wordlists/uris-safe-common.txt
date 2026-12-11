@@ -47,9 +47,9 @@ secrets.json
 site/.env
 www/.env
 core/.env
+sitemap.xml
 .env.testing
 credentials.json
-sitemap.xml
 mcp/
 sse
 test.php
@@ -274,13 +274,13 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .ssh/id_rsa
 configuration.php
+actuator/health
 manage/account/login
 .env.config
 .env.swp
 .env.uat
 .htaccess
 .vscode/sftp.json
-actuator/health
 admin/index.html
 build/.env
 login.jsp
@@ -301,6 +301,7 @@ icanhazip.com:443
 www/.git/config
 .env.ci
 .env.sample
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 actuator/env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 files/
@@ -313,7 +314,6 @@ docker/.env
 server/.git/config
 .docker/.env
 .env.secret
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 config/app.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php

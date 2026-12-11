@@ -40,8 +40,8 @@ frontend/.env
 server/.env
 mcp
 admin/.env
-config.js
 .well-known/security.txt
+config.js
 security.txt
 secrets.json
 docker-compose.yaml
@@ -50,8 +50,8 @@ www/.env
 core/.env
 test.php
 credentials.json
-.env.testing
 sitemap.xml
+.env.testing
 mcp/
 sse
 prod/.env
@@ -275,12 +275,12 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 configuration.php
 .env.swp
 .env.uat
+actuator/health
 manage/account/login
 .docker/config.json
 .env.config
 .htaccess
 .vscode/sftp.json
-actuator/health
 admin/index.html
 build/.env
 config/secrets.yml
@@ -300,6 +300,7 @@ evox/about
 icanhazip.com:443
 www/.git/config
 .env.ci
+Bin/ScreenConnect.ClientSetup.msi
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.yml
 docker/.env
@@ -311,7 +312,6 @@ admin/.git/config
 database/.env
 server/.git/config
 .docker/.env
-Bin/ScreenConnect.ClientSetup.msi
 backup.tar.gz
 backup.zip
 config/app.php

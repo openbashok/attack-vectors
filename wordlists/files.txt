@@ -141,9 +141,9 @@ twilio.env
 update
 .env.live
 login.jsp
+health
 sh
 version
-health
 .env.development.local
 .env.jpg
 logon.html
@@ -201,6 +201,7 @@ auth
 icanhazip.com:443
 .%65%6e%76
 .s3cfg
+ScreenConnect.ClientSetup.msi
 backup.tar.gz
 cloud
 config.inc.php
@@ -209,7 +210,6 @@ index
 .eNv
 .env.secret
 app.js
-ScreenConnect.ClientSetup.msi
 app.php
 routes.ini
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}

@@ -125,8 +125,8 @@ services
 .ssh
 WinSxS
 Windows
-ssssssssssssssssssssssssssssssssssssssss
 actuator
+ssssssssssssssssssssssssssssssssssssssss
 js
 settings
 aws
@@ -232,8 +232,8 @@ wp-includes
 app.log
 aws.env
 config.dev.php
-configuration.json
 health
+configuration.json
 server.key
 kubernetes
 plugins
@@ -373,6 +373,8 @@ evox
 icanhazip.com:443
 .%65%6e%76
 .s3cfg
+Bin
+ScreenConnect.ClientSetup.msi
 backup.tar.gz
 config.inc.php
 index
@@ -384,8 +386,6 @@ app.js
 mail
 workspace
 yii
-Bin
-ScreenConnect.ClientSetup.msi
 V2
 app.php
 backups
