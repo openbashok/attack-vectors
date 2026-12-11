@@ -460,6 +460,8 @@ dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
 server/.env.local
 sftp.json
+solr/admin/cores
+solr/admin/info/system
 web/.env.local
 .env.www
 .env_old
@@ -470,8 +472,6 @@ compose/.env
 global-protect/login.esp
 instance/config.py
 server-status
-solr/admin/cores
-solr/admin/info/system
 var/www/.env
 web/
 .env.new
@@ -1135,6 +1135,7 @@ public/.env.save
 public/.env.stage
 public/static/favicon.png
 react/config.json
+redfish/v1/
 repo/.env
 routes/.env
 runtime-env.js
@@ -1488,7 +1489,6 @@ qa/.env.staging
 r
 rails/.env
 readme.txt
-redfish/v1/
 redirect
 redirect-to
 redirect/

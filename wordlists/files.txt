@@ -158,9 +158,9 @@ HNAP1
 .env.swp
 id_rsa
 about
+v1
 .env.preprod
 .npmrc
-v1
 .env.staging.local
 backup.zip
 %00.env
@@ -280,6 +280,7 @@ abc6
 abc8
 html
 settings
+system
 x.js
 .env.copy
 .env.prod.local
@@ -293,6 +294,7 @@ client
 config.php.old
 config.php~
 configprops
+cores
 credentials.yml
 credentials.yml.enc
 env.php
@@ -302,11 +304,9 @@ favicon.png
 login.esp
 models
 nc_gina_ver.txt
-system
 .env.www
 .gitignore
 auth.html
-cores
 database.sqlite
 deploy.yml
 list

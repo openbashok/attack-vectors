@@ -465,6 +465,8 @@ docker-compose/.env
 server/.env.local
 service-account.json
 sftp.json
+solr/admin/cores_action=STATUS_wt=json
+solr/admin/info/system
 web/.env.local
 .env.www
 .env_old
@@ -474,8 +476,6 @@ config.php.old
 config/credentials.yml.enc
 global-protect/login.esp
 instance/config.py
-solr/admin/cores_action=STATUS_wt=json
-solr/admin/info/system
 var/www/.env
 web/
 .env.new
@@ -1128,6 +1128,7 @@ public/.env.save
 public/.env.stage
 public/static/favicon.png
 react/config.json
+redfish/v1/
 repo/.env
 runtime-env.js
 s3/config.json
@@ -1461,7 +1462,6 @@ qa/.env.staging
 r_url=http://testdomain.com
 rails/.env
 readme.txt
-redfish/v1/
 redirect-to_url=http://testdomain.com
 redirect.php_goto=http://testdomain.com
 redirect.php_u=http://testdomain.com

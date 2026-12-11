@@ -104,9 +104,9 @@ cms
 apps
 docker-compose.yml
 .svn
+system
 crm
 portal
-system
 images
 prod
 sendgrid.env
@@ -315,6 +315,7 @@ wp-json
 config.py
 database.php
 php
+solr
 testing
 .env.default
 cloud
@@ -323,7 +324,6 @@ vpn
 .EnV
 Dr0v
 logon.aspx
-solr
 account
 etc
 wc.db
@@ -534,6 +534,7 @@ authLogin.cgi
 config.php.old
 config.php~
 configprops
+cores
 credentials.yml
 credentials.yml.enc
 env.php
@@ -556,7 +557,6 @@ all
 amp_conf
 audio
 auth.html
-cores
 database.sqlite
 default_settings
 deploy.yml
@@ -1208,6 +1208,7 @@ proxy
 putty.ppk
 r-seenet
 radio
+redfish
 rm-logo_small.png
 roundcube
 s3cmd.ini
@@ -1343,7 +1344,6 @@ pbxapi
 persistence
 previous
 query
-redfish
 redis
 repo
 s3_config.json
