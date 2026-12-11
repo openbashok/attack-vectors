@@ -53,10 +53,10 @@ credentials.json
 .env.testing
 sitemap.xml
 prod/.env
-storage/logs/laravel.log
-html/.env
 mcp/
 sse
+storage/logs/laravel.log
+html/.env
 api/.git/config
 storage/.env
 config.php.bak
@@ -83,8 +83,8 @@ v1/.env
 v2/.env
 .env.json
 .kube/config
-*
 api/mcp
+*
 htdocs/.env
 login
 .env.php

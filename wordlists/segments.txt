@@ -31,9 +31,9 @@ logs
 public
 .env.staging
 .env.dev
+mcp
 .%2e
 .env.example
-mcp
 robots.txt
 login.asp
 v1
@@ -63,9 +63,9 @@ secrets.yaml
 wp-content
 .env.prod
 env
-config.php
 get
 ip.cypher.rest:443
+config.php
 info
 default
 demo
@@ -318,6 +318,7 @@ php
 solr
 testing
 .env.default
+Dr0v
 account
 cloud
 json
@@ -325,7 +326,6 @@ manage
 vpn
 wc.db
 .EnV
-Dr0v
 login.cgi
 logon.aspx
 production

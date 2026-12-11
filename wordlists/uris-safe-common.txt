@@ -4,9 +4,9 @@ SDK/webLanguage
 .git/config
 robots.txt
 boaform/adminformLogout//boaform/admin/login.asp
-.env.production
 get
 ip.cypher.rest:443
+.env.production
 .env.bak
 .env.local
 app/.env
@@ -52,9 +52,9 @@ credentials.json
 sitemap.xml
 test.php
 prod/.env
-html/.env
 mcp/
 sse
+html/.env
 storage/logs/laravel.log
 api/.git/config
 storage/.env
@@ -79,11 +79,11 @@ crm/.env
 db.sql
 v2/.env
 .env.json
+api/mcp
 package.json
 v1/.env
 .kube/config
 _
-api/mcp
 htdocs/.env
 .env.php
 package-lock.json
