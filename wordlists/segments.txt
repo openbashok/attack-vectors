@@ -105,8 +105,8 @@ apps
 docker-compose.yml
 .svn
 crm
-system
 portal
+system
 images
 prod
 sendgrid.env
@@ -159,10 +159,10 @@ htdocs
 site.zip
 sse
 shop
+*
 dump.sql
 local
 workflows
-*
 backup.sql
 config.php.bak
 aws.yml
@@ -489,6 +489,7 @@ product
 properties
 secrets.py
 secure
+status
 terraform.tfstate.backup
 .env.tmp
 .miniconda
@@ -504,7 +505,6 @@ login.php
 mcp.json
 miniconda
 shell
-status
 tools
 url_default
 webclient
@@ -597,6 +597,7 @@ pentest_proof_6c9f30.php
 php.php
 phpMyAdmin
 raw
+redlion
 self
 socket.io
 sources
@@ -631,7 +632,6 @@ management
 metrics
 proc
 react
-redlion
 rpc
 wp-config.old
 .env.save~
@@ -833,6 +833,7 @@ zld_product_spec.js
 OA_HTML
 _catalog
 adminer.sql
+ads.txt
 amplify
 app-ads.txt
 appsettings.production.json
@@ -912,7 +913,6 @@ Web
 _ignition
 admin.php
 admin_login.html
-ads.txt
 amplify.yaml
 amplify.yml
 ansible
@@ -1048,6 +1048,7 @@ meta
 mysql.php
 onboarding
 opt
+p
 paypal.env
 phpversion.php
 por
@@ -1186,7 +1187,6 @@ miin
 mysqlmanager
 oauth
 org.geoserver.web.AboutGeoServerPage
-p
 param.cgi
 phoenix
 php-info.php
@@ -1961,6 +1961,7 @@ n
 name
 new-js
 nginx.conf
+nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 nova
@@ -2073,6 +2074,7 @@ start.jsa
 staticfiles
 stripe-credentials.json
 stripe.env
+stub_status
 stylesheets
 sunrise
 superset_config.py
@@ -3306,7 +3308,6 @@ networkDiag.cgi
 news-app
 newsletter
 nextjs-app
-nginx_status
 nidp
 niffler-frontend
 nmaplowercheck1795228276
@@ -3600,7 +3601,6 @@ storage.env
 storagemgmt
 strapi
 string.js
-stub_status
 style-css
 styled-ui-docs
 styles

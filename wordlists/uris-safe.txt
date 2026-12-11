@@ -80,9 +80,9 @@ crm/.env
 db.sql
 v2/.env
 .env.json
+_
 v1/.env
 .kube/config
-_
 geoserver/web/
 htdocs/.env
 .env.php
@@ -493,6 +493,7 @@ ecosystem.config.js
 index.php
 laravel/.env.example
 logon/LogonPoint/tmindex.html
+portal/redlion
 protected/.env
 raw
 server-status
@@ -518,7 +519,6 @@ frontend/.env.local
 hudson
 livewire/update
 php/.env
-portal/redlion
 vpn/index.html
 wp-admin/.env
 wp-config.old
@@ -640,6 +640,7 @@ nginx/.env
 panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
+status
 wp-admin/
 wp-config.php.dist
 .c9/metadata/environment/.env
@@ -655,6 +656,7 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 adminer.sql
 administrator/
+ads.txt
 api/config.php
 app-ads.txt
 application.properties.bak
@@ -692,7 +694,6 @@ sites/default/settings.php
 sslvpn/Login/Login
 sslvpnLogin.html
 sslvpn_logon.shtml
-status
 studioserver/.git/config
 tests/.env
 tools/.env
@@ -732,7 +733,6 @@ _profiler
 admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
-ads.txt
 api/config
 api/sonicos/auth
 api/sonicos/tfa
@@ -852,6 +852,7 @@ mysql.php
 new/.env.production
 next.config.js
 onboarding
+p/login/
 parameters.yml
 phpversion.php
 private.key
@@ -971,7 +972,6 @@ mcp.json
 node_modules/.env
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
-p/login/
 phoenix/favicon.ico
 pinfo.php
 product/.env.staging
@@ -1970,6 +1970,7 @@ nbproject/
 netlify.toml
 new-js/.env
 nginx.conf
+nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 node/.env_example
@@ -2141,6 +2142,7 @@ staticfiles/.env
 storage/framework/.env
 stripe-credentials.json
 stripe.env
+stub_status
 stylesheets/.env
 superset_config.py
 svelte/.env
@@ -4538,7 +4540,6 @@ nest/.env
 netlify/.env
 news-app/.env
 nextjs-app/.env
-nginx_status
 nidp/app/login
 niffler-frontend/.env
 nmaplowercheck1795228276
@@ -5113,7 +5114,6 @@ store/app/etc/local.xml
 strapi/.env
 stripe/.env.jpg
 stripe/webhook_secret.env
-stub_status
 style/.env
 styles/.env
 support/.env

@@ -75,8 +75,8 @@ entries
 appsettings.json
 db.sql
 metadatauploader
-.env.json
 *
+.env.json
 application.properties
 package.json
 package-lock.json
@@ -264,6 +264,7 @@ composer.lock
 main.js
 properties
 secrets.py
+status
 terraform.tfstate.backup
 .env.tmp
 Gemfile.lock
@@ -272,7 +273,6 @@ docker-compose.override.yml
 env.js
 login.php
 mcp.json
-status
 webui
 .env.yml
 .netrc
@@ -328,6 +328,7 @@ manifest
 pentest_proof_6c9f30.php
 php.php
 raw
+redlion
 shell
 socket.io
 sslvpn-portal
@@ -348,7 +349,6 @@ db.sqlite3
 environ
 hudson
 login.aspx
-redlion
 wp-config.old
 .env.save~
 .envrc
@@ -471,6 +471,7 @@ zld_product_spec.js
 Pages
 _catalog
 adminer.sql
+ads.txt
 app-ads.txt
 appsettings.production.json
 auth1.html
@@ -522,7 +523,6 @@ Panels.txt
 RASHTML5Gateway
 admin.php
 admin_login.html
-ads.txt
 amplify.yaml
 amplify.yml
 app.min.js
@@ -1123,6 +1123,7 @@ modern
 mysql
 nbproject
 nginx.conf
+nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 nsepa_setup.exe
@@ -1165,6 +1166,7 @@ start.aspx
 start.jsa
 stripe-credentials.json
 stripe.env
+stub_status
 sunrise
 superset_config.py
 system.php
@@ -1960,7 +1962,6 @@ mysqlbackup.sh
 mysqldump.bak
 mysqldump.sql
 networkDiag.cgi
-nginx_status
 nmaplowercheck1795228276
 node_modules
 noncollapsed.php
@@ -2115,7 +2116,6 @@ start.shtml
 startup.sh
 storage.env
 string.js
-stub_status
 style-css
 styles.css
 svnserve.conf

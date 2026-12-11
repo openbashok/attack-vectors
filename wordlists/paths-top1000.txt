@@ -81,9 +81,9 @@ db.sql
 api/mcp
 v1/.env
 v2/.env
+*
 .env.json
 .kube/config
-*
 geoserver/web/
 htdocs/.env
 login
@@ -492,6 +492,7 @@ ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
 logon/LogonPoint/tmindex.html
+portal/redlion
 protected/.env
 raw
 socket.io/
@@ -517,7 +518,6 @@ hudson
 livewire/update
 php.php
 php/.env
-portal/redlion
 private/.env
 vpn/index.html
 wp-admin/.env
@@ -647,6 +647,7 @@ new/.env.staging
 panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
+status
 tools/.env
 wp-admin/
 wp-config.php.gz
@@ -663,6 +664,7 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 adminer.sql
 administrator/
+ads.txt
 api/config.php
 app-ads.txt
 appsettings.production.json
@@ -695,7 +697,6 @@ sites/default/settings.php
 sslvpn/Login/Login
 sslvpnLogin.html
 sslvpn_logon.shtml
-status
 studioserver/.git/config
 swagger-ui.html
 tests/.env
@@ -732,7 +733,6 @@ actuator
 admin-app/.env
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 admin_login.html
-ads.txt
 api-docs
 api/config
 api/config.env
@@ -857,6 +857,7 @@ mcp.json
 mysql.php
 node_modules/.env
 onboarding
+p/login/
 parameters.yml
 phpversion.php
 public/.env.local
@@ -983,7 +984,6 @@ manager
 master/.env
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
-p/login/
 phoenix/favicon.ico
 php-info.php
 pinfo.php
