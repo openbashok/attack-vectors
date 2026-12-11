@@ -101,8 +101,8 @@ debug.log
 sendgrid.env
 staging/.env
 web.config
-application.properties
 aaa9
+application.properties
 debug/default/view
 error.log
 settings.json
@@ -214,6 +214,7 @@ user/.env
 .claude/.env
 .env/.env
 Application/.env
+aab8
 api/test
 beta/
 claude.env
@@ -241,7 +242,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-aab8
 admin/config.php
 .aws/config
 favicon.ico/

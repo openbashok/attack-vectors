@@ -119,6 +119,7 @@ crossdomain.xml
 logs
 php_errors.log
 wp-config.php.backup
+aab8
 beta
 claude.env
 configuration.xml
@@ -137,7 +138,6 @@ temp
 tests
 tmp
 twilio.env
-aab8
 update
 .env.live
 login.jsp

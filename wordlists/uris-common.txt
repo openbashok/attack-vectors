@@ -97,10 +97,10 @@ backup/.env
 secrets.yml
 sendgrid.env
 staging/.env
+aaa9
 config.env
 debug.log
 web.config
-aaa9
 application.properties
 shop/.env
 .env.local.php
@@ -214,6 +214,7 @@ wp-config.php.backup
 .claude/.env
 .env/.env
 Application/.env
+aab8
 api/test
 beta/
 claude.env
@@ -243,7 +244,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-aab8
 admin/config.php
 .aws/config
 favicon.ico/

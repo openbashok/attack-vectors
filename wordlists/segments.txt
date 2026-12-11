@@ -194,9 +194,9 @@ bot
 v3
 web.config
 ws
+aaa9
 developer
 ec2-user
-aaa9
 open
 secrets.env
 .env.production.local
@@ -255,6 +255,7 @@ php_errors.log
 wp-config.php.backup
 sandbox
 .bedrock
+aab8
 claude.env
 configs
 configuration.xml
@@ -270,7 +271,6 @@ pos
 readme.md
 remote
 twilio.env
-aab8
 fixtures
 version
 .env.live
