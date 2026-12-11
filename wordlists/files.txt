@@ -26,10 +26,10 @@ security.txt
 config.php
 secrets.yaml
 test
-.env.prod
-.env.old
 get
 ip.cypher.rest:443
+.env.prod
+.env.old
 laravel.log
 index.html
 .env.test

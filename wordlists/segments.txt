@@ -60,11 +60,11 @@ core
 security.txt
 config.php
 secrets.yaml
+get
+ip.cypher.rest:443
 wp-content
 .env.prod
 .env.old
-get
-ip.cypher.rest:443
 env
 %%32%65%%32%65
 info
