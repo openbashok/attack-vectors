@@ -6,9 +6,9 @@ robots.txt
 index.php
 boaform/adminformLogout//boaform/admin/login.asp
 .env.production
-.env.bak
 get
 ip.cypher.rest:443
+.env.bak
 .env.local
 app/.env
 .env.save
@@ -312,6 +312,7 @@ admin/.git/config
 database/.env
 server/.git/config
 .docker/.env
+api/
 backup.tar.gz
 backup.zip
 config/app.php
@@ -322,7 +323,6 @@ phpunit/src/Util/PHP/eval-stdin.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .git/index
 .travis.yml
-api/
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/master.key
 dqgqoeCXckuwPtxov
@@ -396,6 +396,7 @@ public_html/.env
 .env.test.local
 backup/.git/config
 local_settings.py
+openapi.json
 swagger.json
 terraform.tfvars
 .circleci/config.yml
@@ -411,7 +412,6 @@ data/.git/config
 dev/.git/config
 files/.git/config
 media/.git/config
-openapi.json
 project/.git/config
 v1
 wp-content/.env

@@ -6,9 +6,9 @@ robots.txt
 index.php
 boaform/adminformLogout//boaform/admin/login.asp
 .env.production
-.env.bak
 get
 ip.cypher.rest:443
+.env.bak
 .env.local
 app/.env
 .env.save
@@ -312,6 +312,7 @@ admin/.git/config
 database/.env
 server/.git/config
 .docker/.env
+api/
 backup.tar.gz
 backup.zip
 config/app.php
@@ -322,7 +323,6 @@ phpunit/src/Util/PHP/eval-stdin.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .git/index
 .travis.yml
-api/
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config/master.key
 dqgqoeCXckuwPtxov
@@ -396,6 +396,7 @@ public_html/.env
 .env.test.local
 backup/.git/config
 local_settings.py
+openapi.json
 swagger.json
 terraform.tfvars
 .circleci/config.yml
@@ -411,7 +412,6 @@ data/.git/config
 dev/.git/config
 files/.git/config
 media/.git/config
-openapi.json
 project/.git/config
 v1
 wp-content/.env
@@ -1120,6 +1120,7 @@ nuxt/.env
 openapi.yaml
 p.php
 packages/.env
+phpmyadmin/
 phpmyadmin/config.inc.php
 previous/.env
 public/.env.backup
@@ -1319,6 +1320,7 @@ cart/.env
 cdw-backend/.env
 centreon/api/latest/platform/versions
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
+cgi-bin/home.tcl
 cgi-bin/luci
 cgi-bin/phpinfo.php
 ch6-mytodo/.env
@@ -1462,7 +1464,6 @@ payment/.env
 pfbe/.env
 phpMyAdmin/index.php
 phpmyadmin
-phpmyadmin/
 pma
 pma/index.php
 pnpm-lock.yaml
@@ -1523,6 +1524,7 @@ setup/.env
 shop/.env.local
 shop/.env.production
 shop/.env.staging
+sitecore/login
 sitecore/shell/sitecore.version.xml
 sms.py
 soap
@@ -1574,6 +1576,7 @@ web.config.bak
 web/config.php
 web_shell_cmd.gch
 webfig/
+weblogin.cgi
 webportal.cgi
 webui/.env
 wordpress/wp-login.php
@@ -1783,7 +1786,6 @@ buildspec.yml
 cardea/backend/.env
 cdn/.env
 cgi-bin/account_mgr.cgi
-cgi-bin/home.tcl
 ch2-mytodo/.env
 ch8-mytodo/.env
 ch8a-mytodo/.env
@@ -2131,7 +2133,6 @@ shared/.env.uat
 shopdb/index.php
 signin
 site/.git/config
-sitecore/login
 source.zip
 sql/.env
 sql/myadmin/index.php
@@ -2212,7 +2213,6 @@ web/.env.stage
 web/.env.swp
 web/.env.test
 web/.env.uat
-weblogin.cgi
 workers/.env
 workspace/.env
 wp-admin

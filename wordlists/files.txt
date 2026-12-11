@@ -175,10 +175,10 @@ logon.aspx
 wc.db
 .git-credentials
 .htpasswd
+api
 config.yml
 login.cgi
 .env.dev.local
-api
 configuration.php
 wp-config.php.save
 .env.ci
@@ -226,13 +226,13 @@ www.zip
 db.php
 docker-compose.prod.yml
 hello.world
+openapi.json
 register
 terraform.tfvars
 test.hello
 .env.1
 application.ini
 id_ed25519
-openapi.json
 wp-config.php.orig
 .env.qa
 aab9
@@ -426,6 +426,7 @@ firebase-adminsdk.json
 id_rsa.pub
 main
 openai.json
+phpmyadmin
 storage.yml
 wp-config.php.dist
 .env-sample
@@ -449,7 +450,6 @@ deployment-config.json
 dump.sql.gz
 infophp.php
 login.action
-phpmyadmin
 production.sqlite3
 rdweb
 run
@@ -716,6 +716,7 @@ status.cgi
 status.php
 swagger
 userInfos
+weblogin.cgi
 wiki
 www.baidu.com:443
 .claude.json
@@ -783,7 +784,6 @@ site-profile.json
 terraform.tfvars.json
 transparentpix.gif
 v2
-weblogin.cgi
 webpack.config.js
 wp-config.php-backup
 www.google.com:443
@@ -884,6 +884,7 @@ happyaxis.jsp
 health-check
 hgrc
 historypage.js
+home.tcl
 homepage
 identity
 infra.env
@@ -1086,7 +1087,6 @@ havoc
 helper.js
 home.asp
 home.php
-home.tcl
 host_vars
 htpasswd.txt
 hubspot.config

@@ -39,9 +39,9 @@ v1
 ..
 credentials
 laravel
+login.asp
 www
 auth
-login.asp
 cgi-bin
 backend
 storage
@@ -63,9 +63,9 @@ secrets.yaml
 wp-content
 .env.prod
 config.php
-env
 get
 ip.cypher.rest:443
+env
 info
 default
 %%32%65%%32%65
@@ -362,6 +362,7 @@ wp-config.php~
 Jenkinsfile
 aws.json
 login.htm
+phpmyadmin
 routes
 .travis.yml
 api.ipinfo.io:443
@@ -371,7 +372,6 @@ deploy
 drupal
 evox
 icanhazip.com:443
-phpmyadmin
 .%65%6e%76
 .s3cfg
 Bin
@@ -416,6 +416,7 @@ db.php
 dist
 docker-compose.prod.yml
 hello.world
+openapi.json
 sonicui
 terraform.tfvars
 test.hello
@@ -427,7 +428,6 @@ ec
 framework
 id_ed25519
 luci
-openapi.json
 pki-validation
 themes
 wp-config.php.orig
@@ -982,6 +982,7 @@ service-account-credentials.json
 settings.env
 settings.xml
 settings.yml
+sitecore
 smtp.env
 staging.env
 start.htm
@@ -1057,7 +1058,6 @@ serverless.yaml
 serverless.yml
 settings.local.json
 signin
-sitecore
 soap
 trace
 two-factor-challenge
@@ -1235,6 +1235,7 @@ vip
 vpnsvc
 webapi
 webdb
+weblogin.cgi
 webmail
 websql
 wicket
@@ -1362,7 +1363,6 @@ transparentpix.gif
 usr
 utils
 webdav
-weblogin.cgi
 webpack.config.js
 wp-config.php-backup
 www.google.com:443
@@ -1558,6 +1558,7 @@ health-check
 hgrc
 higlass-website
 historypage.js
+home.tcl
 homepage
 httpRequests
 hyper.Index
@@ -1904,7 +1905,6 @@ help
 helper.js
 home.asp
 home.php
-home.tcl
 host_vars
 htpasswd.txt
 hubspot.config
