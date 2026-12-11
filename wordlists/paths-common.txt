@@ -385,6 +385,7 @@ wp-config.bak
 .env.1
 .well-known/pki-validation/update
 GponForm/diag_Form
+RDWeb
 app/.env.production
 assets../.git/config
 boaform/admin/formLogin
@@ -404,7 +405,6 @@ terraform.tfvars
 .circleci/config.yml
 .s3cfg
 .vscode/settings.json
-RDWeb
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -430,6 +430,7 @@ Gemfile.lock
 admin
 admin/login.asp
 backend/.env.local
+cgi-bin/authLogin.cgi
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 shared/.env
@@ -439,7 +440,6 @@ wp-admin/admin-ajax.php
 .netrc
 abc6
 abc8
-cgi-bin/authLogin.cgi
 manager/html
 owa/auth/x.js
 register

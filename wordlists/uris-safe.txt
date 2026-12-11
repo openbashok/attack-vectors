@@ -390,6 +390,7 @@ static../.git/config
 wp-config.php.orig
 .env.1
 .well-known/pki-validation/update
+RDWeb
 app/.env.local
 assets../.git/config
 composer.json
@@ -406,7 +407,6 @@ doc/index.html
 .env_1
 .vscode/settings.json
 GponForm/diag_Form_images/
-RDWeb
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -435,6 +435,7 @@ admin
 admin/login.asp
 api/.env.local
 backend/.env.local
+cgi-bin/authLogin.cgi
 dana-na/auth/url_default/welcome.cgi
 deploy/.env
 shared/.env
@@ -443,7 +444,6 @@ terraform.tfstate.backup
 .ssh/authorized_keys
 abc6
 abc8
-cgi-bin/authLogin.cgi
 docker-compose.override.yml
 manager/html
 owa/auth/x.js
