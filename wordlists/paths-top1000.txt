@@ -27,8 +27,8 @@ backend/.env
 docker-compose.yml
 laravel/.env
 info.php
-.env.backup
 .env.development
+.env.backup
 .git/HEAD
 .gitlab-ci.yml
 wp-config.php
@@ -51,12 +51,12 @@ core/.env
 test.php
 credentials.json
 .env.testing
-sitemap.xml
 prod/.env
-mcp/
-sse
+sitemap.xml
 storage/logs/laravel.log
 html/.env
+mcp/
+sse
 api/.git/config
 storage/.env
 config.php.bak
@@ -67,7 +67,6 @@ site.zip
 env
 .env.orig
 backup.sql
-developmentserver/metadatauploader
 dump.sql
 old/.env
 application.yml
@@ -76,20 +75,21 @@ client/.env
 crm/.env
 database.yml
 dev/.env
+developmentserver/metadatauploader
 settings/.env
 db.sql
+package.json
 v1/.env
 v2/.env
 .env.json
 .kube/config
 api/mcp
-package.json
-*
 htdocs/.env
+*
 .env.php
+package-lock.json
 geoserver/web/
 login
-package-lock.json
 yarn.lock
 backup/.env
 dashboard/.env
@@ -102,12 +102,12 @@ sendgrid.env
 staging/.env
 web.config
 application.properties
-aaa9
 debug/default/view
 error.log
 settings.json
 shop/.env
 .env.local.php
+aaa9
 portal/.env
 test/.env
 ../.env
@@ -157,7 +157,6 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-wp-config.php.bak
 bot/.env
 configuration.json
 env-config.js
@@ -165,13 +164,14 @@ env.json
 server.key
 store/.env
 uploads/.env
-.env.production.local
+wp-config.php.bak
 administrator/.env
 api/v2/.env
 assets/config.json
 aws.env
 aws.yml
 docs/.env
+.env.production.local
 back/.env
 data/.env
 requirements.txt
@@ -182,7 +182,6 @@ download/.env
 saas/.env
 temp/.env
 tmp/.env
-.env.dist
 bedrock.env
 client_secrets.json
 config.ini
@@ -193,6 +192,7 @@ images/.env
 login/.env
 static/.env
 v3/.env
+.env.dist
 .env.save.1
 app.log
 cache/.env
@@ -264,9 +264,9 @@ version
 index.html
 Dr0v
 owa/auth/logon.aspx
+.svn/wc.db
 .git-credentials
 .htpasswd
-.svn/wc.db
 .env.dev.local
 wp-config.php.save
 .ssh/id_rsa
@@ -388,6 +388,7 @@ GponForm/diag_Form
 app/.env.production
 assets../.git/config
 boaform/admin/formLogin
+composer.json
 config.py
 config.yaml
 config/aws.json
@@ -395,7 +396,6 @@ media../.git/config
 public_html/.env
 .env.test.local
 backup/.git/config
-composer.json
 local_settings.py
 openapi.json
 swagger.json
@@ -441,6 +441,7 @@ abc8
 manager/html
 owa/auth/x.js
 register
+server-status
 service-account.json
 .env.copy
 .env.docker
@@ -458,7 +459,6 @@ config.php~
 config/credentials.yml.enc
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env
-server-status
 server/.env.local
 sftp.json
 solr/admin/cores
@@ -592,6 +592,7 @@ redirect.php
 root/.aws/credentials
 setup.cgi
 showLogin.cc
+v2/_catalog
 webui
 wp-config.php.txt
 .env.local.backup
@@ -615,7 +616,6 @@ gcp-credentials.json
 lib/.env
 nginx/.env
 releases/.env
-v2/_catalog
 wp-config.php.dist
 .env.aws
 .env.qa
@@ -712,6 +712,7 @@ wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
 +CSCOT+/oem-customization
+.DS_Store
 .config/gcloud/application_default_credentials.json
 .docker/laravel/app/.env
 .env-example
@@ -811,7 +812,6 @@ webconsole
 website/.env
 webui/
 wp-content/uploads/pentest_proof_6c9f30.php
-.DS_Store
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.vault
