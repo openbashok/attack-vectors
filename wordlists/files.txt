@@ -51,13 +51,14 @@ auth.json
 settings.json
 secrets.yml
 database.yml
+..
 secrets.json
 application.yml
 sendgrid.env
 debug.log
 error.log
-docker-compose.yaml
 web
+docker-compose.yaml
 .env.testing
 database.sql
 test.php
@@ -414,6 +415,7 @@ wpconfig_bak
 .gitmodules
 .yarnrc.yml
 127.0.0.1:801
+Default.aspx
 airflow.cfg
 application-prod.properties
 appsettings.Production.json
@@ -1536,7 +1538,6 @@ CI.yml
 Cargo.lock
 Cargo.toml
 Configuration
-Default.aspx
 EnableMediaReplace.log
 Gemfile
 GetPhpInfo.php

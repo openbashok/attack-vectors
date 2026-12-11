@@ -35,8 +35,8 @@ wp-config.php
 public/.env
 src/.env
 web/.env
-frontend/.env
 _profiler/phpinfo
+frontend/.env
 server/.env
 mcp
 admin/.env
@@ -79,10 +79,10 @@ database.yml
 dev/.env
 settings/.env
 db.sql
+*
 login
 v1/.env
 v2/.env
-*
 .env.json
 .kube/config
 geoserver/web/
