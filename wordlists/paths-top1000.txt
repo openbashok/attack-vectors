@@ -101,13 +101,13 @@ debug.log
 sendgrid.env
 staging/.env
 web.config
+aaa9
 application.properties
 debug/default/view
 error.log
 settings.json
 shop/.env
 .env.local.php
-aaa9
 portal/.env
 test/.env
 ../.env
@@ -214,6 +214,7 @@ user/.env
 .claude/.env
 .env/.env
 Application/.env
+aab8
 api/test
 beta/
 claude.env
@@ -241,7 +242,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-aab8
 admin/config.php
 .aws/config
 favicon.ico/
@@ -287,6 +287,7 @@ config/secrets.yml
 login.jsp
 wp-config.php~
 .env.preprod
+Bin/ScreenConnect.ClientSetup.msi
 HNAP1
 Jenkinsfile
 app/.git/config
@@ -300,7 +301,6 @@ evox/about
 icanhazip.com:443
 www/.git/config
 .env.ci
-Bin/ScreenConnect.ClientSetup.msi
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config/database.yml
 docker/.env
@@ -519,6 +519,7 @@ livewire/update
 php.php
 php/.env
 private/.env
+shell
 vpn/index.html
 wp-admin/.env
 wp-config.old
@@ -544,7 +545,6 @@ i.php
 owa/
 php_info.php
 production/.env
-shell
 sites/all/libraries/mailchimp/.env
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz

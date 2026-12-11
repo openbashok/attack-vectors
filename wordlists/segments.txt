@@ -38,16 +38,16 @@ robots.txt
 v1
 ..
 credentials
-laravel
 login.asp
+laravel
 www
 auth
 cgi-bin
 backend
+adminformLogout
 storage
 frontend
 v2
-adminformLogout
 app_dev.php
 phpinfo.php
 assets
@@ -56,8 +56,8 @@ dev
 server
 .env.save
 core
-.env.dist
 security.txt
+.env.dist
 secrets.yaml
 .env.old
 wp-content
@@ -194,10 +194,10 @@ bot
 v3
 web.config
 .vscode
+aaa9
 developer
 open
 ws
-aaa9
 cache
 download
 ec2-user
@@ -255,6 +255,7 @@ update
 wp-config.php.backup
 sandbox
 .bedrock
+aab8
 claude.env
 configuration.xml
 configuration.yaml
@@ -267,7 +268,6 @@ php_error.log
 pos
 readme.md
 twilio.env
-aab8
 configs
 examples
 remote
@@ -359,7 +359,9 @@ swagger.json
 wp-config.php~
 %252eenv
 .idea
+Bin
 Jenkinsfile
+ScreenConnect.ClientSetup.msi
 aws.json
 login.htm
 phpmyadmin
@@ -374,8 +376,6 @@ evox
 icanhazip.com:443
 .%65%6e%76
 .s3cfg
-Bin
-ScreenConnect.ClientSetup.msi
 backup.tar.gz
 backups
 config.inc.php
@@ -489,6 +489,7 @@ product
 properties
 secrets.py
 secure
+shell
 status
 terraform.tfstate.backup
 .env.tmp
@@ -504,7 +505,6 @@ libraries
 login.php
 mcp.json
 miniconda
-shell
 tools
 url_default
 webclient

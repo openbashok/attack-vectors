@@ -21,8 +21,8 @@ credentials
 phpinfo.php
 config.env
 .env.save
-.env.dist
 security.txt
+.env.dist
 secrets.yaml
 .env.old
 test
@@ -119,6 +119,7 @@ crossdomain.xml
 logs
 php_errors.log
 wp-config.php.backup
+aab8
 beta
 claude.env
 configuration.xml
@@ -137,7 +138,6 @@ temp
 tests
 tmp
 twilio.env
-aab8
 update
 .env.live
 login.jsp
@@ -192,6 +192,7 @@ swagger.json
 wp-config.php~
 %252eenv
 Jenkinsfile
+ScreenConnect.ClientSetup.msi
 aws.json
 login.htm
 ws
@@ -201,7 +202,6 @@ auth
 icanhazip.com:443
 .%65%6e%76
 .s3cfg
-ScreenConnect.ClientSetup.msi
 backup.tar.gz
 cloud
 config.inc.php
@@ -311,6 +311,7 @@ database.sqlite
 deploy.yml
 list
 server-status
+shell
 .env.new
 .env.zip
 .env_backup
@@ -329,7 +330,6 @@ pentest_proof_6c9f30.php
 php.php
 raw
 redlion
-shell
 socket.io
 sslvpn-portal
 tmindex.html
