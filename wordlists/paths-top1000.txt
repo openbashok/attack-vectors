@@ -26,8 +26,8 @@ backend/.env
 .env.test
 docker-compose.yml
 laravel/.env
-.env.backup
 info.php
+.env.backup
 .env.development
 .git/HEAD
 .gitlab-ci.yml
@@ -40,8 +40,8 @@ frontend/.env
 server/.env
 admin/.env
 mcp
-.well-known/security.txt
 config.js
+.well-known/security.txt
 security.txt
 secrets.json
 docker-compose.yaml
@@ -78,17 +78,17 @@ database.yml
 dev/.env
 settings/.env
 db.sql
-api/mcp
 v1/.env
 v2/.env
-*
 .env.json
 .kube/config
+api/mcp
 package.json
-geoserver/web/
+*
 htdocs/.env
-login
 .env.php
+geoserver/web/
+login
 package-lock.json
 yarn.lock
 backup/.env
@@ -101,8 +101,8 @@ debug.log
 sendgrid.env
 staging/.env
 web.config
-aaa9
 application.properties
+aaa9
 debug/default/view
 error.log
 settings.json
@@ -133,7 +133,6 @@ demo/.env
 home/.env
 secrets.env
 test
-wp-config.php.bak
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -158,7 +157,7 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-.env.production.local
+wp-config.php.bak
 bot/.env
 configuration.json
 env-config.js
@@ -166,6 +165,7 @@ env.json
 server.key
 store/.env
 uploads/.env
+.env.production.local
 administrator/.env
 api/v2/.env
 assets/config.json
@@ -176,13 +176,13 @@ back/.env
 data/.env
 requirements.txt
 services/.env
-.env.dist
 bak/.env
 beta/.env
 download/.env
 saas/.env
 temp/.env
 tmp/.env
+.env.dist
 bedrock.env
 client_secrets.json
 config.ini
@@ -214,7 +214,6 @@ user/.env
 .claude/.env
 .env/.env
 Application/.env
-aab8
 api/test
 beta/
 claude.env
@@ -242,6 +241,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+aab8
 admin/config.php
 .aws/config
 favicon.ico/
@@ -546,6 +546,7 @@ owa/
 php_info.php
 production/.env
 sites/all/libraries/mailchimp/.env
+static/admin/javascript/hetong.js
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 webpages/login.html
@@ -558,6 +559,7 @@ wp-config.txt
 .env_dev
 .env_prod
 .gitignore
+Public/home/js/check.js
 _static/.env
 autodiscover/autodiscover.xml
 docker/compose/.env
@@ -572,11 +574,9 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
-static/admin/javascript/hetong.js
 wp-config.php.swp
 wp-content/uploads/
 .env.gz
-Public/home/js/check.js
 actuator/heapdump
 admin/login
 application-prod.yml
