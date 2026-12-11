@@ -77,8 +77,8 @@ db.sql
 metadatauploader
 *
 .env.json
-application.properties
 package.json
+application.properties
 package-lock.json
 parameters.yml
 yarn.lock
@@ -185,6 +185,7 @@ wp-config.php.save
 json
 sdk
 settings.php
+ScreenConnect.ClientSetup.msi
 welcome.cgi
 .env.config
 .htaccess
@@ -192,20 +193,19 @@ swagger.json
 wp-config.php~
 %252eenv
 Jenkinsfile
-ScreenConnect.ClientSetup.msi
 aws.json
 login.htm
 ws
 .travis.yml
 api.ipinfo.io:443
 auth
+files
 icanhazip.com:443
 .%65%6e%76
 .s3cfg
 backup.tar.gz
 cloud
 config.inc.php
-files
 index
 .eNv
 .env.secret
@@ -238,10 +238,10 @@ wp-config.php.orig
 aab9
 authorized_keys
 autodiscover.json
+composer.json
 downloads
 microsoft.exchange.ediscovery.exporttool.application
 wp-config.bak
-composer.json
 diag_Form
 formLogin
 .env.2
@@ -304,14 +304,15 @@ favicon.png
 login.esp
 models
 nc_gina_ver.txt
+server-status
 .env.www
 .gitignore
 auth.html
 database.sqlite
 deploy.yml
 list
-server-status
 shell
+uploads
 .env.new
 .env.zip
 .env_backup
@@ -333,7 +334,6 @@ redlion
 socket.io
 sslvpn-portal
 tmindex.html
-uploads
 wp-2019
 wsman
 xmlrpc.php
@@ -419,6 +419,7 @@ wpconfig_bak
 .yarnrc.yml
 127.0.0.1:801
 Default.aspx
+_catalog
 airflow.cfg
 application-prod.properties
 appsettings.Production.json
@@ -469,7 +470,6 @@ zld_product_spec.js
 .git
 .npmrc._default
 Pages
-_catalog
 adminer.sql
 ads.txt
 app-ads.txt
@@ -576,6 +576,7 @@ telescope
 tfa
 webconsole
 wp-atom
+.DS_Store
 .env.db
 .env.private
 .env.vault
@@ -623,7 +624,6 @@ vars
 verify
 vertex.json
 wallet.dat
-.DS_Store
 .dev.env
 .env.development.sample
 .env.override
@@ -2114,6 +2114,7 @@ start.jsp
 start.php
 start.shtml
 startup.sh
+static
 storage.env
 string.js
 style-css

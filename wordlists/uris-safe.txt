@@ -85,9 +85,9 @@ v1/.env
 .kube/config
 geoserver/web/
 htdocs/.env
+package.json
 .env.php
 package-lock.json
-package.json
 login
 yarn.lock
 dashboard/.env
@@ -274,6 +274,7 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .ssh/id_rsa
 configuration.php
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 actuator/health
 manage/account/login
 .env.config
@@ -286,7 +287,6 @@ build/.env
 login.jsp
 .docker/config.json
 .env.preprod
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 HNAP1
 app/.git/config
 config/secrets.yml
@@ -298,13 +298,13 @@ api.ipinfo.io:443
 cgi-bin/login.cgi
 config/database.php
 evox/about
+files/
 icanhazip.com:443
 www/.git/config
 .env.ci
 .env.sample
 actuator/env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
-files/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 ws
 admin/.git/config
@@ -400,13 +400,13 @@ wp-config.bak
 .env.test.local
 app/.env.production
 backup/.git/config
+composer.json
 config.yaml
 .env_1
 .vscode/settings.json
 GponForm/diag_Form_images/
 RDWeb
 cms/.git/config
-composer.json
 config/.git/config
 core/.git/config
 data/.git/config
@@ -476,6 +476,7 @@ config.php.old
 config/credentials.yml.enc
 global-protect/login.esp
 instance/config.py
+server-status
 var/www/.env
 web/
 .env.new
@@ -496,7 +497,6 @@ logon/LogonPoint/tmindex.html
 portal/redlion
 protected/.env
 raw
-server-status
 socket.io/_EIO=4_transport=websocket
 sonicui/7/sslvpn-portal/
 src/.env.local
@@ -613,6 +613,7 @@ db.sql.gz
 deployment.yaml
 firebase-adminsdk.json
 releases/.env
+v2/_catalog
 wp-config.php.txt
 .environment
 .idea/WebServers.xml
@@ -698,7 +699,6 @@ studioserver/.git/config
 tests/.env
 tools/.env
 users/sign_in
-v2/_catalog
 web/.git/config
 wp-blog-header.php
 wp-config.php.gz
@@ -871,6 +871,7 @@ user/.env.staging
 vendor/laravel/.env
 website/.env
 wp-json/
+.DS_Store
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.development.sample
@@ -1004,7 +1005,6 @@ wordpress/.env
 wp-json
 www.baidu.com:443
 xml/info.xml
-.DS_Store
 .claude/settings.json
 .drone.yml
 .env.bkp
@@ -1530,6 +1530,7 @@ tests/drupal-test/.env
 theme/.env
 ubuntu/.env
 upload/.env
+uploads/
 url_url=//testdomain.com
 v1/statement
 v2/api-docs
@@ -2160,7 +2161,6 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 typo3/.env
-uploads/
 urlmem-app/.env
 userportal/webpages/myaccount/login.jsp
 v1/graphql
@@ -7501,6 +7501,7 @@ start.pl
 statamic/.env
 static.tar.gz
 static.zip
+static/
 static/%2eenv_v=osutH
 static/.._/.._/.._/.._/proc/self/environ
 static/.._/.env
@@ -7536,6 +7537,7 @@ storage/logs/laravel-old.log_v=18e6211e28de589b
 storage/logs/laravel.log_v=18e62111268c4129
 storage/oauth-private.key
 storage/v1/bucket
+storagesc-junk-7f3d9x
 store/%252eenv
 streamlit/secrets.toml_v=18e6211e7cb8fee5
 stripe/%2eenv_v=uhd4f
