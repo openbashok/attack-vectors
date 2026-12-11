@@ -13,8 +13,8 @@ config.json
 .env.staging
 .env.dev
 mcp
-.env.example
 robots.txt
+.env.example
 login
 login.asp
 credentials
@@ -61,8 +61,8 @@ web
 .env.testing
 database.sql
 test.php
-terraform.tfstate
 sitemap.xml
+terraform.tfstate
 sse
 site.zip
 dump.sql
@@ -153,12 +153,12 @@ sftp.json
 .env.sample
 .env.uat
 wp-config.php.old
-.env.swp
 HNAP1
+.env.swp
 id_rsa
+about
 .env.preprod
 .npmrc
-about
 v1
 .env.staging.local
 backup.zip
@@ -182,8 +182,8 @@ wp-config.php.save
 .env.ci
 api
 json
-settings.php
 sdk
+settings.php
 welcome.cgi
 .env.config
 .htaccess
@@ -339,6 +339,7 @@ xmlrpc.php
 .env.old~
 .env.temp
 .pypirc
+ReportServer
 credentials.py
 db.sqlite
 db.sqlite3
@@ -350,7 +351,6 @@ wp-config.old
 .env.save~
 .envrc
 Dockerfile
-ReportServer
 application-prod.yml
 ci.yml
 config.php.save
@@ -761,6 +761,7 @@ jquery-3.3.2.slim.min.js
 launchSettings.json
 litellm_config.yaml
 mailgun.env
+metrics
 nuxt.config.js
 openapi.yaml
 p.php
@@ -903,7 +904,6 @@ main.pl
 manifest.json
 mapi.a1net.online:443
 metadata
-metrics
 my.ppk
 myadmin
 mysql.bak
