@@ -68,13 +68,13 @@ old/.env
 .env.orig
 backup.sql
 database.yml
+developmentserver/metadatauploader
 dump.sql
 settings/.env
 application.yml
 appsettings.json
 client/.env
 dev/.env
-developmentserver/metadatauploader
 crm/.env
 db.sql
 v2/.env
@@ -269,13 +269,13 @@ owa/auth/logon.aspx
 .env.dev.local
 .git-credentials
 .htpasswd
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .ssh/id_rsa
 configuration.php
 manage/account/login
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 actuator/health
 admin/index.html
 login.jsp
@@ -443,6 +443,7 @@ terraform.tfstate.backup
 abc6
 abc8
 admin/login.asp
+cgi-bin/authLogin.cgi
 docker-compose.override.yml
 manager/html
 owa/auth/x.js
@@ -458,7 +459,6 @@ HNAP1/
 abc7
 api/session/properties
 app/config/.env
-cgi-bin/authLogin.cgi
 config.php_
 dana-na/nc/nc_gina_ver.txt
 docker-compose/.env

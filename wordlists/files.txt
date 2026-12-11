@@ -182,10 +182,10 @@ config.yml
 configuration.php
 wp-config.php.save
 .env.ci
+ScreenConnect.ClientSetup.msi
 json
 sdk
 settings.php
-ScreenConnect.ClientSetup.msi
 welcome.cgi
 .env.config
 .htaccess
@@ -278,6 +278,7 @@ webui
 .netrc
 abc6
 abc8
+authLogin.cgi
 html
 server-status
 settings
@@ -290,7 +291,6 @@ x.js
 .environment
 .ftpconfig
 abc7
-authLogin.cgi
 client
 config.php.old
 config.php~

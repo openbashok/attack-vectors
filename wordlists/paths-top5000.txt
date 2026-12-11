@@ -67,6 +67,7 @@ site.zip
 env
 .env.orig
 backup.sql
+developmentserver/metadatauploader
 dump.sql
 old/.env
 application.yml
@@ -75,7 +76,6 @@ client/.env
 crm/.env
 database.yml
 dev/.env
-developmentserver/metadatauploader
 settings/.env
 db.sql
 package.json
@@ -270,13 +270,13 @@ owa/auth/logon.aspx
 .env.dev.local
 wp-config.php.save
 .ssh/id_rsa
+Bin/ScreenConnect.ClientSetup.msi
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 configuration.php
 manage/account/login
 .env.swp
 .env.uat
-Bin/ScreenConnect.ClientSetup.msi
 actuator/health
 admin/index.html
 login.jsp
@@ -439,6 +439,7 @@ wp-admin/admin-ajax.php
 abc6
 abc8
 admin/login.asp
+cgi-bin/authLogin.cgi
 manager/html
 owa/auth/x.js
 register
@@ -453,7 +454,6 @@ HNAP1/
 abc7
 api/session/properties
 app/config/.env
-cgi-bin/authLogin.cgi
 config.php.old
 config.php~
 config/credentials.yml.enc
