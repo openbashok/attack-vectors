@@ -311,6 +311,7 @@ ws
 admin/.git/config
 database/.env
 server/.git/config
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 api/
 backup.tar.gz
@@ -320,7 +321,6 @@ containers/json
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .git/index
 .travis.yml
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh

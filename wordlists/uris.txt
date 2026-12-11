@@ -312,6 +312,7 @@ config/database.yml
 database/.env
 docker/.env
 server/.git/config
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .env.secret
 api/
@@ -319,7 +320,6 @@ config/app.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 backup.tar.gz
 backup.zip
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
@@ -6074,6 +6074,7 @@ CLAUDE.md?v=18e6211cda8edece
 CSCOSSLC/tunnel
 CXKv
 DATOU8899/weifile.html
+DHMAPI/
 DcGn
 Dockerfile?v=18e6211fab93e265
 Documents/wallet-backup.txt
