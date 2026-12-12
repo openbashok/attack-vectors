@@ -31,9 +31,9 @@ logs
 public
 .env.staging
 .env.dev
+mcp
 robots.txt
 .env.example
-mcp
 .%2e
 login.asp
 v1
@@ -77,9 +77,9 @@ laravel.log
 backup
 debug
 log
+index.html
 .env.test
 tmp
-index.html
 lib
 .env.development
 HEAD
@@ -271,14 +271,14 @@ aab8
 remote
 configs
 examples
-version
 login.jsp
+version
 fixtures
 .env.live
 rest
 sh
-includes
 dana-na
+includes
 +CSCOE+
 css
 logon.html
@@ -317,13 +317,13 @@ database.php
 php
 solr
 testing
+vpn
 .env.default
 Dr0v
 account
 cloud
 json
 manage
-vpn
 wc.db
 .EnV
 login.cgi
@@ -343,19 +343,19 @@ configuration.php
 sdk
 wp-config.php.save
 .env.ci
+LogonPoint
 autodiscover
+logon
 packages
 public_html
 register
 settings.php
-LogonPoint
 development
 livewire
-logon
+welcome.cgi
 login.htm
 mysql
 pub
-welcome.cgi
 .env.config
 .htaccess
 swagger.json
@@ -495,6 +495,7 @@ properties
 secrets.py
 status
 terraform.tfstate.backup
+url_default
 .env.tmp
 .miniconda
 Gemfile.lock
@@ -511,8 +512,8 @@ login.php
 mcp.json
 miniconda
 tools
-url_default
 webclient
+webpages
 wordpress
 .env.yml
 .netrc
@@ -526,7 +527,6 @@ redmine
 server-status
 sonicos
 swagger
-webpages
 x.js
 ~
 .env.copy
@@ -824,6 +824,7 @@ schema.prisma
 search
 secrets.toml
 sphinx.conf
+sslvpn_logon.shtml
 stag
 symfony
 template
@@ -873,6 +874,7 @@ oracle-vagrant-boxes
 phpmyadmin3
 phpmyadmin4
 phpmyadmin5
+por
 prisma
 projbackend
 setup.php
@@ -880,7 +882,6 @@ sign_in
 site.sql
 sitemaps
 sslvpnLogin.html
-sslvpn_logon.shtml
 stripe
 studioserver
 terraform
@@ -937,7 +938,9 @@ c
 cacti.log
 challenge
 claude.json
+clients
 coffee
+com
 community
 composer
 configuration.php.bak
@@ -1026,7 +1029,6 @@ bucket.env
 bundle.js
 cdn-cgi
 checkout
-clients
 completions
 compose.yml
 confluence
@@ -1060,7 +1062,6 @@ opt
 p
 paypal.env
 phpversion.php
-por
 r
 readme.html
 serverless.yaml
@@ -1141,7 +1142,6 @@ class.api
 clientes
 cluster
 collibra.properties
-com
 componentutils
 config.dev.json
 config.development.json
@@ -1335,6 +1335,7 @@ kubepi
 launchSettings.json
 lcomernbootcamp
 litellm_config.yaml
+login_psw.csp
 mailgun.env
 manual
 middleware
@@ -1435,6 +1436,7 @@ Archipel
 Assignment4
 Database
 Dockerrun.aws.json
+EasyConnectInstaller.exe
 FIRST_CONFIG
 HappyAxis.jsp
 IdmBrandingBar.js
@@ -1553,6 +1555,7 @@ eval-stdin.php.old
 eval-stdin.php_
 execute-solution
 express
+extender.html
 faspex
 fastcgi.conf
 favicon-32x32.png
@@ -1583,10 +1586,12 @@ httpRequests
 hyper.Index
 icon
 image_data
+index.plx
 indexer
 infra.env
 init_info
 initializers
+install.exe
 interface
 internal_forms_authentication
 jasperserver
@@ -1613,7 +1618,7 @@ localstart.jsp
 logfile
 logging
 login.do
-login_psw.csp
+login_auth.csp
 main.pl
 manifest.json
 mapi.a1net.online:443
@@ -1621,6 +1626,7 @@ minimax
 misc
 moto
 my.ppk
+myaccount
 mysql.bak
 namespaces
 nest
@@ -1714,6 +1720,7 @@ ucs
 universalresolver
 url
 user.cgi
+userportal
 v13.0
 v4
 validate-sso
@@ -1793,7 +1800,6 @@ CHANGELOG.md
 COMMIT_EDITMSG
 CVS
 Chai
-EasyConnectInstaller.exe
 GoogleService-Info.plist
 HUNIV_migration
 Hash
@@ -1898,7 +1904,6 @@ epa
 example.com:443
 exist
 expected
-extender.html
 f
 fastlane
 favicons
@@ -1933,11 +1938,9 @@ import
 index.min.js
 index.php.bak
 index.php~
-index.plx
 index.shtml
 inicio.html
 init.json
-install.exe
 inventory.ini
 is-sslvpn-enabled
 items
@@ -1952,7 +1955,6 @@ local.env
 localsettings.php.bak
 log-viewer
 log.txt
-login_auth.csp
 login_session
 login_up.php
 logout
@@ -1973,7 +1975,6 @@ modern
 msks
 my
 my_env
-myaccount
 mysql-admin
 mysqladmin
 n
@@ -2108,7 +2109,6 @@ typeScriptProject
 typeScriptVisualizeProject
 typo3
 urlmem-app
-userportal
 v0
 v11.0
 vault.yml

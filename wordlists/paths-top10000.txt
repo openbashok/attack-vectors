@@ -39,8 +39,8 @@ _profiler/phpinfo
 frontend/.env
 server/.env
 admin/.env
-config.js
 mcp
+config.js
 .well-known/security.txt
 security.txt
 secrets.json
@@ -421,6 +421,7 @@ wp-content/.env
 api/.env.local
 composer.lock
 config/config.php
+dana-na/auth/url_default/welcome.cgi
 deploy/.env
 manager/html
 secrets.py
@@ -432,7 +433,6 @@ admin
 admin/login.asp
 backend/.env.local
 cgi-bin/authLogin.cgi
-dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 shared/.env
 vendor/.env
@@ -499,6 +499,7 @@ shell
 socket.io/
 sonicui/7/sslvpn-portal/
 src/.env.local
+vpn/index.html
 webpages/login.html
 wsman
 xmlrpc.php
@@ -521,7 +522,6 @@ livewire/update
 php.php
 php/.env
 private/.env
-vpn/index.html
 wp-admin/.env
 wp-config.old
 wp-content/debug.log
@@ -543,6 +543,7 @@ env.txt
 env/.env
 human.aspx
 i.php
+logon/LogonPoint/index.html
 owa/
 php_info.php
 production/.env
@@ -569,7 +570,6 @@ ews/exchange.asmx
 graphql
 health
 id_rsa
-logon/LogonPoint/index.html
 mail/.env
 mailer/.env
 manager/text/list
@@ -650,6 +650,7 @@ new/.env.staging
 panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
+sslvpn_logon.shtml
 status
 tools/.env
 wp-admin/
@@ -697,7 +698,6 @@ sitemaps/.env
 sites/default/settings.php
 sslvpn/Login/Login
 sslvpnLogin.html
-sslvpn_logon.shtml
 studioserver/.git/config
 swagger-ui.html
 tests/.env
@@ -1071,6 +1071,7 @@ bootstrap.yml
 bootstrap/cache/config.php
 cert.pem
 checkout/.env
+clients
 cloud/.env
 cloud/config.json
 components/.env
@@ -1126,6 +1127,7 @@ p.php
 packages/.env
 phpmyadmin/
 phpmyadmin/config.inc.php
+por/login_psw.csp
 previous/.env
 public/.env.backup
 public/.env.bak
@@ -1337,7 +1339,8 @@ charts/liveObjects/.env
 chiminey/.env
 claude_desktop_config.json
 client-app/.env
-clients
+com/EasyConnectInstaller.exe
+com/install.exe
 common/.env
 community/.env
 compose.yaml
@@ -1385,6 +1388,7 @@ etc/boto.cfg
 example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env
+extender.html
 favicon-32x32.png
 fileserver/.env
 films/.env
@@ -1416,6 +1420,7 @@ image_data/.env
 img/.env
 includes/.env
 index.js
+index.plx
 internal/.env
 internal_forms_authentication
 jasperserver-pro/login.html
@@ -1474,7 +1479,7 @@ phpmyadmin
 pma
 pma/index.php
 pnpm-lock.yaml
-por/login_psw.csp
+por/login_auth.csp
 portal/.env.local
 portal/.env.production
 portal/.env.staging
@@ -1561,6 +1566,7 @@ theme/.env
 ubuntu/.env
 url
 user.cgi
+userportal/webpages/myaccount/login.jsp
 v1/statement
 v2/api-docs
 var/task/amplify.yaml
@@ -1805,8 +1811,6 @@ cmd/testdata/expected/dot_env/.env
 code/api/.env
 code/web/.env
 collab-connect-web-application/server/.env
-com/EasyConnectInstaller.exe
-com/install.exe
 composer/auth.json
 config.local.json
 config.php.orig
@@ -1899,7 +1903,6 @@ examples/09-production/.env
 examples/vue-dashboard/backend/.env
 examples/web/.env
 examples/with-cookie-auth-fauna/.env
-extender.html
 fastlane/.env
 favicons/.env
 feature/.env
@@ -1940,7 +1943,6 @@ import/.env
 include/.env
 index.php.bak
 index.php~
-index.plx
 index.shtml
 inicio.html
 install/.env
@@ -2074,7 +2076,6 @@ phppma/index.php
 plugin/webs_model_cfg.js
 plugins/.env
 pmahomme/index.php
-por/login_auth.csp
 prisma/.env
 product/.env
 profile/.env
@@ -2196,7 +2197,6 @@ tile.vf
 typo3/.env
 ui/.env
 urlmem-app/.env
-userportal/webpages/myaccount/login.jsp
 v1/graphql
 var/task/.env
 vercel.json

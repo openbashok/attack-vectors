@@ -39,8 +39,8 @@ _profiler/phpinfo
 frontend/.env
 server/.env
 admin/.env
-config.js
 mcp
+config.js
 .well-known/security.txt
 security.txt
 secrets.json
@@ -421,6 +421,7 @@ wp-content/.env
 api/.env.local
 composer.lock
 config/config.php
+dana-na/auth/url_default/welcome.cgi
 deploy/.env
 manager/html
 secrets.py
@@ -432,7 +433,6 @@ admin
 admin/login.asp
 backend/.env.local
 cgi-bin/authLogin.cgi
-dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 shared/.env
 vendor/.env
@@ -499,6 +499,7 @@ shell
 socket.io/
 sonicui/7/sslvpn-portal/
 src/.env.local
+vpn/index.html
 webpages/login.html
 wsman
 xmlrpc.php
@@ -521,7 +522,6 @@ livewire/update
 php.php
 php/.env
 private/.env
-vpn/index.html
 wp-admin/.env
 wp-config.old
 wp-content/debug.log
@@ -543,6 +543,7 @@ env.txt
 env/.env
 human.aspx
 i.php
+logon/LogonPoint/index.html
 owa/
 php_info.php
 production/.env
@@ -569,7 +570,6 @@ ews/exchange.asmx
 graphql
 health
 id_rsa
-logon/LogonPoint/index.html
 mail/.env
 mailer/.env
 manager/text/list
@@ -650,6 +650,7 @@ new/.env.staging
 panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
+sslvpn_logon.shtml
 status
 tools/.env
 wp-admin/
@@ -697,7 +698,6 @@ sitemaps/.env
 sites/default/settings.php
 sslvpn/Login/Login
 sslvpnLogin.html
-sslvpn_logon.shtml
 studioserver/.git/config
 swagger-ui.html
 tests/.env

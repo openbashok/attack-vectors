@@ -12,9 +12,9 @@ config.json
 .env.bak
 .env.staging
 .env.dev
+mcp
 robots.txt
 .env.example
-mcp
 login.asp
 login
 credentials
@@ -31,8 +31,8 @@ get
 ip.cypher.rest:443
 config.php
 laravel.log
-.env.test
 index.html
+.env.test
 .env.development
 HEAD
 info
@@ -186,8 +186,8 @@ wp-config.php.save
 json
 sdk
 settings.php
-login.htm
 welcome.cgi
+login.htm
 .env.config
 .htaccess
 swagger.json
@@ -462,6 +462,7 @@ runtime-env.js
 schema.prisma
 secrets.toml
 sphinx.conf
+sslvpn_logon.shtml
 updates
 versions
 welcome
@@ -503,7 +504,6 @@ setup.php
 sign_in
 site.sql
 sslvpnLogin.html
-sslvpn_logon.shtml
 version.php
 wp-blog-header.php
 wp-config.php.zip
@@ -748,6 +748,7 @@ bootstrap.yml
 buckets
 build.yml
 cert.pem
+clients
 conf.json
 dana-na
 debug.php
@@ -771,6 +772,7 @@ jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 launchSettings.json
 litellm_config.yaml
+login_psw.csp
 mailgun.env
 metrics
 nuxt.config.js
@@ -824,6 +826,7 @@ www.google.com:443
 7f13c0a9d8644f3ca0a563b6b56e49d7
 AppsLocalLogin.jsp
 Dockerrun.aws.json
+EasyConnectInstaller.exe
 HappyAxis.jsp
 IdmBrandingBar.js
 Login.htm
@@ -856,7 +859,6 @@ bundle.js.map
 challenge
 ckeditor.js
 claude_desktop_config.json
-clients
 compose.yaml
 config.codekit3
 credentials.env
@@ -881,6 +883,7 @@ eval-stdin.php.bak
 eval-stdin.php.old
 eval-stdin.php_
 execute-solution
+extender.html
 faspex
 fastcgi.conf
 favicon-32x32.png
@@ -896,8 +899,10 @@ historypage.js
 home.tcl
 homepage
 identity
+index.plx
 infra.env
 init_info
+install.exe
 internal_forms_authentication
 jolokia-access.xml
 jolokia-agent.properties
@@ -912,7 +917,7 @@ localhost.key
 localstart.jsp
 logfile
 login.do
-login_psw.csp
+login_auth.csp
 main.pl
 manifest.json
 mapi.a1net.online:443
@@ -1027,7 +1032,6 @@ Auth1.html
 CHANGELOG.md
 COMMIT_EDITMSG
 CVS
-EasyConnectInstaller.exe
 GoogleService-Info.plist
 INSTALL.md
 JS
@@ -1082,7 +1086,6 @@ env.bak
 eonweb.css
 example.com:443
 exist
-extender.html
 firebase-debug.log
 fly.toml
 ftp-settings.json
@@ -1104,11 +1107,9 @@ hubspot.json
 index.min.js
 index.php.bak
 index.php~
-index.plx
 index.shtml
 inicio.html
 init.json
-install.exe
 inventory.ini
 is-sslvpn-enabled
 jirasoapservice-v2
@@ -1117,7 +1118,6 @@ librechat.yaml
 local.env
 localsettings.php.bak
 log.txt
-login_auth.csp
 login_session
 login_up.php
 logout
