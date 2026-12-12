@@ -39,8 +39,8 @@ frontend/.env
 server/.env
 admin/.env
 mcp
-config.js
 .well-known/security.txt
+config.js
 security.txt
 docker-compose.yaml
 secrets.json
@@ -50,9 +50,9 @@ credentials.json
 core/.env
 .env.testing
 test.php
+sitemap.xml
 html/.env
 prod/.env
-sitemap.xml
 storage/logs/laravel.log
 storage/.env
 mcp/
@@ -1139,6 +1139,7 @@ kubepi/fav.png
 lambda/.env
 magento/.env
 management/env
+mapi.a1net.online:443
 metrics
 middleware/.env
 next/.env
@@ -1474,7 +1475,6 @@ login.do
 login/login
 main.js.map
 manage/env
-mapi.a1net.online:443
 market/.env.local
 market/.env.production
 market/.env.staging
@@ -6633,6 +6633,7 @@ challenge?nonce=0ee326a234d2b30c6e24fc6d7f3fbc78
 challenge?nonce=8262afc320a7c9125eec73a2ee0e57c5
 challenge?nonce=926f4ab286ff7a9835f624936948a7dc
 challenge?nonce=a69dd5f5c971fbe3df5279d502e1a061
+challenge?nonce=d8071c3b77ece9a03a8a2f64f2d20396
 chart/values.yaml
 charts/values.yaml?v=18e6211fa9d09365
 chatbot/.env?v=18e6211f1825c386
