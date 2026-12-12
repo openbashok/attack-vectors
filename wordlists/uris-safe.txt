@@ -258,9 +258,9 @@ login.html
 .npmrc
 .env.staging.local
 config.php
+version
 .env.template
 .env_sample
-version
 index.html
 .env.default
 Dr0v
@@ -275,10 +275,10 @@ sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .ssh/id_rsa
+actuator/health
 admin/index.html
 configuration.php
 login.jsp
-actuator/health
 login.htm
 remote/login
 .env.config

@@ -259,8 +259,8 @@ login.html
 config.php
 .env.template
 .env_sample
-index.html
 version
+index.html
 .env.default
 Dr0v
 owa/auth/logon.aspx
@@ -274,12 +274,12 @@ wp-config.php.save
 manage/account/login
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+actuator/health
 admin/index.html
 configuration.php
 login.jsp
 .env.swp
 .env.uat
-actuator/health
 login.htm
 .docker/config.json
 .env.config
