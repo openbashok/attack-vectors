@@ -11,8 +11,8 @@ config.json
 .env.php
 .env.bak
 .env.staging
-.env.dev
 login.asp
+.env.dev
 mcp
 .env.example
 robots.txt
@@ -250,12 +250,12 @@ wp-config.bak
 diag_Form
 formLogin
 service-account.json
+status
 .boto
 Login
 index.js
 properties
 server-status
-status
 terraform.tfstate.backup
 .env_1
 api-docs
@@ -263,12 +263,12 @@ bala
 docker-compose.override.yml
 env.js
 graphql
+html
 id_dsa
 shell20211028
 wso112233
 .netrc
 composer.lock
-html
 main.js
 secrets.py
 .env.tmp
@@ -968,6 +968,7 @@ myadmin
 mysql.bak
 netlify.toml
 next
+nginx_status
 npm-debug.log
 nuget.config
 nuxt.config.ts
@@ -1007,6 +1008,7 @@ soap
 speed.cloudflare.com:443
 sqlnet.log
 statement
+stub_status
 sugar_version.json
 swagger-ui
 system.log
@@ -1171,7 +1173,6 @@ modern
 mysql
 nbproject
 nginx.conf
-nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 nsepa_setup.exe
@@ -1213,7 +1214,6 @@ start.aspx
 start.jsa
 stripe-credentials.json
 stripe.env
-stub_status
 sunrise
 superset_config.py
 system.php

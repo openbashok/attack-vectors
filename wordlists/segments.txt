@@ -30,8 +30,8 @@ login
 logs
 public
 .env.staging
-.env.dev
 login.asp
+.env.dev
 mcp
 .env.example
 robots.txt
@@ -335,10 +335,10 @@ wc.db
 .git-credentials
 .htpasswd
 logon.aspx
+manager
 production
 settings.php
 configuration.php
-manager
 wp-config.php.save
 .env.ci
 Login
@@ -465,6 +465,7 @@ live
 media..
 qa
 service-account.json
+status
 .boto
 index.js
 mailer
@@ -472,7 +473,6 @@ openai
 properties
 secure
 server-status
-status
 terraform.tfstate.backup
 vue-heroes
 website
@@ -1682,6 +1682,7 @@ netlify.toml
 network
 newsite
 nginx-server
+nginx_status
 npm-debug.log
 nuget.config
 nuxt.config.ts
@@ -1751,6 +1752,7 @@ ssl-vpn
 staging2
 start
 statement
+stub_status
 style
 sugar_version.json
 support
@@ -2025,7 +2027,6 @@ n
 name
 new-js
 nginx.conf
-nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 nova
@@ -2136,7 +2137,6 @@ start.jsa
 staticfiles
 stripe-credentials.json
 stripe.env
-stub_status
 stylesheets
 sunrise
 superset_config.py

@@ -417,6 +417,7 @@ data/.git/config
 dev/.git/config
 docker-compose.override.yml
 files/.git/config
+manager/html
 media/.git/config
 project/.git/config
 shared/.env
@@ -429,7 +430,6 @@ composer.lock
 config/config.php
 dana-na/auth/url_default/welcome.cgi
 deploy/.env
-manager/html
 secrets.py
 service-account.json
 .env.docker
@@ -623,6 +623,7 @@ nginx/.env
 portal/
 releases/.env
 sites/default/settings.php
+status
 wp-config.php.dist
 .config/gcloud/application_default_credentials.json
 .env.aws
@@ -656,7 +657,6 @@ panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
 sslvpn_logon.shtml
-status
 tools/.env
 wp-admin/
 wp-config.php.gz

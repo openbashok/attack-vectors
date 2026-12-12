@@ -421,6 +421,7 @@ data/.git/config
 dev/.git/config
 files/.git/config
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
+manager/html
 media/.git/config
 project/.git/config
 shared/.env
@@ -433,7 +434,6 @@ config/aws.yml
 config/config.php
 dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
-manager/html
 secrets.py
 wp-content/.env
 .env.docker
@@ -621,6 +621,7 @@ deployment.yaml
 portal/
 releases/.env
 sites/default/settings.php
+status
 wp-config.php.txt
 wp-login.php
 .environment
@@ -649,7 +650,6 @@ panel/.env
 rest/applinks/1.0/manifest
 sonicui/7/login/
 sslvpn_logon.shtml
-status
 wp-admin/
 wp-config.php.dist
 .c9/metadata/environment/.env
@@ -1490,6 +1490,7 @@ modules/.env
 newsite/.env
 next_next=http://testdomain.com
 nginx-server/.env
+nginx_status
 nuxt.config.ts
 old/.env.local
 old/.env.production
@@ -1585,6 +1586,7 @@ static/historypage.js
 static/js/main.js.map
 stats/.env
 stripe/.env
+stub_status
 sugar_version.json
 system/version/current
 template.yaml
@@ -2032,7 +2034,6 @@ nbproject/
 netlify.toml
 new-js/.env
 nginx.conf
-nginx_status
 nmaplowercheck1792956439
 nmaplowercheck1792956465
 node/.env_example
@@ -2206,7 +2207,6 @@ staticfiles/.env
 storage/framework/.env
 stripe-credentials.json
 stripe.env
-stub_status
 stylesheets/.env
 superset_config.py
 svelte/.env
