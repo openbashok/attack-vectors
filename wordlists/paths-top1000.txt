@@ -257,9 +257,9 @@ login.html
 .npmrc
 .env.staging.local
 config.php
+version
 .env.template
 .env_sample
-version
 index.html
 .env.default
 Dr0v
@@ -309,11 +309,11 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 ws
 .env.secret
 admin/.git/config
+api/
 database/.env
 server/.git/config
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
-api/
 backup.tar.gz
 backup.zip
 config/app.php
@@ -394,12 +394,12 @@ config.py
 config.yaml
 config/aws.json
 media../.git/config
+openapi.json
 public_html/.env
 .env.test.local
 backup/.git/config
 doc/index.html
 local_settings.py
-openapi.json
 swagger.json
 terraform.tfvars
 .circleci/config.yml
@@ -465,6 +465,7 @@ sftp.json
 solr/admin/cores
 solr/admin/info/system
 web/.env.local
+xmlrpc.php
 .env.www
 .env_old
 .github/workflows/deploy.yml
@@ -474,7 +475,6 @@ compose/.env
 global-protect/login.esp
 instance/config.py
 var/www/.env
-xmlrpc.php
 .env.new
 .env.zip
 .env_backup
@@ -574,6 +574,7 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
+v2/_catalog
 wp-config.php.swp
 wp-content/uploads/
 .env.gz
@@ -592,7 +593,6 @@ redirect.php
 root/.aws/credentials
 setup.cgi
 showLogin.cc
-v2/_catalog
 webui
 wp-config.php.txt
 wp-login.php
@@ -987,6 +987,7 @@ officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
 phoenix/favicon.ico
 php-info.php
+phpmyadmin/
 pinfo.php
 private.pem
 product/.env.staging
@@ -997,4 +998,3 @@ root/.s3cfg
 routes
 s3/.env.bak
 s3cmd.ini
-sites/.env
