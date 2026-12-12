@@ -63,9 +63,9 @@ secrets.yaml
 .env.prod
 .env.dist
 wp-content
-config.php
 get
 ip.cypher.rest:443
+config.php
 info
 default
 demo

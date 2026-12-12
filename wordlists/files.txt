@@ -27,9 +27,9 @@ secrets.yaml
 .env.prod
 test
 .env.dist
-config.php
 get
 ip.cypher.rest:443
+config.php
 laravel.log
 .env.test
 index.html

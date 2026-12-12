@@ -4,9 +4,9 @@ SDK/webLanguage
 .git/config
 robots.txt
 boaform/adminformLogout//boaform/admin/login.asp
-.env.production
 get
 ip.cypher.rest:443
+.env.production
 .env.bak
 .env.local
 app/.env
