@@ -55,9 +55,9 @@ prod/.env
 sitemap.xml
 storage/logs/laravel.log
 html/.env
-api/.git/config
 mcp/
 sse
+api/.git/config
 storage/.env
 config.php.bak
 database.sql
@@ -83,10 +83,10 @@ v1/.env
 v2/.env
 .env.json
 .kube/config
+api/mcp
 htdocs/.env
 *
 .env.php
-api/mcp
 package-lock.json
 login
 yarn.lock
@@ -474,6 +474,7 @@ compose/.env
 global-protect/login.esp
 instance/config.py
 var/www/.env
+xmlrpc.php
 .env.new
 .env.zip
 .env_backup
@@ -502,7 +503,6 @@ src/.env.local
 vpn/index.html
 webpages/login.html
 wsman
-xmlrpc.php
 .dockerenv
 .env.bak~
 .env.old~
@@ -541,6 +541,7 @@ dist/.env
 django/settings.py
 env.txt
 env/.env
+health
 human.aspx
 i.php
 logon/LogonPoint/index.html
@@ -568,7 +569,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 ews/exchange.asmx
 graphql
-health
 id_rsa
 mail/.env
 mailer/.env

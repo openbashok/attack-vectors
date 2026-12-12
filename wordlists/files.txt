@@ -65,8 +65,8 @@ test.php
 terraform.tfstate
 site.zip
 sitemap.xml
-dump.sql
 sse
+dump.sql
 backup.sql
 config.php.bak
 aws.yml
@@ -313,6 +313,7 @@ auth.html
 database.sqlite
 deploy.yml
 list
+xmlrpc.php
 .env.new
 .env.zip
 .env_backup
@@ -337,7 +338,6 @@ sslvpn-portal
 tmindex.html
 wp-2019
 wsman
-xmlrpc.php
 .dockerenv
 .env.bak~
 .env.old~
