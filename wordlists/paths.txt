@@ -876,6 +876,7 @@ local.settings.json
 login/livewire/update
 main.js
 mcp.json
+metrics
 mysql.php
 node_modules/.env
 nuxt.config.js
@@ -1010,7 +1011,6 @@ magento_version
 manager
 mapi.a1net.online:443
 master/.env
-metrics
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
 phoenix/favicon.ico

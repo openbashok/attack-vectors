@@ -625,6 +625,7 @@ license.txt
 llms.txt
 login.js
 meta
+metrics
 mysql.php
 nuxt.config.js
 onboarding
@@ -718,7 +719,6 @@ luci
 magento_version
 manager
 mapi.a1net.online:443
-metrics
 miin
 org.geoserver.web.AboutGeoServerPage
 param.cgi

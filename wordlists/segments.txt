@@ -573,6 +573,7 @@ default_settings
 deploy.yml
 management
 marketing
+metrics
 node_modules
 .env.new
 .env.zip
@@ -601,7 +602,6 @@ kyc
 leafmailer
 manifest
 metadata
-metrics
 mifs
 pentest_proof_6c9f30.php
 php.php

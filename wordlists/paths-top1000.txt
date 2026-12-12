@@ -876,6 +876,7 @@ local.settings.json
 login/livewire/update
 main.js
 mcp.json
+metrics
 mysql.php
 node_modules/.env
 nuxt.config.js
@@ -997,4 +998,3 @@ images/transparentpix.gif
 index.jsp
 info.asp
 ise/img/rm-logo_small.png
-key.pem

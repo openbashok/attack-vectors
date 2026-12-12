@@ -867,6 +867,7 @@ llms.txt
 local.settings.json
 login/livewire/update
 logs/error.log
+metrics
 mysql.php
 new/.env.production
 next.config.js
@@ -1002,7 +1003,6 @@ main.js
 mapi.a1net.online:443
 master/.env
 mcp.json
-metrics
 node_modules/.env
 nuxt.config.js
 officescan/console/cgi/cgiChkMasterPwd.exe
