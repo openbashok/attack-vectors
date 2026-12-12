@@ -39,8 +39,8 @@ frontend/.env
 server/.env
 admin/.env
 mcp
-config.js
 .well-known/security.txt
+config.js
 security.txt
 docker-compose.yaml
 secrets.json
@@ -50,9 +50,9 @@ credentials.json
 core/.env
 .env.testing
 test.php
+sitemap.xml
 html/.env
 prod/.env
-sitemap.xml
 storage/logs/laravel.log
 storage/.env
 api/.git/config
@@ -606,6 +606,7 @@ mail/.env
 mailer/.env
 root/.aws/credentials
 showLogin.cc
+status
 webui
 .env.local.backup
 .envrc
@@ -622,7 +623,6 @@ portal/
 releases/.env
 sites/default/settings.php
 sslvpn_logon.shtml
-status
 wp-config.php.txt
 wp-login.php
 .environment
@@ -1151,6 +1151,7 @@ magento/.env
 management/env
 middleware/.env
 next/.env
+nginx_status
 nuxt/.env
 p.php
 packages/.env
@@ -1179,6 +1180,7 @@ secret/config.json
 secrets/config.json
 service-account-credentials.json
 service_account.json
+stub_status
 symfony/.env
 template/.env
 terraform/.env
@@ -1492,7 +1494,6 @@ modules/.env
 newsite/.env
 next_next=http://testdomain.com
 nginx-server/.env
-nginx_status
 nuxt.config.ts
 old/.env.local
 old/.env.production
@@ -1587,7 +1588,6 @@ static/historypage.js
 static/js/main.js.map
 stats/.env
 stripe/.env
-stub_status
 sugar_version.json
 system/version/current
 template.yaml

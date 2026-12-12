@@ -52,9 +52,9 @@ credentials.json
 test.php
 .env.testing
 prod/.env
+sitemap.xml
 storage/logs/laravel.log
 html/.env
-sitemap.xml
 storage/.env
 api/.git/config
 config.php.bak
@@ -603,6 +603,7 @@ redirect.php
 root/.aws/credentials
 setup.cgi
 showLogin.cc
+status
 webui
 wp-config.php.txt
 wp-login.php
@@ -624,7 +625,6 @@ portal/
 releases/.env
 sites/default/settings.php
 sslvpn_logon.shtml
-status
 wp-config.php.dist
 .config/gcloud/application_default_credentials.json
 .env.aws
@@ -1164,6 +1164,7 @@ magento/.env
 management/env
 middleware/.env
 next/.env
+nginx_status
 nuxt/.env
 p.php
 packages/.env
@@ -1195,6 +1196,7 @@ server.php
 service-account-credentials.json
 service_account.json
 stats/.env
+stub_status
 symfony/.env
 template/.env
 terraform/.env
@@ -1513,7 +1515,6 @@ netlify.toml
 newsite/.env
 next
 nginx-server/.env
-nginx_status
 node/.env_example
 nuxt.config.ts
 old/.env.local
@@ -1608,7 +1609,6 @@ staging/.env.staging
 static/historypage.js
 static/js/main.js.map
 stripe/.env
-stub_status
 sugar_version.json
 system/version/current
 template.yaml

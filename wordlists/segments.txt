@@ -33,8 +33,8 @@ login.asp
 .env.staging
 .env.dev
 mcp
-.env.example
 adminformLogout
+.env.example
 robots.txt
 .%2e
 v1
@@ -57,8 +57,8 @@ config.env
 env
 server
 secrets.yaml
-.env.old
 security.txt
+.env.old
 core
 .env.prod
 wp-content
@@ -73,8 +73,8 @@ staging
 laravel.log
 %%32%65%%32%65
 home
-debug
 .well-known
+debug
 log
 backup
 index.html
@@ -153,9 +153,9 @@ terraform.tfstate
 test.php
 db
 local
+sitemap.xml
 htdocs
 site.zip
-sitemap.xml
 dump.sql
 shop
 .github
@@ -452,6 +452,7 @@ local_settings.py
 master
 resources
 static..
+status
 wp
 wp-config.bak
 .env.docker
@@ -465,7 +466,6 @@ live
 media..
 qa
 service-account.json
-status
 .boto
 index.js
 mailer
@@ -1381,6 +1381,7 @@ monitor
 monitoring
 myaccount
 nbproject
+nginx_status
 nuxt
 objects
 opencart
@@ -1408,6 +1409,7 @@ site-profile.json
 source
 srv
 ssl
+stub_status
 sysadmin
 terraform.tfvars.json
 test-network
@@ -1683,7 +1685,6 @@ netlify.toml
 network
 newsite
 nginx-server
-nginx_status
 npm-debug.log
 nuget.config
 nuxt.config.ts
@@ -1753,7 +1754,6 @@ ssl-vpn
 staging2
 start
 statement
-stub_status
 style
 sugar_version.json
 support

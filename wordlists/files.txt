@@ -22,8 +22,8 @@ phpinfo.php
 config.env
 .env.save
 secrets.yaml
-.env.old
 security.txt
+.env.old
 .env.prod
 test
 .env.dist
@@ -63,8 +63,8 @@ web
 .env.testing
 terraform.tfstate
 test.php
-site.zip
 sitemap.xml
+site.zip
 dump.sql
 backup.sql
 config.php.bak
@@ -245,12 +245,12 @@ microsoft.exchange.ediscovery.exporttool.application
 aab9
 autodiscover.json
 local_settings.py
+status
 wp-config.bak
 .env.docker
 diag_Form
 formLogin
 service-account.json
-status
 .boto
 Login
 index.js
@@ -806,6 +806,7 @@ launchSettings.json
 litellm_config.yaml
 login_auth.csp
 mailgun.env
+nginx_status
 p.php
 parameters.yml.dist
 passwd
@@ -820,6 +821,7 @@ server.php
 service_account.json
 settings.js
 site-profile.json
+stub_status
 terraform.tfvars.json
 v2
 webpack.config.js
@@ -968,7 +970,6 @@ myadmin
 mysql.bak
 netlify.toml
 next
-nginx_status
 npm-debug.log
 nuget.config
 nuxt.config.ts
@@ -1008,7 +1009,6 @@ soap
 speed.cloudflare.com:443
 sqlnet.log
 statement
-stub_status
 sugar_version.json
 swagger-ui
 system.log
