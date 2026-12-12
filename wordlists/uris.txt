@@ -257,14 +257,14 @@ wp-config.php.old
 login.html
 .npmrc
 config.php
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 version
 .env.staging.local
 .env.template
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 index.html
 .env_sample
-.env.default
 Dr0v
+.env.default
 .git-credentials
 .htpasswd
 owa/auth/logon.aspx
@@ -517,11 +517,13 @@ ReportServer
 adminer.php
 app.js
 audio/.env
+autodiscover/autodiscover.xml
 backups/.env
 client/.env.local
 config/application.yml
 config/settings.py
 credentials.py
+ews/exchange.asmx
 frontend/.env.local
 hudson
 livewire/update
@@ -574,7 +576,6 @@ actuator/heapdump
 app/etc/env.php
 application-prod.yml
 auth.json
-autodiscover/autodiscover.xml
 credentials.yml
 cron/.env
 database.php
@@ -582,7 +583,6 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
-ews/exchange.asmx
 firebase-adminsdk.json
 manager/text/list
 myapp/settings.py
