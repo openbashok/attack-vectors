@@ -97,10 +97,10 @@ login
 web.config
 application.properties
 application/.env
+geoserver/web/
 secrets.yml
 config.env
 error.log
-geoserver/web/
 sendgrid.env
 staging/.env
 .env.local.php
@@ -557,6 +557,7 @@ production/.env
 sites/all/libraries/mailchimp/.env
 static/admin/javascript/hetong.js
 v1/models
+v2/_catalog
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -585,7 +586,6 @@ mail/.env
 mailer/.env
 manager/text/list
 myapp/settings.py
-v2/_catalog
 wp-content/uploads/
 .env.gz
 _profiler

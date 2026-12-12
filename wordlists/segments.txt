@@ -31,8 +31,8 @@ logs
 public
 .env.staging
 .env.dev
-.env.example
 login.asp
+.env.example
 mcp
 robots.txt
 .%2e
@@ -144,9 +144,9 @@ debug.log
 user
 bin
 docker-compose.yaml
+geoserver
 new
 database.sql
-geoserver
 main
 .env.testing
 terraform.tfstate
@@ -601,6 +601,7 @@ kyc
 leafmailer
 manifest
 metadata
+metrics
 mifs
 pentest_proof_6c9f30.php
 php.php
@@ -638,7 +639,6 @@ goform
 hudson
 inc
 login.aspx
-metrics
 nginx
 proc
 react
@@ -650,6 +650,7 @@ wp-config.php.swp
 .terraform
 Auth
 Dockerfile
+_catalog
 acme-challenge
 admin-app
 adminer
@@ -691,7 +692,6 @@ wso
 .env_example
 .env_prod
 .yarnrc.yml
-_catalog
 admins
 appsettings.Production.json
 autodiscover.xml

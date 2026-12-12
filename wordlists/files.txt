@@ -12,8 +12,8 @@ config.json
 .env.bak
 .env.staging
 .env.dev
-.env.example
 login.asp
+.env.example
 mcp
 robots.txt
 login
@@ -359,6 +359,7 @@ wp-config.old
 wp-config.php.swp
 .env.save~
 Dockerfile
+_catalog
 application_default_credentials.json
 ci.yml
 config.php.save
@@ -389,7 +390,6 @@ wso
 .env_example
 .env_prod
 .yarnrc.yml
-_catalog
 appsettings.Production.json
 autodiscover.xml
 check.js
@@ -718,6 +718,7 @@ luci
 magento_version
 manager
 mapi.a1net.online:443
+metrics
 miin
 org.geoserver.web.AboutGeoServerPage
 param.cgi
@@ -800,7 +801,6 @@ launchSettings.json
 litellm_config.yaml
 login_psw.csp
 mailgun.env
-metrics
 p.php
 parameters.yml.dist
 passwd
