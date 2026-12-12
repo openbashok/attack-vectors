@@ -58,10 +58,10 @@ application.yml
 debug.log
 error.log
 docker-compose.yaml
+web
 .env.testing
 database.sql
 test.php
-web
 terraform.tfstate
 site.zip
 sitemap.xml
@@ -78,8 +78,8 @@ metadatauploader
 package.json
 .env.json
 application.properties
-package-lock.json
 *
+package-lock.json
 parameters.yml
 yarn.lock
 secrets.env
@@ -177,12 +177,12 @@ login.cgi
 logon.aspx
 .git-credentials
 .htpasswd
+ScreenConnect.ClientSetup.msi
 config.yml
 .env.dev.local
 configuration.php
 wp-config.php.save
 .env.ci
-ScreenConnect.ClientSetup.msi
 json
 sdk
 settings.php
@@ -236,6 +236,7 @@ test.hello
 application.ini
 composer.json
 id_ed25519
+microsoft.exchange.ediscovery.exporttool.application
 wp-config.php.orig
 .env.2
 .env.qa
@@ -243,7 +244,6 @@ aab9
 authorized_keys
 autodiscover.json
 downloads
-microsoft.exchange.ediscovery.exporttool.application
 wp-config.bak
 diag_Form
 formLogin

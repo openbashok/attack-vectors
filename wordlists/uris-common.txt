@@ -83,13 +83,13 @@ package.json
 v1/.env
 .kube/config
 htdocs/.env
+*
 .env.php
 api/mcp
 package-lock.json
-*
 yarn.lock
-dashboard/.env
 geoserver/web/
+dashboard/.env
 login
 terraform.tfstate
 application/.env
@@ -266,10 +266,10 @@ index.html
 Dr0v
 owa/auth/logon.aspx
 .svn/wc.db
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 .env.dev.local
 .git-credentials
 .htpasswd
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 manage/account/login
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -361,6 +361,7 @@ config.inc.php
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 docker-compose.prod.yml
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 index.php?lang=../../../../../../../../tmp/index1
 index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php
 index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello
@@ -385,7 +386,6 @@ aab9
 autodiscover/autodiscover.json?@zdi/Powershell
 conf/.env
 downloads/
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 src/.git/config
 static../.git/config
 wp-config.php.orig

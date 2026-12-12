@@ -84,17 +84,17 @@ v2/.env
 .env.json
 .kube/config
 htdocs/.env
+*
 .env.php
 api/mcp
 package-lock.json
-*
 login
 yarn.lock
 backup/.env
 dashboard/.env
+geoserver/web/
 terraform.tfstate
 application/.env
-geoserver/web/
 secrets.yml
 config.env
 debug.log
@@ -267,10 +267,10 @@ owa/auth/logon.aspx
 .svn/wc.db
 .git-credentials
 .htpasswd
+Bin/ScreenConnect.ClientSetup.msi
 .env.dev.local
 wp-config.php.save
 .ssh/id_rsa
-Bin/ScreenConnect.ClientSetup.msi
 manage/account/login
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -357,6 +357,7 @@ conf/.env
 config.inc.php
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
@@ -379,7 +380,6 @@ aab9
 app/.env.local
 autodiscover/autodiscover.json
 downloads/
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 src/.git/config
 static../.git/config
 wp-config.bak
