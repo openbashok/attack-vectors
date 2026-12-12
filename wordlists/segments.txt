@@ -36,8 +36,8 @@ login.asp
 mcp
 robots.txt
 .%2e
-v1
 adminformLogout
+v1
 ..
 credentials
 laravel
@@ -317,6 +317,8 @@ etc
 panel
 s3
 wp-json
+Bin
+ScreenConnect.ClientSetup.msi
 account
 config.yml
 sites
@@ -332,8 +334,6 @@ wc.db
 .EnV
 .git-credentials
 .htpasswd
-Bin
-ScreenConnect.ClientSetup.msi
 logon.aspx
 production
 settings.php

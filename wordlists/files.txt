@@ -168,6 +168,7 @@ backup.zip
 %00.env
 config.py
 database.php
+ScreenConnect.ClientSetup.msi
 api
 config.yml
 .env.default
@@ -177,7 +178,6 @@ wc.db
 .EnV
 .git-credentials
 .htpasswd
-ScreenConnect.ClientSetup.msi
 logon.aspx
 settings.php
 configuration.php

@@ -261,11 +261,11 @@ config.php
 version
 .env_sample
 index.html
+Bin/ScreenConnect.ClientSetup.msi
 .env.default
 Dr0v
 .git-credentials
 .htpasswd
-Bin/ScreenConnect.ClientSetup.msi
 owa/auth/logon.aspx
 .svn/wc.db
 wp-config.php.save

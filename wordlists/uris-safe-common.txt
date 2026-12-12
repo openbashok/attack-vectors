@@ -262,9 +262,9 @@ version
 .env.template
 .env_sample
 index.html
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 .env.default
 Dr0v
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 .git-credentials
 .htpasswd
 owa/auth/logon.aspx
