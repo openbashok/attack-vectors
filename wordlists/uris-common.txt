@@ -89,10 +89,10 @@ package-lock.json
 terraform.tfstate
 yarn.lock
 *
+login
 dashboard/.env
 debug.log
 geoserver/web/
-login
 web.config
 application.properties
 application/.env

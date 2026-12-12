@@ -86,9 +86,9 @@ v2/.env
 htdocs/.env
 .env.php
 api/mcp
+login
 package-lock.json
 terraform.tfstate
-login
 yarn.lock
 *
 backup/.env

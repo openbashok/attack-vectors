@@ -34,9 +34,9 @@ login.asp
 .env.dev
 mcp
 .env.example
+adminformLogout
 robots.txt
 .%2e
-adminformLogout
 v1
 ..
 credentials
