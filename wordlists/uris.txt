@@ -79,9 +79,9 @@ dev/.env
 crm/.env
 v2/.env
 .env.json
+developmentserver/metadatauploader
 package.json
 v1/.env
-developmentserver/metadatauploader
 htdocs/.env
 .env.php
 api/mcp
@@ -260,9 +260,9 @@ config.php
 version
 .env.staging.local
 .env.template
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 index.html
 .env_sample
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 .env.default
 Dr0v
 .git-credentials

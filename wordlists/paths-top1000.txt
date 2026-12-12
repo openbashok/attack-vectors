@@ -78,11 +78,11 @@ crm/.env
 dev/.env
 settings/.env
 .kube/config
+developmentserver/metadatauploader
 package.json
 v1/.env
 v2/.env
 .env.json
-developmentserver/metadatauploader
 htdocs/.env
 .env.php
 api/mcp
@@ -242,8 +242,8 @@ tmp/
 twilio.env
 .env.dist
 aab8
-.aws/config
 admin/config.php
+.aws/config
 phpinfo
 +CSCOE+/logon.html
 favicon.ico/

@@ -29,8 +29,8 @@ login
 .env.bak
 logs
 public
-.env.staging
 login.asp
+.env.staging
 .env.dev
 mcp
 .env.example
@@ -177,12 +177,12 @@ node
 API
 workflows
 apis
+developmentserver
+metadatauploader
 package.json
 .env.json
 back
-developmentserver
 docs
-metadatauploader
 parameters.yml
 package-lock.json
 yarn.lock
@@ -310,6 +310,8 @@ manage
 modules
 root
 %00.env
+Bin
+ScreenConnect.ClientSetup.msi
 config.py
 database.php
 php
@@ -319,8 +321,6 @@ panel
 s3
 vpn
 wp-json
-Bin
-ScreenConnect.ClientSetup.msi
 config.yml
 login.cgi
 sites

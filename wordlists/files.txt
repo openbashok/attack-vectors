@@ -75,9 +75,9 @@ aws.yml
 entries
 .env.orig
 application.properties
+metadatauploader
 package.json
 .env.json
-metadatauploader
 parameters.yml
 package-lock.json
 yarn.lock
@@ -166,9 +166,9 @@ v1
 .env_sample
 backup.zip
 %00.env
+ScreenConnect.ClientSetup.msi
 config.py
 database.php
-ScreenConnect.ClientSetup.msi
 api
 config.yml
 login.cgi
