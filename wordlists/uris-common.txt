@@ -88,10 +88,10 @@ package-lock.json
 terraform.tfstate
 yarn.lock
 api/mcp
+*
 dashboard/.env
 debug.log
 web.config
-*
 application.properties
 application/.env
 backup/.env
@@ -246,8 +246,8 @@ twilio.env
 aab8
 admin/config.php
 .aws/config
-+CSCOE+/logon.html
 phpinfo
++CSCOE+/logon.html
 favicon.ico/
 .env.development.local
 .env.stage
@@ -411,6 +411,7 @@ wp-config.bak
 app/.env.production
 backup/.git/config
 dana-na/auth/url_default/welcome.cgi
+manager/html
 .ssh/id_ed25519
 .vscode/settings.json
 GponForm/diag_Form?images/
@@ -421,7 +422,6 @@ data/.git/config
 dev/.git/config
 files/.git/config
 index.php?option=com_sppagebuilder&task=asset.uploadCustomIcon
-manager/html
 media/.git/config
 project/.git/config
 shared/.env
@@ -429,6 +429,7 @@ terraform.tfstate.backup
 v1
 .env.2
 .ssh/authorized_keys
+admin
 admin/login.asp
 composer.lock
 config/aws.yml
@@ -441,7 +442,6 @@ wp-content/.env
 .ftpconfig
 .netrc
 Gemfile.lock
-admin
 api/.env.local
 backend/.env.local
 cgi-bin/authLogin.cgi
@@ -526,6 +526,7 @@ frontend/.env.local
 hudson
 livewire/update
 php/.env
+v2/_catalog
 wp-admin/.env
 wp-config.old
 .boto
@@ -554,7 +555,6 @@ remote/login?lang=en
 sites/all/libraries/mailchimp/.env
 static/admin/javascript/hetong.js
 v1/models
-v2/_catalog
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
 wp-content/debug.log
@@ -589,6 +589,7 @@ myapp/settings.py
 wp-config.txt
 wp-content/uploads/
 .env.gz
+admin/
 admin/login
 ansible.cfg
 appsettings.Production.json
@@ -614,7 +615,6 @@ webui
 .github/workflows/main.yml
 .gitmodules
 127.0.0.1:801
-admin/
 airflow.cfg
 api/settings
 db.php
@@ -1020,6 +1020,7 @@ por/login_auth.csp
 product/.env.staging
 r-seenet/index.php
 react/.env
+redfish/v1/
 resources/.env
 root/.s3cfg
 routes
@@ -1173,7 +1174,6 @@ public/.env.stage
 public/static/favicon.png
 rails/info/properties
 react/config.json
-redfish/v1/
 repo/.env
 s3/config.json
 secret/.env

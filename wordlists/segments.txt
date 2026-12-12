@@ -92,8 +92,8 @@ static
 config.js
 tests
 .env.backup
-settings.py
 html
+settings.py
 client
 temp
 data
@@ -170,10 +170,10 @@ aws.yml
 entries
 .env.orig
 docs
+*
 .claude
 application.properties
 node
-*
 .kube
 API
 apis
@@ -330,12 +330,12 @@ testing
 Dr0v
 cloud
 json
+manager
 wc.db
 .EnV
 .git-credentials
 .htpasswd
 logon.aspx
-manager
 production
 settings.php
 configuration.php
@@ -630,6 +630,7 @@ Public
 ReportServer
 WEB-INF
 WebInterface
+_catalog
 _static
 credentials.py
 db.sqlite
@@ -650,7 +651,6 @@ wp-config.php.swp
 .terraform
 Auth
 Dockerfile
-_catalog
 acme-challenge
 admin-app
 adminer
@@ -1088,6 +1088,7 @@ paypal.env
 phpversion.php
 r
 readme.html
+redfish
 settings.local.json
 signin
 soap
@@ -1252,7 +1253,6 @@ proxy
 putty.ppk
 r-seenet
 radio
-redfish
 rm-logo_small.png
 roundcube
 runtime-config.js
