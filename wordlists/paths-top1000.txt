@@ -39,8 +39,8 @@ _profiler/phpinfo
 frontend/.env
 server/.env
 admin/.env
-config.js
 mcp
+config.js
 .well-known/security.txt
 secrets.json
 security.txt
@@ -59,10 +59,10 @@ storage/.env
 api/.git/config
 config.php.bak
 database.sql
-settings.py
-env
 mcp/
+settings.py
 sse
+env
 backup.sql
 dump.sql
 site.zip
@@ -85,9 +85,9 @@ v2/.env
 developmentserver/metadatauploader
 htdocs/.env
 .env.php
+api/mcp
 package-lock.json
 terraform.tfstate
-api/mcp
 yarn.lock
 *
 backup/.env

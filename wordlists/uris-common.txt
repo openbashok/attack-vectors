@@ -4,9 +4,9 @@ SDK/webLanguage
 .git/config
 robots.txt
 boaform/adminformLogout//boaform/admin/login.asp
-.env.production
 get
 ip.cypher.rest:443
+.env.production
 .env.bak
 .env.local
 app/.env
@@ -56,12 +56,12 @@ sitemap.xml
 storage/logs/laravel.log
 storage/.env
 api/.git/config
+mcp/
+sse
 config.php.bak
 database.sql
 env
-mcp/
 settings.py
-sse
 backup.sql
 database.yml
 dump.sql
@@ -84,8 +84,8 @@ v1/.env
 developmentserver/metadatauploader
 htdocs/.env
 .env.php
-package-lock.json
 api/mcp
+package-lock.json
 terraform.tfstate
 yarn.lock
 *

@@ -13,8 +13,8 @@ config.json
 .env.staging
 .env.dev
 login.asp
-.env.example
 mcp
+.env.example
 robots.txt
 login
 credentials
