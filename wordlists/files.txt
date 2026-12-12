@@ -13,9 +13,9 @@ config.json
 login.asp
 .env.staging
 .env.dev
+robots.txt
 mcp
 .env.example
-robots.txt
 login
 credentials
 phpinfo.php

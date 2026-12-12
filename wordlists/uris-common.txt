@@ -482,6 +482,7 @@ web/.env.local
 auth.html
 compose/.env
 current/.env
+druid/index.html
 global-protect/login.esp
 var/www/.env
 webpages/login.html
@@ -495,7 +496,6 @@ _layouts/15/error.aspx
 config.yml
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-druid/index.html
 ecosystem.config.js
 index.php
 laravel/.env.example

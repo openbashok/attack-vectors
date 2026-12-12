@@ -479,6 +479,7 @@ auth.html
 compose/.env
 config.yml
 current/.env
+druid/index.html
 global-protect/login.esp
 shell
 var/www/.env
@@ -494,7 +495,6 @@ config/application.yml
 config/settings.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-druid/index.html
 ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
