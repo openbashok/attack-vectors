@@ -26,9 +26,9 @@ secrets.yaml
 security.txt
 .env.old
 test
-.env.dist
 get
 ip.cypher.rest:443
+.env.dist
 config.php
 laravel.log
 .env.test
@@ -169,8 +169,8 @@ backup.zip
 %00.env
 config.py
 database.php
-Dr0v
 api
+Dr0v
 config.yml
 login.cgi
 .env.default
@@ -209,12 +209,12 @@ RDWeb
 backup.tar.gz
 cloud
 index
+openapi.json
 .eNv
 .env.secret
 app.js
 config.yaml
 master.key
-openapi.json
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 app.php
 moon
@@ -376,6 +376,7 @@ human.aspx
 i.php
 index.jsp
 owa
+phpmyadmin
 production.db
 rdx_en.json.gz
 sqlite.db
@@ -395,7 +396,6 @@ wso
 appsettings.Production.json
 check.js
 firebase-adminsdk.json
-phpmyadmin
 users
 wlwmanifest.xml
 wp-admin
@@ -519,6 +519,7 @@ site.sql
 sslvpnLogin.html
 vars
 version.php
+weblogin.cgi
 wp-blog-header.php
 wp-config.php.zip
 wp-content
@@ -591,7 +592,6 @@ staging.env
 start.htm
 tfa
 webconsole
-weblogin.cgi
 wp-atom
 .env.private
 .env.secrets
@@ -623,6 +623,7 @@ export.sql
 filesystems.php
 gemini.json
 google-credentials.json
+home.tcl
 horizon
 keys.json
 license.txt
@@ -711,7 +712,6 @@ google-api-private-key.json
 graphiql
 header_logo.cgi
 home.tar.gz
-home.tcl
 index.js.map
 index.plx
 info.asp

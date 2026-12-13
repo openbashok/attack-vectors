@@ -62,9 +62,9 @@ core
 security.txt
 .env.old
 wp-content
-.env.dist
 get
 ip.cypher.rest:443
+.env.dist
 config.php
 info
 default
@@ -267,10 +267,10 @@ twilio.env
 .env.stage
 .env:80
 update
+version
 aab8
 login.jsp
 remote
-version
 configs
 examples
 fixtures
@@ -346,13 +346,13 @@ LogonPoint
 autodiscover
 logon
 .env.dev.local
+phpmyadmin
 sdk
 swagger.json
 welcome.cgi
 backups
 login.htm
 packages
-phpmyadmin
 public_html
 register
 development
@@ -387,6 +387,7 @@ backup.tar.gz
 configuration
 doc
 index
+openapi.json
 .eNv
 .env.secret
 app.js
@@ -394,7 +395,6 @@ config.yaml
 downloads
 include
 master.key
-openapi.json
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 workspace
 yii
@@ -783,6 +783,7 @@ picture
 prisma
 releases
 route
+sitecore
 storage.yml
 ui
 wp-config.php.dist
@@ -840,7 +841,6 @@ rdweb
 search
 secrets.toml
 settings.xml
-sitecore
 sphinx.conf
 stag
 symfony
@@ -909,6 +909,7 @@ test-become
 vars
 version.php
 views
+weblogin.cgi
 wp-blog-header.php
 wp-config.php.zip
 wp-load.php
@@ -1024,7 +1025,6 @@ url_3
 webadmin
 webapps
 webconsole
-weblogin.cgi
 webroot
 wiki
 wp-atom
@@ -1068,6 +1068,7 @@ filesystems.php
 gemini.json
 git
 google-credentials.json
+home.tcl
 integration
 keys.json
 legacy
@@ -1202,7 +1203,6 @@ graphiql
 header_logo.cgi
 helm
 home.tar.gz
-home.tcl
 index.js.map
 index.plx
 info.asp
