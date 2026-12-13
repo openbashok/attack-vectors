@@ -14,8 +14,8 @@ login.asp
 .env.staging
 .env.dev
 .env.example
-mcp
 robots.txt
+mcp
 login
 credentials
 .env.save
@@ -154,9 +154,9 @@ admin
 id_rsa
 sftp.json
 wp-config.php.old
+ScreenConnect.ClientSetup.msi
 %2eenv
 .env.swp
-ScreenConnect.ClientSetup.msi
 .npmrc
 HNAP1
 v1

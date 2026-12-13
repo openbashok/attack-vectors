@@ -34,8 +34,8 @@ public
 .env.staging
 .env.dev
 .env.example
-mcp
 robots.txt
+mcp
 .%2e
 v1
 credentials
@@ -290,13 +290,13 @@ css
 id_rsa
 sftp.json
 wp-config.php.old
+Bin
+ScreenConnect.ClientSetup.msi
 %2eenv
 .env.swp
 build
 sql
-Bin
 RDWeb
-ScreenConnect.ClientSetup.msi
 .npmrc
 about
 HNAP1

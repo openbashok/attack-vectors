@@ -250,9 +250,9 @@ phpinfo
 +CSCOE+/logon.html
 favicon.ico/
 .env.development.local
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 wp-config.php.old
 .env.stage
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 .env~
 .npmrc
 .env.live

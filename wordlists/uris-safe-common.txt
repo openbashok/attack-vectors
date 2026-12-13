@@ -251,9 +251,9 @@ phpinfo
 favicon.ico/
 .env.development.local
 .env_
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 wp-config.php.old
 .env.stage
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 .npmrc
 .env.live
 config.php
