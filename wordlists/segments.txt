@@ -248,6 +248,7 @@ wp-config.php.bak
 Application
 php_errors.log
 wp-config.php.backup
+owa
 sandbox
 .bedrock
 claude.env
@@ -259,7 +260,6 @@ env.example
 facturacion
 health
 infos
-owa
 php_error.log
 pos
 readme.md
@@ -298,14 +298,14 @@ about
 build
 HNAP1
 .npmrc
+Bin
+ScreenConnect.ClientSetup.msi
 console
 users
 .env.preprod
 .env.staging.local
 .env.template
 .env_sample
-Bin
-ScreenConnect.ClientSetup.msi
 conf
 backup.zip
 manage
@@ -331,11 +331,11 @@ testing
 .env.default
 cloud
 json
+logon.aspx
 wc.db
 .EnV
 .git-credentials
 .htpasswd
-logon.aspx
 production
 settings.php
 configuration.php

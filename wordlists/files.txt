@@ -159,12 +159,12 @@ wp-config.php.old
 HNAP1
 .npmrc
 v1
+ScreenConnect.ClientSetup.msi
 about
 .env.preprod
 .env.staging.local
 .env.template
 .env_sample
-ScreenConnect.ClientSetup.msi
 backup.zip
 %00.env
 config.py
@@ -174,11 +174,11 @@ api
 config.yml
 login.cgi
 .env.default
+logon.aspx
 wc.db
 .EnV
 .git-credentials
 .htpasswd
-logon.aspx
 settings.php
 configuration.php
 wp-config.php.save
