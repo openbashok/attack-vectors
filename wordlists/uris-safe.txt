@@ -125,6 +125,7 @@ server.js
 app/config/parameters.yml
 debug/default/view_panel=config
 project/.env
+aaa9
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 base/.env
 demo/.env
@@ -144,7 +145,6 @@ test
 API/.env
 _phpinfo=-1
 _url=.env
-aaa9
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -528,6 +528,7 @@ ews/exchange.asmx
 frontend/.env.local
 hudson
 livewire/update
+manager/text/list
 php/.env
 wp-admin/.env
 wp-config.old
@@ -549,7 +550,6 @@ env.js
 health
 i.php
 id_rsa
-manager/text/list
 owa/
 php.php
 private/.env

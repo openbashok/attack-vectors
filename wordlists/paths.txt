@@ -126,6 +126,7 @@ server.js
 app/config/parameters.yml
 mysql.sql
 project/.env
+aaa9
 app_dev.php/_profiler/open
 base/.env
 demo/.env
@@ -143,7 +144,6 @@ test
 .env.production.php
 .env.sample.php
 API/.env
-aaa9
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -526,6 +526,7 @@ ews/exchange.asmx
 hudson
 id_rsa
 livewire/update
+manager/text/list
 php.php
 php/.env
 private/.env
@@ -555,7 +556,6 @@ env/.env
 health
 human.aspx
 i.php
-manager/text/list
 owa/
 production/.env
 sites/all/libraries/mailchimp/.env
