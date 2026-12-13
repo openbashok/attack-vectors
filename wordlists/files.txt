@@ -281,13 +281,13 @@ config.php~
 configprops
 credentials.yml.enc
 env.php
+list
 login.php
 mcp.json
 webui
 .env.yml
 abc6
 abc8
-list
 settings
 shell
 system

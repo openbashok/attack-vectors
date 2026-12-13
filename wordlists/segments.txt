@@ -30,8 +30,8 @@ login
 logs
 login.asp
 public
-.env.staging
 adminformLogout
+.env.staging
 .env.dev
 robots.txt
 mcp
@@ -180,9 +180,9 @@ apis
 package.json
 .env.json
 back
-workflows
 developmentserver
 metadatauploader
+workflows
 parameters.yml
 package-lock.json
 yarn.lock
@@ -324,13 +324,13 @@ wp-json
 Dr0v
 config.yml
 login.cgi
+manager
 sites
 solr
 testing
 .env.default
 cloud
 json
-manager
 wc.db
 .EnV
 .git-credentials
@@ -502,6 +502,7 @@ docker-compose
 druid
 environment
 gcloud
+list
 product
 secrets.py
 swagger
@@ -520,7 +521,6 @@ enviroments
 img
 instance
 javascript
-list
 login.php
 mcp.json
 miniconda
@@ -683,6 +683,7 @@ refs
 run
 sqlite.db
 sqlite3.db
+text
 wp-config.txt
 wso
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -712,7 +713,6 @@ reports
 sslvpn
 telescope
 templates
-text
 withMySQL
 withRedis
 wlwmanifest.xml

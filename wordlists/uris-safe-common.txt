@@ -81,9 +81,9 @@ v2/.env
 .env.json
 package.json
 v1/.env
+developmentserver/metadatauploader
 htdocs/.env
 .env.php
-developmentserver/metadatauploader
 package-lock.json
 terraform.tfstate
 yarn.lock
@@ -549,6 +549,7 @@ env.js
 health
 i.php
 id_rsa
+manager/text/list
 owa/
 php.php
 private/.env
@@ -584,7 +585,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
 firebase-adminsdk.json
-manager/text/list
 myapp/settings.py
 wp-config.txt
 wp-content/uploads/
