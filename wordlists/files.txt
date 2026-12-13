@@ -9,8 +9,8 @@ webLanguage
 phpinfo
 .env.php
 config.json
-.env.bak
 login.asp
+.env.bak
 .env.staging
 .env.dev
 robots.txt
@@ -100,10 +100,10 @@ requirements.txt
 .env.php.bak
 .env.production.php
 .env.sample.php
+aaa9
 app.log
 aws.env
 config.dev.php
-aaa9
 configuration.json
 server.key
 bedrock.env
@@ -157,8 +157,8 @@ id_rsa
 wp-config.php.old
 .env.swp
 HNAP1
-.npmrc
 v1
+.npmrc
 ScreenConnect.ClientSetup.msi
 about
 .env.preprod
@@ -195,11 +195,11 @@ config.inc.php
 .htaccess
 .travis.yml
 wp-config.php~
+ws
 %252eenv
 .s3cfg
 aws.json
 files
-ws
 api.ipinfo.io:443
 auth
 icanhazip.com:443
@@ -237,13 +237,13 @@ hello.world
 register
 test.hello
 .env.docker
+aab9
 application.ini
 composer.json
 downloads
 microsoft.exchange.ediscovery.exporttool.application
 .env.2
 .env.qa
-aab9
 autodiscover.json
 local_settings.py
 status
@@ -511,6 +511,7 @@ forgot-password
 index.do
 index.htm
 install.php
+locale
 remote
 serverless.yaml
 serverless.yml
@@ -568,7 +569,6 @@ ftp-sync.json
 home.tcl
 images
 lang
-locale
 mailer.env
 mftp
 next.config.js

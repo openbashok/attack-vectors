@@ -11,8 +11,8 @@ PHP
 Util
 ...
 vendor
-app
 boaform
+app
 index.php
 test
 .env.local
@@ -26,8 +26,8 @@ config.json
 _profiler
 login
 .aws
-.env.bak
 login.asp
+.env.bak
 logs
 adminformLogout
 public
@@ -220,13 +220,13 @@ stage
 .env.production.php
 .env.sample.php
 .vscode
+aaa9
 app.log
 aws.env
 config.dev.php
-aaa9
+ws
 configuration.json
 server.key
-ws
 kubernetes
 plugins
 bedrock.env
@@ -430,6 +430,7 @@ db.php
 docker-compose.prod.yml
 graphql
 hello.world
+luci
 secrets
 sonicui
 test.hello
@@ -437,18 +438,17 @@ test.hello
 7
 Current
 _next
+aab9
 application.ini
 composer.json
 ec
 ecp
 exporttool
 framework
-luci
 microsoft.exchange.ediscovery.exporttool.application
 pki-validation
 .env.2
 .env.qa
-aab9
 autodiscover.json
 local_settings.py
 master
@@ -769,6 +769,7 @@ xml
 .gitmodules
 127.0.0.1
 127.0.0.1:801
+;stok=
 Default.aspx
 airflow.cfg
 application-prod.properties
@@ -794,7 +795,6 @@ wp-config.php.dist
 .env.project
 .env1
 .npmignore
-;stok=
 @vite
 ClientApp
 HostCheckerInstaller.osx
@@ -891,6 +891,7 @@ index.do
 index.htm
 install.php
 language
+locale
 localhost
 next
 onboarding
@@ -993,7 +994,6 @@ jira
 jolokia
 kylin
 lab
-locale
 mailer.env
 mftp
 next.config.js
@@ -1008,6 +1008,7 @@ pom.xml
 private.key
 psnlink
 readme.txt
+redfish
 reset
 s3.json
 samples
@@ -1090,7 +1091,6 @@ paypal.env
 phpversion.php
 r
 readme.html
-redfish
 settings.local.json
 signin
 soap
