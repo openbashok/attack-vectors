@@ -52,8 +52,8 @@ core/.env
 test.php
 html/.env
 prod/.env
-storage/logs/laravel.log
 sitemap.xml
+storage/logs/laravel.log
 storage/.env
 api/.git/config
 config.php.bak
@@ -87,14 +87,15 @@ htdocs/.env
 package-lock.json
 terraform.tfstate
 yarn.lock
-api/mcp
 _
+api/mcp
 dashboard/.env
 debug.log
 web.config
 application.properties
 application/.env
 backup/.env
+geoserver/web/
 login
 secrets.yml
 sendgrid.env
@@ -102,7 +103,6 @@ staging/.env
 .env.local.php
 config.env
 error.log
-geoserver/web/
 shop/.env
 settings.json
 info
@@ -401,6 +401,7 @@ config.py
 config/aws.json
 doc/index.html
 local_settings.py
+manager/html
 media../.git/config
 public_html/.env
 swagger.json
@@ -411,11 +412,11 @@ wp-config.bak
 app/.env.production
 backup/.git/config
 dana-na/auth/url_default/welcome.cgi
-manager/html
 .env_1
 .ssh/id_ed25519
 .vscode/settings.json
 GponForm/diag_Form_images/
+admin
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -430,7 +431,6 @@ terraform.tfstate.backup
 v1
 .env.2
 .ssh/authorized_keys
-admin
 admin/login.asp
 composer.lock
 config/aws.yml
@@ -477,6 +477,7 @@ solr/admin/cores_action=STATUS_wt=json
 solr/admin/info/system
 vpn/index.html
 web/.env.local
+xmlrpc.php
 .env.www
 .env_old
 auth.html
@@ -486,7 +487,6 @@ druid/index.html
 global-protect/login.esp
 var/www/.env
 webpages/login.html
-xmlrpc.php
 .env.new
 .env.zip
 .env_backup
@@ -508,6 +508,7 @@ raw
 socket.io/_EIO=4_transport=websocket
 sonicui/7/sslvpn-portal/
 src/.env.local
+v2/_catalog
 wsman
 .dockerenv
 .env.bak_
@@ -528,7 +529,6 @@ frontend/.env.local
 hudson
 livewire/update
 php/.env
-v2/_catalog
 wp-admin/.env
 wp-config.old
 .boto
@@ -574,6 +574,7 @@ Dockerfile
 Public/home/js/check.js
 _static/.env
 actuator/heapdump
+admin/
 app/etc/env.php
 application-prod.yml
 auth.json
@@ -589,7 +590,6 @@ myapp/settings.py
 wp-config.txt
 wp-content/uploads/
 .env.gz
-admin/
 admin/login
 ansible.cfg
 appsettings.Production.json
@@ -868,6 +868,7 @@ llms.txt
 local.settings.json
 login/livewire/update
 logs/error.log
+mapi.a1net.online:443
 metrics
 mysql.php
 new/.env.production
@@ -1006,7 +1007,6 @@ login.aspx
 login/login.html
 magento_version
 main.js
-mapi.a1net.online:443
 master/.env
 mcp.json
 node_modules/.env
@@ -5675,6 +5675,7 @@ v1/.env.example
 v1/api/.env
 v1/chat/completions
 v2
+v2/
 v2/.env.example
 v2/.env/backup/.env
 v2/api/.env
@@ -6826,6 +6827,7 @@ challenge_nonce=0ee326a234d2b30c6e24fc6d7f3fbc78
 challenge_nonce=60eafa6899eadce2582dc142e3ac4cdf
 challenge_nonce=8262afc320a7c9125eec73a2ee0e57c5
 challenge_nonce=926f4ab286ff7a9835f624936948a7dc
+challenge_nonce=a11fdb7b40b0c02adcfb21d16c279414
 challenge_nonce=a69dd5f5c971fbe3df5279d502e1a061
 challenge_nonce=d8071c3b77ece9a03a8a2f64f2d20396
 chart/values.yaml
@@ -8069,7 +8071,6 @@ v1/mapOverlay
 v1/pipelines
 v1/system/status
 v1/system/version
-v2/
 v2/graphql
 v2/keys/_recursive=true
 v2/users

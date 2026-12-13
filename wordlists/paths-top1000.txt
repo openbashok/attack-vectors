@@ -88,22 +88,22 @@ htdocs/.env
 package-lock.json
 terraform.tfstate
 yarn.lock
+*
 api/mcp
 backup/.env
 dashboard/.env
 debug.log
 login
 web.config
-*
 application.properties
 application/.env
 secrets.yml
 config.env
 error.log
+geoserver/web/
 sendgrid.env
 staging/.env
 .env.local.php
-geoserver/web/
 debug/default/view
 settings.json
 shop/.env
@@ -401,16 +401,17 @@ composer.json
 config.py
 config/aws.json
 doc/index.html
+manager/html
 media../.git/config
 public_html/.env
 .ssh/id_ed25519
 backup/.git/config
 dana-na/auth/url_default/welcome.cgi
-manager/html
 server-status
 terraform.tfstate.backup
 .ssh/authorized_keys
 .vscode/settings.json
+admin
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -426,7 +427,6 @@ v1
 wp-content/.env
 .env.2
 .netrc
-admin
 admin/login.asp
 api/.env.local
 composer.lock
@@ -453,6 +453,7 @@ actuator/configprops
 instance/config.py
 owa/auth/x.js
 register
+xmlrpc.php
 .env.copy
 .env.tmp
 .env.yaml
@@ -470,7 +471,6 @@ solr/admin/cores
 solr/admin/info/system
 vpn/index.html
 web/.env.local
-xmlrpc.php
 .env.www
 .env_old
 .github/workflows/deploy.yml
@@ -507,6 +507,7 @@ raw
 socket.io/
 sonicui/7/sslvpn-portal/
 src/.env.local
+v2/_catalog
 wsman
 .boto
 .dockerenv
@@ -528,7 +529,6 @@ livewire/update
 php.php
 php/.env
 private/.env
-v2/_catalog
 wp-admin/.env
 wp-config.old
 wp-config.php.swp
@@ -573,6 +573,7 @@ wp-config.txt
 .yarnrc.yml
 Public/home/js/check.js
 _static/.env
+admin/
 app/etc/env.php
 appsettings.Production.json
 auth.json
@@ -589,7 +590,6 @@ myapp/settings.py
 wp-content/uploads/
 .env.gz
 _profiler
-admin/
 admin/login
 ansible.cfg
 auth
@@ -852,6 +852,7 @@ bootstrap.yml
 bootstrap/cache/config.php
 cdn-cgi/trace
 cgi-bin/cstecgi.cgi
+challenge
 clients
 config.xml
 config/.env.local
@@ -876,6 +877,7 @@ llms.txt
 local.settings.json
 login/livewire/update
 main.js
+mapi.a1net.online:443
 mcp.json
 metrics
 mysql.php
@@ -958,7 +960,6 @@ cgi-bin/luci/rpc/auth
 cgi-bin/param.cgi
 cgi-bin/prog.cgi
 cgi-mod/header_logo.cgi
-challenge
 ci/.env
 cluster/list.query
 com/EasyConnectInstaller.exe
@@ -997,4 +998,3 @@ gradle.properties
 graphiql
 home.tar.gz
 icons/sphere1.png
-images/logo.gif

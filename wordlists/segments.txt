@@ -44,8 +44,8 @@ auth
 laravel
 www
 storage
-cgi-bin
 v2
+cgi-bin
 app_dev.php
 backend
 frontend
@@ -91,13 +91,13 @@ static
 .env.local.php
 config.js
 tests
-.env.backup
 html
+.env.backup
 settings.py
 client
+info.php
 temp
 data
-info.php
 application
 var
 docker
@@ -146,8 +146,8 @@ docker-compose.yaml
 new
 bin
 database.sql
-main
 geoserver
+main
 .env.testing
 terraform.tfstate
 test.php
@@ -155,9 +155,9 @@ db
 local
 htdocs
 site.zip
+sitemap.xml
 dump.sql
 shop
-sitemap.xml
 backup.sql
 config.php.bak
 .github
@@ -168,9 +168,9 @@ service
 sse
 aws.yml
 entries
+*
 .env.orig
 docs
-*
 .claude
 application.properties
 node
@@ -318,13 +318,13 @@ php
 vpn
 account
 etc
+manager
 panel
 s3
 wp-json
 Dr0v
 config.yml
 login.cgi
-manager
 sites
 solr
 testing
@@ -536,6 +536,7 @@ pma
 redmine
 sonicos
 x.js
+xmlrpc.php
 ~
 .env.copy
 .env.prod.local
@@ -560,7 +561,6 @@ login.esp
 mailchimp
 nc
 nc_gina_ver.txt
-xmlrpc.php
 .env.www
 .gitignore
 .pypirc
@@ -583,6 +583,7 @@ node_modules
 1.0
 15
 Dashboard.jspa
+_catalog
 _layouts
 adminer.php
 app.db
@@ -630,7 +631,6 @@ Public
 ReportServer
 WEB-INF
 WebInterface
-_catalog
 _static
 autodiscover.xml
 credentials.py
@@ -770,6 +770,7 @@ xml
 Default.aspx
 airflow.cfg
 application-prod.properties
+challenge
 contact
 develop
 id_rsa.pub
@@ -807,7 +808,6 @@ begin
 blue
 browse.php
 cgi
-challenge
 clients
 composer
 configuration.php.bak
@@ -1076,6 +1076,7 @@ llms.txt
 login.js
 login_psw.csp
 magento
+mapi.a1net.online:443
 member
 meta
 mysql.php
@@ -1226,7 +1227,6 @@ logo.png
 magento_version
 maint
 manifests
-mapi.a1net.online:443
 miin
 myaccount
 mysqlmanager
