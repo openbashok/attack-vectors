@@ -13,9 +13,9 @@ login.asp
 .env.bak
 .env.staging
 .env.dev
+mcp
 robots.txt
 .env.example
-mcp
 login
 credentials
 .env.save
@@ -72,13 +72,13 @@ appsettings.json
 db.sql
 aws.yml
 entries
-.env.orig
 sse
+.env.orig
 application.properties
 package.json
 .env.json
-parameters.yml
 metadatauploader
+parameters.yml
 package-lock.json
 yarn.lock
 secrets.env
@@ -157,9 +157,9 @@ id_rsa
 wp-config.php.old
 .env.swp
 HNAP1
+ScreenConnect.ClientSetup.msi
 v1
 .npmrc
-ScreenConnect.ClientSetup.msi
 about
 .env.preprod
 .env.staging.local
