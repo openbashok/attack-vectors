@@ -34,8 +34,8 @@ public
 .env.staging
 .env.dev
 .env.example
-robots.txt
 mcp
+robots.txt
 .%2e
 v1
 credentials
@@ -170,11 +170,11 @@ service
 aws.yml
 entries
 node
+sse
 .claude
 .github
 application.properties
 shared
-sse
 .env.json
 .kube
 API
@@ -320,12 +320,12 @@ config.yml
 manager
 vpn
 .env.default
+Dr0v
 account
 panel
 s3
 wp-json
 .htpasswd
-Dr0v
 login.cgi
 settings.php
 sites

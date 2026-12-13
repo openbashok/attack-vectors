@@ -14,8 +14,8 @@ login.asp
 .env.staging
 .env.dev
 .env.example
-robots.txt
 mcp
+robots.txt
 login
 credentials
 .env.save
@@ -73,8 +73,8 @@ appsettings.json
 db.sql
 aws.yml
 entries
-application.properties
 sse
+application.properties
 .env.json
 package.json
 package-lock.json
@@ -172,8 +172,8 @@ backup.zip
 api
 config.yml
 .env.default
-.htpasswd
 Dr0v
+.htpasswd
 login.cgi
 settings.php
 .env.config
