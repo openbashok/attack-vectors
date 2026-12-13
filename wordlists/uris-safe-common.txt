@@ -54,8 +54,8 @@ html/.env
 prod/.env
 storage/logs/laravel.log
 storage/.env
-sitemap.xml
 api/.git/config
+sitemap.xml
 config.php.bak
 database.sql
 env
@@ -63,14 +63,14 @@ settings.py
 backup.sql
 database.yml
 dump.sql
-mcp/
 site.zip
-sse
 .svn/entries
 application.yml
 appsettings.json
 client/.env
+mcp/
 old/.env
+sse
 .env.orig
 db.sql
 settings/.env
@@ -83,15 +83,14 @@ package.json
 v1/.env
 htdocs/.env
 .env.php
-developmentserver/metadatauploader
 package-lock.json
+developmentserver/metadatauploader
 terraform.tfstate
 yarn.lock
-api/mcp
 dashboard/.env
 debug.log
 web.config
-_
+api/mcp
 application.properties
 application/.env
 backup/.env
@@ -99,11 +98,12 @@ secrets.yml
 sendgrid.env
 staging/.env
 .env.local.php
+_
 config.env
 error.log
 geoserver/web/
-login
 shop/.env
+login
 settings.json
 info
 portal/.env
@@ -144,7 +144,6 @@ test
 API/.env
 _phpinfo=-1
 _url=.env
-aaa9
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -160,6 +159,7 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+aaa9
 auth/.env
 configuration.json
 store/.env
@@ -492,6 +492,7 @@ webpages/login.html
 .env_backup
 .github/workflows/deploy.yml
 .pypirc
+ReportServer
 _layouts/15/error.aspx
 config.yml
 docker/compose/withMongo/.env
@@ -514,7 +515,6 @@ wsman
 .env.bak_
 .env.old_
 .env.temp
-ReportServer
 adminer.php
 app.js
 audio/.env
@@ -1315,6 +1315,7 @@ api/v1/pods
 api/v3/meta
 app
 app.js.map
+app/.env.backup
 app/.terraform/terraform.tfstate
 app/amplify.yaml
 app/amplify.yml
@@ -1527,6 +1528,7 @@ project/.env.local
 project/.env.production
 project/.env.staging
 pub/.env
+public/.env.test
 public/config.json
 qa/.env
 qa/.env.local
@@ -1775,6 +1777,7 @@ agora/.env
 amplifyconfiguration.json
 ansible/vault.yml
 api-docs/
+api/.env.docker
 api/actuator/env
 api/graphql
 api/hyper.Index/config
@@ -1793,7 +1796,6 @@ app-order-client/.env
 app.config
 app.zip
 app/.aws/credentials
-app/.env.backup
 app/.env.live
 app/.env.preprod
 app/.env.qa
@@ -2125,7 +2127,6 @@ public/.env.live
 public/.env.preprod
 public/.env.qa
 public/.env.swp
-public/.env.test
 public/.env.uat
 public/config.js
 readme.html

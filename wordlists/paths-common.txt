@@ -55,11 +55,11 @@ prod/.env
 storage/logs/laravel.log
 html/.env
 storage/.env
-sitemap.xml
 api/.git/config
 config.php.bak
 database.sql
 settings.py
+sitemap.xml
 env
 backup.sql
 dump.sql
@@ -69,11 +69,11 @@ application.yml
 appsettings.json
 client/.env
 database.yml
-mcp/
-sse
 .env.orig
 db.sql
+mcp/
 old/.env
+sse
 crm/.env
 dev/.env
 settings/.env
@@ -82,9 +82,9 @@ package.json
 v1/.env
 v2/.env
 .env.json
-developmentserver/metadatauploader
 htdocs/.env
 .env.php
+developmentserver/metadatauploader
 package-lock.json
 terraform.tfstate
 yarn.lock
@@ -92,19 +92,19 @@ backup/.env
 dashboard/.env
 debug.log
 web.config
-api/mcp
 application.properties
 application/.env
 secrets.yml
-*
+api/mcp
 config.env
 error.log
-login
 sendgrid.env
 staging/.env
+*
 .env.local.php
-geoserver/web/
+login
 debug/default/view
+geoserver/web/
 settings.json
 shop/.env
 portal/.env
@@ -143,7 +143,6 @@ test
 .env.production.php
 .env.sample.php
 API/.env
-aaa9
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -160,6 +159,7 @@ system/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+aaa9
 bot/.env
 configuration.json
 server.key
@@ -206,7 +206,6 @@ logs/
 node/.env
 sandbox/.env
 user/.env
-wp-config.php.bak
 .aws/.env
 .bedrock/.env
 .claude/.env
@@ -239,6 +238,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
@@ -487,6 +487,7 @@ webpages/login.html
 .env.new
 .env.zip
 .env_backup
+ReportServer
 _layouts/15/error.aspx
 adminer.php
 app.js
@@ -515,7 +516,6 @@ wsman
 .env.old~
 .env.temp
 .ssh/config
-ReportServer
 app/settings.py
 audio/.env
 autodiscover/autodiscover.xml
@@ -1333,6 +1333,7 @@ api/v3/meta
 app
 app.js.map
 app.zip
+app/.env.backup
 app/.terraform/terraform.tfstate
 app/amplify.yaml
 app/amplify.yml
@@ -1553,6 +1554,7 @@ project/.env.local
 project/.env.production
 project/.env.staging
 pub/.env
+public/.env.test
 public/config.json
 qa/.env
 qa/.env.local
@@ -1797,6 +1799,7 @@ agora/.env
 amplifyconfiguration.json
 ansible/vault.yml
 api-docs/
+api/.env.docker
 api/actuator/env
 api/hyper.Index/config
 api/login
@@ -1811,7 +1814,6 @@ api_keys.env
 app-order-client/.env
 app.config
 app/.aws/credentials
-app/.env.backup
 app/.env.live
 app/.env.preprod
 app/.env.qa
@@ -2135,7 +2137,6 @@ public/.env.live
 public/.env.preprod
 public/.env.qa
 public/.env.swp
-public/.env.test
 public/.env.uat
 public/config.js
 public_html.zip

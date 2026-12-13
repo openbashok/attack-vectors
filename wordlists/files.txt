@@ -13,9 +13,9 @@ login.asp
 .env.bak
 .env.staging
 .env.dev
+.env.example
 mcp
 robots.txt
-.env.example
 login
 credentials
 .env.save
@@ -23,8 +23,8 @@ phpinfo.php
 config.env
 secrets.yaml
 .env.prod
-security.txt
 test
+security.txt
 .env.old
 get
 ip.cypher.rest:443
@@ -38,8 +38,8 @@ info
 HEAD
 .env.local.php
 sendgrid.env
-config.js
 view
+config.js
 .env.backup
 settings.py
 info.php
@@ -66,19 +66,19 @@ web
 site.zip
 dump.sql
 backup.sql
-sitemap.xml
 config.php.bak
+sitemap.xml
 appsettings.json
 db.sql
 aws.yml
 entries
-sse
 .env.orig
+sse
 application.properties
 package.json
 .env.json
-metadatauploader
 parameters.yml
+metadatauploader
 package-lock.json
 yarn.lock
 secrets.env
@@ -86,10 +86,10 @@ web.config
 *
 google-services.json
 open
-login.html
 mysql.sql
 server.js
 env.json
+login.html
 env-config.js
 requirements.txt
 .config.yaml
@@ -100,10 +100,10 @@ requirements.txt
 .env.php.bak
 .env.production.php
 .env.sample.php
-aaa9
 app.log
 aws.env
 config.dev.php
+aaa9
 configuration.json
 server.key
 bedrock.env
@@ -117,7 +117,6 @@ crossdomain.xml
 logs
 php_errors.log
 wp-config.php.backup
-wp-config.php.bak
 .env.stage
 beta
 claude.env
@@ -137,6 +136,7 @@ temp
 tests
 tmp
 twilio.env
+wp-config.php.bak
 aab8
 login.jsp
 version
@@ -145,10 +145,10 @@ update
 health
 .env~
 sh
+.env.sample
 logon.html
 .env.development.local
 admin
-.env.sample
 .env.jpg
 .env.uat
 sftp.json
@@ -183,13 +183,13 @@ settings.php
 configuration.php
 wp-config.php.save
 .env.ci
+.env.config
 .env.dev.local
 swagger.json
 welcome.cgi
 json
 login.htm
 sdk
-.env.config
 Jenkinsfile
 config.inc.php
 .htaccess
@@ -222,6 +222,7 @@ pub
 routes.ini
 sftp-config.json
 wp-login.php
+.env.docker
 .env.test.local
 authorized_keys
 dqgqoeCXckuwPtxov
@@ -237,7 +238,6 @@ hello.world
 microsoft.exchange.ediscovery.exporttool.application
 register
 test.hello
-.env.docker
 aab9
 application.ini
 composer.json
@@ -325,6 +325,7 @@ deploy.yml
 .env_backup
 .envrc
 Dashboard.jspa
+ReportServer
 _catalog
 adminer.php
 app.db
@@ -346,10 +347,10 @@ tmindex.html
 wp-2019
 wsman
 .dockerenv
+.env-sample
 .env.bak~
 .env.old~
 .env.temp
-ReportServer
 autodiscover.xml
 credentials.py
 db.sqlite
@@ -400,8 +401,8 @@ users
 wlwmanifest.xml
 wp-admin
 wp-json
-.env-sample
 .env.gz
+.env.project
 access.log
 administrator
 ansible.cfg
@@ -444,8 +445,9 @@ openai.json
 portal
 storage.yml
 wp-config.php.dist
+.env-example
 .env.aws
-.env.project
+.env.travis
 .env1
 .npmignore
 HostCheckerInstaller.osx
@@ -530,7 +532,6 @@ wp-settings.php
 ..%2f..%2f..%2f..%2f.env
 .DS_Store
 .dev.env
-.env-example
 .env.back
 .env.docker.dev
 .js.map
@@ -655,7 +656,6 @@ wiki
 .env.defaults
 .env.development.sample
 .env.override
-.env.travis
 .env2
 .env_bak
 .env_copy
@@ -815,6 +815,7 @@ p.php
 parameters.yml.dist
 passwd
 prod.decrypt.private.php
+prod.env
 query
 s3_config.json
 sample.env
@@ -988,7 +989,6 @@ persistence.xml
 phpci.yml
 pnpm-lock.yaml
 pods
-prod.env
 prod.secret.exs
 production.env
 production.key
@@ -1043,6 +1043,7 @@ xmldata
 %c0
 .aider.conf.yml
 .bzr
+.django.env
 .env%00
 .env%20
 .env.brevo
@@ -1295,7 +1296,6 @@ wwwroot.zip
 .deployment
 .dist.env
 .django
-.django.env
 .docker.env
 .dockerfile
 .eNv.sAvE.1
