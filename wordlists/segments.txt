@@ -61,9 +61,9 @@ security.txt
 server
 core
 .env.old
-wp-content
 get
 ip.cypher.rest:443
+wp-content
 .env.dist
 info
 config.php

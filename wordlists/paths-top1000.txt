@@ -5,9 +5,9 @@ boaform/adminformLogout//boaform/admin/login.asp
 .git/config
 robots.txt
 index.php
-.env.production
 get
 ip.cypher.rest:443
+.env.production
 .env.bak
 .env.local
 app/.env
