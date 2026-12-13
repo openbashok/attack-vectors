@@ -14,8 +14,8 @@ app/.env
 .aws/credentials
 .env.old
 api/.env
-.env.prod
 phpinfo.php
+.env.prod
 config.json
 .env.dev
 config/.env
@@ -90,13 +90,13 @@ developmentserver/metadatauploader
 dashboard/.env
 debug.log
 web.config
+*
 application.properties
 application/.env
 backup/.env
 secrets.yml
 sendgrid.env
 staging/.env
-*
 .env.local.php
 api/mcp
 config.env

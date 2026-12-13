@@ -161,11 +161,11 @@ config.php.bak
 db
 sitemap.xml
 twilio
+*
 appsettings.json
 db.sql
 docs
 service
-*
 aws.yml
 entries
 node

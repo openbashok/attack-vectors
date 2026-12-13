@@ -95,11 +95,11 @@ web.config
 application.properties
 application/.env
 secrets.yml
+*
 config.env
 error.log
 sendgrid.env
 staging/.env
-*
 .env.local.php
 api/mcp
 debug/default/view
