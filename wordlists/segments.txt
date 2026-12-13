@@ -24,8 +24,8 @@ phpinfo
 .env.php
 _profiler
 config.json
-login
 login.asp
+login
 .aws
 .env.bak
 adminformLogout
@@ -165,10 +165,10 @@ appsettings.json
 db.sql
 docs
 service
+*
 aws.yml
 entries
 node
-*
 .env.orig
 .claude
 .github
@@ -293,8 +293,8 @@ build
 id_rsa
 sql
 wp-config.php.old
-.env.swp
 RDWeb
+.env.swp
 about
 Bin
 HNAP1
@@ -500,6 +500,7 @@ shell20211028
 wso112233
 .netrc
 1
+Pages
 composer.lock
 docker-compose
 druid
@@ -511,7 +512,6 @@ swagger
 .ftpconfig
 .miniconda
 Gemfile.lock
-Pages
 admin-ajax.php
 authLogin.cgi
 config.php.old

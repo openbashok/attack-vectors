@@ -99,9 +99,9 @@ config.env
 error.log
 sendgrid.env
 staging/.env
+*
 .env.local.php
 api/mcp
-*
 debug/default/view
 login
 settings.json
@@ -743,6 +743,7 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
+RDWeb/Pages/
 WebInterface/login.html
 actuator
 admin-app/.env
@@ -839,7 +840,6 @@ wp-content/uploads/pentest_proof_6c9f30.php
 .my.cnf
 .vault-token
 Pipfile.lock
-RDWeb/Pages/
 RDWeb/Pages/en-US/login.aspx
 __tests__/test-become/.env
 admin.php
