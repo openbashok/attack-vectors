@@ -252,8 +252,8 @@ favicon.ico/
 .env.development.local
 .env.stage
 .env_
-wp-config.php.old
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
+wp-config.php.old
 .env.live
 login.html
 .npmrc
@@ -498,6 +498,7 @@ config.yml
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
+hudson
 index.php
 laravel/.env.example
 logon/LogonPoint/index.html
@@ -526,7 +527,6 @@ config/settings.py
 credentials.py
 ews/exchange.asmx
 frontend/.env.local
-hudson
 livewire/update
 manager/text/list
 php/.env

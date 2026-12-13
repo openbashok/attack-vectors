@@ -293,12 +293,12 @@ build
 id_rsa
 sql
 wp-config.php.old
+Bin
 RDWeb
+ScreenConnect.ClientSetup.msi
 .env.swp
 about
-Bin
 HNAP1
-ScreenConnect.ClientSetup.msi
 .npmrc
 console
 users
@@ -603,6 +603,7 @@ constantcontact
 database.db
 ecosystem.config.js
 error.aspx
+hudson
 jsp
 leafmailer
 manifest
@@ -644,7 +645,6 @@ environ
 ews
 exchange.asmx
 goform
-hudson
 inc
 login.aspx
 nginx

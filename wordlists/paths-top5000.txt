@@ -498,6 +498,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 ecosystem.config.js
 frontend/.env.local
+hudson
 laravel/.env.example
 logon/LogonPoint/index.html
 logon/LogonPoint/tmindex.html
@@ -523,7 +524,6 @@ client/.env.local
 credentials.py
 development/.env
 ews/exchange.asmx
-hudson
 id_rsa
 livewire/update
 manager/text/list

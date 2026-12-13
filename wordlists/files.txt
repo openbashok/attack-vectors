@@ -155,9 +155,9 @@ sftp.json
 %2eenv
 id_rsa
 wp-config.php.old
+ScreenConnect.ClientSetup.msi
 .env.swp
 HNAP1
-ScreenConnect.ClientSetup.msi
 v1
 .npmrc
 about
@@ -335,6 +335,7 @@ application-prod.yml
 database.db
 ecosystem.config.js
 error.aspx
+hudson
 leafmailer
 manifest
 pentest_proof_6c9f30.php
@@ -357,7 +358,6 @@ db.sqlite
 db.sqlite3
 environ
 exchange.asmx
-hudson
 login.aspx
 phpmyadmin
 wp-config.old
