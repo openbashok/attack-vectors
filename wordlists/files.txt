@@ -23,8 +23,8 @@ phpinfo.php
 config.env
 secrets.yaml
 .env.prod
-test
 security.txt
+test
 .env.old
 get
 ip.cypher.rest:443
