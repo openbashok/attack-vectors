@@ -27,8 +27,8 @@ config.json
 login.asp
 login
 .aws
-.env.bak
 adminformLogout
+.env.bak
 logs
 public
 .env.staging
