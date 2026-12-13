@@ -234,6 +234,7 @@ www.zip
 db.php
 docker-compose.prod.yml
 hello.world
+microsoft.exchange.ediscovery.exporttool.application
 register
 test.hello
 .env.docker
@@ -241,7 +242,6 @@ aab9
 application.ini
 composer.json
 downloads
-microsoft.exchange.ediscovery.exporttool.application
 .env.2
 .env.qa
 autodiscover.json

@@ -342,6 +342,7 @@ wp-config.php.orig
 www.zip
 .env.txt
 docker-compose.prod.yml
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 hello.world
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
@@ -363,7 +364,6 @@ config.yaml
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 downloads/
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
