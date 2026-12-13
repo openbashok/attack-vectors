@@ -40,10 +40,10 @@ frontend/.env
 server/.env
 admin/.env
 config.js
+.well-known/security.txt
 mcp
 secrets.json
 security.txt
-.well-known/security.txt
 docker-compose.yaml
 www/.env
 site/.env
@@ -635,6 +635,7 @@ wp-config.php.dist
 @vite/client
 api
 api/metrics/run
+app-ads.txt
 app/config.php
 application.properties.bak
 cgi-bin/welcome
@@ -673,7 +674,6 @@ adminer.sql
 administrator/
 ads.txt
 api/config.php
-app-ads.txt
 appsettings.production.json
 auth1.html
 aws/credentials
@@ -905,6 +905,7 @@ server/.env.production
 two-factor-challenge
 user/.env.staging
 vendor/laravel/.env
+wiki
 wp-json/
 .azure/accessTokens.json
 .claude/settings.json
@@ -997,4 +998,3 @@ geoserver/
 geoserver/index.html
 geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage
 gradle.properties
-graphiql

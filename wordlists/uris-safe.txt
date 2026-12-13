@@ -39,9 +39,9 @@ frontend/.env
 server/.env
 admin/.env
 config.js
+.well-known/security.txt
 mcp
 security.txt
-.well-known/security.txt
 docker-compose.yaml
 secrets.json
 www/.env
@@ -632,6 +632,7 @@ _profiler
 api
 api/.env.production
 api/metrics/run
+app-ads.txt
 app/config.php
 application-prod.properties
 cgi-bin/welcome
@@ -667,7 +668,6 @@ adminer.sql
 administrator/
 ads.txt
 api/config.php
-app-ads.txt
 application.properties.bak
 appsettings.production.json
 auth1.html
@@ -896,6 +896,7 @@ two-factor-challenge
 user/.env.staging
 vendor/laravel/.env
 website/.env
+wiki
 wp-json/
 .azure/accessTokens.json
 .claude/settings.local.json
@@ -1047,7 +1048,6 @@ vpnsvc/connect.cgi
 web.config.bak
 webroot/.env
 webui/index.html
-wiki
 wordpress/.env
 wordpress/wp-login.php
 wp-json
@@ -6108,6 +6108,7 @@ zmusic-frontend/.env
 ._backup.zip
 .action
 .aider
+.aider.chat.history.md
 .aider.conf.yml_v=18e6211f23fe84eb
 .amazonq
 .anthropic/.env_v=18e621111921651a

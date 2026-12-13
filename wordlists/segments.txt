@@ -58,8 +58,8 @@ secrets.yaml
 env
 .env.prod
 server
-core
 security.txt
+core
 .env.old
 wp-content
 get
@@ -801,6 +801,7 @@ HostCheckerInstaller.osx
 Model
 WebServers.xml
 __fixtures__
+app-ads.txt
 app.sqlite
 app.sqlite3
 application.properties.bak
@@ -863,7 +864,6 @@ _debugbar
 adminer.sql
 ads.txt
 amplify
-app-ads.txt
 appsettings.production.json
 auth1.html
 backup.bak
@@ -913,6 +913,7 @@ test-become
 vars
 version.php
 views
+wiki
 wp-blog-header.php
 wp-config.php.zip
 wp-load.php
@@ -1029,7 +1030,6 @@ webadmin
 webapps
 webconsole
 webroot
-wiki
 wp-atom
 ztp_gate.php
 .bitcoin

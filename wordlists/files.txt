@@ -451,6 +451,7 @@ wp-config.php.dist
 HostCheckerInstaller.osx
 WebServers.xml
 actuator
+app-ads.txt
 app.sqlite
 app.sqlite3
 application.properties.bak
@@ -490,7 +491,6 @@ zld_product_spec.js
 Pages
 adminer.sql
 ads.txt
-app-ads.txt
 appsettings.production.json
 auth1.html
 backup.bak
@@ -650,6 +650,7 @@ v2
 verify
 vertex.json
 wallet.dat
+wiki
 .env.azure
 .env.defaults
 .env.development.sample
@@ -756,7 +757,6 @@ swagger
 transparentpix.gif
 userInfos
 web.config.bak
-wiki
 www.baidu.com:443
 .claude.json
 .drone.yml
