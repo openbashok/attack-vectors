@@ -43,9 +43,9 @@ docker-compose.yaml
 secrets.json
 security.txt
 www/.env
+mcp
 site/.env
 .well-known/security.txt
-mcp
 credentials.json
 core/.env
 test.php
@@ -78,11 +78,11 @@ dev/.env
 crm/.env
 htdocs/.env
 v2/.env
+mcp/
 package-lock.json
 package.json
-v1/.env
-mcp/
 sse
+v1/.env
 yarn.lock
 .env.php
 terraform.tfstate
@@ -103,10 +103,10 @@ developmentserver/metadatauploader
 shop/.env
 settings.json
 *
+api/mcp
 info
 portal/.env
 test/.env
-api/mcp
 app_dev.php/_profiler/phpinfo
 blog/.env
 cms/.env
@@ -275,8 +275,8 @@ manage/account/login
 wp-config.php.save
 admin/index.html
 configuration.php
-.svn/wc.db
 login.htm
+.svn/wc.db
 login.jsp
 sdk
 .env.dev.local
@@ -405,6 +405,7 @@ src/.git/config
 static../.git/config
 .well-known/pki-validation/update
 assets../.git/config
+cgi-bin/authLogin.cgi
 config/aws.json
 config/config.php
 manager/html
@@ -417,7 +418,6 @@ terraform.tfvars
 .ssh/authorized_keys
 .ssh/id_ed25519
 backup/.git/config
-cgi-bin/authLogin.cgi
 composer.lock
 docker-compose.override.yml
 secrets.py
@@ -6234,6 +6234,8 @@ web/phpinfo.php
 web/sendgrid.env
 web/settings/settings.py
 webadmin/.env
+webapi/auth.cgi?api=SYNO.API.Info&version=1&method=query
+webapi/entry.cgi?api=SYNO.API.Info&version=1&method=query
 webapi/query.cgi?api=SYNO.API.Info&version=1&method=query&query=SYNO.BEE.AdminCenter.Auth
 webapp/server/tests/test.env
 webclient
@@ -8638,10 +8640,9 @@ web/config.js
 web/debug/default/view
 web/wp-includes/wlwmanifest.xml
 web_2024.zip
-webapi/auth.cgi?api=SYNO.API.Info&version=1&method=query
-webapi/entry.cgi?api=SYNO.API.Info&version=1&method=query
 webapp/.env
 webclient/
+weblogin.htm
 webpack.config.js?v=18e6211f8eca67f6
 website/.env?v=18e62111a9652313
 website/wp-includes/wlwmanifest.xml

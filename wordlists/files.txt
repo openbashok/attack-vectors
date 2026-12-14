@@ -15,9 +15,9 @@ config.json
 .env.staging
 .env.dev
 .env.example
+mcp
 robots.txt
 login
-mcp
 credentials
 secrets.yaml
 .env.save
@@ -146,10 +146,10 @@ health
 update
 .env.live
 .env~
+ScreenConnect.ClientSetup.msi
 admin
 .env.development.local
 sh
-ScreenConnect.ClientSetup.msi
 .env.jpg
 id_rsa
 .env.uat
@@ -187,8 +187,8 @@ welcome.cgi
 wp-config.php.save
 .EnV
 .env.docker
-.env.ci
 login.htm
+.env.ci
 sdk
 swagger.json
 Jenkinsfile
@@ -256,6 +256,7 @@ rdweb
 status
 .env-example
 .env.tmp
+authLogin.cgi
 diag_Form
 docker-compose.override.yml
 formLogin
@@ -266,7 +267,6 @@ terraform.tfstate.backup
 .boto
 .netrc
 Login
-authLogin.cgi
 composer.lock
 index.js
 properties
@@ -1838,6 +1838,7 @@ application.log
 appspec.yaml
 appspec.yml
 asdf.php
+auth.cgi
 authentication.env
 autoload.php
 automerge.yml
@@ -2011,6 +2012,7 @@ dump.zip
 dwsync.xml
 edit-form
 email.env
+entry.cgi
 env.example.env
 env.local.php
 env.sh

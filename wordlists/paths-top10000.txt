@@ -45,8 +45,8 @@ docker-compose.yaml
 www/.env
 security.txt
 site/.env
-.well-known/security.txt
 mcp
+.well-known/security.txt
 test.php
 core/.env
 credentials.json
@@ -81,10 +81,10 @@ htdocs/.env
 package.json
 v1/.env
 v2/.env
-package-lock.json
-login
 mcp/
+package-lock.json
 sse
+login
 terraform.tfstate
 yarn.lock
 .env.php
@@ -108,11 +108,11 @@ portal/.env
 test/.env
 *
 ../.env
+api/mcp
 app_dev.php/_profiler/phpinfo
 info
 local/.env
 secrets.yaml
-api/mcp
 app/config/parameters.yml
 apps/.env
 blog/.env
@@ -274,8 +274,8 @@ manage/account/login
 .svn/wc.db
 admin/index.html
 configuration.php
-.env.swp
 login.htm
+.env.swp
 login.jsp
 sdk
 .env.dev.local
@@ -404,6 +404,7 @@ terraform.tfvars
 GponForm/diag_Form
 assets../.git/config
 boaform/admin/formLogin
+cgi-bin/authLogin.cgi
 config/aws.json
 config/config.php
 docker-compose.override.yml
@@ -415,7 +416,6 @@ terraform.tfstate.backup
 .netrc
 api/.env.local
 backup/.git/config
-cgi-bin/authLogin.cgi
 composer.lock
 secrets.py
 server-status
@@ -6175,6 +6175,8 @@ web/phpinfo.php
 web/sendgrid.env
 web/settings/settings.py
 webadmin/.env
+webapi/auth.cgi
+webapi/entry.cgi
 webapi/query.cgi
 webapp/server/tests/test.env
 webclient
@@ -8028,10 +8030,9 @@ web/config.js
 web/debug/default/view
 web/wp-includes/wlwmanifest.xml
 web_2024.zip
-webapi/auth.cgi
-webapi/entry.cgi
 webapp/.env
 webclient/
+weblogin.htm
 website/wp-includes/wlwmanifest.xml
 webvpn/
 wfs

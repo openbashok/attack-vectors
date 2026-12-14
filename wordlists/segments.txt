@@ -41,8 +41,8 @@ public
 .env.staging
 .env.dev
 .env.example
-robots.txt
 mcp
+robots.txt
 laravel
 v1
 .%2e
@@ -185,9 +185,9 @@ apis
 package.json
 package-lock.json
 parameters.yml
+sse
 cache
 shared
-sse
 yarn.lock
 secrets.env
 store
@@ -288,11 +288,11 @@ rest
 fixtures
 .env.live
 .env~
+Bin
+ScreenConnect.ClientSetup.msi
 .env.development.local
 includes
 sh
-Bin
-ScreenConnect.ClientSetup.msi
 css
 build
 .env.jpg
@@ -362,11 +362,11 @@ kyc
 phpmyadmin
 .env.docker
 autodiscover
+login.htm
 sdk
 .env.ci
 Login
 LogonPoint
-login.htm
 logon
 packages
 swagger.json
@@ -483,6 +483,7 @@ wp
 .env.tmp
 GponForm
 assets..
+authLogin.cgi
 common
 diag_Form
 docker-compose.override.yml
@@ -498,7 +499,6 @@ tools
 webpages
 .boto
 .netrc
-authLogin.cgi
 composer.lock
 docker-compose
 index.js
@@ -921,6 +921,7 @@ symfony
 template
 ubuntu
 updates
+webapi
 welcome
 wp-config.php.gz
 www.tar.gz
@@ -1097,7 +1098,6 @@ tfa
 url_2
 url_3
 webadmin
-webapi
 webapps
 webconsole
 webroot
@@ -3104,6 +3104,7 @@ assembly
 assert
 asset
 asset_img
+auth.cgi
 authentication.env
 autoload.php
 automerge.yml
@@ -3405,6 +3406,7 @@ elections
 email.env
 emediamarket-be
 empty-values
+entry.cgi
 env.example.env
 env.local.php
 env.sh

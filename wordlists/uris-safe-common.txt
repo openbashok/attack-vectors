@@ -43,9 +43,9 @@ docker-compose.yaml
 secrets.json
 security.txt
 www/.env
+mcp
 site/.env
 .well-known/security.txt
-mcp
 credentials.json
 core/.env
 test.php
@@ -78,11 +78,11 @@ dev/.env
 crm/.env
 htdocs/.env
 v2/.env
+mcp/
 package-lock.json
 package.json
-v1/.env
-mcp/
 sse
+v1/.env
 yarn.lock
 .env.php
 terraform.tfstate
@@ -103,10 +103,10 @@ developmentserver/metadatauploader
 shop/.env
 settings.json
 _
+api/mcp
 info
 portal/.env
 test/.env
-api/mcp
 app_dev.php/_profiler/phpinfo
 blog/.env
 cms/.env
@@ -275,8 +275,8 @@ manage/account/login
 wp-config.php.save
 admin/index.html
 configuration.php
-.svn/wc.db
 login.htm
+.svn/wc.db
 login.jsp
 sdk
 .env.dev.local
@@ -405,6 +405,7 @@ src/.git/config
 static../.git/config
 .well-known/pki-validation/update
 assets../.git/config
+cgi-bin/authLogin.cgi
 config/aws.json
 config/config.php
 manager/html
@@ -417,7 +418,6 @@ terraform.tfvars
 .ssh/authorized_keys
 .ssh/id_ed25519
 backup/.git/config
-cgi-bin/authLogin.cgi
 composer.lock
 docker-compose.override.yml
 secrets.py
