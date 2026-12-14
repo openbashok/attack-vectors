@@ -44,8 +44,8 @@ secrets.json
 docker-compose.yaml
 www/.env
 security.txt
-site/.env
 .well-known/security.txt
+site/.env
 test.php
 core/.env
 credentials.json
@@ -60,9 +60,9 @@ storage/.env
 env
 api/.git/config
 database.sql
+sitemap.xml
 client/.env
 database.yml
-sitemap.xml
 .env.orig
 backup.sql
 dump.sql
@@ -95,8 +95,8 @@ debug.log
 web.config
 application.properties
 application/.env
-config.env
 developmentserver/metadatauploader
+config.env
 error.log
 sendgrid.env
 staging/.env
@@ -247,8 +247,8 @@ admin/config.php
 +CSCOE+/logon.html
 phpinfo
 favicon.ico/
-.env.development.local
 Bin/ScreenConnect.ClientSetup.msi
+.env.development.local
 remote/login
 wp-config.php.old
 .env.stage

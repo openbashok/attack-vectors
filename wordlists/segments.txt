@@ -30,8 +30,8 @@ phpinfo
 login.asp
 .env.production
 .env.php
-_profiler
 adminformLogout
+_profiler
 login
 config.json
 .aws
@@ -64,8 +64,8 @@ env
 phpinfo.php
 .env.prod
 .env.old
-server
 security.txt
+server
 core
 get
 ip.cypher.rest:443
@@ -192,10 +192,10 @@ secrets.env
 web.config
 cache
 compose
-store
-bot
 developmentserver
 metadatauploader
+store
+bot
 open
 v3
 developer
@@ -291,10 +291,10 @@ rdweb
 .env.development.local
 sh
 includes
-css
-.env.jpg
 Bin
 ScreenConnect.ClientSetup.msi
+css
+.env.jpg
 .env.uat
 build
 id_rsa

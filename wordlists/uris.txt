@@ -58,9 +58,9 @@ config.php.bak
 env
 settings.py
 api/.git/config
+sitemap.xml
 database.sql
 database.yml
-sitemap.xml
 client/.env
 .env.orig
 backup.sql
@@ -94,11 +94,11 @@ web.config
 application.properties
 application/.env
 backup/.env
+developmentserver/metadatauploader
 sendgrid.env
 staging/.env
 .env.local.php
 config.env
-developmentserver/metadatauploader
 error.log
 shop/.env
 settings.json
@@ -249,8 +249,8 @@ admin/config.php
 .aws/config
 phpinfo
 favicon.ico/
-.env.development.local
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+.env.development.local
 wp-config.php.old
 .env.stage
 .env~

@@ -149,8 +149,8 @@ health
 admin
 .env.development.local
 sh
-.env.jpg
 ScreenConnect.ClientSetup.msi
+.env.jpg
 .env.uat
 id_rsa
 sftp.json
