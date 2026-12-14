@@ -1317,6 +1317,7 @@ admin/.env.old
 admin/.env.prod
 admin/.env.save
 admin/.env.test
+admin/public/index.html
 adminer/.env
 alpha/.env
 am_bin/amlogin
@@ -3182,7 +3183,6 @@ admin/logs/error.log
 admin/logs/errors.log
 admin/main/console/config
 admin/master/console/config
-admin/public/index.html
 admin/sendgrid.env
 admin1/.env
 adminapp/.env

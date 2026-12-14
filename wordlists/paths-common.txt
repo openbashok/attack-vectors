@@ -1317,6 +1317,7 @@ admin/.env.old
 admin/.env.prod
 admin/.env.save
 admin/.env.test
+admin/public/index.html
 adminer/.env
 alpha/.env
 am_bin/amlogin
