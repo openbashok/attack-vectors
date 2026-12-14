@@ -173,11 +173,11 @@ RDWeb
 api
 backup.zip
 %00.env
+Dr0v
 config.yml
 login.cgi
 .env.default
 .htpasswd
-Dr0v
 logon.aspx
 settings.php
 .git-credentials

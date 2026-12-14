@@ -262,9 +262,9 @@ version
 .env.template
 index.html
 .env_sample
+Dr0v
 .env.default
 .htpasswd
-Dr0v
 owa/auth/logon.aspx
 .git-credentials
 .ssh/id_rsa
@@ -8125,6 +8125,7 @@ yii.zip
 yoenrmvpo5lqyq
 zabbix/
 zzj7o3d11ltwob
+zzq182.aspx
 ~/api/loginSrp1
 ~login
 ~site.zip
