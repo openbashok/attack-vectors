@@ -803,6 +803,7 @@ pi.php
 pom.xml
 portal/webclient/index.html
 psnlink/.env
+redfish/v1/
 remote
 remote/fgt_lang_lang=/../../../..//////////dev/cmdb/sslvpn_websession
 root/.aws/config
@@ -888,7 +889,6 @@ private.key
 public/.env.local
 public/.env.production
 public/.env.staging
-redfish/v1/
 register/livewire/update
 rest/.env
 runtime-env.js

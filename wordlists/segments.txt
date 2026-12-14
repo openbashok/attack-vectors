@@ -72,9 +72,9 @@ ip.cypher.rest:443
 info
 default
 .env.dist
+config.php
 wp-content
 demo
-config.php
 sendgrid
 staging
 beta
@@ -968,6 +968,7 @@ phpmyadmin3
 phpmyadmin4
 phpmyadmin5
 projbackend
+redfish
 serverless.yaml
 serverless.yml
 setup.php
@@ -1075,7 +1076,6 @@ private.key
 psnlink
 r
 readme.txt
-redfish
 reset
 s3.json
 samples

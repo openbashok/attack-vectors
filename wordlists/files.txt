@@ -159,8 +159,8 @@ wp-config.php.old
 .env.swp
 .npmrc
 HNAP1
-about
 v1
+about
 .env.staging.local
 .env.template
 config.py

@@ -817,6 +817,7 @@ pom.xml
 portal/webclient/index.html
 private.key
 psnlink/.env
+redfish/v1/
 remote
 remote/fgt_lang
 root/.aws/config
@@ -898,7 +899,6 @@ por/login_psw.csp
 public/.env.local
 public/.env.production
 public/.env.staging
-redfish/v1/
 register/livewire/update
 rest/.env
 runtime-env.js
