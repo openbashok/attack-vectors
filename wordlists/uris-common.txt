@@ -271,11 +271,11 @@ remote/login
 .git-credentials
 .ssh/id_rsa
 RDWeb
+login.htm
 manage/account/login
 wp-config.php.save
 admin/index.html
 configuration.php
-login.htm
 .svn/wc.db
 login.jsp
 sdk

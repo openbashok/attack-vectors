@@ -271,11 +271,11 @@ remote/login
 .git-credentials
 .ssh/id_rsa
 RDWeb
+login.htm
 manage/account/login
 wp-config.php.save
 admin/index.html
 configuration.php
-login.htm
 .svn/wc.db
 login.jsp
 sdk
@@ -6240,6 +6240,7 @@ webapi/query.cgi_api=SYNO.API.Info_version=1_method=query_query=SYNO.BEE.AdminCe
 webapp/server/tests/test.env
 webclient
 webjars/swagger-ui/index.html
+weblogin.htm
 webmail/.env
 webmail/logs/errors.log
 webmail/logs/sendmail.log
@@ -8641,7 +8642,6 @@ web/wp-includes/wlwmanifest.xml
 web_2024.zip
 webapp/.env
 webclient/
-weblogin.htm
 webpack.config.js_v=18e6211f8eca67f6
 website/.env_v=18e62111a9652313
 website/wp-includes/wlwmanifest.xml

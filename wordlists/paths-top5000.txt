@@ -270,11 +270,11 @@ owa/auth/logon.aspx
 .ssh/id_rsa
 wp-config.php.save
 RDWeb
+login.htm
 manage/account/login
 .svn/wc.db
 admin/index.html
 configuration.php
-login.htm
 .env.swp
 login.jsp
 sdk

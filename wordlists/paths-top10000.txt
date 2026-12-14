@@ -270,11 +270,11 @@ owa/auth/logon.aspx
 .ssh/id_rsa
 wp-config.php.save
 RDWeb
+login.htm
 manage/account/login
 .svn/wc.db
 admin/index.html
 configuration.php
-login.htm
 .env.swp
 login.jsp
 sdk
@@ -6181,6 +6181,7 @@ webapi/query.cgi
 webapp/server/tests/test.env
 webclient
 webjars/swagger-ui/index.html
+weblogin.htm
 webmail/.env
 webmail/logs/errors.log
 webmail/logs/sendmail.log
@@ -8032,7 +8033,6 @@ web/wp-includes/wlwmanifest.xml
 web_2024.zip
 webapp/.env
 webclient/
-weblogin.htm
 website/wp-includes/wlwmanifest.xml
 webvpn/
 wfs

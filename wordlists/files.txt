@@ -15,8 +15,8 @@ config.json
 .env.staging
 .env.dev
 .env.example
-mcp
 robots.txt
+mcp
 login
 credentials
 secrets.yaml
@@ -186,8 +186,8 @@ wc.db
 welcome.cgi
 wp-config.php.save
 .EnV
-.env.docker
 login.htm
+.env.docker
 .env.ci
 sdk
 swagger.json
@@ -2422,6 +2422,7 @@ web.env
 web.log
 webServers.xml
 webhook_secret.env
+weblogin.htm
 webpack.js
 webpack.mix.js
 webservers.xml

@@ -3,8 +3,8 @@
 config
 api
 phpunit
-.git
 admin
+.git
 favicon.ico
 src
 boaform
@@ -41,8 +41,8 @@ public
 .env.staging
 .env.dev
 .env.example
-mcp
 robots.txt
+mcp
 laravel
 v1
 .%2e
@@ -359,10 +359,10 @@ welcome.cgi
 wp-config.php.save
 .EnV
 kyc
+login.htm
 phpmyadmin
 .env.docker
 autodiscover
-login.htm
 sdk
 .env.ci
 Login
@@ -4255,6 +4255,7 @@ web.public
 webServers.xml
 webhook_secret.env
 webjars
+weblogin.htm
 webmozart
 webpack.js
 webpack.mix.js
