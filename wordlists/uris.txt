@@ -13,8 +13,8 @@ app/.env
 .env.save
 .aws/credentials
 .env.old
-api/.env
 phpinfo.php
+api/.env
 .env.prod
 config.json
 .env.dev
@@ -100,8 +100,8 @@ staging/.env
 .env.local.php
 config.env
 error.log
-shop/.env
 *
+shop/.env
 settings.json
 api/mcp
 info
@@ -248,8 +248,8 @@ admin/config.php
 +CSCOE+/logon.html
 .aws/config
 phpinfo
-favicon.ico/
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+favicon.ico/
 .env.development.local
 wp-config.php.old
 .env.stage
@@ -7017,6 +7017,7 @@ api/statuses
 api/swagger
 api/swagger.json
 api/swagger.json?v=18e6211cb92db843
+api/tokens
 api/user
 api/v0/run_sql?id=probe&sql=SELECT+1
 api/v1/auth/status
@@ -7598,6 +7599,7 @@ graphql-playground
 graphql/console
 graphql?query=%7B__schema%7BqueryType%7Bname%7D%7D%7D
 groq/.env?v=18e62112720df3c9
+guacamole/api/tokens
 hall/api/hyper.Index/config
 haloocom_connect4/astguiclient.php
 helm.zip
@@ -7818,6 +7820,7 @@ logs/debug.log?v=18e6211e31aba6c5
 logs/env
 logs/error.log?v=18e6211e32cb5d44
 logs/laravel.log?v=18e6211e2ff04ac6
+look/app/libsshd.so
 lshw?osVer=a&osCode=b&osKernel=c&agentVersion=e&serial=f
 m0m1oxxbpc9dul
 mPlayer

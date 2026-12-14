@@ -21,8 +21,8 @@ mcp
 credentials
 .env.save
 secrets.yaml
-config.env
 phpinfo.php
+config.env
 test
 .env.prod
 .env.old
@@ -2366,6 +2366,7 @@ testxx.php
 time.php
 tmp.env
 token.env
+tokens
 touchlist_sync.cgi
 tox.ini
 trace_route

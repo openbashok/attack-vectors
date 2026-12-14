@@ -14,8 +14,8 @@ app/.env
 .env.save
 .aws/credentials
 .env.old
-api/.env
 phpinfo.php
+api/.env
 .env.prod
 config.json
 .env.dev
@@ -101,10 +101,10 @@ error.log
 sendgrid.env
 staging/.env
 .env.local.php
+*
 debug/default/view
 settings.json
 shop/.env
-*
 portal/.env
 test/.env
 ../.env
@@ -246,8 +246,8 @@ aab8
 admin/config.php
 +CSCOE+/logon.html
 phpinfo
-favicon.ico/
 Bin/ScreenConnect.ClientSetup.msi
+favicon.ico/
 .env.development.local
 remote/login
 wp-config.php.old

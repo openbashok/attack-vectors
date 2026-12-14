@@ -13,8 +13,8 @@ app/.env
 .env.save
 .aws/credentials
 .env.old
-api/.env
 phpinfo.php
+api/.env
 .env.prod
 config.json
 .env.dev
@@ -100,8 +100,8 @@ staging/.env
 .env.local.php
 config.env
 error.log
-shop/.env
 *
+shop/.env
 settings.json
 api/mcp
 info
@@ -248,8 +248,8 @@ admin/config.php
 +CSCOE+/logon.html
 .aws/config
 phpinfo
-favicon.ico/
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+favicon.ico/
 .env.development.local
 wp-config.php.old
 .env.stage
