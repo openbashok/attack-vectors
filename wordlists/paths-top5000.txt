@@ -345,6 +345,7 @@ configuration/.env
 www.zip
 .env.test.local
 app/.env.local
+dana-na/auth/url_default/welcome.cgi
 docker-compose.prod.yml
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 hello.world
@@ -412,7 +413,6 @@ api/.env.local
 backup/.git/config
 composer.lock
 config/config.php
-dana-na/auth/url_default/welcome.cgi
 secrets.py
 server-status
 terraform.tfstate.backup
@@ -437,6 +437,7 @@ wp-content/.env
 .env.yml
 .netrc
 deploy/.env
+global-protect/login.esp
 instance/config.py
 service-account.json
 web/
@@ -460,7 +461,6 @@ abc6
 abc8
 actuator/configprops
 compose/.env
-global-protect/login.esp
 owa/auth/x.js
 register
 xmlrpc.php
@@ -597,6 +597,7 @@ wp-content/uploads/
 _profiler
 admin/login
 ansible.cfg
+auth/login
 backend/.git/config
 config
 db.sql.gz
@@ -639,7 +640,6 @@ api/metrics/run
 app-ads.txt
 app/config.php
 application.properties.bak
-auth/login
 cgi-bin/home.tcl
 cgi-bin/welcome
 cgi-mod/index.cgi
@@ -1040,6 +1040,7 @@ s3cmd.ini
 settings.xml
 sites/.env
 src/config.js
+ssl-vpn/prelogin.esp
 ssl.key
 stag/.env
 storage/.env.local
@@ -1154,6 +1155,7 @@ gcloud-credentials.json
 gcp-key.json
 git/.env
 gitlab-ci.yml
+global-protect/prelogin.esp
 go
 gunicorn.conf.py
 id_ed25519
@@ -1470,6 +1472,7 @@ ftp/.env
 ftpmaster/.env
 gcp/.env
 gemini.env
+globalprotect/login.esp
 graphql/.env
 grems-frontend/.env
 hasura/.env
@@ -1610,7 +1613,6 @@ src/environments/environment.production.ts
 src/environments/environment.ts
 src/gameprovider-service/.env
 ssi.cgi/Login.htm
-ssl-vpn/prelogin.esp
 staging/.env.local
 staging/.env.production
 staging/.env.staging
@@ -1975,7 +1977,6 @@ gcp.json
 gemini.config
 gemini.json
 gitlab-ci/.env
-global-protect/prelogin.esp
 global.asa
 go.mod
 goform/setUsbUnload
@@ -4600,7 +4601,6 @@ github-connect/.env
 github/.env
 glimpse.axd
 global.asax
-globalprotect/login.esp
 glpi/status.php
 glpi2/status.php
 go.sum

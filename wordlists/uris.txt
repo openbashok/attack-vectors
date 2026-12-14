@@ -347,6 +347,7 @@ configuration/.env
 .env.test.local
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 conf/.env
+dana-na/auth/url_default/welcome.cgi
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
@@ -415,7 +416,6 @@ terraform.tfvars
 backup/.git/config
 composer.lock
 config/config.php
-dana-na/auth/url_default/welcome.cgi
 docker-compose.override.yml
 secrets.py
 .ssh/id_ed25519
@@ -441,6 +441,7 @@ v1
 .env.yml
 config/aws.yml
 config/credentials.yml.enc
+global-protect/login.esp
 instance/config.py
 web/
 wp-content/.env
@@ -465,7 +466,6 @@ abc6
 abc8
 compose/.env
 config.php.old
-global-protect/login.esp
 owa/auth/x.js
 register
 vendor/.env
@@ -595,6 +595,7 @@ wp-content/uploads/
 admin/login
 ansible.cfg
 appsettings.Production.json
+auth/login
 backend/.git/config
 config
 env/.env
@@ -636,7 +637,6 @@ api/metrics/run
 app-ads.txt
 app/config.php
 application-prod.properties
-auth/login
 cgi-bin/home.tcl
 cgi-bin/welcome
 cgi-mod/index.cgi
@@ -1198,6 +1198,7 @@ secret/config.json
 secrets/config.json
 service-account-credentials.json
 service_account.json
+ssl-vpn/prelogin.esp
 stub_status
 symfony/.env
 template/.env
@@ -1449,6 +1450,8 @@ ftp/.env
 ftpmaster/.env
 gcp/.env
 gemini.env
+global-protect/prelogin.esp
+globalprotect/login.esp
 graphql/.env
 grems-frontend/.env
 hasura/.env
@@ -2205,7 +2208,6 @@ src/__tests__/__fixtures__/typeScriptProject/.env
 src/__tests__/__fixtures__/typeScriptVisualizeProject/.env
 src/config.json
 srv/app/.env
-ssl-vpn/prelogin.esp
 ssl/.env
 stackato-pkg/.env
 start.aspx
@@ -4639,9 +4641,7 @@ git/xipada/.env
 github-connect/.env
 github/.env
 glimpse.axd
-global-protect/prelogin.esp
 global.asax
-globalprotect/login.esp
 glpi/status.php
 glpi2/status.php
 go.sum
@@ -7829,6 +7829,7 @@ nms_probe_360660.aspx
 nms_probe_438288.aspx
 nms_probe_450625.aspx
 nms_probe_451222.aspx
+nms_probe_553235.aspx
 nms_probe_612776.aspx
 nms_probe_684667.aspx
 nms_probe_750139.aspx
