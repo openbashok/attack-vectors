@@ -62,8 +62,8 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
-site.zip
 web
+site.zip
 config.php.bak
 dump.sql
 backup.sql
@@ -85,9 +85,9 @@ web.config
 metadatauploader
 google-services.json
 open
+*
 mysql.sql
 server.js
-*
 env.json
 env-config.js
 login.html
@@ -142,9 +142,9 @@ login.jsp
 aab8
 version
 logon.html
+health
 update
 .env.live
-health
 .env~
 admin
 .env.development.local
@@ -167,6 +167,7 @@ config.py
 .env.config
 .env.preprod
 .env_sample
+RDWeb
 api
 database.php
 backup.zip
@@ -186,7 +187,6 @@ wp-config.php.save
 .EnV
 .git-credentials
 .env.ci
-RDWeb
 login.htm
 sdk
 swagger.json
@@ -242,11 +242,13 @@ microsoft.exchange.ediscovery.exporttool.application
 register
 test.hello
 wp-config.bak
+Pages
 aab9
 application.ini
 autodiscover.json
 downloads
 login.esp
+rdweb
 .env.qa
 status
 .env-sample
@@ -309,7 +311,6 @@ xmlrpc.php
 .env_backup
 .environment
 .remote-sync.json
-Pages
 abc7
 app.json
 client
@@ -321,7 +322,6 @@ favicon.png
 leaf
 models
 nc_gina_ver.txt
-rdweb
 uploads
 .dockerenv
 .env.bak~
@@ -372,11 +372,13 @@ db.sqlite
 db.sqlite3
 environ
 exchange.asmx
+hetong.js
 login.aspx
 redirect.php
 wp-config.php.swp
 Dockerfile
 application_default_credentials.json
+check.js
 ci.yml
 config.inc.php.bak
 config.php.save
@@ -385,7 +387,6 @@ deployment.yaml
 fw
 gcp-credentials.json
 heapdump
-hetong.js
 human.aspx
 i.php
 index.jsp
@@ -403,7 +404,6 @@ wso
 .env_example
 .yarnrc.yml
 appsettings.Production.json
-check.js
 firebase-adminsdk.json
 setup.cgi
 users
