@@ -21,12 +21,12 @@ webLanguage
 web
 phpinfo
 .env.production
-.env.php
 login.asp
+.env.php
 _profiler
+adminformLogout
 config.json
 login
-adminformLogout
 .aws
 .env.bak
 logs
@@ -151,8 +151,8 @@ test.php
 .env.testing
 terraform.tfstate
 bin
-local
 geoserver
+local
 htdocs
 site.zip
 config.php.bak
@@ -265,10 +265,10 @@ wp-config.php.bak
 database
 health
 owa
-remote
-configs
 login.jsp
+remote
 version
+configs
 .env:80
 update
 aab8
@@ -342,9 +342,9 @@ wc.db
 wp-config.php.save
 .EnV
 .git-credentials
+phpmyadmin
 production
 autodiscover
-phpmyadmin
 .env.ci
 Login
 LogonPoint
@@ -369,13 +369,13 @@ wp-config.php~
 .idea
 kyc
 mysql
+openapi.json
 %252eenv
 .env.1
 .env.docker
 .s3cfg
 aws.json
 index
-openapi.json
 routes
 themes
 .config
@@ -394,6 +394,7 @@ V2
 app.php
 backup.tar.gz
 configuration
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .circleci
 .eNv
 .env.secret
@@ -403,7 +404,6 @@ authorized_keys
 config.yaml
 downloads
 include
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 workspace
 yii
 cron
@@ -701,6 +701,7 @@ rdx_en.json.gz
 refs
 run
 secret
+sitecore
 sqlite.db
 sqlite3.db
 wp-config.txt
@@ -722,7 +723,7 @@ helper
 myadmin
 por
 reports
-sitecore
+setup.cgi
 sslvpn
 telescope
 templates
@@ -738,6 +739,7 @@ administration
 ansible.cfg
 awstats.pl
 b
+cgi
 classes
 com
 config.production.json
@@ -760,10 +762,10 @@ rails
 runtime-env.js
 schema.prisma
 script
-setup.cgi
 showLogin.cc
 sslvpn_logon.shtml
 swagger-ui.html
+weblogin.cgi
 wp-1ogin_bak
 wp-config.php.txt
 wpconfig_bak
@@ -778,7 +780,6 @@ xml
 Default.aspx
 airflow.cfg
 application-prod.properties
-cgi
 challenge
 contact
 develop
@@ -794,7 +795,6 @@ releases
 route
 storage.yml
 ui
-weblogin.cgi
 wp-config.php.dist
 ....
 .azure
@@ -835,6 +835,7 @@ fedex
 front
 gradle.properties
 hc
+home.tcl
 icons
 infra
 kcfinder
@@ -890,7 +891,6 @@ functions
 git
 heads
 helpdesk
-home.tcl
 horizon
 i18n
 iam
@@ -1784,6 +1784,7 @@ testfiles
 theme
 thumb
 thumbs
+tmui
 token
 token.json
 token_info.json
@@ -2837,6 +2838,7 @@ FE
 FRONT
 FRONTEND
 Gemfile
+GetAuthMethods
 GetPhpInfo.php
 Glimpse.axd
 Gruntfile.coffee
@@ -4039,7 +4041,6 @@ tj
 tmp.env
 tmp;rm$%7BIFS%7D-rf$%7BIFS%7Dwget.sh;wget$%7BIFS%7Dhttp:
 tmp;rm_DEFANGED%20wget.sh;wget%20http:
-tmui
 token.env
 tool
 topbrand
@@ -4102,6 +4103,7 @@ vbseo_sm_vba.php
 vbseo_sm_vba_links.php
 vc-rest
 vcs
+vdesk
 vendor.app.js
 vendor.js
 vendor.js.map

@@ -7,8 +7,8 @@ index.php
 webLanguage
 .env.production
 phpinfo
-.env.php
 login.asp
+.env.php
 config.json
 .env.bak
 .env.staging
@@ -62,8 +62,8 @@ database.sql
 test.php
 .env.testing
 terraform.tfstate
-site.zip
 web
+site.zip
 config.php.bak
 dump.sql
 backup.sql
@@ -166,8 +166,8 @@ about
 config.py
 .env.preprod
 .env_sample
-database.php
 api
+database.php
 backup.zip
 %00.env
 config.yml
@@ -195,6 +195,7 @@ sdk
 .htaccess
 .travis.yml
 wp-config.php~
+openapi.json
 ws
 %252eenv
 .env.1
@@ -204,7 +205,6 @@ auth
 aws.json
 files
 index
-openapi.json
 api.ipinfo.io:443
 icanhazip.com:443
 master.key
@@ -213,13 +213,13 @@ RDWeb
 app.php
 backup.tar.gz
 cloud
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .eNv
 .env.secret
 .env.test.local
 app.js
 authorized_keys
 config.yaml
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 moon
 pub
 routes.ini
@@ -331,6 +331,7 @@ auth.html
 credentials.py
 database.sqlite
 deploy.yml
+phpmyadmin
 wp-config.old
 .env-example
 .env.save~
@@ -352,7 +353,6 @@ manifest
 pentest_proof_6c9f30.php
 php.php
 php_info.php
-phpmyadmin
 raw
 redlion
 socket.io
@@ -403,6 +403,7 @@ wso
 appsettings.Production.json
 check.js
 firebase-adminsdk.json
+setup.cgi
 users
 wlwmanifest.xml
 wp-admin
@@ -425,10 +426,10 @@ private.pem
 production.sqlite
 runtime-env.js
 schema.prisma
-setup.cgi
 showLogin.cc
 sslvpn_logon.shtml
 swagger-ui.html
+weblogin.cgi
 wp-1ogin_bak
 wp-config.php.txt
 wpconfig_bak
@@ -446,7 +447,6 @@ main
 openai.json
 portal
 storage.yml
-weblogin.cgi
 wp-config.php.dist
 .env.aws
 .env1
@@ -469,6 +469,7 @@ deployment-config.json
 dump.sql.gz
 env.env
 gradle.properties
+home.tcl
 leafmailer2.8
 local.settings.json
 login.action
@@ -511,7 +512,6 @@ db.zip
 docs
 favicon
 forgot-password
-home.tcl
 index.do
 index.htm
 install.php
@@ -1762,6 +1762,7 @@ Cargo.toml
 Configuration
 EnableMediaReplace.log
 Gemfile
+GetAuthMethods
 GetPhpInfo.php
 Glimpse.axd
 Gruntfile.coffee
@@ -2386,6 +2387,7 @@ vault.json
 vbseo_sm_vba.php
 vbseo_sm_vba_links.php
 vcs
+vdesk
 vendor
 vendor.app.js
 vendor.js
