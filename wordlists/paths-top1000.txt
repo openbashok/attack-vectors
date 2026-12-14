@@ -503,6 +503,7 @@ credentials.py
 current/.env
 druid/index.html
 php/.env
+portal/redlion
 v2/_catalog
 var/www/.env
 wp-config.old
@@ -523,7 +524,6 @@ hudson
 logon/LogonPoint/index.html
 logon/LogonPoint/tmindex.html
 php_info.php
-portal/redlion
 protected/.env
 raw
 socket.io/
@@ -587,6 +587,7 @@ app/etc/env.php
 appsettings.Production.json
 auth
 auth.json
+auth/login
 database.php
 firebase-adminsdk.json
 gcp-credentials.json
@@ -594,12 +595,12 @@ graphql
 mail/.env
 mailer/.env
 setup.cgi
+sslvpn_logon.shtml
 wp-content/uploads/
 .env.gz
 _profiler
 admin/login
 ansible.cfg
-auth/login
 backend/.git/config
 config
 db.sql.gz
@@ -607,7 +608,6 @@ health/liveliness
 infophp.php
 root/.aws/credentials
 showLogin.cc
-sslvpn_logon.shtml
 status
 webui
 wp-config.php.txt

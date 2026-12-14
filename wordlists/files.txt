@@ -337,6 +337,7 @@ credentials.py
 database.sqlite
 deploy.yml
 phpmyadmin
+redlion
 wp-config.old
 .env.save~
 .env.zip
@@ -356,7 +357,6 @@ pentest_proof_6c9f30.php
 php.php
 php_info.php
 raw
-redlion
 socket.io
 sslvpn-portal
 tmindex.html
@@ -406,6 +406,7 @@ wso
 appsettings.Production.json
 firebase-adminsdk.json
 setup.cgi
+sslvpn_logon.shtml
 users
 wlwmanifest.xml
 wp-admin
@@ -429,7 +430,6 @@ production.sqlite
 runtime-env.js
 schema.prisma
 showLogin.cc
-sslvpn_logon.shtml
 swagger-ui.html
 weblogin.cgi
 wp-1ogin_bak

@@ -506,6 +506,7 @@ current/.env
 druid/index.html
 frontend/.env.local
 php/.env
+portal/redlion
 v2/_catalog
 var/www/.env
 wp-config.old
@@ -525,7 +526,6 @@ hudson
 logon/LogonPoint/index.html
 logon/LogonPoint/tmindex.html
 php_info.php
-portal/redlion
 protected/.env
 raw
 socket.io/?EIO=4&transport=websocket
@@ -587,17 +587,18 @@ actuator/heapdump
 app/etc/env.php
 application-prod.yml
 auth.json
+auth/login
 credentials.yml
 cron/.env
 database.php
 firebase-adminsdk.json
+sslvpn_logon.shtml
 wp-config.txt
 wp-content/uploads/
 .env.gz
 admin/login
 ansible.cfg
 appsettings.Production.json
-auth/login
 backend/.git/config
 config
 env/.env
@@ -610,7 +611,6 @@ mail/.env
 mailer/.env
 root/.aws/credentials
 showLogin.cc
-sslvpn_logon.shtml
 status
 webui
 .env.local.backup
