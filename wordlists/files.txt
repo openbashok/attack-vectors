@@ -2033,6 +2033,7 @@ google-ai.yml
 gql
 graph_realtime.php
 group_vars
+gui_config.js
 haproxy.cfg
 heads
 healthz

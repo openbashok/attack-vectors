@@ -101,11 +101,11 @@ staging/.env
 .env.local.php
 config.env
 error.log
+login
 shop/.env
 geoserver/web/
 settings.json
 info
-login
 portal/.env
 test/.env
 app_dev.php/_profiler/phpinfo
@@ -4610,6 +4610,7 @@ greenshaded/.env
 grems-api/.env
 group_vars/
 gst_system/.env
+gui_config.js
 handlers/.env
 happyaxis.jsp
 haproxy.cfg

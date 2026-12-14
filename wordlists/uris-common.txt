@@ -101,11 +101,11 @@ staging/.env
 .env.local.php
 config.env
 error.log
+login
 shop/.env
 geoserver/web/
 settings.json
 info
-login
 portal/.env
 test/.env
 app_dev.php/_profiler/phpinfo

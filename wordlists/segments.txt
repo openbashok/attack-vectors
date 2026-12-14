@@ -4,8 +4,8 @@ phpunit
 api
 .git
 favicon.ico
-src
 admin
+src
 eval-stdin.php
 PHP
 Util
@@ -26,8 +26,8 @@ _profiler
 config.json
 login.asp
 login
-.aws
 adminformLogout
+.aws
 .env.bak
 logs
 public
@@ -3391,6 +3391,7 @@ greenshaded
 grems-api
 gst_system
 gui
+gui_config.js
 handlers
 haproxy.cfg
 healthz

@@ -99,11 +99,11 @@ application/.env
 api/mcp
 config.env
 error.log
+login
 sendgrid.env
 staging/.env
 .env.local.php
 debug/default/view
-login
 settings.json
 shop/.env
 geoserver/web/
@@ -4570,6 +4570,7 @@ greenshaded/.env
 grems-api/.env
 group_vars/
 gst_system/.env
+gui_config.js
 handlers/.env
 happyaxis.jsp
 haproxy.cfg
@@ -4996,4 +4997,3 @@ node_modules/.npmignore
 node_modules/.package-lock.json
 node_modules/.yarn-integrity
 node_modules/auth.json
-nodeapi/.env
