@@ -257,9 +257,9 @@ Bin/ScreenConnect.ClientSetup.msi
 login.html
 .env.live
 config.php
+version
 .env.staging.local
 .env.template
-version
 index.html
 .env_sample
 .env.default
@@ -292,12 +292,12 @@ wp-config.php~
 config/database.yml
 .env.config
 actuator/env
+api/
 build/.env
 config/database.php
 .env.ci
 .env.preprod
 HNAP1
-api/
 app/.git/config
 docker/.env
 files/
@@ -325,6 +325,7 @@ backup.zip
 config.inc.php
 containers/json
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+openapi.json
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 pub/
@@ -335,7 +336,6 @@ cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%
 dqgqoeCXckuwPtxov
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-openapi.json
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.1
@@ -460,6 +460,7 @@ abc6
 abc8
 actuator/configprops
 compose/.env
+global-protect/login.esp
 owa/auth/x.js
 register
 xmlrpc.php
@@ -479,6 +480,7 @@ ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
 sftp.json
+shell
 solr/admin/cores
 solr/admin/info/system
 src/.env.local
@@ -497,9 +499,7 @@ config.yml
 credentials.py
 current/.env
 druid/index.html
-global-protect/login.esp
 php/.env
-shell
 var/www/.env
 webpages/login.html
 wp-config.old
@@ -638,6 +638,7 @@ api/metrics/run
 app-ads.txt
 app/config.php
 application.properties.bak
+auth/login
 cgi-bin/welcome
 cgi-mod/index.cgi
 configuration.php.bak
@@ -656,6 +657,7 @@ laravel/core/.env
 new/.env.local
 new/.env.staging
 panel/.env
+phpmyadmin/
 rest/applinks/1.0/manifest
 sonicui/7/login/
 tools/.env
@@ -681,6 +683,7 @@ backup.bak
 backup.tgz
 bitbucket-pipelines.yml
 build.gradle
+cgi-bin/home.tcl
 cgi-bin/luci/;stok=/locale
 compose.yml
 config/mail.php
@@ -700,13 +703,13 @@ index.htm
 install.php
 login.php
 parameters.yml
-phpmyadmin/
 rdweb
 redmine/.env
 serverless.yaml
 serverless.yml
 setup.php
 site.sql
+sitecore/login
 sitemaps/.env
 sslvpn/Login/Login
 sslvpnLogin.html
@@ -717,6 +720,7 @@ telescope
 tests/.env
 users/sign_in
 web/.git/config
+weblogin.cgi
 wp-blog-header.php
 wp-config.php.zip
 wp-content/
@@ -762,7 +766,6 @@ application.yaml
 appsettings.Development.json
 auth/admin
 auth/admin/master/console/
-auth/login
 authorization.do
 awstats/.env
 backend/.env.production
@@ -770,7 +773,6 @@ backup.sql.gz
 backup.tar
 blogs/.env
 bootstrap/.env
-cgi-bin/home.tcl
 client
 config/config.js
 config/db.php
@@ -820,7 +822,6 @@ root/.env
 scripts/.env
 secure/Dashboard.jspa
 sellers.json
-sitecore/login
 solr/
 sources/.env
 var/www/html/.env
@@ -829,7 +830,6 @@ web/login
 webapps/login
 webclient/Login.xhtml
 webconsole
-weblogin.cgi
 website/.env
 webui/
 wp-content/uploads/pentest_proof_6c9f30.php
@@ -1610,6 +1610,7 @@ src/environments/environment.production.ts
 src/environments/environment.ts
 src/gameprovider-service/.env
 ssi.cgi/Login.htm
+ssl-vpn/prelogin.esp
 staging/.env.local
 staging/.env.production
 staging/.env.staging
@@ -1973,6 +1974,7 @@ gcp.json
 gemini.config
 gemini.json
 gitlab-ci/.env
+global-protect/prelogin.esp
 global.asa
 go.mod
 goform/setUsbUnload
@@ -4596,6 +4598,7 @@ github-connect/.env
 github/.env
 glimpse.axd
 global.asax
+globalprotect/login.esp
 glpi/status.php
 glpi2/status.php
 go.sum
@@ -5604,7 +5607,6 @@ srv6_controller/controller/.env
 srv6_controller/examples/.env
 srv6_controller/node-manager/.env
 ssc.env
-ssl-vpn/prelogin.esp
 ssl.txt
 ssl/localhost.key
 ssl/private/.env
@@ -7054,7 +7056,6 @@ ghost/api/admin/
 ghost/signin
 gitlab/.env
 global-protect/getconfig.esp
-global-protect/prelogin.esp
 global/.env
 globals.php
 goautodial-agent/astguiclient.php

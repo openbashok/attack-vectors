@@ -267,8 +267,8 @@ health
 owa
 remote
 configs
-.env:80
 version
+.env:80
 login.jsp
 update
 aab8
@@ -344,11 +344,11 @@ wp-config.php.save
 .git-credentials
 production
 autodiscover
+phpmyadmin
 .env.ci
 Login
 LogonPoint
 logon
-phpmyadmin
 .env.dev.local
 login.htm
 sdk
@@ -375,6 +375,7 @@ mysql
 .s3cfg
 aws.json
 index
+openapi.json
 routes
 themes
 .config
@@ -388,7 +389,6 @@ evox
 icanhazip.com:443
 mail
 master.key
-openapi.json
 .%65%6e%76
 V2
 app.php
@@ -473,16 +473,17 @@ live
 media..
 qa
 service-account.json
+shell
 .boto
 composer.lock
 docker-compose
+global-protect
 index.js
 mailer
 openai
 properties
 secrets.py
 server-status
-shell
 terraform.tfstate.backup
 url_default
 vue-heroes
@@ -499,6 +500,7 @@ env.js
 instance
 libraries
 list
+login.esp
 main.js
 market
 session
@@ -539,7 +541,6 @@ wordpress
 abc6
 abc8
 all
-global-protect
 management
 pma
 redmine
@@ -565,7 +566,6 @@ favicon.png
 function
 leaf
 lms
-login.esp
 mailchimp
 nc
 nc_gina_ver.txt
@@ -722,6 +722,7 @@ helper
 myadmin
 por
 reports
+sitecore
 sslvpn
 telescope
 templates
@@ -761,7 +762,6 @@ schema.prisma
 script
 setup.cgi
 showLogin.cc
-sitecore
 sslvpn_logon.shtml
 swagger-ui.html
 wp-1ogin_bak
@@ -793,6 +793,7 @@ releases
 route
 storage.yml
 ui
+weblogin.cgi
 wp-config.php.dist
 ....
 .azure
@@ -855,7 +856,6 @@ symfony
 template
 ubuntu
 updates
-weblogin.cgi
 welcome
 wp-config.php.gz
 www.tar.gz
@@ -890,6 +890,7 @@ functions
 git
 heads
 helpdesk
+home.tcl
 horizon
 i18n
 iam
@@ -990,7 +991,6 @@ fpui
 front-end
 ftp-sync.json
 gists
-home.tcl
 identity
 jenkins
 jira
@@ -1093,6 +1093,7 @@ opt
 p
 paypal.env
 phpversion.php
+prelogin.esp
 readme.html
 settings.local.json
 signin
@@ -1274,6 +1275,7 @@ sphere1.png
 sqladmin
 sqlmanager
 srv6_controller
+ssl-vpn
 ssl.key
 status.cgi
 status.php
@@ -1769,7 +1771,6 @@ sms.py
 speed.cloudflare.com:443
 sqlnet.log
 ssi.cgi
-ssl-vpn
 staging2
 start
 statement
@@ -2109,7 +2110,6 @@ playground
 plugin
 pmahomme
 portable-phpmyadmin
-prelogin.esp
 prestashop
 processor
 prod-env
@@ -3396,6 +3396,7 @@ github
 github-connect
 glimpse.axd
 global.asax
+globalprotect
 glpi
 glpi2
 go.sum

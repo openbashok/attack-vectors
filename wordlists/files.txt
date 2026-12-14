@@ -139,8 +139,8 @@ twilio.env
 wp-config.php.bak
 login.jsp
 aab8
-.env.sample
 version
+.env.sample
 logon.html
 update
 .env.live
@@ -167,9 +167,9 @@ config.py
 .env.preprod
 .env_sample
 database.php
+api
 backup.zip
 %00.env
-api
 config.yml
 .env.config
 .env.default
@@ -204,10 +204,10 @@ auth
 aws.json
 files
 index
+openapi.json
 api.ipinfo.io:443
 icanhazip.com:443
 master.key
-openapi.json
 .%65%6e%76
 RDWeb
 app.php
@@ -270,6 +270,7 @@ bala
 credentials.yml.enc
 env.js
 graphql
+login.esp
 shell20211028
 wso112233
 .env.yml
@@ -291,11 +292,11 @@ env.php
 environment.rb
 login.php
 mcp.json
+shell
 webui
 abc6
 abc8
 settings
-shell
 system
 x.js
 xmlrpc.php
@@ -315,7 +316,6 @@ ecosystem.config.js
 errors.log
 favicon.png
 leaf
-login.esp
 models
 nc_gina_ver.txt
 uploads
@@ -352,6 +352,7 @@ manifest
 pentest_proof_6c9f30.php
 php.php
 php_info.php
+phpmyadmin
 raw
 redlion
 socket.io
@@ -370,7 +371,6 @@ db.sqlite3
 environ
 exchange.asmx
 login.aspx
-phpmyadmin
 redirect.php
 wp-config.php.swp
 Dockerfile
@@ -446,6 +446,7 @@ main
 openai.json
 portal
 storage.yml
+weblogin.cgi
 wp-config.php.dist
 .env.aws
 .env1
@@ -481,7 +482,6 @@ sphinx.conf
 telescope
 updates
 versions
-weblogin.cgi
 welcome
 wp-config.php.gz
 www.tar.gz
@@ -511,6 +511,7 @@ db.zip
 docs
 favicon
 forgot-password
+home.tcl
 index.do
 index.htm
 install.php
@@ -568,7 +569,6 @@ env.prod.js
 env.production.js
 fgt_lang
 ftp-sync.json
-home.tcl
 images
 lang
 mailer.env
@@ -640,6 +640,7 @@ onboarding
 openapi.yaml
 paypal.env
 phpversion.php
+prelogin.esp
 readme.html
 routes
 settings.local.json
@@ -1188,7 +1189,6 @@ opencode.json
 ows
 parameters.php
 phpinfo.php.bak
-prelogin.esp
 proxy
 public_html.zip
 pyproject.toml
