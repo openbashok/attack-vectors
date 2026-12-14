@@ -62,11 +62,11 @@ api/.git/config
 database.sql
 client/.env
 database.yml
+sitemap.xml
 .env.orig
 backup.sql
 dump.sql
 site.zip
-sitemap.xml
 .svn/entries
 application.yml
 appsettings.json
@@ -77,13 +77,13 @@ dev/.env
 settings/.env
 .env.json
 .kube/config
+login
 mcp/
 sse
 htdocs/.env
 package.json
 v1/.env
 v2/.env
-login
 package-lock.json
 yarn.lock
 .env.php
@@ -248,10 +248,10 @@ admin/config.php
 phpinfo
 favicon.ico/
 .env.development.local
+Bin/ScreenConnect.ClientSetup.msi
 remote/login
 wp-config.php.old
 .env.stage
-Bin/ScreenConnect.ClientSetup.msi
 .env~
 .npmrc
 login.html
@@ -508,6 +508,7 @@ wp-config.old
 .ssh/id_dsa
 ReportServer
 _layouts/15/error.aspx
+admin/
 adminer.php
 app.js
 app.json
@@ -533,7 +534,6 @@ wsman
 .env_dev
 .env_prod
 .ssh/config
-admin/
 audio/.env
 autodiscover/autodiscover.xml
 development/.env

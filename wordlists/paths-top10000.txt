@@ -62,11 +62,11 @@ api/.git/config
 database.sql
 client/.env
 database.yml
+sitemap.xml
 .env.orig
 backup.sql
 dump.sql
 site.zip
-sitemap.xml
 .svn/entries
 application.yml
 appsettings.json
@@ -77,13 +77,13 @@ dev/.env
 settings/.env
 .env.json
 .kube/config
+login
 mcp/
 sse
 htdocs/.env
 package.json
 v1/.env
 v2/.env
-login
 package-lock.json
 yarn.lock
 .env.php
@@ -248,10 +248,10 @@ admin/config.php
 phpinfo
 favicon.ico/
 .env.development.local
+Bin/ScreenConnect.ClientSetup.msi
 remote/login
 wp-config.php.old
 .env.stage
-Bin/ScreenConnect.ClientSetup.msi
 .env~
 .npmrc
 login.html
@@ -508,6 +508,7 @@ wp-config.old
 .ssh/id_dsa
 ReportServer
 _layouts/15/error.aspx
+admin/
 adminer.php
 app.js
 app.json
@@ -533,7 +534,6 @@ wsman
 .env_dev
 .env_prod
 .ssh/config
-admin/
 audio/.env
 autodiscover/autodiscover.xml
 development/.env
@@ -5828,6 +5828,7 @@ tmp/auth.json
 tmp/config/.env
 tmp/private/.env
 tmp/secrets.env
+tmui/login.jsp
 token.json
 tool/view/phpinfo.view.php
 tools/phpinfo.php
@@ -6808,6 +6809,7 @@ cgi-bin/nas_sharing.cgi
 cgi-bin/network_tools
 cgi-bin/userLogin
 cgi-bin/webapi
+cgi/GetAuthMethods
 chart/values.yaml
 charts/values.yaml
 chatbot/.env
@@ -7339,6 +7341,7 @@ nmaplowercheck1796685091
 nms_probe_301582.aspx
 nms_probe_360660.aspx
 nms_probe_438288.aspx
+nms_probe_450625.aspx
 nms_probe_451222.aspx
 nms_probe_684667.aspx
 nms_probe_750139.aspx
@@ -7795,6 +7798,7 @@ var/backup.zip
 var/log/app/error.log
 var/log/laravel.log
 vault.json
+vdesk/
 vendor/env
 vendor/laravel/telescope
 vertex-ai/.env

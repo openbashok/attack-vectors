@@ -60,8 +60,8 @@ settings.py
 api/.git/config
 database.sql
 database.yml
-client/.env
 sitemap.xml
+client/.env
 .env.orig
 backup.sql
 dump.sql
@@ -80,12 +80,12 @@ sse
 crm/.env
 htdocs/.env
 v2/.env
+login
 package-lock.json
 package.json
 v1/.env
 yarn.lock
 .env.php
-login
 terraform.tfstate
 secrets.yml
 dashboard/.env
@@ -250,8 +250,8 @@ admin/config.php
 phpinfo
 favicon.ico/
 .env.development.local
-.env_
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
+.env_
 wp-config.php.old
 .env.stage
 .npmrc
@@ -512,6 +512,7 @@ wp-config.old
 .pypirc
 ReportServer
 _layouts/15/error.aspx
+admin/
 app.json
 app/settings.py
 config.yml
@@ -534,7 +535,6 @@ wsman
 .env_dev
 .env_prod
 .ssh/id_dsa
-admin/
 adminer.php
 app.js
 audio/.env
@@ -1756,6 +1756,7 @@ _rest_route=%2Fbatch%2Fv1
 _rest_route=/batch%2Fv1
 _rest_route=/batch/v1
 _script_alert_1__/script_.html
+_src=connect
 account/.env
 admin.jhtml
 admin/db/index.php_lang=en

@@ -60,8 +60,8 @@ settings.py
 api/.git/config
 database.sql
 database.yml
-client/.env
 sitemap.xml
+client/.env
 .env.orig
 backup.sql
 dump.sql
@@ -80,12 +80,12 @@ sse
 crm/.env
 htdocs/.env
 v2/.env
+login
 package-lock.json
 package.json
 v1/.env
 yarn.lock
 .env.php
-login
 terraform.tfstate
 secrets.yml
 dashboard/.env
@@ -512,6 +512,7 @@ wp-config.old
 .pypirc
 ReportServer
 _layouts/15/error.aspx
+admin/
 app.json
 app/settings.py
 config.yml
@@ -534,7 +535,6 @@ wsman
 .env_dev
 .env_prod
 .ssh/id_dsa
-admin/
 adminer.php
 app.js
 audio/.env
@@ -1723,6 +1723,7 @@ $(pwd)/.env.production
 ?rest_route=%2Fbatch%2Fv1
 ?rest_route=/batch%2Fv1
 ?rest_route=/batch/v1
+?src=connect
 @fs/.env?raw??
 @fs/app/.env.local?raw??
 @fs/app/.env.production?raw??

@@ -10,8 +10,8 @@ eval-stdin.php
 PHP
 Util
 ...
-vendor
 boaform
+vendor
 app
 index.php
 test
@@ -160,12 +160,12 @@ dump.sql
 shop
 backup.sql
 docs
+sitemap.xml
 .env.orig
 appsettings.json
 db
 db.sql
 service
-sitemap.xml
 aws.yml
 entries
 node
@@ -267,9 +267,9 @@ health
 owa
 remote
 configs
+login.jsp
 version
 .env:80
-login.jsp
 update
 aab8
 .env.sample
@@ -286,13 +286,13 @@ sh
 includes
 css
 .env.jpg
+Bin
+ScreenConnect.ClientSetup.msi
 .env.uat
 build
 id_rsa
 sftp.json
 wp-config.php.old
-Bin
-ScreenConnect.ClientSetup.msi
 %2eenv
 .env.swp
 sql
@@ -778,6 +778,7 @@ xml
 Default.aspx
 airflow.cfg
 application-prod.properties
+cgi
 challenge
 contact
 develop
@@ -814,7 +815,6 @@ backup.sql.gz
 begin
 blue
 browse.php
-cgi
 clients
 composer
 configuration.php.bak
@@ -4039,6 +4039,7 @@ tj
 tmp.env
 tmp;rm$%7BIFS%7D-rf$%7BIFS%7Dwget.sh;wget$%7BIFS%7Dhttp:
 tmp;rm_DEFANGED%20wget.sh;wget%20http:
+tmui
 token.env
 tool
 topbrand

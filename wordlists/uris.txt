@@ -60,8 +60,8 @@ settings.py
 api/.git/config
 database.sql
 database.yml
-client/.env
 sitemap.xml
+client/.env
 .env.orig
 backup.sql
 dump.sql
@@ -80,12 +80,12 @@ sse
 crm/.env
 htdocs/.env
 v2/.env
+login
 package-lock.json
 package.json
 v1/.env
 yarn.lock
 .env.php
-login
 terraform.tfstate
 secrets.yml
 dashboard/.env
@@ -512,6 +512,7 @@ wp-config.old
 .pypirc
 ReportServer
 _layouts/15/error.aspx
+admin/
 app.json
 app/settings.py
 config.yml
@@ -534,7 +535,6 @@ wsman
 .env_dev
 .env_prod
 .ssh/id_dsa
-admin/
 adminer.php
 app.js
 audio/.env
@@ -1723,6 +1723,7 @@ $(pwd)/.env.production
 ?rest_route=%2Fbatch%2Fv1
 ?rest_route=/batch%2Fv1
 ?rest_route=/batch/v1
+?src=connect
 @fs/.env?raw??
 @fs/app/.env.local?raw??
 @fs/app/.env.production?raw??
@@ -2944,7 +2945,6 @@ $(pwd)/.env.staging
 ?redirect=/www/.env
 ?redirect=file:/var/www/html/.env
 ?rest_route=/pm/v2/projects/1/update
-?src=connect
 ?target=/app/.env
 ?target=/config/.env
 ?target=/home/user/.env
@@ -5884,6 +5884,7 @@ tmp/auth.json
 tmp/config/.env
 tmp/private/.env
 tmp/secrets.env
+tmui/login.jsp
 token.json
 tool/view/phpinfo.view.php
 tools/phpinfo.php
@@ -7131,6 +7132,7 @@ cgi-bin/nas_sharing.cgi?user=messagebus&passwd=&cmd=15&system=aWQ=
 cgi-bin/network_tools
 cgi-bin/userLogin
 cgi-bin/webapi
+cgi/GetAuthMethods
 challenge?nonce=0ee326a234d2b30c6e24fc6d7f3fbc78
 challenge?nonce=60eafa6899eadce2582dc142e3ac4cdf
 challenge?nonce=8262afc320a7c9125eec73a2ee0e57c5
@@ -7824,6 +7826,7 @@ nmaplowercheck1796685091
 nms_probe_301582.aspx
 nms_probe_360660.aspx
 nms_probe_438288.aspx
+nms_probe_450625.aspx
 nms_probe_451222.aspx
 nms_probe_684667.aspx
 nms_probe_750139.aspx
@@ -8396,6 +8399,7 @@ var/backup.zip
 var/log/app/error.log?v=18e6211e0eab4ed1
 var/log/laravel.log?v=18e6211e2a8cd340
 vault.json?v=18e6211db49c3f38
+vdesk/
 vendor/%2eenv?v=35Nhb
 vendor/%2eenv?v=yPPST
 vendor/.env?v=35Nhb
