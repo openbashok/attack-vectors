@@ -278,10 +278,10 @@ configuration.php
 .svn/wc.db
 login.htm
 login.jsp
+sdk
 .env.dev.local
 .env.swp
 cgi-bin/login.cgi
-sdk
 actuator/health
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -290,20 +290,20 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 Jenkinsfile
 .docker/config.json
 .env.sample
+HNAP1
 api/
 config/database.php
 config/database.yml
 wp-config.php~
 .env.config
 .env.uat
-HNAP1
 actuator/env
 build/.env
+evox/about
 .env.ci
 .env.preprod
 api.ipinfo.io:443
 app/.git/config
-evox/about
 files/
 icanhazip.com:443
 docker/.env
@@ -429,6 +429,7 @@ admin
 admin/login.asp
 api/.env.local
 backend/.env.local
+cgi-bin/authLogin.cgi
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -442,7 +443,6 @@ shared/.env
 v1
 .env.docker
 .env.yml
-cgi-bin/authLogin.cgi
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
@@ -461,6 +461,8 @@ docker-compose/.env
 server-status
 server/.env.local
 service-account.json
+solr/admin/cores?action=STATUS&wt=json
+solr/admin/info/system
 web/.env.local
 .env_old
 abc6
@@ -469,8 +471,6 @@ compose/.env
 config.php.old
 owa/auth/x.js
 register
-solr/admin/cores?action=STATUS&wt=json
-solr/admin/info/system
 vendor/.env
 .env.new
 .env_backup
@@ -489,6 +489,7 @@ index.php
 laravel/.env.example
 sftp.json
 src/.env.local
+v2/_catalog
 vpn/index.html
 webpages/login.html
 xmlrpc.php
@@ -507,7 +508,6 @@ druid/index.html
 frontend/.env.local
 php/.env
 portal/redlion
-v2/_catalog
 var/www/.env
 wp-config.old
 .env.save~

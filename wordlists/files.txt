@@ -159,8 +159,8 @@ wp-config.php.old
 .env.swp
 .npmrc
 HNAP1
-v1
 about
+v1
 .env.staging.local
 .env.template
 config.py
@@ -188,8 +188,8 @@ wp-config.php.save
 .EnV
 .env.ci
 login.htm
-.env.docker
 sdk
+.env.docker
 swagger.json
 Jenkinsfile
 config.inc.php
@@ -272,6 +272,7 @@ server-status
 .env_1
 Gemfile.lock
 api-docs
+authLogin.cgi
 bala
 credentials.yml.enc
 env.js
@@ -279,9 +280,9 @@ graphql
 shell20211028
 wso112233
 .env.yml
-authLogin.cgi
 list
 main.js
+system
 .env-example
 .env.copy
 .env.prod.local
@@ -294,16 +295,15 @@ admin-ajax.php
 config.php.old
 config.php~
 configprops
+cores
 env.php
 environment.rb
 login.php
 mcp.json
 shell
-system
 webui
 abc6
 abc8
-cores
 settings
 x.js
 xmlrpc.php
@@ -311,6 +311,7 @@ xmlrpc.php
 .env_backup
 .environment
 .remote-sync.json
+_catalog
 abc7
 app.json
 client
@@ -330,7 +331,6 @@ uploads
 .env.www
 .gitignore
 .pypirc
-_catalog
 _profiler
 auth.html
 credentials.py
@@ -1027,6 +1027,7 @@ team-provider-info.json
 template.yaml
 token.json
 token_info.json
+tokens
 user.cgi
 values.yaml
 vpn
@@ -2367,7 +2368,6 @@ testxx.php
 time.php
 tmp.env
 token.env
-tokens
 touchlist_sync.cgi
 tox.ini
 trace_route
