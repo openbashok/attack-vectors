@@ -22,8 +22,8 @@ web
 phpinfo
 .env.production
 .env.php
-_profiler
 login.asp
+_profiler
 config.json
 login
 adminformLogout
@@ -265,11 +265,11 @@ wp-config.php.bak
 database
 health
 owa
+remote
 configs
 .env:80
 version
 login.jsp
-remote
 update
 aab8
 .env.sample

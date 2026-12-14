@@ -83,6 +83,7 @@ htdocs/.env
 package.json
 v1/.env
 v2/.env
+login
 package-lock.json
 yarn.lock
 .env.php
@@ -92,7 +93,6 @@ backup/.env
 dashboard/.env
 debug.log
 developmentserver/metadatauploader
-login
 web.config
 application.properties
 application/.env
@@ -248,12 +248,12 @@ admin/config.php
 phpinfo
 favicon.ico/
 .env.development.local
+remote/login
 wp-config.php.old
 .env.stage
 Bin/ScreenConnect.ClientSetup.msi
 .env~
 .npmrc
-remote/login
 login.html
 .env.live
 config.php

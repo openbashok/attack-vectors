@@ -85,6 +85,7 @@ package.json
 v1/.env
 yarn.lock
 .env.php
+login
 terraform.tfstate
 secrets.yml
 dashboard/.env
@@ -94,7 +95,6 @@ web.config
 application.properties
 application/.env
 backup/.env
-login
 sendgrid.env
 staging/.env
 .env.local.php
@@ -267,6 +267,7 @@ index.html
 Dr0v
 .htpasswd
 owa/auth/logon.aspx
+remote/login
 wp-config.php.save
 .git-credentials
 .ssh/id_rsa
@@ -280,7 +281,6 @@ login.htm
 login.jsp
 cgi-bin/login.cgi
 config/secrets.yml
-remote/login
 sdk
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .htaccess
