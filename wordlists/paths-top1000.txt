@@ -46,10 +46,10 @@ www/.env
 security.txt
 .well-known/security.txt
 site/.env
+mcp
 test.php
 core/.env
 credentials.json
-mcp
 .env.testing
 html/.env
 prod/.env
@@ -415,6 +415,7 @@ terraform.tfstate.backup
 .netrc
 api/.env.local
 backup/.git/config
+cgi-bin/authLogin.cgi
 composer.lock
 secrets.py
 server-status
@@ -423,7 +424,6 @@ Gemfile.lock
 admin
 admin/login.asp
 backend/.env.local
-cgi-bin/authLogin.cgi
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -483,6 +483,7 @@ docker/compose/withPostgres/.env
 ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
+redirect.php
 sftp.json
 shell
 src/.env.local
@@ -549,7 +550,6 @@ manager/text/list
 myapp/settings.py
 php.php
 private/.env
-redirect.php
 static/admin/javascript/hetong.js
 wp-admin/.env
 wp-config.php.swp
@@ -561,6 +561,7 @@ Public/home/js/check.js
 actuator/heapdump
 api/v1/.env
 application-prod.yml
+auth
 auth/login
 cgi-bin/.env
 config.inc.php.bak
@@ -587,7 +588,6 @@ wp-config.txt
 _static/.env
 app/etc/env.php
 appsettings.Production.json
-auth
 auth.json
 database.php
 firebase-adminsdk.json

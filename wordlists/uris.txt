@@ -44,8 +44,8 @@ secrets.json
 security.txt
 www/.env
 .well-known/security.txt
-site/.env
 mcp
+site/.env
 credentials.json
 core/.env
 test.php
@@ -417,6 +417,7 @@ terraform.tfvars
 .ssh/authorized_keys
 .ssh/id_ed25519
 backup/.git/config
+cgi-bin/authLogin.cgi
 composer.lock
 docker-compose.override.yml
 secrets.py
@@ -429,7 +430,6 @@ admin
 admin/login.asp
 api/.env.local
 backend/.env.local
-cgi-bin/authLogin.cgi
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -917,6 +917,8 @@ wp-json/
 .mcp.json
 .my.cnf
 .vault-token
+?redirect=http://testdomain.com
+?url=http://testdomain.com
 Account/Login
 App_Themes/Default/Images/favicon.ico
 CFIDE/componentutils/
@@ -946,6 +948,7 @@ apps/zxtm/login.cgi
 assets/config.production.json
 assets/img/favicon.ico
 assets/png/favicon-abe32304.png
+auth?url=http://testdomain.com
 aws-exports.js
 aws.env.json
 aws/.env
@@ -989,6 +992,7 @@ front/.env
 geoserver/
 geoserver/index.html
 geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage
+go?url=http://testdomain.com
 gradle.properties
 graphiql
 home.tar.gz
@@ -1014,17 +1018,27 @@ magento_version
 main.js
 master/.env
 mcp.json
+next?next=http://testdomain.com
 node_modules/.env
 nuxt.config.js
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
 openapi.yaml
+out.php?url=http://testdomain.com
 phoenix/favicon.ico
 pinfo.php
 por/login_auth.csp
 product/.env.staging
 r-seenet/index.php
+r?url=http://testdomain.com
 react/.env
+redirect-to?url=http://testdomain.com
+redirect.php?goto=http://testdomain.com
+redirect.php?u=http://testdomain.com
+redirect.php?url=http://testdomain.com
+redirect///testdomain.com
+redirect/?url=http://testdomain.com
+redirect?url=http://testdomain.com
 resources/.env
 root/.s3cfg
 routes
@@ -1042,6 +1056,7 @@ storage/.env.local
 templates/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php?user/login
+url?url=//testdomain.com
 user
 userportal/webpages/myaccount/login.jsp
 versa/login
@@ -1063,8 +1078,6 @@ xml/info.xml
 .env.sendgrid
 .github/workflows/build.yml
 .streamlit/secrets.toml
-?redirect=http://testdomain.com
-?url=http://testdomain.com
 FileZilla.xml
 MagicInfo/config.js
 README.md
@@ -1104,7 +1117,6 @@ app/phpinfo.php
 apps/web/.env
 archive/.env
 auth/config.json
-auth?url=http://testdomain.com
 aws/config.json
 aws/credentials.json
 backup/
@@ -1147,7 +1159,6 @@ gcloud-credentials.json
 gcp-key.json
 git/.env
 gitlab-ci.yml
-go?url=http://testdomain.com
 gunicorn.conf.py
 ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
@@ -1162,10 +1173,8 @@ magento/.env
 management/env
 middleware/.env
 next/.env
-next?next=http://testdomain.com
 nginx_status
 nuxt/.env
-out.php?url=http://testdomain.com
 p.php
 packages/.env
 php-info.php
@@ -1183,16 +1192,8 @@ public/.env.save
 public/.env.stage
 public/.env.test
 public/static/favicon.png
-r?url=http://testdomain.com
 rails/info/properties
 react/config.json
-redirect-to?url=http://testdomain.com
-redirect.php?goto=http://testdomain.com
-redirect.php?u=http://testdomain.com
-redirect.php?url=http://testdomain.com
-redirect///testdomain.com
-redirect/?url=http://testdomain.com
-redirect?url=http://testdomain.com
 repo/.env
 s3/config.json
 secret/.env
@@ -1206,7 +1207,6 @@ symfony/.env
 template/.env
 terraform/.env
 uploads/
-url?url=//testdomain.com
 users/.env
 v1/completions
 v1/embeddings
@@ -7258,6 +7258,7 @@ claude/credentials.json?v=18e62111dfd922f5
 claude/settings.json?v=18e62111d1a10919
 claude_desktop_config.json?v=18e6211cf71e7a23
 client/.env?v=18e6211f3ee44429
+clients/
 cloud-sql-credentials.json
 cloud/Scraper.js?v=18e6211cb068a428
 cloudbuild.yaml
@@ -7937,6 +7938,7 @@ nms_probe_553235.aspx
 nms_probe_612776.aspx
 nms_probe_684667.aspx
 nms_probe_750139.aspx
+nms_probe_975667.aspx
 nobmjdpnfmvoid
 node.zip
 node/.env_example?v=18e6211cd7678580
@@ -8536,6 +8538,8 @@ web/config.js
 web/debug/default/view
 web/wp-includes/wlwmanifest.xml
 web_2024.zip
+webapi/auth.cgi?api=SYNO.API.Info&version=1&method=query
+webapi/entry.cgi?api=SYNO.API.Info&version=1&method=query
 webapp/.env
 webclient/
 webpack.config.js?v=18e6211f8eca67f6

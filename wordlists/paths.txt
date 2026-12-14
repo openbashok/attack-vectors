@@ -46,10 +46,10 @@ www/.env
 security.txt
 .well-known/security.txt
 site/.env
+mcp
 test.php
 core/.env
 credentials.json
-mcp
 .env.testing
 html/.env
 prod/.env
@@ -415,6 +415,7 @@ terraform.tfstate.backup
 .netrc
 api/.env.local
 backup/.git/config
+cgi-bin/authLogin.cgi
 composer.lock
 secrets.py
 server-status
@@ -423,7 +424,6 @@ Gemfile.lock
 admin
 admin/login.asp
 backend/.env.local
-cgi-bin/authLogin.cgi
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -483,6 +483,7 @@ docker/compose/withPostgres/.env
 ecosystem.config.js
 frontend/.env.local
 laravel/.env.example
+redirect.php
 sftp.json
 shell
 src/.env.local
@@ -549,7 +550,6 @@ manager/text/list
 myapp/settings.py
 php.php
 private/.env
-redirect.php
 static/admin/javascript/hetong.js
 wp-admin/.env
 wp-config.php.swp
@@ -561,6 +561,7 @@ Public/home/js/check.js
 actuator/heapdump
 api/v1/.env
 application-prod.yml
+auth
 auth/login
 cgi-bin/.env
 config.inc.php.bak
@@ -587,7 +588,6 @@ wp-config.txt
 _static/.env
 app/etc/env.php
 appsettings.Production.json
-auth
 auth.json
 database.php
 firebase-adminsdk.json
@@ -999,6 +999,7 @@ front/.env
 geoserver/
 geoserver/index.html
 geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage
+go
 gradle.properties
 graphiql
 home.tar.gz
@@ -1022,16 +1023,23 @@ login/login.html
 magento_version
 manager
 master/.env
+next
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
+out.php
 phoenix/favicon.ico
 php-info.php
 pinfo.php
 por/login_auth.csp
 private.pem
 product/.env.staging
+r
 r-seenet/index.php
 react/.env
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 resources/.env
 root/.s3cfg
 routes
@@ -1048,6 +1056,7 @@ storage/.env.local
 templates/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php
+url
 user
 userportal/webpages/myaccount/login.jsp
 users/.env
@@ -1159,7 +1168,6 @@ gcp-key.json
 git/.env
 gitlab-ci.yml
 global-protect/prelogin.esp
-go
 gunicorn.conf.py
 id_ed25519
 ip.ifconfig.dpdns.org:443
@@ -1173,11 +1181,9 @@ kubepi/fav.png
 magento/.env
 management/env
 middleware/.env
-next
 next/.env
 nginx_status
 nuxt/.env
-out.php
 p.php
 packages/.env
 previous/.env
@@ -1193,13 +1199,8 @@ public/.env.save
 public/.env.stage
 public/.env.test
 public/static/favicon.png
-r
 rails/info/properties
 react/config.json
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 repo/.env
 routes/.env
 s3/config.json
@@ -1218,7 +1219,6 @@ template/.env
 terraform/.env
 upload/.env
 uploads/
-url
 v1/completions
 v1/embeddings
 v3/api-docs
@@ -6925,6 +6925,7 @@ claude/.env
 claude/config.json
 claude/credentials.json
 claude/settings.json
+clients/
 cloud-sql-credentials.json
 cloud/Scraper.js
 cloudbuild.yaml
@@ -7452,6 +7453,7 @@ nms_probe_553235.aspx
 nms_probe_612776.aspx
 nms_probe_684667.aspx
 nms_probe_750139.aspx
+nms_probe_975667.aspx
 nobmjdpnfmvoid
 node.zip
 node/1.json
@@ -7926,6 +7928,8 @@ web/config.js
 web/debug/default/view
 web/wp-includes/wlwmanifest.xml
 web_2024.zip
+webapi/auth.cgi
+webapi/entry.cgi
 webapp/.env
 webclient/
 website/wp-includes/wlwmanifest.xml
