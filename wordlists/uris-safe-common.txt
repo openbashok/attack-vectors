@@ -266,10 +266,10 @@ index.html
 .env_sample
 Dr0v
 .htpasswd
+owa/auth/logon.aspx
 remote/login
 RDWeb
 manage/account/login
-owa/auth/logon.aspx
 wp-config.php.save
 .git-credentials
 .ssh/id_rsa
@@ -790,6 +790,7 @@ lab/.env
 lib/config.php
 login.action
 logon/LogonPoint/custom.html
+metrics
 mftp
 mifs/login.jsp
 mifs/user/login.jsp
@@ -875,7 +876,6 @@ local.settings.json
 login/livewire/update
 logs/error.log
 mapi.a1net.online:443
-metrics
 mysql.php
 new/.env.production
 next.config.js

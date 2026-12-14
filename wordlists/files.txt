@@ -178,9 +178,9 @@ login.cgi
 .env.dev.local
 Dr0v
 .htpasswd
+logon.aspx
 settings.php
 configuration.php
-logon.aspx
 wc.db
 welcome.cgi
 wp-config.php.save
@@ -574,6 +574,7 @@ ftp-sync.json
 images
 lang
 mailer.env
+metrics
 mftp
 next.config.js
 oem-customization
@@ -635,7 +636,6 @@ login.js
 login_psw.csp
 mapi.a1net.online:443
 meta
-metrics
 mysql.php
 nuxt.config.js
 onboarding

@@ -801,6 +801,7 @@ lib/config.php
 login.action
 logon/LogonPoint/custom.html
 logs/error.log
+metrics
 mftp
 mifs/login.jsp
 mifs/user/login.jsp
@@ -885,7 +886,6 @@ login/livewire/update
 main.js
 mapi.a1net.online:443
 mcp.json
-metrics
 mysql.php
 node_modules/.env
 nuxt.config.js

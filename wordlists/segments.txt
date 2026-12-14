@@ -28,9 +28,9 @@ ssssssssssssssssssssssssssssssssssssssssss
 web
 login.asp
 phpinfo
+adminformLogout
 .env.production
 .env.php
-adminformLogout
 _profiler
 login
 config.json
@@ -579,6 +579,7 @@ function
 leaf
 lms
 mailchimp
+metrics
 nc
 nc_gina_ver.txt
 withMongo
@@ -611,7 +612,6 @@ database.sqlite
 default_settings
 deploy.yml
 marketing
-metrics
 node_modules
 wp-config.old
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
