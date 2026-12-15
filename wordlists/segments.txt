@@ -6,8 +6,8 @@ phpunit
 admin
 .git
 favicon.ico
-src
 boaform
+src
 eval-stdin.php
 PHP
 Util
@@ -481,6 +481,7 @@ resources
 tools
 webpages
 .env.qa
+formLogin
 lang
 secrets.py
 static..
@@ -496,7 +497,6 @@ authLogin.cgi
 common
 diag_Form
 docker-compose.override.yml
-formLogin
 id_dsa
 mailer
 media..
