@@ -137,8 +137,8 @@ site
 bin
 secrets.json
 application.yml
-administrator
 actuator
+administrator
 wp-admin
 dashboard
 error.log

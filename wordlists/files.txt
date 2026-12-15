@@ -139,8 +139,8 @@ twilio.env
 wp-config.php.bak
 login.jsp
 aab8
-.env.sample
 version
+.env.sample
 logon.html
 ScreenConnect.ClientSetup.msi
 health

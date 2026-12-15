@@ -254,9 +254,9 @@ wp-config.php.old
 .env.stage
 .npmrc
 config.php
+version
 .env~
 login.html
-version
 .env.live
 .env.staging.local
 .env.template
@@ -285,8 +285,8 @@ sdk
 .env.dev.local
 .htaccess
 Jenkinsfile
-actuator/env
 actuator/health
+actuator/env
 api/
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sample

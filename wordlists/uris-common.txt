@@ -255,9 +255,9 @@ wp-config.php.old
 .env.stage
 .npmrc
 config.php
+version
 .env~
 login.html
-version
 .env.live
 .env.staging.local
 .env.template
@@ -283,11 +283,11 @@ cgi-bin/login.cgi
 sdk
 .env.dev.local
 .htaccess
+actuator/health
 config/database.yml
 config/secrets.yml
 .docker/config.json
 Jenkinsfile
-actuator/health
 api/
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .vscode/sftp.json
