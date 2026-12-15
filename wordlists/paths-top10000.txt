@@ -89,9 +89,9 @@ application.properties
 .env.php
 backup/.env
 debug.log
+login
 mcp/
 sse
-login
 secrets.yml
 dashboard/.env
 error.log
@@ -255,8 +255,8 @@ wp-config.php.old
 .npmrc
 config.php
 .env~
-version
 login.html
+version
 .env.live
 .env.staging.local
 .env.template
@@ -269,22 +269,22 @@ Dr0v
 .env.default
 owa/auth/logon.aspx
 configuration.php
+login.htm
+manage/account/login
 wp-config.php.save
 .svn/wc.db
 RDWeb
-login.htm
-manage/account/login
-.env.swp
 admin/index.html
+.env.swp
+login.jsp
+cgi-bin/login.cgi
 config/database.yml
 config/secrets.yml
-login.jsp
 sdk
 .docker/config.json
 .env.dev.local
 .htaccess
 Jenkinsfile
-cgi-bin/login.cgi
 actuator/env
 actuator/health
 api/
@@ -350,6 +350,7 @@ local_settings.py
 .ssh/id_ed25519
 app/.env.local
 dana-na/auth/url_default/welcome.cgi
+doc/index.html
 docker-compose.prod.yml
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 hello.world
@@ -375,7 +376,6 @@ composer.json
 config.yaml
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-doc/index.html
 downloads/
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -416,6 +416,7 @@ manager/html
 media../.git/config
 .env.2
 .env.docker
+admin/login.asp
 api/.env.local
 backup/.git/config
 composer.lock
@@ -423,7 +424,6 @@ server-status
 .vscode/settings.json
 Gemfile.lock
 admin
-admin/login.asp
 backend/.env.local
 cms/.git/config
 config/.git/config
@@ -437,6 +437,7 @@ media/.git/config
 project/.git/config
 shared/.env
 v1
+web/
 wp-content/.env
 .env.yml
 .yarnrc
@@ -444,7 +445,6 @@ deploy/.env
 global-protect/login.esp
 instance/config.py
 service-account.json
-web/
 .env.copy
 .env.tmp
 .env.yaml
@@ -468,6 +468,7 @@ compose/.env
 current/.env
 owa/auth/x.js
 register
+webpages/login.html
 xmlrpc.php
 .env.new
 .env_backup
@@ -493,7 +494,6 @@ shell
 src/.env.local
 v2/_catalog
 vpn/index.html
-webpages/login.html
 .dockerenv
 .env.bak~
 .env.old~
