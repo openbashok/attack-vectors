@@ -768,6 +768,7 @@ bitbucket-pipelines.yml
 blogs/.env
 boaform/admin/formLogin?username=adminisp&psd=adminisp
 bootstrap/.env
+cdn-cgi/trace
 client
 config/db.php
 configurations
@@ -851,7 +852,6 @@ backup.sql.gz
 backup.tar
 boaform/admin/formLogin?username=admin&psd=admin
 bootstrap/cache/config.php
-cdn-cgi/trace
 cgi-bin/cstecgi.cgi
 clients
 config.xml
@@ -4041,6 +4041,7 @@ buildspec.yaml
 bun.lock
 bun.lockb
 byroernne/.env
+c/
 cOnFiG/.eNv
 cache/auth.json
 cacti.log
@@ -7327,7 +7328,6 @@ build.zip
 build/%2eenv?v=13EMu
 build/manifest.json
 buwhudk5a5dzxh
-c/
 c8u97ymrl6z255
 cache/original/../../.env
 cache/original/../.env

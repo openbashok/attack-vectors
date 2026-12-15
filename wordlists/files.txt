@@ -597,6 +597,7 @@ solr
 staging.env
 start.htm
 tfa
+trace
 webconsole
 wp-atom
 .env.private
@@ -646,7 +647,6 @@ readme.html
 routes
 settings.local.json
 signin
-trace
 two-factor-challenge
 user
 v2
@@ -1118,6 +1118,7 @@ backup.7z
 braintree.env
 build.yaml
 buildspec.yml
+c
 ci.yaml
 clientaccesspolicy.xml
 cline_mcp_settings.json
@@ -1893,7 +1894,6 @@ build.sh
 buildspec.yaml
 bun.lock
 bun.lockb
-c
 card_scan.php
 categories
 cfcache.map

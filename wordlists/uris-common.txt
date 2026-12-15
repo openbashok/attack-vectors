@@ -768,6 +768,7 @@ bitbucket-pipelines.yml
 blogs/.env
 boaform/admin/formLogin?username=adminisp&psd=adminisp
 bootstrap/.env
+cdn-cgi/trace
 client
 config/db.php
 configurations
@@ -851,7 +852,6 @@ backup.sql.gz
 backup.tar
 boaform/admin/formLogin?username=admin&psd=admin
 bootstrap/cache/config.php
-cdn-cgi/trace
 cgi-bin/cstecgi.cgi
 clients
 config.xml

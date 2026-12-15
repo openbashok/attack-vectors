@@ -97,10 +97,10 @@ dashboard/.env
 error.log
 application/.env
 config.env
+developmentserver/metadatauploader
 sendgrid.env
 staging/.env
 .env.local.php
-developmentserver/metadatauploader
 debug/default/view
 secrets.yaml
 settings.json
@@ -777,6 +777,7 @@ backup.sql.gz
 backup.tar
 blogs/.env
 bootstrap/.env
+cdn-cgi/trace
 client
 config/config.js
 config/db.php
@@ -860,7 +861,6 @@ aws.json
 aws/.env
 bootstrap.yml
 bootstrap/cache/config.php
-cdn-cgi/trace
 cgi-bin/cstecgi.cgi
 challenge
 clients

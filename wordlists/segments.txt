@@ -193,15 +193,15 @@ shared
 secrets.env
 store
 bot
+developmentserver
 google-services.json
+metadatauploader
 open
 v3
 bak
 compose
 developer
-developmentserver
 download
-metadatauploader
 erp
 mysql.sql
 server.js
@@ -944,6 +944,7 @@ backup.tgz
 bitbucket-pipelines.yml
 boxes
 build.gradle
+c
 compose.yml
 config.xml
 credentials.db
@@ -1035,8 +1036,8 @@ back-end
 backup.tar
 bedrock.json
 blogs
-c
 cacti.log
+cdn-cgi
 claude.json
 coffee
 community
@@ -1095,6 +1096,7 @@ start.htm
 stats
 swagger-ui
 tfa
+trace
 url_2
 url_3
 webadmin
@@ -1124,7 +1126,6 @@ aws-ses.json
 bootstrap.yml
 bucket.env
 bundle.js
-cdn-cgi
 checkout
 completions
 confluence
@@ -1165,7 +1166,6 @@ settings.local.json
 signin
 soap
 ssl
-trace
 two-factor-challenge
 upload
 usr
