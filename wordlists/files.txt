@@ -90,8 +90,8 @@ server.js
 *
 env.json
 env-config.js
-requirements.txt
 login.html
+requirements.txt
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -157,9 +157,9 @@ sftp.json
 .env.uat
 .npmrc
 .env.swp
+v1
 %2eenv
 .env.dev.local
-v1
 HNAP1
 .env.config
 about
@@ -184,9 +184,9 @@ config.yml
 logon.aspx
 .env.default
 configuration.php
+login.htm
 wc.db
 wp-config.php.save
-login.htm
 .EnV
 sdk
 .env.ci
