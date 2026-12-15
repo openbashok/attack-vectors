@@ -84,10 +84,10 @@ secrets.env
 sse
 google-services.json
 open
+*
 metadatauploader
 mysql.sql
 server.js
-*
 env.json
 env-config.js
 login.html
@@ -174,12 +174,12 @@ backup.zip
 .env_sample
 .htpasswd
 login.cgi
+Dr0v
 settings.php
 welcome.cgi
 %00.env
 .env.docker
 .git-credentials
-Dr0v
 config.yml
 logon.aspx
 .env.default

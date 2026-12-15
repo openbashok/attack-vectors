@@ -100,9 +100,9 @@ staging/.env
 .env.local.php
 config.env
 shop/.env
+_
 laravel.log
 settings.json
-_
 blog/.env
 cms/.env
 developmentserver/metadatauploader
@@ -263,8 +263,8 @@ version
 index.html
 .env.template
 .htpasswd
-remote/login
 Dr0v
+remote/login
 .env.default
 .env_sample
 .git-credentials

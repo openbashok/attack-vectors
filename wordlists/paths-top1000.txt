@@ -104,11 +104,11 @@ shop/.env
 debug/default/view
 secrets.yaml
 settings.json
+*
 developmentserver/metadatauploader
 laravel.log
 portal/.env
 test/.env
-*
 ../.env
 app/config/parameters.yml
 app_dev.php/_profiler/phpinfo
@@ -262,10 +262,10 @@ version
 index.html
 .env.template
 .htpasswd
+Dr0v
 .env_sample
 .git-credentials
 .ssh/id_rsa
-Dr0v
 owa/auth/logon.aspx
 .env.default
 login.htm
