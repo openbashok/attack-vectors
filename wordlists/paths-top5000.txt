@@ -102,10 +102,10 @@ staging/.env
 .env.local.php
 shop/.env
 debug/default/view
+developmentserver/metadatauploader
 secrets.yaml
 settings.json
 *
-developmentserver/metadatauploader
 laravel.log
 portal/.env
 test/.env
@@ -242,8 +242,8 @@ wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
-.aws/config
 Bin/ScreenConnect.ClientSetup.msi
+.aws/config
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
@@ -1100,6 +1100,7 @@ README.md
 Remote
 Thumbs.db
 WEB-INF/classes/application.properties
+Web/Auth
 WebInterface/
 __ENV.js
 _debugbar/open
@@ -1172,6 +1173,7 @@ env.php
 error_log
 eventmanager
 export/.env
+favicon-32x32.png
 fly.toml
 gcloud-credentials.json
 gcp-key.json
@@ -1247,6 +1249,7 @@ workplace/home.action
 wp-config.php-backup
 wp-json/batch/v1
 www.google.com:443
+zabbix/favicon.ico
 $(pwd)/*.auto.tfvars
 $(pwd)/.terraform/terraform.tfstate
 $(pwd)/terraform.tfstate
@@ -1306,7 +1309,6 @@ Passportjs/.env
 Pulumi.yaml
 Telerik.Web.UI.WebResource.axd
 WEB-INF/web.xml
-Web/Auth
 __debug__/
 _debugbar
 _ignition/execute-solution
@@ -1472,7 +1474,6 @@ etc/boto.cfg
 example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env
-favicon-32x32.png
 fileserver/.env
 films/.env
 firebase.json
@@ -1676,7 +1677,6 @@ wrangler.toml
 www.cloudflare.com:443
 xml
 xmldata
-zabbix/favicon.ico
 ztp/cgi-bin/handler
 ~/.aws/config
 ~/.aws/credentials

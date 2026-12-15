@@ -101,11 +101,11 @@ staging/.env
 config.env
 shop/.env
 _
+developmentserver/metadatauploader
 laravel.log
 settings.json
 blog/.env
 cms/.env
-developmentserver/metadatauploader
 info
 portal/.env
 secrets.yaml
@@ -1093,6 +1093,7 @@ MagicInfo/config.js
 README.md
 Remote
 Thumbs.db
+Web/Auth
 WebInterface/
 __ENV.js
 _debugbar/open
@@ -1163,6 +1164,7 @@ env.php
 error_log
 eventmanager
 export/.env
+favicon-32x32.png
 gcloud-credentials.json
 gcp-key.json
 git/.env
@@ -1233,6 +1235,7 @@ wp-config.php-backup
 wp-json/batch/v1
 www.google.com:443
 xampp/.env
+zabbix/favicon.ico
 .ENV
 .Env
 .amplifyrc
@@ -1285,7 +1288,6 @@ Pulumi.yaml
 Telerik.Web.UI.WebResource.axd_type=rau
 WEB-INF/classes/application.properties
 WEB-INF/web.xml
-Web/Auth
 _.env
 _/.aws/config
 _/.aws/credentials
@@ -1458,7 +1460,6 @@ etc/boto.cfg
 example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env
-favicon-32x32.png
 fileserver/.env
 films/.env
 fly.toml
@@ -1661,7 +1662,6 @@ wrangler.toml
 www.cloudflare.com:443
 xml
 xmldata_item=all
-zabbix/favicon.ico
 ztp/cgi-bin/handler
 %252f/.env
 %252f/.env.local

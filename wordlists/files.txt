@@ -84,8 +84,8 @@ secrets.env
 sse
 google-services.json
 open
-*
 metadatauploader
+*
 mysql.sql
 server.js
 env.json
@@ -607,6 +607,7 @@ wp-atom
 .mcp.json
 .my.cnf
 .vault-token
+Auth
 FileZilla.xml
 Helpdesk.woa
 Pipfile.lock
@@ -665,7 +666,6 @@ wiki
 .env_copy
 .envs
 1
-Auth
 CHANGELOG.txt
 EasyConnectInstaller.exe
 IPCamDesc.xml
@@ -815,6 +815,7 @@ errorFE.aspx
 error_log
 eventmanager
 fav.png
+favicon-32x32.png
 fly.toml
 gcloud-credentials.json
 gcp-key.json
@@ -959,7 +960,6 @@ eval-stdin.php_
 execute-solution
 faspex
 fastcgi.conf
-favicon-32x32.png
 firebase.json
 gemini.env
 get_access_token.json

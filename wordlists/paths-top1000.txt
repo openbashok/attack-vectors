@@ -102,10 +102,10 @@ staging/.env
 .env.local.php
 shop/.env
 debug/default/view
+developmentserver/metadatauploader
 secrets.yaml
 settings.json
 *
-developmentserver/metadatauploader
 laravel.log
 portal/.env
 test/.env
@@ -242,8 +242,8 @@ wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
-.aws/config
 Bin/ScreenConnect.ClientSetup.msi
+.aws/config
 +CSCOE+/logon.html
 admin/config.php
 phpinfo

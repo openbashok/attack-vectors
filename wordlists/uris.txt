@@ -101,11 +101,11 @@ staging/.env
 config.env
 shop/.env
 *
+developmentserver/metadatauploader
 laravel.log
 settings.json
 blog/.env
 cms/.env
-developmentserver/metadatauploader
 info
 portal/.env
 secrets.yaml
@@ -1093,6 +1093,7 @@ MagicInfo/config.js
 README.md
 Remote
 Thumbs.db
+Web/Auth
 WebInterface/
 __ENV.js
 _debugbar/open
@@ -1163,6 +1164,7 @@ env.php
 error_log
 eventmanager
 export/.env
+favicon-32x32.png
 gcloud-credentials.json
 gcp-key.json
 git/.env
@@ -1233,6 +1235,7 @@ wp-config.php-backup
 wp-json/batch/v1
 www.google.com:443
 xampp/.env
+zabbix/favicon.ico
 $(pwd)/*.auto.tfvars
 $(pwd)/.terraform/terraform.tfstate
 $(pwd)/terraform.tfstate
@@ -1291,7 +1294,6 @@ Pulumi.yaml
 Telerik.Web.UI.WebResource.axd?type=rau
 WEB-INF/classes/application.properties
 WEB-INF/web.xml
-Web/Auth
 __debug__/
 _debugbar
 _ignition/execute-solution
@@ -1453,7 +1455,6 @@ etc/boto.cfg
 example/.env
 example27-how-to-load-env/sample02/.env
 examples/.env
-favicon-32x32.png
 fileserver/.env
 films/.env
 fly.toml
@@ -1656,7 +1657,6 @@ wrangler.toml
 www.cloudflare.com:443
 xml
 xmldata?item=all
-zabbix/favicon.ico
 ztp/cgi-bin/handler
 ~/.aws/config
 ~/.aws/credentials
@@ -7078,6 +7078,8 @@ zmusic-frontend/.env
 7e1f3a58f1d54d0a931c6154d08013c1ab75d0c9117a4638bcb70c225f891edc1837edf89ea049edb875a058cbdcee4f
 7wx7
 883tj2os3bvh38
+8b5908e129dd
+8b5908e129dd:
 8gmwm8tx2ygymm
 8nmI
 8xy8vkl103g5b5
@@ -7836,6 +7838,7 @@ dump/.env
 dump/backup.zip
 dw8J
 e50on8epc2fcr6
+ea48dac134a0.aspx
 elasticsearch/_cluster/health
 elevenlabs/.env?v=18e621124bed3032
 elision-dialer/agent/astguiclient.php
