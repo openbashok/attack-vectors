@@ -22,8 +22,8 @@ Windows
 default.aspx
 .env.local
 login.asp
-ssssssssssssssssssssssssssssssssssssssssss
 adminformLogout
+ssssssssssssssssssssssssssssssssssssssssss
 SDK
 webLanguage
 web
@@ -68,8 +68,8 @@ sendgrid
 .env.old
 security.txt
 server
-info
 get
+info
 ip.cypher.rest:443
 default
 home
@@ -90,9 +90,9 @@ backup
 .env.development
 view
 index.html
+.well-known
 HEAD
 .env.local.php
-.well-known
 html
 temp
 %%32%65%%32%65
@@ -174,9 +174,9 @@ entries
 service
 aws.yml
 node
+sitemap.xml
 .env.json
 back
-sitemap.xml
 .claude
 package.json
 API

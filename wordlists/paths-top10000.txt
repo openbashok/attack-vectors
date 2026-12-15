@@ -5,9 +5,9 @@ SDK/webLanguage
 .git/config
 robots.txt
 index.php
-.env.production
 get
 ip.cypher.rest:443
+.env.production
 .env.bak
 .env.local
 app/.env
@@ -47,8 +47,8 @@ security.txt
 site/.env
 credentials.json
 test.php
-core/.env
 .well-known/security.txt
+core/.env
 html/.env
 mcp
 .env.testing
@@ -72,10 +72,10 @@ old/.env
 .svn/entries
 db.sql
 site.zip
+sitemap.xml
 .env.json
 crm/.env
 dev/.env
-sitemap.xml
 package.json
 settings/.env
 terraform.tfstate

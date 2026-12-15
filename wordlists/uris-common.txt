@@ -44,8 +44,8 @@ secrets.json
 docker-compose.yaml
 security.txt
 site/.env
-credentials.json
 .well-known/security.txt
+credentials.json
 core/.env
 html/.env
 test.php
@@ -71,8 +71,8 @@ appsettings.json
 .svn/entries
 db.sql
 site.zip
-.env.json
 sitemap.xml
+.env.json
 dev/.env
 settings/.env
 crm/.env

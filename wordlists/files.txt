@@ -73,8 +73,8 @@ application.properties
 .env.orig
 entries
 aws.yml
-.env.json
 sitemap.xml
+.env.json
 package.json
 package-lock.json
 parameters.yml
