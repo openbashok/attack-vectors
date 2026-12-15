@@ -304,14 +304,14 @@ evox/about
 icanhazip.com:443
 .env.ci
 .env.preprod
+.git/index
 app/.git/config
 config/master.key
 files/
-.git/index
+ws
 .git/logs/HEAD
 docker/.env
 settings.php
-ws
 www/.git/config
 .docker/.env
 .travis.yml
@@ -373,6 +373,7 @@ backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 composer.json
+config/config.php
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 docker-compose.prod.yml
@@ -403,7 +404,6 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 app/.env.production
 config.yaml
-config/config.php
 rdweb
 secrets.py
 src/.git/config
@@ -422,6 +422,7 @@ terraform.tfvars
 .s3cfg
 .ssh/authorized_keys
 admin/login.asp
+api/.env.local
 backup/.git/config
 composer.lock
 docker-compose.override.yml
@@ -430,7 +431,6 @@ docker-compose.override.yml
 Gemfile.lock
 GponForm/diag_Form_images/
 admin
-api/.env.local
 backend/.env.local
 cms/.git/config
 config/.git/config
@@ -634,6 +634,7 @@ wp-config.php.txt
 .ssh/id_ecdsa
 127.0.0.1:801
 adminer.sql
+api/.env.production
 api/settings
 application.properties.bak
 appsettings.production.json
@@ -646,7 +647,7 @@ wp-login.php
 @vite/client
 _profiler
 api
-api/.env.production
+api/config.php
 api/metrics/run
 app-ads.txt
 app/config.php
@@ -677,7 +678,6 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
 ads.txt
-api/config.php
 auth1.html
 backup.bak
 backup.tgz
@@ -855,6 +855,7 @@ bootstrap/cache/config.php
 cgi-bin/cstecgi.cgi
 clients
 config.xml
+config/.env.local
 config/config.js
 config/filesystems.php
 connection.php
@@ -973,7 +974,7 @@ config.development.json
 config.prod.json
 config.production.json
 config.toml
-config/.env.local
+config/.env.production
 config/services.php
 confluence/rest/applinks/1.0/manifest
 core/Datavase/.env
@@ -1098,6 +1099,7 @@ access.log
 ai/site-profile.json
 angular/config.json
 api.ipify.org:443
+api/.env.prod
 api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/shared/config/.env
 api/shared/config/config.env
@@ -1135,7 +1137,6 @@ cloud/config.json
 components/.env
 composer/auth.json
 conf.json
-config/.env.production
 config/aws.php
 config/config.json
 config/databases.yml
@@ -1328,7 +1329,6 @@ api/.env.development
 api/.env.dist
 api/.env.docker
 api/.env.old
-api/.env.prod
 api/.env.prod.local
 api/.env.save
 api/.env.test

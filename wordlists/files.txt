@@ -194,16 +194,16 @@ sdk
 .htaccess
 Jenkinsfile
 swagger.json
+index
 json
 .travis.yml
-index
 openapi.json
 wp-config.php~
+ws
 api.ipinfo.io:443
 auth
 icanhazip.com:443
 master.key
-ws
 %252eenv
 .env.1
 .env.prod.local
@@ -260,6 +260,7 @@ status
 .env.docker.dev
 .env.tmp
 .netrc
+api-docs
 authLogin.cgi
 diag_Form
 docker-compose.override.yml
@@ -277,7 +278,6 @@ server-status
 .env.travis
 .env_1
 Gemfile.lock
-api-docs
 bala
 credentials.yml.enc
 graphql

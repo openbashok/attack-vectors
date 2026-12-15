@@ -296,6 +296,7 @@ wp-config.php~
 .env.uat
 HNAP1
 .env.config
+.git/index
 api.ipinfo.io:443
 build/.env
 config/master.key
@@ -303,15 +304,14 @@ evox/about
 icanhazip.com:443
 .env.ci
 .env.preprod
-.git/index
 .git/logs/HEAD
 app/.git/config
 docker/.env
 files/
+ws
 .travis.yml
 openapi.json
 settings.php
-ws
 www/.git/config
 .docker/.env
 backup.tar.gz
@@ -374,6 +374,7 @@ blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 composer.json
 config.yaml
+config/config.php
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 downloads/
@@ -395,7 +396,6 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-config/config.php
 rdweb
 secrets.py
 src/.git/config
@@ -407,6 +407,7 @@ terraform.tfvars
 .ssh/authorized_keys
 .well-known/pki-validation/update
 GponForm/diag_Form
+api/.env.local
 assets../.git/config
 boaform/admin/formLogin
 cgi-bin/authLogin.cgi
@@ -417,7 +418,6 @@ media../.git/config
 .env.2
 .env.docker
 admin/login.asp
-api/.env.local
 backup/.git/config
 composer.lock
 server-status
@@ -611,6 +611,7 @@ _profiler
 admin/login
 airflow.cfg
 ansible.cfg
+api/.env.production
 application.properties.bak
 backend/.git/config
 cgi-bin/home.tcl
@@ -632,7 +633,6 @@ wp-login.php
 .ssh/id_ecdsa
 127.0.0.1:801
 adminer.sql
-api/.env.production
 api/settings
 appsettings.production.json
 configuration.php.bak
@@ -649,6 +649,7 @@ wp-config.php.dist
 .vscode/.env
 @vite/client
 api
+api/config.php
 api/metrics/run
 app-ads.txt
 app/config.php
@@ -682,7 +683,6 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
 ads.txt
-api/config.php
 auth1.html
 aws/credentials
 backup.bak
@@ -779,6 +779,7 @@ blogs/.env
 bootstrap/.env
 cdn-cgi/trace
 client
+config/.env.local
 config/config.js
 config/db.php
 configurations
@@ -865,7 +866,7 @@ cgi-bin/cstecgi.cgi
 challenge
 clients
 config.xml
-config/.env.local
+config/.env.production
 config/filesystems.php
 connection.php
 credentials.csv
@@ -977,7 +978,6 @@ config.development.json
 config.prod.json
 config.production.json
 config.toml
-config/.env.production
 config/config.json
 config/services.php
 confluence/rest/applinks/1.0/manifest
@@ -1105,6 +1105,7 @@ access.log
 ai/site-profile.json
 angular/config.json
 api.ipify.org:443
+api/.env.prod
 api/client/update
 api/src/.env
 api/v1/config.json
@@ -1337,7 +1338,6 @@ api/.env.development
 api/.env.dist
 api/.env.docker
 api/.env.old
-api/.env.prod
 api/.env.prod.local
 api/.env.save
 api/.env.test
@@ -4153,6 +4153,7 @@ config/.env.example
 config/.env.jpg
 config/.env.js
 config/.env.old
+config/.env.prod
 config/.env.sample
 config/.env.save
 config/.env.staging
@@ -4996,4 +4997,3 @@ laravel/sendgrid.env
 laravel/storage/.env
 laravel1/.env
 laravel2/.env
-laravel52/.env
