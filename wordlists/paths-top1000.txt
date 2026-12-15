@@ -45,11 +45,11 @@ www/.env
 docker-compose.yaml
 security.txt
 site/.env
+.well-known/security.txt
 credentials.json
 test.php
 core/.env
 mcp
-.well-known/security.txt
 html/.env
 .env.testing
 database.sql
@@ -72,8 +72,8 @@ appsettings.json
 db.sql
 old/.env
 site.zip
-dev/.env
 sitemap.xml
+dev/.env
 .env.json
 crm/.env
 package.json
@@ -244,8 +244,8 @@ wp-config.php.bak
 aab8
 .aws/config
 admin/config.php
-+CSCOE+/logon.html
 Bin/ScreenConnect.ClientSetup.msi
++CSCOE+/logon.html
 phpinfo
 favicon.ico/
 .env.development.local

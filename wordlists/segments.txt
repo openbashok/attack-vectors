@@ -66,8 +66,8 @@ core
 config.env
 sendgrid
 .env.old
-server
 security.txt
+server
 get
 ip.cypher.rest:443
 info
@@ -88,10 +88,10 @@ twilio
 .env.test
 backup
 .env.development
+.well-known
 view
 HEAD
 index.html
-.well-known
 .env.local.php
 %%32%65%%32%65
 .env.backup
@@ -173,8 +173,8 @@ entries
 service
 aws.yml
 node
-back
 sitemap.xml
+back
 *
 .claude
 .env.json
@@ -280,11 +280,11 @@ rdweb
 .env.sample
 .env:80
 update
+Bin
+ScreenConnect.ClientSetup.msi
 +CSCOE+
 examples
 logon.html
-Bin
-ScreenConnect.ClientSetup.msi
 dana-na
 rest
 fixtures

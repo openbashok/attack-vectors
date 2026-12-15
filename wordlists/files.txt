@@ -15,8 +15,8 @@ config.json
 .env.staging
 .env.example
 .env.dev
-login
 robots.txt
+login
 mcp
 credentials
 secrets.yaml
@@ -141,8 +141,8 @@ login.jsp
 aab8
 version
 .env.sample
-logon.html
 ScreenConnect.ClientSetup.msi
+logon.html
 health
 update
 .env.live

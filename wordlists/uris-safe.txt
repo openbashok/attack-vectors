@@ -43,10 +43,10 @@ secrets.json
 www/.env
 docker-compose.yaml
 security.txt
+.well-known/security.txt
 site/.env
 credentials.json
 mcp
-.well-known/security.txt
 test.php
 core/.env
 html/.env
@@ -245,9 +245,9 @@ wp-config.php.bak
 .env.dist
 aab8
 admin/config.php
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 +CSCOE+/logon.html
 .aws/config
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 phpinfo
 favicon.ico/
 .env.development.local
