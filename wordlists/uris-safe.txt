@@ -291,10 +291,10 @@ actuator/health
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .vscode/sftp.json
 actuator/env
+api/
 config/database.php
 .env.sample
 HNAP1
-api/
 wp-config.php_
 .env.config
 .env.uat
@@ -324,11 +324,11 @@ backup.tar.gz
 backup.zip
 config.inc.php
 database/.env
+openapi.json
 server/.git/config
 .env.secret
 .env.txt
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-openapi.json
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 pub/
@@ -616,6 +616,7 @@ index.php_columns=id%2Cname_ctrl=frontentityselect_entity=list_join=none_offset=
 infophp.php
 mail/.env
 mailer/.env
+phpmyadmin/
 root/.aws/credentials
 showLogin.cc
 sites/default/settings.php
@@ -633,10 +634,12 @@ adminer.sql
 api/settings
 application.properties.bak
 appsettings.production.json
+cgi-bin/home.tcl
 configuration.php.bak
 db.php
-phpmyadmin/
 portal/
+sitecore/login
+weblogin.cgi
 wp-login.php
 .environment
 .idea/WebServers.xml
@@ -647,7 +650,6 @@ api/.env.production
 api/metrics/run
 app-ads.txt
 app/config.php
-cgi-bin/home.tcl
 cgi-bin/welcome
 cgi-mod/index.cgi
 connect.php
@@ -662,9 +664,7 @@ nginx/.env
 panel/.env
 proc/self/environ
 rest/applinks/1.0/manifest
-sitecore/login
 sonicui/7/login/
-weblogin.cgi
 wp-admin/
 wp-config.php.dist
 .c9/metadata/environment/.env

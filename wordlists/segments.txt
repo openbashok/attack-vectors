@@ -350,13 +350,13 @@ configuration.php
 panel
 s3
 wp-json
+phpmyadmin
 production
 testing
 wc.db
 .env.docker
 cloud
 json
-phpmyadmin
 welcome.cgi
 wp-config.php.save
 .EnV
@@ -384,12 +384,12 @@ pub
 wp-config.php~
 .idea
 mysql
+openapi.json
 .config
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
 dist
 evox
 master.key
-openapi.json
 secure
 %252eenv
 .env.1
@@ -705,6 +705,7 @@ myapp
 nginx
 react
 rpc
+sitecore
 text
 withMySQL
 withRedis
@@ -738,7 +739,6 @@ rdx_en.json.gz
 run
 script
 secret
-sitecore
 sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
@@ -766,6 +766,7 @@ setup.cgi
 sslvpn
 telescope
 templates
+weblogin.cgi
 wlwmanifest.xml
 wp-config.php.txt
 xampp
@@ -809,7 +810,6 @@ runtime-env.js
 schema.prisma
 showLogin.cc
 swagger-ui.html
-weblogin.cgi
 wp-1ogin_bak
 wpconfig_bak
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.10608.17020_none_6659cc18553657c6
@@ -851,6 +851,7 @@ clients
 configuration.php.bak
 contact
 develop
+home.tcl
 id_rsa.pub
 install
 kubeconfig
@@ -905,7 +906,6 @@ front
 gists
 gradle.properties
 hc
-home.tcl
 icons
 infra
 kcfinder
