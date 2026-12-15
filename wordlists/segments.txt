@@ -21,8 +21,8 @@ Windows
 test
 default.aspx
 .env.local
-ssssssssssssssssssssssssssssssssssssssssss
 login.asp
+ssssssssssssssssssssssssssssssssssssssssss
 SDK
 webLanguage
 adminformLogout
@@ -288,9 +288,9 @@ rest
 fixtures
 .env.live
 .env~
-.env.development.local
 Bin
 ScreenConnect.ClientSetup.msi
+.env.development.local
 includes
 sh
 id_rsa

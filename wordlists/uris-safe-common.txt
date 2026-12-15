@@ -247,8 +247,8 @@ aab8
 admin/config.php
 .aws/config
 +CSCOE+/logon.html
-phpinfo
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
+phpinfo
 favicon.ico/
 .env.development.local
 .env_

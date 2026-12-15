@@ -146,8 +146,8 @@ health
 update
 .env.live
 .env~
-.env.development.local
 ScreenConnect.ClientSetup.msi
+.env.development.local
 admin
 sh
 id_rsa
