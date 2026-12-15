@@ -239,6 +239,7 @@ terraform.tfvars
 composer.json
 local_settings.py
 .env.2
+autodiscover.json
 db.php
 docker-compose.prod.yml
 hello.world
@@ -253,7 +254,6 @@ wp-config.bak
 Pages
 aab9
 application.ini
-autodiscover.json
 downloads
 .env.qa
 Login

@@ -367,8 +367,8 @@ cloud
 json
 secure
 .EnV
-sdk
 autodiscover
+sdk
 .env.ci
 config.inc.php
 packages
@@ -458,6 +458,7 @@ local_settings.py
 master
 $(pwd)
 .env.2
+autodiscover.json
 bdd
 db.php
 docker-compose.prod.yml
@@ -472,7 +473,6 @@ wp-config.bak
 _next
 aab9
 application.ini
-autodiscover.json
 django
 framework
 live

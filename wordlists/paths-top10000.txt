@@ -352,6 +352,7 @@ doc/index.html
 local_settings.py
 .ssh/id_ed25519
 app/.env.local
+autodiscover/autodiscover.json
 docker-compose.prod.yml
 hello.world
 terraform.tfstate.backup
@@ -368,7 +369,6 @@ api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.production
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-autodiscover/autodiscover.json
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
