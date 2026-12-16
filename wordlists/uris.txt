@@ -39,8 +39,8 @@ server/.env
 .env.backup
 admin/.env
 config.js
-secrets.json
 security.txt
+secrets.json
 www/.env
 docker-compose.yaml
 site/.env
@@ -119,11 +119,11 @@ apps/.env
 main/.env
 mysql.sql
 server.js
+*
 debug/default/view?panel=config
 project/.env
 secrets.env
 test
-*
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 base/.env
 demo/.env
@@ -264,9 +264,9 @@ index.html
 .env.template
 remote/login
 .htpasswd
+Dr0v
 owa/auth/logon.aspx
 .git-credentials
-Dr0v
 .ssh/id_rsa
 .env.default
 .env_sample
@@ -483,6 +483,7 @@ app/config/.env
 compose/.env
 config.php.old
 current/.env
+index.php
 register
 .env.new
 .env_backup
@@ -495,7 +496,6 @@ credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 druid/index.html
-index.php
 laravel/.env.example
 logon/LogonPoint/index.html
 sftp.json
@@ -659,6 +659,7 @@ wp-login.php
 +CSCOT+/oem-customization?app=AnyConnect&type=oem&platform=..&resource-type=..&name=%2BCSCOE%2B/portal_inc.lua
 .environment
 .vscode/ftp-sync.json
+.well-known/robots.txt
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
@@ -693,6 +694,7 @@ dana-na/auth/url_3/welcome.cgi
 data.sql
 dump.sql.gz
 ext-js/app/common/zld_product_spec.js
+favicon
 files/.env
 fpui/jsp/login.jsp
 human.aspx
@@ -729,7 +731,6 @@ wp-config.php.dist
 .env.aws
 .env.qa
 .vscode/.env
-.well-known/robots.txt
 RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
@@ -748,7 +749,6 @@ db.tar.gz
 db.zip
 debug/vars
 docker/app/.env
-favicon
 favicon.png
 forgot-password
 frontend/.git/config
@@ -762,6 +762,7 @@ new/.env.local
 new/.env.staging
 parameters.yml
 redmine/.env
+sellers.json
 serverless.yaml
 serverless.yml
 setup.php
@@ -826,7 +827,6 @@ pom.xml
 psnlink/.env
 root/.aws/config
 root/.env
-sellers.json
 solr/
 sources/.env
 swagger-ui.html
@@ -1011,6 +1011,7 @@ django/.env
 dniapi/userInfos
 docker/config.json
 engine/.env
+eventmanager
 extender.html
 fedex/.env
 fog/management/index.php?node=client&sub=logininfo
@@ -1169,7 +1170,6 @@ dump/
 env.bak
 env.php
 error_log
-eventmanager
 export/.env
 favicon-32x32.png
 gcloud-credentials.json

@@ -24,8 +24,8 @@ credentials
 .env.prod
 .env.save
 phpinfo.php
-config.env
 security.txt
+config.env
 .env.old
 get
 ip.cypher.rest:443
@@ -89,9 +89,9 @@ server.js
 env.json
 env-config.js
 requirements.txt
+*
 .env.production.local
 metadatauploader
-*
 app.log
 login.html
 .config.yaml
@@ -177,8 +177,8 @@ login.cgi
 logon.aspx
 .env_sample
 .git-credentials
-.env.docker
 Dr0v
+.env.docker
 config.yml
 settings.php
 %00.env
@@ -505,6 +505,7 @@ data.sql
 database.sqlite3
 debug
 env.env
+favicon
 fgt_lang
 ftp-sync.json
 gradle.properties
@@ -550,13 +551,13 @@ database.zip
 db.tar.gz
 db.zip
 docs
-favicon
 forgot-password
 index.htm
 install.php
 locale
 next
 next.config.js
+sellers.json
 setup.php
 site.sql
 vars
@@ -600,7 +601,6 @@ private.key
 readme.txt
 reset
 s3.json
-sellers.json
 sendmail.log
 service-account-credentials.json
 settings.env
@@ -725,6 +725,7 @@ development.log
 download
 embeddings
 environment
+eventmanager
 example.env
 extender.html
 favicon-19fbef86.svg
@@ -824,7 +825,6 @@ env.dev.js
 env.development.js
 errorFE.aspx
 error_log
-eventmanager
 fav.png
 favicon-32x32.png
 fly.toml

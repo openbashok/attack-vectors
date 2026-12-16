@@ -41,9 +41,9 @@ server/.env
 admin/.env
 config.js
 secrets.json
+security.txt
 www/.env
 docker-compose.yaml
-security.txt
 site/.env
 credentials.json
 test.php
@@ -121,11 +121,11 @@ main/.env
 media/.env
 server.js
 mysql.sql
+*
 developmentserver/metadatauploader
 project/.env
 secrets.env
 test
-*
 app_dev.php/_profiler/open
 base/.env
 demo/.env
@@ -264,8 +264,8 @@ index.html
 .htpasswd
 owa/auth/logon.aspx
 .git-credentials
-.ssh/id_rsa
 Dr0v
+.ssh/id_rsa
 .env_sample
 .env.default
 login.htm
@@ -663,6 +663,7 @@ wp-config.php.dist
 .environment
 .vscode/.env
 .vscode/ftp-sync.json
+.well-known/robots.txt
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
@@ -697,6 +698,7 @@ dana-na/auth/url_3/welcome.cgi
 data.sql
 docker/app/.env
 ext-js/app/common/zld_product_spec.js
+favicon
 files/.env
 fpui/jsp/login.jsp
 iam/login
@@ -735,7 +737,6 @@ wp-config.php.gz
 www.tar.gz
 .c9/metadata/environment/.env
 .dockercfg
-.well-known/robots.txt
 RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
@@ -755,7 +756,6 @@ database.zip
 db.tar.gz
 db.zip
 debug/vars
-favicon
 favicon.png
 forgot-password
 frontend/.git/config
@@ -766,6 +766,7 @@ login.php
 next.config.js
 parameters.yml
 redmine/.env
+sellers.json
 setup.php
 site.sql
 sitemaps/.env
@@ -840,7 +841,6 @@ psnlink/.env
 root/.aws/config
 root/.env
 scripts/.env
-sellers.json
 solr/
 sources/.env
 var/www/html/.env

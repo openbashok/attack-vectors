@@ -66,8 +66,8 @@ twilio
 phpinfo.php
 sendgrid
 home
-config.env
 security.txt
+config.env
 .env.old
 server
 info
@@ -178,10 +178,10 @@ node
 .env.json
 back
 ssssssssssssssssssssssssssssssssssssssss
+*
 .claude
 package.json
 sitemap.xml
-*
 API
 parameters.yml
 web.config
@@ -340,6 +340,7 @@ storeweb
 wsuscontent
 .env_sample
 .git-credentials
+Dr0v
 Login
 LogonPoint
 etc
@@ -347,7 +348,6 @@ kyc
 logon
 solr
 .env.docker
-Dr0v
 config.yml
 manager
 phpmyadmin
@@ -942,6 +942,7 @@ env.env
 error
 example
 ext-js
+favicon
 fedex
 fgt_lang
 fpui
@@ -1012,7 +1013,6 @@ database.zip
 db.tar.gz
 db.zip
 dump
-favicon
 firebase
 fonts
 forgot-password
@@ -1032,6 +1032,7 @@ phpmyadmin3
 phpmyadmin4
 phpmyadmin5
 projbackend
+sellers.json
 setup.php
 site.sql
 sitemaps
@@ -1114,7 +1115,6 @@ s3.json
 samples
 schemas
 section06
-sellers.json
 sendmail.log
 service-account-credentials.json
 settings.env
@@ -1287,6 +1287,7 @@ e_detector
 ecc
 embeddings
 errors
+eventmanager
 example.env
 example27-how-to-load-env
 extender.html
@@ -1456,7 +1457,6 @@ env.dev.js
 env.development.js
 errorFE.aspx
 error_log
-eventmanager
 extensions
 fav.png
 favicon-32x32.png
