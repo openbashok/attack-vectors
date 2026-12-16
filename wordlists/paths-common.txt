@@ -637,6 +637,7 @@ wp-login.php
 .npmrc._default
 .ssh/id_ecdsa
 127.0.0.1:801
+@vite/client
 adminer.sql
 api
 api/settings
@@ -662,7 +663,6 @@ wp-config.php.dist
 .environment
 .vscode/.env
 .vscode/ftp-sync.json
-@vite/client
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp

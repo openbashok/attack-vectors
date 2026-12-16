@@ -638,6 +638,7 @@ wp-config.php.txt
 .npmrc._default
 .ssh/id_ecdsa
 127.0.0.1:801
+@vite/client
 adminer.sql
 api
 api/.env.production
@@ -658,7 +659,6 @@ wp-login.php
 +CSCOT+/oem-customization_app=AnyConnect_type=oem_platform=.._resource-type=.._name=%2BCSCOE%2B/portal_inc.lua
 .environment
 .vscode/ftp-sync.json
-@vite/client
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp

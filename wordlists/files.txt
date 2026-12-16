@@ -291,6 +291,7 @@ wso112233
 .env.yaml
 .yarnrc
 auth.html
+client
 credentials.yml
 env.php
 list
@@ -305,7 +306,6 @@ system
 .remote-sync.json
 Dashboard.jspa
 admin-ajax.php
-client
 config.php.old
 config.php~
 configprops
