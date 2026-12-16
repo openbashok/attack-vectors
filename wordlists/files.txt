@@ -84,10 +84,10 @@ secrets.env
 sse
 google-services.json
 open
+metadatauploader
 mysql.sql
 server.js
 env.json
-metadatauploader
 *
 .env.production.local
 env-config.js
@@ -138,9 +138,9 @@ aaa9
 .env.stage
 wp-config.php.bak
 login.jsp
+version
 .env.development.local
 .env.sample
-version
 aab8
 ScreenConnect.ClientSetup.msi
 admin
@@ -163,11 +163,11 @@ v1
 HNAP1
 .env.config
 about
+api
 config.py
 .env.staging.local
 database.php
 .env.template
-api
 welcome.cgi
 .env.preprod
 .htpasswd
@@ -195,11 +195,11 @@ config.inc.php
 Jenkinsfile
 auth
 index
+openapi.json
 swagger.json
 json
 .env.prod.local
 .travis.yml
-openapi.json
 wp-config.php~
 ws
 api.ipinfo.io:443
@@ -294,6 +294,7 @@ env.php
 list
 main.js
 nc_gina_ver.txt
+phpmyadmin
 system
 .env.copy
 .env_backup
@@ -318,7 +319,6 @@ tmindex.html
 wsman
 abc6
 abc8
-phpmyadmin
 settings
 x.js
 xmlrpc.php
@@ -372,6 +372,7 @@ php_info.php
 raw
 rdx_en.json.gz
 socket.io
+weblogin.cgi
 wp-2019
 .env.prev
 .env.saved
@@ -395,6 +396,7 @@ config.inc.php.bak
 config.php.save
 fw
 gcp-credentials.json
+home.tcl
 i.php
 id_ecdsa
 local.py
@@ -405,7 +407,6 @@ showLogin.cc
 sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
-weblogin.cgi
 wp-config.txt
 wso
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -435,7 +436,6 @@ awstats.pl
 config.production.json
 config.toml
 deployment-config.json
-home.tcl
 include
 infophp.php
 login.action
@@ -622,6 +622,7 @@ bundle.js
 challenge
 completions
 confluenceservice-v2
+connect.cgi
 connection.php
 credentials.csv
 cstecgi.cgi
@@ -698,7 +699,6 @@ config.prod.json
 config.rb
 configs.json
 configuration.yml
-connect.cgi
 credentials.tfrc.json
 css
 dana-na

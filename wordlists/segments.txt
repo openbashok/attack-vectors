@@ -57,8 +57,8 @@ dev
 frontend
 core
 assets
-secrets.yaml
 cgi-bin
+secrets.yaml
 env
 .env.save
 .env.prod
@@ -200,14 +200,14 @@ v3
 bak
 developer
 shared
+developmentserver
 erp
+metadatauploader
 mysql.sql
 server.js
 base
-developmentserver
 env.json
 k8s
-metadatauploader
 .env.production.local
 library
 platform
@@ -272,8 +272,8 @@ database
 files
 mail
 health
-logon.aspx
 version
+logon.aspx
 dana-na
 .env.development.local
 rdweb
@@ -348,6 +348,7 @@ solr
 .git-credentials
 Dr0v
 manager
+phpmyadmin
 settings.php
 %00.env
 config.yml
@@ -355,7 +356,6 @@ config.yml
 .env.default
 configuration.php
 panel
-phpmyadmin
 s3
 secure
 wp-json
@@ -378,13 +378,13 @@ Jenkinsfile
 current
 development
 index
+openapi.json
 swagger.json
 .idea
 register
 .env.prod.local
 .travis.yml
 livewire
-openapi.json
 pub
 workspace
 wp-config.php~
@@ -628,6 +628,7 @@ metrics
 proc
 redirect
 redirect.php
+sitecore
 smtp
 sources
 withMongo
@@ -689,12 +690,12 @@ php_info.php
 raw
 rdx
 rdx_en.json.gz
-sitecore
 socket.io
 stg
 task
 versions
 vue
+weblogin.cgi
 wp-2019
 .env.prev
 .env.saved
@@ -740,6 +741,7 @@ dbadmin
 end
 fw
 gcp-credentials.json
+home.tcl
 i.php
 id_ecdsa
 lara
@@ -753,7 +755,6 @@ showLogin.cc
 sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
-weblogin.cgi
 wp-config.txt
 wso
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14320.17035_none_b49003d23d027f4f
@@ -823,7 +824,6 @@ config.toml
 cp
 deployment-config.json
 exapi
-home.tcl
 infophp.php
 latest
 login.action
@@ -1144,6 +1144,7 @@ checkout
 completions
 confluence
 confluenceservice-v2
+connect.cgi
 connection.php
 contents
 credentials.csv
@@ -1186,6 +1187,7 @@ two-factor-challenge
 upload
 validate
 vertex.json
+vpnsvc
 wallet.dat
 %252f
 %E2%80%9D%20%EF%BC%8C%EF%BC%91%EF%BC%89%E2%80%A8Shared%20Sub%20New%EF%BC%88%EF%BC%89%E2%80%A8HttpContext.Current.Response.Write%EF%BC%88%EF%BC%82PWN%EF%BC%82%EF%BC%8B%EF%BC%82ED-%EF%BC%82%EF%BC%8BCreateObject%EF%BC%88%EF%BC%82WScript.Shell%EF%BC%82%EF%BC%89.Exec%EF%BC%88%EF%BC%82whoami%EF%BC%82%EF%BC%89.StdOut.ReadAll%EF%BC%89%E2%80%A8End%20Sub%E2%80%A8%27
@@ -1252,7 +1254,6 @@ config.prod.json
 config.rb
 configs.json
 configuration.yml
-connect.cgi
 credentials.tfrc.json
 cslu
 dataSources.xml
@@ -1369,7 +1370,6 @@ vRNIUI
 versa
 vip
 vod_installer
-vpnsvc
 web.config.bak
 webdb
 webmail

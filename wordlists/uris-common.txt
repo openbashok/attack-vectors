@@ -105,13 +105,13 @@ settings.json
 app/config/parameters.yml
 blog/.env
 cms/.env
+developmentserver/metadatauploader
 info
 portal/.env
 secrets.yaml
 test/.env
 *
 app_dev.php/_profiler/phpinfo
-developmentserver/metadatauploader
 google-services.json
 local/.env
 media/.env
@@ -251,12 +251,12 @@ admin/config.php
 phpinfo
 .env.development.local
 favicon.ico/
+version
 wp-config.php.old
 .npmrc
 config.php
 login.html
 .env.stage
-version
 .env~
 .env.live
 .env.staging.local
@@ -281,6 +281,7 @@ wp-config.php.save
 cgi-bin/login.cgi
 sdk
 .env.swp
+api/
 config/database.yml
 .env.dev.local
 .htaccess
@@ -290,7 +291,6 @@ config/secrets.yml
 .docker/config.json
 Jenkinsfile
 actuator/env
-api/
 config/database.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sample
@@ -310,6 +310,7 @@ app/.git/config
 config/master.key
 docker/.env
 files/
+openapi.json
 ws
 .docker/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -317,7 +318,6 @@ settings.php
 www/.git/config
 .travis.yml
 config/app.php
-openapi.json
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 admin/.git/config
@@ -558,6 +558,7 @@ ews/exchange.asmx
 livewire/update
 manager/text/list
 myapp/settings.py
+phpmyadmin/
 static/admin/javascript/hetong.js
 wp-admin/.env
 .boto
@@ -568,6 +569,7 @@ api/v1/.env
 app/etc/env.php
 auth/login
 cgi-bin/.env
+cgi-bin/home.tcl
 config.inc.php.bak
 config.php.save
 development/.env
@@ -582,10 +584,12 @@ private/.env
 production/.env
 remote/login?lang=en
 showLogin.cc
+sitecore/login
 sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 status
 v1/models
+weblogin.cgi
 wp-config.php.swp
 wp-content/debug.log
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -603,7 +607,6 @@ health/liveliness
 includes/config.php
 mail/.env
 mailer/.env
-phpmyadmin/
 releases/.env
 sites/default/settings.php
 wp-config.txt
@@ -616,7 +619,6 @@ ansible.cfg
 application-prod.properties
 appsettings.Production.json
 backend/.git/config
-cgi-bin/home.tcl
 cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
@@ -626,9 +628,7 @@ graphql
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
 root/.aws/credentials
-sitecore/login
 sonicui/7/login/
-weblogin.cgi
 webui
 wp-config.php.txt
 .env.production.backup
@@ -902,6 +902,7 @@ server/.env.production
 two-factor-challenge
 user/.env.staging
 vendor/laravel/.env
+vpnsvc/connect.cgi
 website/.env
 wiki
 wp-json/
@@ -1069,7 +1070,6 @@ user
 userportal/webpages/myaccount/login.jsp
 versa/login
 versions
-vpnsvc/connect.cgi
 web.config.bak
 webroot/.env
 webui/index.html

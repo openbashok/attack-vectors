@@ -105,6 +105,7 @@ debug/default/view
 secrets.yaml
 settings.json
 app/config/parameters.yml
+developmentserver/metadatauploader
 laravel.log
 portal/.env
 test/.env
@@ -112,7 +113,6 @@ test/.env
 app_dev.php/_profiler/phpinfo
 blog/.env
 cms/.env
-developmentserver/metadatauploader
 google-services.json
 info
 local/.env
@@ -252,10 +252,10 @@ remote/login
 favicon.ico/
 wp-config.php.old
 .npmrc
+version
 .env.stage
 config.php
 login.html
-version
 .env~
 .env.live
 .env.staging.local
@@ -280,6 +280,7 @@ configuration.php
 cgi-bin/login.cgi
 config/database.yml
 sdk
+api/
 config/secrets.yml
 .docker/config.json
 .env.dev.local
@@ -288,7 +289,6 @@ config/secrets.yml
 Jenkinsfile
 actuator/env
 actuator/health
-api/
 config/database.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sample
@@ -304,6 +304,7 @@ config/master.key
 docker/.env
 evox/about
 icanhazip.com:443
+openapi.json
 .env.ci
 .env.preprod
 app/.git/config
@@ -312,7 +313,6 @@ ws
 .docker/.env
 .travis.yml
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
-openapi.json
 settings.php
 www/.git/config
 backup.tar.gz
@@ -559,6 +559,7 @@ livewire/update
 manager/text/list
 myapp/settings.py
 php.php
+phpmyadmin/
 private/.env
 static/admin/javascript/hetong.js
 wp-admin/.env
@@ -570,6 +571,7 @@ api/v1/.env
 app/etc/env.php
 auth/login
 cgi-bin/.env
+cgi-bin/home.tcl
 config.inc.php.bak
 config.php.save
 cron/.env
@@ -584,10 +586,12 @@ mailer/.env
 owa/
 production/.env
 showLogin.cc
+sitecore/login
 sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 status
 v1/models
+weblogin.cgi
 wp-config.txt
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.local.backup
@@ -604,7 +608,6 @@ gcp-credentials.json
 graphql
 health/liveliness
 includes/config.php
-phpmyadmin/
 releases/.env
 setup.cgi
 sites/default/settings.php
@@ -619,15 +622,12 @@ ansible.cfg
 api/.env.production
 application.properties.bak
 backend/.git/config
-cgi-bin/home.tcl
 cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
 infophp.php
 root/.aws/credentials
-sitecore/login
 sonicui/7/login/
-weblogin.cgi
 webui
 wp-login.php
 .env.production.backup
@@ -914,6 +914,7 @@ ssl-vpn/prelogin.esp
 two-factor-challenge
 user/.env.staging
 vendor/laravel/.env
+vpnsvc/connect.cgi
 wiki
 wp-json/
 .azure/accessTokens.json
@@ -997,4 +998,3 @@ dashboard/phpinfo.php
 db.py
 debug
 deployment/.env
-dev/.env.local
