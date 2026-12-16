@@ -73,8 +73,8 @@ web
 .env.orig
 entries
 aws.yml
-.env.json
 sitemap.xml
+.env.json
 package.json
 parameters.yml
 package-lock.json
@@ -1867,6 +1867,7 @@ appspec.yaml
 appspec.yml
 asdf.php
 auth.cgi
+auth_simple.php
 authentication.env
 autoload.php
 automerge.yml

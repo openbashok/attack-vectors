@@ -71,8 +71,8 @@ old/.env
 .svn/entries
 db.sql
 site.zip
-.env.json
 sitemap.xml
+.env.json
 dev/.env
 settings/.env
 crm/.env

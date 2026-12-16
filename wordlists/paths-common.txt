@@ -72,10 +72,10 @@ old/.env
 .svn/entries
 db.sql
 site.zip
+sitemap.xml
 .env.json
 crm/.env
 dev/.env
-sitemap.xml
 package.json
 settings/.env
 terraform.tfstate

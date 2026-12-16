@@ -71,8 +71,8 @@ old/.env
 .svn/entries
 db.sql
 site.zip
-.env.json
 sitemap.xml
+.env.json
 dev/.env
 settings/.env
 crm/.env
@@ -6106,6 +6106,7 @@ staging/config.env
 staging/frontend/.env
 staging2/.env
 staging2/.env.example
+stalker_portal/server/tools/auth_simple.php
 start.jsp
 start.php
 start.shtml
@@ -8762,7 +8763,6 @@ stability/.env_v=18e62112545d867f
 stage/%252eenv
 stager64
 staging.zip
-stalker_portal/server/tools/auth_simple.php
 start.asp
 start.cfm
 start.cgi

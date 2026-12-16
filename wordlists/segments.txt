@@ -68,10 +68,10 @@ config.env
 .env.old
 security.txt
 server
-info
 get
-home
+info
 ip.cypher.rest:443
+home
 default
 twilio
 beta
@@ -174,9 +174,9 @@ service
 *
 aws.yml
 node
+sitemap.xml
 .env.json
 back
-sitemap.xml
 .claude
 package.json
 API
@@ -468,6 +468,7 @@ graphql
 hello.world
 luci
 test.hello
+tools
 wp-config.bak
 .env-example
 .env.docker.dev
@@ -480,7 +481,6 @@ lang
 live
 pki-validation
 resources
-tools
 webpages
 .env.qa
 .netrc
@@ -3190,6 +3190,7 @@ asset
 asset_img
 atoms
 auth.cgi
+auth_simple.php
 authentication.env
 authorizenet
 autoload.php
@@ -4239,6 +4240,7 @@ stacktrace
 staff
 stage.env
 staging.env.js
+stalker_portal
 start.jsp
 start.php
 start.shtml

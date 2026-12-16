@@ -72,10 +72,10 @@ old/.env
 .svn/entries
 db.sql
 site.zip
+sitemap.xml
 .env.json
 crm/.env
 dev/.env
-sitemap.xml
 package.json
 settings/.env
 terraform.tfstate
@@ -6047,6 +6047,7 @@ staging/config.env
 staging/frontend/.env
 staging2/.env
 staging2/.env.example
+stalker_portal/server/tools/auth_simple.php
 start.jsp
 start.php
 start.shtml
@@ -8205,7 +8206,6 @@ stability/.env
 stage/%252eenv
 stager64
 staging.zip
-stalker_portal/server/tools/auth_simple.php
 start.asp
 start.cfm
 start.cgi
