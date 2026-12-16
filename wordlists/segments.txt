@@ -465,6 +465,7 @@ login.esp
 test.hello
 $(pwd)
 .env.2
+aab9
 autodiscover.json
 bdd
 db.php
@@ -473,7 +474,6 @@ luci
 wp-config.bak
 .env-example
 .env.docker.dev
-aab9
 application.ini
 django
 framework
@@ -502,6 +502,7 @@ id_dsa
 mailer
 media..
 qa
+server-status
 service-account.json
 webclient
 .boto
@@ -514,7 +515,6 @@ main.js
 openai
 properties
 redmine
-server-status
 sonicos
 vue-heroes
 website
