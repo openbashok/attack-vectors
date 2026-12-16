@@ -22,8 +22,8 @@ test
 default.aspx
 .env.local
 login.asp
-ssssssssssssssssssssssssssssssssssssssssss
 adminformLogout
+ssssssssssssssssssssssssssssssssssssssssss
 SDK
 webLanguage
 web
@@ -172,9 +172,9 @@ application.properties
 .kube
 entries
 service
+sitemap.xml
 aws.yml
 node
-sitemap.xml
 .env.json
 back
 .claude
@@ -189,8 +189,8 @@ cache
 secrets.env
 db
 .github
-store
 sse
+store
 download
 shared
 bot
@@ -272,8 +272,8 @@ login.jsp
 remote
 health
 mail
-version
 logon.aspx
+version
 .env.sample
 rdweb
 .env.development.local

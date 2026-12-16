@@ -91,11 +91,11 @@ backup/.env
 debug.log
 login
 secrets.yml
+sse
 application/.env
 dashboard/.env
 error.log
 mcp/
-sse
 config.env
 sendgrid.env
 staging/.env
@@ -263,10 +263,10 @@ index.html
 .env.template
 .htpasswd
 Dr0v
+owa/auth/logon.aspx
 .env_sample
 .git-credentials
 .ssh/id_rsa
-owa/auth/logon.aspx
 .env.default
 login.htm
 manage/account/login

@@ -72,8 +72,8 @@ db.sql
 application.properties
 .env.orig
 entries
-aws.yml
 sitemap.xml
+aws.yml
 .env.json
 package.json
 package-lock.json
@@ -175,13 +175,13 @@ backup.zip
 .htpasswd
 login.cgi
 Dr0v
+logon.aspx
 settings.php
 welcome.cgi
 %00.env
 .env.docker
 .git-credentials
 config.yml
-logon.aspx
 .env.default
 configuration.php
 login.htm
