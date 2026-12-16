@@ -34,9 +34,9 @@ src/.env
 public/.env
 web/.env
 frontend/.env
-.env.backup
 _profiler/phpinfo
 server/.env
+.env.backup
 admin/.env
 config.js
 secrets.json
@@ -50,8 +50,8 @@ core/.env
 html/.env
 test.php
 .env.testing
-mcp
 database.sql
+mcp
 settings.py
 storage/.env
 backup.sql
@@ -71,10 +71,10 @@ db.sql
 .env.orig
 .svn/entries
 site.zip
-sitemap.xml
 .env.json
 dev/.env
 settings/.env
+sitemap.xml
 terraform.tfstate
 crm/.env
 package.json
@@ -92,14 +92,14 @@ error.log
 secrets.yml
 application/.env
 dashboard/.env
-sse
-login
-mcp/
 sendgrid.env
 staging/.env
 .env.local.php
 config.env
 shop/.env
+sse
+login
+mcp/
 info
 laravel.log
 settings.json
@@ -114,10 +114,8 @@ google-services.json
 local/.env
 media/.env
 new/.env
-*
 ../.env
 apps/.env
-developmentserver/metadatauploader
 main/.env
 mysql.sql
 server.js
@@ -125,9 +123,11 @@ debug/default/view?panel=config
 project/.env
 secrets.env
 test
+*
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 base/.env
 demo/.env
+developmentserver/metadatauploader
 env-config.js
 env.json
 home/.env
@@ -157,7 +157,6 @@ sendgrid/.env.php
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-api/mcp
 auth/.env
 configuration.json
 store/.env
@@ -168,8 +167,8 @@ aws.env
 bot/.env
 data/.env
 docs/.env
-geoserver/web/
 server.key
+api/mcp
 aws.yml
 back/.env
 bak/.env
@@ -177,6 +176,7 @@ credentials.xml
 services/.env
 beta/.env
 download/.env
+geoserver/web/
 requirements.txt
 saas/.env
 static/.env
@@ -1552,6 +1552,7 @@ old/aws_config
 one.one.one.one:443
 openai.json
 opt/.env
+order/.env
 packages/api/.env
 pandora_console/
 partymgr/control/main
@@ -1703,6 +1704,7 @@ $(pwd)/.env.production
 .dockerignore
 .eNv
 .env.
+.env.admin
 .env.azure
 .env.brevo
 .env.cache
@@ -1716,6 +1718,7 @@ $(pwd)/.env.production
 .env.mail
 .env.mailgun
 .env.mailjet
+.env.mysql
 .env.postgres
 .env.postmark
 .env.previous
@@ -1852,6 +1855,7 @@ assets/app.js
 assets/configs.json
 assets/index.min.js
 assets/other/service-account-credentials.json
+astro/.env
 aws-codecommit
 azure-pipelines.yml
 azure.yaml
@@ -1920,6 +1924,7 @@ controllers/.env
 core/persistence/.env
 counterwallet/.env
 cpanel/.env
+craft/.env
 credentials
 cryo_project/.env
 css/eonweb.css
@@ -2268,6 +2273,7 @@ themes/.env
 tiedostot/.env
 typo3/.env
 urlmem-app/.env
+utils/.env
 v1/graphql
 var/task/.env
 vendor.js
