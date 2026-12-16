@@ -66,8 +66,8 @@ phpinfo.php
 sendgrid
 config.env
 home
-twilio
 security.txt
+twilio
 .env.old
 server
 info
@@ -111,8 +111,8 @@ tests
 data
 var
 application
-system
 RDWeb
+system
 cms
 docker
 apps
@@ -172,14 +172,14 @@ db.sql
 .env.orig
 aws.yml
 entries
+geoserver
 service
 ssssssssssssssssssssssssssssssssssssssss
-geoserver
 node
 sitemap.xml
+*
 .env.json
 back
-*
 .claude
 package.json
 API
@@ -263,9 +263,9 @@ ws
 .docker
 .env.stage
 wp-config.php.bak
+Pages
 login.jsp
 wp-includes
-Pages
 plugins
 remote
 database

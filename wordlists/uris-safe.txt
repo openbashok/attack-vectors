@@ -115,12 +115,12 @@ local/.env
 media/.env
 new/.env
 ../.env
+_
 apps/.env
 developmentserver/metadatauploader
 main/.env
 mysql.sql
 server.js
-_
 debug/default/view_panel=config
 project/.env
 secrets.env
@@ -173,10 +173,10 @@ aws.yml
 back/.env
 bak/.env
 credentials.xml
+geoserver/web/
 services/.env
 beta/.env
 download/.env
-geoserver/web/
 requirements.txt
 saas/.env
 static/.env
@@ -729,6 +729,7 @@ wp-config.php.dist
 .env.qa
 .vscode/.env
 .well-known/robots.txt
+RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
@@ -788,7 +789,6 @@ www.tar.gz
 .env.docker.dev
 .env.project
 .env_example
-RDWeb/Pages/
 RDWeb/Pages/en-US/login.aspx
 admin-app/.env
 admin.php

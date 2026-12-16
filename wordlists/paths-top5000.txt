@@ -47,8 +47,8 @@ security.txt
 site/.env
 credentials.json
 test.php
-core/.env
 .well-known/security.txt
+core/.env
 html/.env
 .env.testing
 database.sql
@@ -121,8 +121,8 @@ developmentserver/metadatauploader
 main/.env
 media/.env
 server.js
-mysql.sql
 *
+mysql.sql
 project/.env
 secrets.env
 test
@@ -172,11 +172,11 @@ docs/.env
 back/.env
 bak/.env
 credentials.xml
+geoserver/web/
 requirements.txt
 services/.env
 beta/.env
 download/.env
-geoserver/web/
 saas/.env
 static/.env
 temp/.env
@@ -735,6 +735,7 @@ www.tar.gz
 .c9/metadata/environment/.env
 .dockercfg
 .well-known/robots.txt
+RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
@@ -791,7 +792,6 @@ wp-settings.php
 .env_example
 .git/refs/heads/main
 .pgpass
-RDWeb/Pages/
 RDWeb/Pages/en-US/login.aspx
 actuator
 admin-app/.env

@@ -69,10 +69,10 @@ appsettings.json
 config.php.bak
 application.properties
 db.sql
+web
 .env.orig
 aws.yml
 entries
-web
 sitemap.xml
 .env.json
 package.json
@@ -89,9 +89,9 @@ server.js
 env.json
 .env.production.local
 metadatauploader
+*
 env-config.js
 requirements.txt
-*
 app.log
 login.html
 .config.yaml
@@ -245,6 +245,7 @@ rdweb
 status
 .env.2
 Login
+Pages
 autodiscover.json
 db.php
 hello.world
@@ -253,7 +254,6 @@ test.hello
 wp-config.bak
 .env-example
 .env.docker.dev
-Pages
 aab9
 application.ini
 downloads
