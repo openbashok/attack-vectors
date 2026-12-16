@@ -86,8 +86,8 @@ aws
 log
 wp-content
 bin
-.env.test
 owa
+.env.test
 backup
 .env.development
 view
@@ -273,8 +273,8 @@ files
 mail
 health
 .env.development.local
-version
 logon.aspx
+version
 dana-na
 Bin
 ScreenConnect.ClientSetup.msi
@@ -412,6 +412,7 @@ yii
 V2
 id_ed25519
 sonicui
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .%65%6e%76
 .env.test.local
 .env.txt
@@ -421,7 +422,6 @@ app.php
 config.yaml
 configuration
 cron
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 webui
 zend
 .circleci

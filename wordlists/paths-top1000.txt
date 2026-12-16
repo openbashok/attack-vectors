@@ -262,8 +262,8 @@ login.html
 index.html
 .env.template
 .htpasswd
-.git-credentials
 owa/auth/logon.aspx
+.git-credentials
 .ssh/id_rsa
 Dr0v
 .env_sample
@@ -314,12 +314,12 @@ files/
 ws
 .docker/.env
 settings.php
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
 backup.tar.gz
 backup.zip
 config/app.php
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.secret
 admin/.git/config
 config.inc.php
