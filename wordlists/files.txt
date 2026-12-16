@@ -296,6 +296,7 @@ env.php
 list
 nc_gina_ver.txt
 phpmyadmin
+shell
 system
 .env.copy
 .env_backup
@@ -314,15 +315,14 @@ environment.rb
 error.aspx
 mcp.json
 settings
-shell
 sslvpn-portal
 tmindex.html
 wsman
+x.js
 abc6
 abc8
 application-prod.yml
 models
-x.js
 xmlrpc.php
 .env.new
 .environment
@@ -783,6 +783,7 @@ url
 userInfos
 web.config.bak
 www.baidu.com:443
+www.cloudflare.com:443
 .claude.json
 .drone.yml
 .env.admin
@@ -1064,7 +1065,6 @@ webportal.cgi
 workflows
 wp-class
 wrangler.toml
-www.cloudflare.com:443
 xml
 xmldata
 %2F.aws%2Fcredentials
