@@ -44,8 +44,8 @@ secrets.json
 docker-compose.yaml
 security.txt
 site/.env
-credentials.json
 .well-known/security.txt
+credentials.json
 core/.env
 html/.env
 mcp
@@ -66,8 +66,8 @@ api/.git/config
 client/.env
 appsettings.json
 old/.env
-.kube/config
 sitemap.xml
+.kube/config
 .env.orig
 .svn/entries
 db.sql

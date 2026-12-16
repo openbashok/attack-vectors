@@ -69,8 +69,8 @@ config.env
 security.txt
 server
 get
-info
 ip.cypher.rest:443
+info
 home
 default
 twilio
@@ -168,10 +168,10 @@ db.sql
 ssssssssssssssssssssssssssssssssssssssss
 .kube
 geoserver
+sitemap.xml
 .env.orig
 entries
 service
-sitemap.xml
 *
 aws.yml
 node

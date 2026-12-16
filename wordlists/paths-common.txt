@@ -47,8 +47,8 @@ security.txt
 site/.env
 credentials.json
 test.php
-core/.env
 .well-known/security.txt
+core/.env
 html/.env
 mcp
 .env.testing
@@ -68,11 +68,11 @@ api/.git/config
 appsettings.json
 .kube/config
 old/.env
+sitemap.xml
 .env.orig
 .svn/entries
 db.sql
 site.zip
-sitemap.xml
 .env.json
 crm/.env
 dev/.env

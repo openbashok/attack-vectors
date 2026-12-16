@@ -70,9 +70,9 @@ appsettings.json
 application.properties
 db.sql
 web
+sitemap.xml
 .env.orig
 entries
-sitemap.xml
 aws.yml
 .env.json
 package.json
