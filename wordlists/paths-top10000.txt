@@ -253,13 +253,13 @@ favicon.ico/
 wp-config.php.old
 .npmrc
 config.php
+login.html
 version
 .env.stage
-login.html
 .env~
 .env.live
-.env.staging.local
 index.html
+.env.staging.local
 .env.template
 .htpasswd
 owa/auth/logon.aspx
@@ -271,15 +271,15 @@ Dr0v
 login.htm
 login.jsp
 manage/account/login
+admin/index.html
 wp-config.php.save
 .svn/wc.db
 RDWeb
-admin/index.html
 configuration.php
+cgi-bin/login.cgi
 config/database.yml
 .env.swp
 api/
-cgi-bin/login.cgi
 sdk
 .docker/config.json
 Jenkinsfile
@@ -342,6 +342,7 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 conf/.env
 config.py
+doc/index.html
 dqgqoeCXckuwPtxov
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 local_settings.py
@@ -351,7 +352,6 @@ terraform.tfstate.backup
 .env.test.local
 .ssh/id_ed25519
 configuration/.env
-doc/index.html
 docker-compose.prod.yml
 hello.world
 test.hello
@@ -402,6 +402,7 @@ terraform.tfvars
 .env.docker
 .netrc
 admin
+admin/login.asp
 boaform/admin/formLogin
 manager/html
 src/.git/config
@@ -411,7 +412,6 @@ swagger.json
 .ssh/authorized_keys
 .well-known/pki-validation/update
 GponForm/diag_Form
-admin/login.asp
 api/.env.local
 assets../.git/config
 cgi-bin/authLogin.cgi
@@ -420,11 +420,11 @@ docker-compose.override.yml
 media../.git/config
 server-status
 v1
+web/
 .env.2
 backup/.git/config
 composer.lock
 global-protect/login.esp
-web/
 .env.yml
 .ftpconfig
 .vscode/settings.json
@@ -448,8 +448,10 @@ wp-content/.env
 auth.html
 dana-na/nc/nc_gina_ver.txt
 instance/config.py
+redirect.php
 service-account.json
 vendor/.env
+webpages/login.html
 .env.copy
 .env.tmp
 .env_1
@@ -467,7 +469,6 @@ solr/admin/info/system
 sonicui/7/sslvpn-portal/
 vpn/index.html
 web/.env.local
-webpages/login.html
 wp-admin/admin-ajax.php
 wsman
 .env_old
@@ -499,7 +500,6 @@ druid/index.html
 frontend/.env.local
 laravel/.env.example
 logon/LogonPoint/index.html
-redirect.php
 sftp.json
 src/.env.local
 v2/_catalog
@@ -515,6 +515,7 @@ admin/
 app.js
 app/settings.py
 application-prod.yml
+auth
 client/.env.local
 credentials.yml
 php/.env
@@ -527,7 +528,6 @@ wp-config.old
 .ssh/id_dsa
 ReportServer
 app.json
-auth
 config/environment.rb
 django/settings.py
 env.txt
@@ -830,6 +830,7 @@ main.js
 metrics
 modules/faxnew/lang/
 new/.env.production
+next
 password/reset
 phpmyadmin/config.inc.php
 pi.php
@@ -880,6 +881,7 @@ env.production.js
 enviroments/.env
 enviroments/.env.production
 export.sql
+go
 google-credentials.json
 helpdesk/WebObjects/Helpdesk.woa
 horizon
@@ -894,17 +896,22 @@ login/livewire/update
 mapi.a1net.online:443
 mcp.json
 mysql.php
-next
 node_modules/.env
 nuxt.config.js
 onboarding
 openapi.yaml
+out.php
 p/login/
 phpversion.php
 por/login_psw.csp
 public/.env.local
 public/.env.production
 public/.env.staging
+r
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 register/livewire/update
 resources/.env
 rest/.env
@@ -914,6 +921,7 @@ script/.env
 server/.env.production
 ssl-vpn/prelogin.esp
 two-factor-challenge
+url
 user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
@@ -1016,7 +1024,6 @@ geoserver/
 geoserver/index.html
 geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage
 global-protect/prelogin.esp
-go
 gradle.properties
 graphiql
 gunicorn.conf.py
@@ -1044,7 +1051,6 @@ manager
 master/.env
 officescan/console/cgi/cgiChkMasterPwd.exe
 officescan/console/html/localization.js
-out.php
 phoenix/favicon.ico
 php-info.php
 pinfo.php
@@ -1052,13 +1058,8 @@ por/login_auth.csp
 previous/.env
 private.pem
 product/.env.staging
-r
 r-seenet/index.php
 react/.env
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 root/.s3cfg
 routes
 runtime-config.js
@@ -1073,7 +1074,6 @@ storage/.env.local
 templates/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php
-url
 user
 userportal/webpages/myaccount/login.jsp
 users/.env
