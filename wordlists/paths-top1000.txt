@@ -716,6 +716,7 @@ panel/.env
 php/login.php
 php/ztp_gate.php/.js.map
 portal/webclient/index.html
+redfish/v1/
 remote
 remote/fgt_lang
 rest/applinks/1.0/manifest
@@ -764,7 +765,6 @@ install.php
 login.php
 next.config.js
 parameters.yml
-redfish/v1/
 redmine/.env
 setup.php
 site.sql

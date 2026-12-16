@@ -22,8 +22,8 @@ test
 default.aspx
 .env.local
 login.asp
-ssssssssssssssssssssssssssssssssssssssssss
 adminformLogout
+ssssssssssssssssssssssssssssssssssssssssss
 SDK
 webLanguage
 web
@@ -892,6 +892,7 @@ msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.20348.1_en-u
 openai.json
 picture
 prisma
+redfish
 route
 sign_in
 sslvpnLogin.html
@@ -962,7 +963,6 @@ pluginlist.xml
 production.sqlite3
 products
 r
-redfish
 sdesktop
 search
 secrets.toml

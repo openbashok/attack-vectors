@@ -157,8 +157,8 @@ wp-config.php.old
 .npmrc
 .env.dev.local
 .env.uat
-.env.swp
 v1
+.env.swp
 %2eenv
 HNAP1
 api

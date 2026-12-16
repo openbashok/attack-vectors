@@ -711,6 +711,7 @@ panel/.env
 php/login.php
 php/ztp_gate.php/.js.map
 portal/webclient/index.html
+redfish/v1/
 remote
 remote/fgt_lang?lang=/../../../..//////////dev/cmdb/sslvpn_websession
 rest/applinks/1.0/manifest
@@ -760,7 +761,6 @@ login.php
 new/.env.local
 new/.env.staging
 parameters.yml
-redfish/v1/
 redmine/.env
 serverless.yaml
 serverless.yml
