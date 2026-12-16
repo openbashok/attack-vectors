@@ -272,10 +272,10 @@ login.htm
 login.jsp
 manage/account/login
 wp-config.php.save
+.svn/wc.db
 RDWeb
 admin/index.html
 configuration.php
-.svn/wc.db
 .env.swp
 cgi-bin/login.cgi
 config/database.yml

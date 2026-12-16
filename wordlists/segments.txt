@@ -117,8 +117,8 @@ docker
 apps
 cms
 docker-compose.yml
-project
 .svn
+project
 portal
 .ssh
 crm
@@ -358,11 +358,11 @@ configuration.php
 panel
 s3
 secure
+wc.db
 wp-json
 login.htm
 production
 testing
-wc.db
 wp-config.php.save
 cloud
 json

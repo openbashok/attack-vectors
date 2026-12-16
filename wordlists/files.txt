@@ -184,8 +184,8 @@ settings.php
 config.yml
 .env.default
 configuration.php
-login.htm
 wc.db
+login.htm
 wp-config.php.save
 .EnV
 sdk
