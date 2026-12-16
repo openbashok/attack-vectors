@@ -209,12 +209,12 @@ k8s
 library
 platform
 shared
+developmentserver
 env-config.js
+metadatauploader
 requirements.txt
 stage
 .env.production.local
-developmentserver
-metadatauploader
 app.log
 login.html
 .config.yaml
@@ -257,9 +257,9 @@ php_error.log
 pos
 readme.md
 twilio.env
+aaa9
 ws
 .vscode
-aaa9
 .docker
 .env.stage
 wp-config.php.bak
@@ -366,9 +366,9 @@ json
 production
 wp-config.php.save
 cloud
+sdk
 .EnV
 autodiscover
-sdk
 .env.ci
 Jenkinsfile
 config.inc.php
@@ -429,6 +429,7 @@ zend
 .eNv
 .env.2
 .env.secret
+aab9
 authorized_keys
 downloads
 ec
@@ -465,7 +466,6 @@ hello.world
 login.esp
 test.hello
 $(pwd)
-aab9
 autodiscover.json
 bdd
 db.php
@@ -487,6 +487,7 @@ secrets.py
 .env.qa
 .netrc
 formLogin
+server-status
 shell
 static..
 wp
@@ -503,7 +504,6 @@ id_dsa
 mailer
 media..
 qa
-server-status
 service-account.json
 webclient
 .boto

@@ -88,10 +88,10 @@ mysql.sql
 server.js
 env.json
 env-config.js
+metadatauploader
 requirements.txt
 *
 .env.production.local
-metadatauploader
 app.log
 login.html
 .config.yaml
@@ -222,6 +222,7 @@ config.yaml
 .eNv
 .env.2
 .env.secret
+aab9
 authorized_keys
 .env.project
 .env.txt
@@ -248,7 +249,6 @@ status
 test.hello
 Login
 Pages
-aab9
 autodiscover.json
 db.php
 register
@@ -262,6 +262,7 @@ secrets.py
 .netrc
 formLogin
 html
+server-status
 .env.tmp
 .env.travis
 api-docs
@@ -269,7 +270,6 @@ authLogin.cgi
 diag_Form
 docker-compose.override.yml
 id_dsa
-server-status
 service-account.json
 .boto
 composer.lock
