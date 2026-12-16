@@ -516,6 +516,7 @@ config.yml
 config/application.yml
 config/settings.py
 frontend/.env.local
+hudson
 php/.env
 portal/redlion
 protected/.env
@@ -534,7 +535,6 @@ application-prod.yml
 config/environment.rb
 credentials.yml
 django/settings.py
-hudson
 php_info.php
 raw
 socket.io/?EIO=4&transport=websocket

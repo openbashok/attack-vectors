@@ -516,6 +516,7 @@ config.yml
 config/application.yml
 config/settings.py
 frontend/.env.local
+hudson
 php/.env
 portal/redlion
 protected/.env
@@ -534,7 +535,6 @@ application-prod.yml
 config/environment.rb
 credentials.yml
 django/settings.py
-hudson
 php_info.php
 raw
 socket.io/?EIO=4&transport=websocket
@@ -4282,6 +4282,7 @@ client_billing/authorizenet/.env
 clientes/.env
 clientes/laravel/.env
 clientes/laravel_inbox/.env
+clients/
 clinicasoftware/.env
 clinicasoftware/app/.env
 cloud-config.txt
@@ -7366,6 +7367,7 @@ zmusic-frontend/.env
 .well-known/config.json
 .well-known/graphql
 .well-known/jwks
+.well-known/openid-configuration/jwks
 .well-known/security.txt/
 .wgetrc?v=18e62117f1d5dc5a
 .windsurf
@@ -7974,7 +7976,6 @@ claude/credentials.json?v=18e62111dfd922f5
 claude/settings.json?v=18e62111d1a10919
 claude_desktop_config.json?v=18e6211cf71e7a23
 client/.env?v=18e6211f3ee44429
-clients/
 cloud-sql-credentials.json
 cloud/Scraper.js?v=18e6211cb068a428
 cloudformation.json
@@ -8681,6 +8682,7 @@ nmaplowercheck1796236650
 nmaplowercheck1796685085
 nmaplowercheck1796685088
 nmaplowercheck1796685091
+nms_probe_217199.aspx
 nms_probe_301582.aspx
 nms_probe_360660.aspx
 nms_probe_438288.aspx

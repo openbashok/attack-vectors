@@ -351,6 +351,7 @@ _profiler
 database.sqlite
 db.sql.gz
 deployment.yaml
+hudson
 redlion
 wp-config.old
 .env.save~
@@ -360,7 +361,6 @@ ReportServer
 app.db
 database.db
 env.txt
-hudson
 human.aspx
 index.jsp
 leafmailer
@@ -496,6 +496,7 @@ appliance
 authorization.do
 bitbucket-pipelines.yml
 browse.php
+clients
 configurations
 configurations.do
 connect.php
@@ -539,7 +540,6 @@ appsettings.Development.json
 backup.bak
 backup.tgz
 build.gradle
-clients
 compose.yml
 config.xml
 contact
@@ -2205,6 +2205,7 @@ jsapi_ticket.json
 jsconfig.json
 jtfwrepo.xml
 jupyter_server_config.json
+jwks
 kerbynet
 key.json
 key.txt

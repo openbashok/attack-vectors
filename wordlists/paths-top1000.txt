@@ -518,6 +518,7 @@ application-prod.yml
 auth
 client/.env.local
 credentials.yml
+hudson
 php/.env
 portal/redlion
 protected/.env
@@ -531,7 +532,6 @@ app.json
 config/environment.rb
 django/settings.py
 env.txt
-hudson
 human.aspx
 php_info.php
 raw

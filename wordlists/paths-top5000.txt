@@ -518,6 +518,7 @@ application-prod.yml
 auth
 client/.env.local
 credentials.yml
+hudson
 php/.env
 portal/redlion
 protected/.env
@@ -531,7 +532,6 @@ app.json
 config/environment.rb
 django/settings.py
 env.txt
-hudson
 human.aspx
 php_info.php
 raw
@@ -4236,6 +4236,7 @@ client_billing/authorizenet/.env
 clientes/.env
 clientes/laravel/.env
 clientes/laravel_inbox/.env
+clients/
 clinicasoftware/.env
 clinicasoftware/app/.env
 cloud-config.txt
@@ -4996,4 +4997,3 @@ home/ec2-user/aws/.env
 home/ec2-user/aws/bin/.env
 home/ec2-user/aws/config/.env
 home/ec2-user/aws/configs/.env
-home/ec2-user/aws/credentials/.env
