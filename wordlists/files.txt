@@ -72,8 +72,8 @@ db.sql
 web
 .env.orig
 entries
-aws.yml
 sitemap.xml
+aws.yml
 .env.json
 package.json
 parameters.yml
@@ -141,8 +141,8 @@ login.jsp
 version
 .env.development.local
 .env.sample
-aab8
 ScreenConnect.ClientSetup.msi
+aab8
 admin
 logon.html
 health

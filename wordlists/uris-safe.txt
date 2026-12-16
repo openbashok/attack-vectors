@@ -48,8 +48,8 @@ credentials.json
 .well-known/security.txt
 core/.env
 html/.env
-test.php
 mcp
+test.php
 .env.testing
 database.sql
 storage/.env
@@ -67,11 +67,11 @@ client/.env
 appsettings.json
 old/.env
 .kube/config
+sitemap.xml
 .env.orig
 .svn/entries
 db.sql
 site.zip
-sitemap.xml
 .env.json
 dev/.env
 settings/.env
@@ -88,13 +88,13 @@ yarn.lock
 application.properties
 backup/.env
 debug.log
-secrets.yml
 sse
+mcp/
+secrets.yml
 application/.env
 dashboard/.env
 error.log
 login
-mcp/
 sendgrid.env
 staging/.env
 .env.local.php
@@ -124,6 +124,7 @@ server.js
 debug/default/view_panel=config
 project/.env
 secrets.env
+api/mcp
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 base/.env
 demo/.env
@@ -144,7 +145,6 @@ test
 API/.env
 _phpinfo=-1
 _url=.env
-api/mcp
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -243,8 +243,8 @@ aaa9
 wp-config.php.bak
 .env.production.local
 .env.dist
-aab8
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
+aab8
 +CSCOE+/logon.html
 .aws/config
 admin/config.php

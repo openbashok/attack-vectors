@@ -91,10 +91,10 @@ backup/.env
 debug.log
 login
 secrets.yml
+sse
 application/.env
 dashboard/.env
 error.log
-sse
 mcp/
 config.env
 sendgrid.env
@@ -125,6 +125,7 @@ server.js
 mysql.sql
 project/.env
 secrets.env
+api/mcp
 app_dev.php/_profiler/open
 base/.env
 demo/.env
@@ -143,7 +144,6 @@ test
 .env.production.php
 .env.sample.php
 API/.env
-api/mcp
 apis/.env
 app_dev.php/_profiler/.env
 assets/.env
@@ -241,9 +241,9 @@ aaa9
 wp-config.php.bak
 .env.production.local
 .env.dist
+Bin/ScreenConnect.ClientSetup.msi
 aab8
 .aws/config
-Bin/ScreenConnect.ClientSetup.msi
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
