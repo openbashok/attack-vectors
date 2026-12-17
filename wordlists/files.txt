@@ -78,9 +78,9 @@ package.json
 parameters.yml
 web.config
 package-lock.json
+sitemap.xml
 yarn.lock
 secrets.env
-sitemap.xml
 google-services.json
 open
 mysql.sql

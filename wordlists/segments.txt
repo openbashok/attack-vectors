@@ -184,11 +184,11 @@ web.config
 apis
 package-lock.json
 geoserver
+sitemap.xml
 yarn.lock
 *
 cache
 secrets.env
-sitemap.xml
 ssssssssssssssssssssssssssssssssssssssss
 store
 bak

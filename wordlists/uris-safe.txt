@@ -46,9 +46,9 @@ docker-compose.yaml
 site/.env
 credentials.json
 core/.env
+.well-known/security.txt
 html/.env
 test.php
-.well-known/security.txt
 .env.testing
 database.sql
 settings.py
@@ -83,9 +83,9 @@ package-lock.json
 v1/.env
 web.config
 application.properties
+sitemap.xml
 yarn.lock
 .env.php
-sitemap.xml
 debug.log
 backup/.env
 error.log
@@ -8236,6 +8236,7 @@ cache/original/../.env
 cakephp.zip
 cart/%252eenv
 catalog/.env
+cbs/
 cdk.json
 cert.pem_v=18e6211c771c1705
 cert.zip

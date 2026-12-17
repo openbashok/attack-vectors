@@ -48,8 +48,8 @@ site/.env
 core/.env
 credentials.json
 test.php
-html/.env
 .well-known/security.txt
+html/.env
 .env.testing
 database.sql
 settings.py
@@ -84,11 +84,11 @@ web.config
 application.properties
 htdocs/.env
 package-lock.json
+sitemap.xml
 yarn.lock
 .env.php
 backup/.env
 debug.log
-sitemap.xml
 error.log
 secrets.yml
 application/.env
@@ -7953,6 +7953,7 @@ cache/original/../.env
 cakephp.zip
 cart/%252eenv
 catalog/.env
+cbs/
 cdk.json
 cert.zip
 cf-template.yaml
