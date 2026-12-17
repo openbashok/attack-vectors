@@ -72,9 +72,9 @@ db.sql
 .svn/entries
 site.zip
 .env.json
+sitemap.xml
 dev/.env
 settings/.env
-sitemap.xml
 terraform.tfstate
 crm/.env
 package.json
@@ -93,13 +93,13 @@ secrets.yml
 application/.env
 dashboard/.env
 sendgrid.env
+sse
 staging/.env
 .env.local.php
 config.env
-shop/.env
-sse
-login
 mcp/
+shop/.env
+login
 info
 laravel.log
 settings.json
@@ -116,12 +116,12 @@ media/.env
 new/.env
 ../.env
 apps/.env
+developmentserver/metadatauploader
 main/.env
 mysql.sql
 server.js
 _
 debug/default/view_panel=config
-developmentserver/metadatauploader
 project/.env
 secrets.env
 test
@@ -162,13 +162,13 @@ configuration.json
 store/.env
 uploads/.env
 administrator/.env
+api/mcp
 api/v2/.env
 aws.env
 bot/.env
 data/.env
 docs/.env
 server.key
-api/mcp
 aws.yml
 back/.env
 bak/.env
@@ -400,6 +400,7 @@ app/.env.local
 composer.json
 config.yaml
 downloads/
+manager/html
 public/.git/config
 public_html/.env
 secrets.py
@@ -409,7 +410,6 @@ wp-config.bak
 admin
 admin/login.asp
 app/.env.production
-manager/html
 src/.git/config
 static../.git/config
 terraform.tfvars
@@ -632,6 +632,7 @@ root/.aws/credentials
 sonicui/7/login/
 webui
 wp-config.php.txt
+wp-login.php
 .env.production.backup
 .envrc
 .gitmodules
@@ -655,7 +656,6 @@ proc/self/environ
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
-wp-login.php
 +CSCOT+/oem-customization_app=AnyConnect_type=oem_platform=.._resource-type=.._name=%2BCSCOE%2B/portal_inc.lua
 .environment
 .vscode/ftp-sync.json
@@ -857,6 +857,7 @@ aws-ses.json
 aws.json
 awstats/.env
 backup.tar
+blog/wp-login.php
 boaform/admin/formLogin_username=admin_psd=admin
 bootstrap/cache/config.php
 cgi-bin/cstecgi.cgi
@@ -923,7 +924,9 @@ user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
 website/.env
+wordpress/wp-login.php
 wp-json/
+wp/wp-login.php
 .azure/accessTokens.json
 .claude/settings.local.json
 .composer/auth.json
@@ -980,7 +983,6 @@ aws.env.json
 aws/.env
 aws/s3/env.env
 aws/ses/smtp.env
-blog/wp-login.php
 bootstrap.yml
 c/login
 cgi-bin/info.cgi
@@ -1082,9 +1084,7 @@ web.config.bak
 webroot/.env
 webui/index.html
 wordpress/.env
-wordpress/wp-login.php
 wp-json
-wp/wp-login.php
 www.baidu.com:443
 www.cloudflare.com:443
 xml/info.xml

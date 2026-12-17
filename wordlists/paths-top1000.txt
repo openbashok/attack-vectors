@@ -47,15 +47,15 @@ docker-compose.yaml
 site/.env
 credentials.json
 test.php
-core/.env
 .well-known/security.txt
+core/.env
 html/.env
 .env.testing
 database.sql
+mcp
 settings.py
 backup.sql
 dump.sql
-mcp
 prod/.env
 storage/.env
 storage/logs/laravel.log
@@ -75,10 +75,10 @@ site.zip
 .env.json
 crm/.env
 dev/.env
+sitemap.xml
 terraform.tfstate
 package.json
 settings/.env
-sitemap.xml
 v1/.env
 v2/.env
 web.config
@@ -96,12 +96,12 @@ dashboard/.env
 config.env
 login
 sendgrid.env
+sse
 staging/.env
 .env.local.php
-shop/.env
-sse
-debug/default/view
 mcp/
+shop/.env
+debug/default/view
 secrets.yaml
 settings.json
 app/config/parameters.yml
@@ -117,10 +117,10 @@ google-services.json
 local/.env
 new/.env
 apps/.env
+developmentserver/metadatauploader
 main/.env
 media/.env
 server.js
-developmentserver/metadatauploader
 mysql.sql
 *
 project/.env
@@ -163,12 +163,12 @@ server.key
 store/.env
 uploads/.env
 administrator/.env
+api/mcp
 api/v2/.env
 aws.env
 aws.yml
 data/.env
 docs/.env
-api/mcp
 back/.env
 bak/.env
 credentials.xml
@@ -395,6 +395,7 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.production
 composer.json
 downloads/
+manager/html
 public/.git/config
 public_html/.env
 secrets.py
@@ -404,7 +405,6 @@ terraform.tfvars
 admin
 admin/login.asp
 boaform/admin/formLogin
-manager/html
 server-status
 src/.git/config
 static../.git/config
@@ -613,6 +613,7 @@ setup.cgi
 sites/default/settings.php
 wp-config.php.txt
 wp-content/uploads/
+wp-login.php
 .env.gz
 .github/workflows/main.yml
 .idea/WebServers.xml
@@ -630,7 +631,6 @@ infophp.php
 root/.aws/credentials
 sonicui/7/login/
 webui
-wp-login.php
 .env.production.backup
 .envrc
 .gitmodules
@@ -866,6 +866,7 @@ authorized_keys
 aws-ses.json
 aws.json
 aws/.env
+blog/wp-login.php
 bootstrap.yml
 bootstrap/cache/config.php
 cgi-bin/cstecgi.cgi
@@ -926,7 +927,9 @@ url
 user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
+wordpress/wp-login.php
 wp-json/
+wp/wp-login.php
 .azure/accessTokens.json
 .claude/settings.json
 .composer/auth.json
@@ -983,7 +986,6 @@ aws-exports.js
 aws.env.json
 aws/s3/env.env
 aws/ses/smtp.env
-blog/wp-login.php
 bootstrap.properties
 c/login
 cgi-bin/info.cgi
@@ -996,5 +998,3 @@ cluster/list.query
 com/EasyConnectInstaller.exe
 com/install.exe
 config.dev.json
-config.development.json
-config.prod.json
