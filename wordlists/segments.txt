@@ -268,14 +268,14 @@ login.jsp
 Pages
 remote
 wp-includes
-database
 files
+database
 health
 mail
+version
 Bin
 ScreenConnect.ClientSetup.msi
 .env.development.local
-version
 logon.aspx
 dana-na
 rdweb
@@ -335,6 +335,7 @@ backup.zip
 citrix
 login.cgi
 microsoft-server-activesync
+phpmyadmin
 root
 storeweb
 wsuscontent
@@ -347,7 +348,6 @@ etc
 kyc
 logon
 manager
-phpmyadmin
 solr
 .env.docker
 config.yml
@@ -370,11 +370,11 @@ cloud
 sdk
 .EnV
 autodiscover
+openapi.json
 tools
 .env.ci
 Jenkinsfile
 config.inc.php
-openapi.json
 packages
 public_html
 .htaccess
@@ -385,12 +385,12 @@ swagger.json
 .idea
 .travis.yml
 dist
+pub
 register
 workspace
 .env.prod.local
 doc
 livewire
-pub
 wp-config.php~
 .env.1
 _next
@@ -425,6 +425,7 @@ app.php
 config.yaml
 configuration
 cron
+downloads
 webui
 zend
 .circleci
@@ -433,7 +434,6 @@ zend
 .env.secret
 aab9
 authorized_keys
-downloads
 ec
 include
 models
@@ -590,6 +590,7 @@ jsp
 mcp.json
 mifs
 miniconda
+sitecore
 sslvpn-portal
 tmindex.html
 wsman
@@ -608,7 +609,6 @@ application-prod.yml
 management
 pma
 self
-sitecore
 xmlrpc.php
 ~
 .env.new
@@ -635,10 +635,13 @@ lms
 mailchimp
 metrics
 proc
+raw
 redlion
 smtp
+socket.io
 sources
 vue
+weblogin.cgi
 withMongo
 withPostgres
 .dockerenv
@@ -667,7 +670,6 @@ nginx
 node_modules
 react
 releases
-weblogin.cgi
 wp-config.old
 .env.save~
 .env.zip
@@ -684,6 +686,7 @@ constantcontact
 database.db
 env.txt
 heads
+home.tcl
 human.aspx
 index.jsp
 leafmailer
@@ -694,10 +697,8 @@ pentest_proof_6c9f30.php
 php.php
 phpMyAdmin
 php_info.php
-raw
 rdx
 rdx_en.json.gz
-socket.io
 stg
 task
 versions
@@ -720,7 +721,6 @@ exchange.asmx
 goform
 heapdump
 hetong.js
-home.tcl
 inc
 index.cgi
 myapp
