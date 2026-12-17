@@ -45,10 +45,10 @@ www/.env
 docker-compose.yaml
 site/.env
 credentials.json
-.well-known/security.txt
 core/.env
 html/.env
 test.php
+.well-known/security.txt
 .env.testing
 database.sql
 mcp
@@ -77,10 +77,10 @@ settings/.env
 terraform.tfstate
 crm/.env
 package.json
-sitemap.xml
 v2/.env
 htdocs/.env
 package-lock.json
+sitemap.xml
 v1/.env
 web.config
 application.properties
@@ -98,14 +98,14 @@ staging/.env
 config.env
 shop/.env
 sse
-mcp/
 info
 laravel.log
-login
+mcp/
 settings.json
 app/config/parameters.yml
 blog/.env
 cms/.env
+login
 portal/.env
 secrets.yaml
 test/.env
@@ -126,7 +126,6 @@ test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 base/.env
 demo/.env
-developmentserver/metadatauploader
 env-config.js
 env.json
 home/.env
@@ -141,7 +140,6 @@ system/.env
 .env.production.php
 .env.sample.php
 API/.env
-_
 _phpinfo=-1
 _url=.env
 apis/.env
@@ -150,6 +148,7 @@ assets/.env
 assets/config.json
 config.dev.php
 config/.env.php
+developmentserver/metadatauploader
 info/
 library/.env
 phpinfo/
@@ -157,6 +156,7 @@ sendgrid/.env.php
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+_
 auth/.env
 configuration.json
 store/.env
@@ -168,12 +168,12 @@ bot/.env
 data/.env
 docs/.env
 server.key
-api/mcp
 aws.yml
 back/.env
 bak/.env
 credentials.xml
 services/.env
+api/mcp
 beta/.env
 download/.env
 requirements.txt
@@ -295,11 +295,11 @@ actuator/env
 config/database.php
 api.ipinfo.io:443
 icanhazip.com:443
+ws
 .env.sample
 HNAP1
 openapi.json
 wp-config.php_
-ws
 .env.config
 .env.uat
 .git/index
@@ -1729,6 +1729,7 @@ ztp/cgi-bin/handler
 .env.sendinblue
 .env.server
 .env.ses
+.env.shared
 .env.sqlite
 .env.stripe
 .env.tar.gz

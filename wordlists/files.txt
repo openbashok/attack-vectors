@@ -4,8 +4,8 @@ favicon.ico
 eval-stdin.php
 ..
 index.php
-.env.local
 login.asp
+.env.local
 webLanguage
 .env.php
 phpinfo
@@ -76,9 +76,9 @@ web
 .env.json
 package.json
 parameters.yml
-sitemap.xml
 web.config
 package-lock.json
+sitemap.xml
 yarn.lock
 secrets.env
 google-services.json
@@ -90,10 +90,8 @@ env.json
 env-config.js
 requirements.txt
 .env.production.local
-metadatauploader
 app.log
-login.html
-*
+metadatauploader
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -104,6 +102,8 @@ login.html
 .env.sample.php
 aws.env
 config.dev.php
+login.html
+*
 configuration.json
 server.key
 bedrock.env
@@ -154,10 +154,10 @@ id_rsa
 sftp.json
 wp-config.php.old
 .env.jpg
+.env.uat
 .npmrc
 v1
 .env.dev.local
-.env.uat
 .env.swp
 api
 %2eenv
@@ -198,8 +198,8 @@ config.inc.php
 index
 json
 swagger.json
-.travis.yml
 ws
+.travis.yml
 .env.prod.local
 api.ipinfo.io:443
 icanhazip.com:443
@@ -223,11 +223,11 @@ config.yaml
 .eNv
 .env.2
 .env.secret
+.env.txt
 aab9
 authorized_keys
 pub
 .env.project
-.env.txt
 moon
 routes.ini
 sftp-config.json
@@ -260,11 +260,11 @@ application.ini
 html
 secrets.py
 .env.qa
+.env.tmp
 .netrc
 diag_Form
 formLogin
 server-status
-.env.tmp
 .env.travis
 api-docs
 authLogin.cgi
@@ -272,12 +272,12 @@ docker-compose.override.yml
 id_dsa
 service-account.json
 .boto
+.env.development.sample
 composer.lock
 env.js
 index.js
 phpmyadmin
 properties
-.env.development.sample
 .env.yml
 .env_1
 .ftpconfig
@@ -391,6 +391,7 @@ hetong.js
 index.cgi
 main
 wp-config.php.swp
+.env.db
 application-prod.properties
 application_default_credentials.json
 appsettings.Production.json
@@ -414,7 +415,6 @@ sslvpn_logon.shtml
 wp-config.txt
 wso
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
-.env.db
 .env.js
 .env.local.backup
 .env_example
@@ -452,6 +452,7 @@ swagger-ui.html
 welcome
 wp-1ogin_bak
 wpconfig_bak
+.env.aws
 .env.production.backup
 .gitmodules
 .npmrc._default
@@ -476,7 +477,6 @@ sslvpnLogin.html
 storage.yml
 stripe.env
 wp-config.php.dist
-.env.aws
 .env1
 .js.map
 .npmignore
@@ -615,6 +615,7 @@ wp-atom
 .env.private
 .env.secrets
 .env.vault
+.env_bak
 .mcp.json
 .my.cnf
 .vault-token
@@ -673,10 +674,10 @@ verify
 vertex.json
 wallet.dat
 .env.azure
+.env.bkp
 .env.defaults
 .env.override
 .env2
-.env_bak
 .env_copy
 .envs
 .gitconfig
@@ -789,7 +790,6 @@ www.baidu.com:443
 www.cloudflare.com:443
 .claude.json
 .drone.yml
-.env.bkp
 .env.credentials
 .env.sendgrid
 .env.stripe
@@ -1080,6 +1080,7 @@ xmldata
 .env%00
 .env%20
 .env..
+.env.BAK
 .env.brevo
 .env.cache
 .env.database
@@ -1089,6 +1090,7 @@ xmldata
 .env.heroku
 .env.keys
 .env.local.bak
+.env.log
 .env.mailgun
 .env.mailjet
 .env.mysql
@@ -1100,7 +1102,10 @@ xmldata
 .env.sendinblue
 .env.server
 .env.ses
+.env.shared
 .env.sqlite
+.env.swn
+.env.swo
 .env.tar.gz
 .env_orig
 .firebaserc
@@ -1542,7 +1547,6 @@ wwwroot.zip
 .env.4
 .env.7z
 .env.7zip
-.env.BAK
 .env.EXAMPLE
 .env.api.json
 .env.appproxy
@@ -1621,7 +1625,6 @@ wwwroot.zip
 .env.local.yaml
 .env.local.yml
 .env.localhost
-.env.log
 .env.mail.json
 .env.mail_keys
 .env.mail_settings.local
@@ -1692,7 +1695,6 @@ wwwroot.zip
 .env.settings
 .env.setup
 .env.sh
-.env.shared
 .env.smtp.local
 .env.smtp_access
 .env.smtp_host
@@ -1707,8 +1709,6 @@ wwwroot.zip
 .env.stg
 .env.studio
 .env.suspected
-.env.swn
-.env.swo
 .env.tar
 .env.tar.xz
 .env.test.sample
@@ -1719,6 +1719,7 @@ wwwroot.zip
 .env.tmp.jpg
 .env.token
 .env.token.bak
+.env.twilio
 .env.txt.gz
 .env.v1
 .env.v1.backup
