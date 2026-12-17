@@ -48,8 +48,8 @@ credentials.json
 core/.env
 html/.env
 test.php
-.env.testing
 .well-known/security.txt
+.env.testing
 database.sql
 settings.py
 storage/.env
@@ -80,10 +80,10 @@ package.json
 v2/.env
 htdocs/.env
 package-lock.json
+sitemap.xml
 v1/.env
 web.config
 application.properties
-sitemap.xml
 yarn.lock
 .env.php
 debug.log
@@ -104,6 +104,7 @@ sse
 app/config/parameters.yml
 blog/.env
 cms/.env
+login
 mcp/
 portal/.env
 secrets.yaml
@@ -111,7 +112,6 @@ test/.env
 app_dev.php/_profiler/phpinfo
 google-services.json
 local/.env
-login
 media/.env
 new/.env
 ../.env
@@ -258,25 +258,25 @@ wp-config.php.old
 .npmrc
 .env.stage
 .env~
-.env.live
 index.html
-.env.staging.local
+.env.live
 remote/login
+.env.staging.local
 .env.template
 .htpasswd
 Dr0v
 owa/auth/logon.aspx
 .git-credentials
-.ssh/id_rsa
 login.htm
 login.jsp
 manage/account/login
+.ssh/id_rsa
+admin/index.html
 .env.default
 .env_sample
-admin/index.html
+cgi-bin/login.cgi
 RDWeb
 api/
-cgi-bin/login.cgi
 configuration.php
 wp-config.php.save
 .svn/wc.db
@@ -326,6 +326,7 @@ backup.tar.gz
 backup.zip
 config.inc.php
 database/.env
+doc/index.html
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -336,7 +337,6 @@ server/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 containers/json
 dana-na/auth/url_default/welcome.cgi
-doc/index.html
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -365,6 +365,7 @@ vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 .ssh/id_ed25519
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+admin/login.asp
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -397,7 +398,6 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-admin/login.asp
 app/.env.local
 composer.json
 config.yaml
@@ -405,6 +405,7 @@ manager/html
 public/.git/config
 public_html/.env
 secrets.py
+web/
 wp-config.bak
 .circleci/config.yml
 .env.docker
@@ -414,7 +415,6 @@ src/.git/config
 static../.git/config
 terraform.tfvars
 v1
-web/
 .netrc
 .well-known/pki-validation/update
 assets../.git/config
@@ -430,6 +430,7 @@ backup/.git/config
 composer.lock
 docker-compose.override.yml
 global-protect/login.esp
+webpages/login.html
 .env.yml
 .ftpconfig
 .vscode/settings.json
@@ -447,7 +448,6 @@ media/.git/config
 project/.git/config
 server-status
 shared/.env
-webpages/login.html
 .env.yaml
 .yarnrc
 auth.html
@@ -952,6 +952,7 @@ CFIDE/componentutils/
 CHANGELOG.txt
 IPCamDesc.xml
 RDWeb/
+Web/Auth
 WebApp/js/UI_String.js
 access.log
 admin/.env.local
@@ -1016,6 +1017,7 @@ docker/config.json
 engine/.env
 eventmanager
 extender.html
+favicon-32x32.png
 fedex/.env
 fog/management/index.php?node=client&sub=logininfo
 front/.env
@@ -1088,6 +1090,7 @@ wp-json
 www.baidu.com:443
 www.cloudflare.com:443
 xml/info.xml
+zabbix/favicon.ico
 .claude/settings.json
 .drone.yml
 .env.bkp
@@ -1101,7 +1104,6 @@ MagicInfo/config.js
 README.md
 Remote
 Thumbs.db
-Web/Auth
 WebInterface/
 __ENV.js
 _debugbar/open
@@ -1171,7 +1173,6 @@ env.bak
 env.php
 error_log
 export/.env
-favicon-32x32.png
 gcloud-credentials.json
 gcp-key.json
 git/.env
@@ -1243,7 +1244,6 @@ wp-config.php-backup
 wp-json/batch/v1
 www.google.com:443
 xampp/.env
-zabbix/favicon.ico
 $(pwd)/*.auto.tfvars
 $(pwd)/.terraform/terraform.tfstate
 $(pwd)/terraform.tfstate
@@ -8737,6 +8737,7 @@ ljge88dw9ua8ft
 llm-config.json
 llm.json
 llm/.env?v=18e6211f18261570
+llms.txt/
 lnqcggeeqf7a3f
 local-config.php
 local.php

@@ -13,8 +13,8 @@ phpinfo
 config.json
 .env.bak
 .env.staging
-.env.example
 login
+.env.example
 .env.dev
 robots.txt
 mcp
@@ -36,8 +36,8 @@ info
 .env.test
 .env.development
 .env.local.php
-view
 index.html
+view
 HEAD
 settings.py
 config.js
@@ -90,6 +90,7 @@ env.json
 env-config.js
 requirements.txt
 app.log
+login.html
 .config.yaml
 .env.example.php
 .env.php-backup
@@ -103,7 +104,6 @@ aws.env
 config.dev.php
 metadatauploader
 configuration.json
-login.html
 server.key
 *
 bedrock.env
@@ -135,8 +135,8 @@ tests
 tmp
 twilio.env
 aaa9
-.env.stage
 login.jsp
+.env.stage
 wp-config.php.bak
 ScreenConnect.ClientSetup.msi
 .env.development.local
@@ -167,8 +167,8 @@ config.py
 about
 .env.staging.local
 database.php
-.env.template
 login.cgi
+.env.template
 welcome.cgi
 .env.preprod
 .htpasswd
@@ -180,9 +180,9 @@ logon.aspx
 Dr0v
 .env.docker
 config.yml
+login.htm
 settings.php
 %00.env
-login.htm
 .env.default
 configuration.php
 wc.db
@@ -574,6 +574,7 @@ wp-settings.php
 .env.back
 .env_bak
 .pgpass
+Auth
 Panels.txt
 amplify.yaml
 amplify.yml
@@ -593,6 +594,7 @@ env.production.js
 images
 keys.json
 lang
+llms.txt
 mailer.env
 manifest.json
 metrics
@@ -620,7 +622,6 @@ wp-atom
 .mcp.json
 .my.cnf
 .vault-token
-Auth
 FileZilla.xml
 Helpdesk.woa
 Pipfile.lock
@@ -646,7 +647,6 @@ go
 google-credentials.json
 horizon
 license.txt
-llms.txt
 logfile
 login.js
 login_psw.csp
@@ -730,6 +730,7 @@ eventmanager
 example.env
 extender.html
 favicon-19fbef86.svg
+favicon-32x32.png
 favicon-abe32304.png
 gcp.json
 geoserver
@@ -827,7 +828,6 @@ env.development.js
 errorFE.aspx
 error_log
 fav.png
-favicon-32x32.png
 fly.toml
 gcloud-credentials.json
 gcp-key.json
