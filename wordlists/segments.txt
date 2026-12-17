@@ -62,8 +62,8 @@ core
 assets
 home
 aws
-bin
 cgi-bin
+bin
 .env.prod
 .env.save
 sendgrid
@@ -119,8 +119,8 @@ RDWeb
 docker-compose.yml
 docker
 .svn
-project
 portal
+project
 crm
 database.yml
 old
@@ -275,8 +275,8 @@ mail
 Bin
 ScreenConnect.ClientSetup.msi
 .env.development.local
-logon.aspx
 version
+logon.aspx
 dana-na
 rdweb
 .env.sample
@@ -347,10 +347,10 @@ etc
 kyc
 logon
 manager
+phpmyadmin
 solr
 .env.docker
 config.yml
-phpmyadmin
 s3
 secure
 settings.php
@@ -374,13 +374,13 @@ tools
 .env.ci
 Jenkinsfile
 config.inc.php
+openapi.json
 packages
 public_html
 .htaccess
 current
 development
 index
-openapi.json
 swagger.json
 .idea
 .travis.yml
@@ -608,6 +608,7 @@ application-prod.yml
 management
 pma
 self
+sitecore
 xmlrpc.php
 ~
 .env.new
@@ -634,7 +635,7 @@ lms
 mailchimp
 metrics
 proc
-sitecore
+redlion
 smtp
 sources
 vue
@@ -650,6 +651,7 @@ withPostgres
 .pypirc
 .terraform
 Dockerfile
+ReportServer
 WebInterface
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_d12d0a73a17fad6c
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_d589038f9a88fb49
@@ -664,15 +666,14 @@ marketing
 nginx
 node_modules
 react
-redlion
 releases
+weblogin.cgi
 wp-config.old
 .env.save~
 .env.zip
 .envrc
 1.0
 Public
-ReportServer
 WEB-INF
 admin-app
 app.db
@@ -700,7 +701,6 @@ socket.io
 stg
 task
 versions
-weblogin.cgi
 wp-2019
 .env.prev
 .env.saved
@@ -720,6 +720,7 @@ exchange.asmx
 goform
 heapdump
 hetong.js
+home.tcl
 inc
 index.cgi
 myapp
@@ -752,7 +753,6 @@ dbadmin
 end
 fw
 gcp-credentials.json
-home.tcl
 i.php
 id_ecdsa
 lara
