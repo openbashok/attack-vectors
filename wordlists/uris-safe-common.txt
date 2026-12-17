@@ -80,10 +80,10 @@ package.json
 v2/.env
 htdocs/.env
 package-lock.json
+sitemap.xml
 v1/.env
 web.config
 application.properties
-sitemap.xml
 yarn.lock
 .env.php
 debug.log
@@ -166,13 +166,13 @@ bot/.env
 data/.env
 docs/.env
 server.key
+_
 aws.yml
 back/.env
 bak/.env
 credentials.xml
 developmentserver/metadatauploader
 services/.env
-_
 beta/.env
 download/.env
 requirements.txt
@@ -281,9 +281,9 @@ configuration.php
 wp-config.php.save
 .svn/wc.db
 sdk
+actuator/health
 config/database.yml
 .env.swp
-actuator/health
 .docker/config.json
 .env.dev.local
 .htaccess
@@ -773,6 +773,7 @@ telescope
 tests/.env
 tools/.env
 web/.git/config
+wiki
 wp-blog-header.php
 wp-config.php.gz
 wp-config.php.zip
@@ -832,7 +833,6 @@ sources/.env
 swagger-ui.html
 swagger/v1/swagger.json
 var/www/html/.env
-wiki
 wp-content/uploads/pentest_proof_6c9f30.php
 .DS_Store
 .git/refs/heads/main

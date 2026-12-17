@@ -105,9 +105,9 @@ login.html
 server.key
 .env.production.local
 metadatauploader
+*
 bedrock.env
 credentials.xml
-*
 logs
 .json
 client_secrets.json
@@ -145,8 +145,8 @@ aab8
 .env.sample
 admin
 logon.html
-.env~
 health
+.env~
 update
 .env.live
 sh
@@ -562,6 +562,7 @@ setup.php
 site.sql
 vars
 version.php
+wiki
 wp-blog-header.php
 wp-config.php.zip
 wp-content
@@ -612,7 +613,6 @@ settings.yml
 solr
 staging.env
 trace
-wiki
 wp-atom
 .env.admin
 .env.bkp

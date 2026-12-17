@@ -95,8 +95,8 @@ owa
 index.html
 temp
 HEAD
-ec2-user
 .well-known
+ec2-user
 static
 html
 lib
@@ -149,10 +149,10 @@ docker-compose.yaml
 media
 terraform.tfstate
 new
+actuator
 dump.sql
 js
 test.php
-actuator
 .github
 .env.testing
 local
@@ -183,10 +183,10 @@ parameters.yml
 web.config
 apis
 package-lock.json
-geoserver
 sitemap.xml
-yarn.lock
 *
+geoserver
+yarn.lock
 cache
 secrets.env
 ssssssssssssssssssssssssssssssssssssssss
@@ -271,10 +271,10 @@ wp-config.php.bak
 Pages
 wp-includes
 files
+health
 version
 .env.development.local
 database
-health
 mail
 logon.aspx
 dana-na
@@ -908,6 +908,7 @@ storage.yml
 stripe
 stripe.env
 usr
+wiki
 wp-config.php.dist
 +CSCOT+
 ....
@@ -995,7 +996,6 @@ url_2
 url_3
 webapi
 webconsole
-wiki
 wp-config.php.gz
 wp-plugins
 www.tar.gz

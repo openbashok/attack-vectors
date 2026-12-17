@@ -167,12 +167,12 @@ aws.yml
 data/.env
 developmentserver/metadatauploader
 docs/.env
+*
 back/.env
 bak/.env
 credentials.xml
 requirements.txt
 services/.env
-*
 beta/.env
 download/.env
 saas/.env
@@ -281,9 +281,9 @@ configuration.php
 config/database.yml
 sdk
 .env.swp
+actuator/health
 .docker/config.json
 Jenkinsfile
-actuator/health
 config/secrets.yml
 .env.dev.local
 .htaccess
@@ -776,6 +776,7 @@ swagger/v1/swagger.json
 telescope
 tests/.env
 web/.git/config
+wiki
 wp-blog-header.php
 wp-config.php.zip
 wp-content/
@@ -845,7 +846,6 @@ solr/
 sources/.env
 var/www/html/.env
 website/.env
-wiki
 wp-content/uploads/pentest_proof_6c9f30.php
 .claude/settings.local.json
 .config/gcloud/credentials.db
