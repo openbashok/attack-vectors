@@ -241,6 +241,7 @@ terraform.tfstate.backup
 .env-sample
 .env.sandbox
 Pages
+autodiscover.json
 composer.json
 docker-compose.prod.yml
 hello.world
@@ -249,7 +250,6 @@ rdweb
 status
 test.hello
 Login
-autodiscover.json
 db.php
 downloads
 register

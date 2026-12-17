@@ -352,6 +352,7 @@ www.zip
 .env.sandbox
 .env.test.local
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
+autodiscover/autodiscover.json_@zdi/Powershell
 conf/.env
 configuration/.env
 hello.world_%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
@@ -368,7 +369,6 @@ admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-autodiscover/autodiscover.json_@zdi/Powershell
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php

@@ -367,10 +367,10 @@ wc.db
 wp-json
 json
 wp-config.php.save
+autodiscover
 cloud
 sdk
 .EnV
-autodiscover
 openapi.json
 .cache
 .env.ci
@@ -462,6 +462,7 @@ local_settings.py
 terraform.tfstate.backup
 .env-sample
 .env.sandbox
+autodiscover.json
 composer.json
 docker-compose.prod.yml
 environments
@@ -472,7 +473,6 @@ test.hello
 webpages
 wp
 $(pwd)
-autodiscover.json
 bdd
 db.php
 graphql
