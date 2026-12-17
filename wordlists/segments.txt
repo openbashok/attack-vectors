@@ -265,8 +265,8 @@ plugins
 .env.stage
 login.jsp
 wp-config.php.bak
-remote
 Pages
+remote
 wp-includes
 Bin
 ScreenConnect.ClientSetup.msi
@@ -845,6 +845,7 @@ runtime-env.js
 schema.prisma
 smtp.env
 swagger-ui.html
+ui
 welcome
 wp-1ogin_bak
 wpconfig_bak
@@ -902,7 +903,6 @@ sslvpnLogin.html
 storage.yml
 stripe
 stripe.env
-ui
 wp-config.php.dist
 +CSCOT+
 ....

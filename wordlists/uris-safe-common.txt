@@ -668,6 +668,7 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
+RDWeb/Pages/
 WebInterface/login.html
 _profiler
 admin_login.html
@@ -731,7 +732,6 @@ wp-config.php.dist
 .env.aws
 .env.qa
 .vscode/.env
-RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/

@@ -672,6 +672,7 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
+RDWeb/Pages/
 WebInterface/login.html
 admin_login.html
 api/config.php
@@ -737,7 +738,6 @@ wp-config.php.gz
 www.tar.gz
 .c9/metadata/environment/.env
 .dockercfg
-RDWeb/Pages/
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/

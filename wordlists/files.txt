@@ -240,6 +240,7 @@ microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 .env-sample
 .env.sandbox
+Pages
 composer.json
 docker-compose.prod.yml
 hello.world
@@ -248,7 +249,6 @@ rdweb
 status
 test.hello
 Login
-Pages
 autodiscover.json
 db.php
 downloads
@@ -2518,6 +2518,7 @@ translate.bak
 translate.sql
 tunnel
 twenty
+ui
 ui_config.properties
 update.sh
 updater.log
