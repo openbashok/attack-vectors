@@ -46,8 +46,8 @@ robots.txt
 auth
 mcp
 home
-bin
 v1
+bin
 app_dev.php
 backend
 aws
@@ -257,9 +257,9 @@ php_error.log
 pos
 readme.md
 twilio.env
+aaa9
 plugins
 ws
-aaa9
 .vscode
 login.jsp
 .docker
@@ -278,9 +278,9 @@ mail
 version
 logon.aspx
 dana-na
+aab8
 rdweb
 .env.sample
-aab8
 +CSCOE+
 configs
 logon.html
@@ -387,12 +387,12 @@ index
 swagger.json
 .idea
 .travis.yml
+api.ipinfo.io:443
 dist
+icanhazip.com:443
 pub
 register
 .env.prod.local
-api.ipinfo.io:443
-icanhazip.com:443
 livewire
 wp-config.php~
 .conda
@@ -843,6 +843,7 @@ pages
 private.pem
 production.sqlite
 rails
+redfish
 runtime-env.js
 schema.prisma
 smtp.env
@@ -898,7 +899,6 @@ msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.20348.1_en-u
 openai.json
 picture
 prisma
-redfish
 route
 sign_in
 sslvpnLogin.html

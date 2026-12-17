@@ -292,12 +292,13 @@ Jenkinsfile
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 actuator/env
-config/database.php
 api.ipinfo.io:443
+config/database.php
 icanhazip.com:443
 ws
 .env.sample
 HNAP1
+files/
 openapi.json
 wp-config.php_
 .env.config
@@ -305,7 +306,6 @@ wp-config.php_
 .git/index
 build/.env
 evox/about
-files/
 .env.ci
 .env.preprod
 .git/logs/HEAD
@@ -653,6 +653,7 @@ db.php
 index.do
 portal/
 proc/self/environ
+redfish/v1/
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -714,7 +715,6 @@ panel/.env
 php/login.php
 php/ztp_gate.php/.js.map
 portal/webclient/index.html
-redfish/v1/
 remote
 remote/fgt_lang_lang=/../../../..//////////dev/cmdb/sslvpn_websession
 rest/applinks/1.0/manifest
@@ -1076,6 +1076,7 @@ storage/.env.local
 templates/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php_user/login
+uploads/
 user
 userportal/webpages/myaccount/login.jsp
 v1/completions
@@ -1226,7 +1227,6 @@ symfony/.env
 template.yaml
 template/.env
 terraform/.env
-uploads/
 users/.env
 v1/statement
 vendor/composer/installed.json

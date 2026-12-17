@@ -141,8 +141,8 @@ wp-config.php.bak
 ScreenConnect.ClientSetup.msi
 .env.development.local
 version
-.env.sample
 aab8
+.env.sample
 admin
 logon.html
 health
@@ -153,11 +153,11 @@ sh
 id_rsa
 .env.uat
 sftp.json
+v1
 wp-config.php.old
 .env.jpg
 .env.swp
 .npmrc
-v1
 .env.dev.local
 api
 %2eenv
@@ -200,9 +200,9 @@ json
 swagger.json
 ws
 .travis.yml
-.env.prod.local
 api.ipinfo.io:443
 icanhazip.com:443
+.env.prod.local
 wp-config.php~
 .env.1
 files
@@ -325,6 +325,7 @@ abc6
 abc8
 application-prod.yml
 models
+uploads
 xmlrpc.php
 .env.new
 .environment
@@ -341,7 +342,6 @@ leaf
 raw
 redlion
 socket.io
-uploads
 weblogin.cgi
 .dockerenv
 .env.bak~
