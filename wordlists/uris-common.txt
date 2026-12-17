@@ -283,12 +283,12 @@ sdk
 api/
 config/database.yml
 .env.swp
+actuator/health
 .docker/config.json
 .env.dev.local
 .htaccess
 .vscode/sftp.json
 Jenkinsfile
-actuator/health
 config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 actuator/env
@@ -968,6 +968,7 @@ api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
+app
 app_dev.php
 apps/zxtm/login.cgi
 archive/.env
@@ -1118,7 +1119,6 @@ api/v1/config.json
 api/v1/pods
 api/v2/config.json
 apiconfig.json
-app
 app.config.json
 app.env
 app/.env.backup

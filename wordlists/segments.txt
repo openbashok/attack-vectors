@@ -144,10 +144,10 @@ database.sql
 main
 js
 user
+actuator
 debug.log
 docker-compose.yaml
 .github
-actuator
 media
 terraform.tfstate
 new
@@ -270,8 +270,8 @@ remote
 wp-includes
 database
 files
-mail
 health
+mail
 .env.development.local
 Bin
 ScreenConnect.ClientSetup.msi

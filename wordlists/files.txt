@@ -623,6 +623,7 @@ Helpdesk.woa
 Pipfile.lock
 README.md
 api_keys.env
+app
 app.env
 aws-ses.json
 bootstrap.yml
@@ -688,7 +689,6 @@ accessTokens.json
 allversions
 api.env
 api_key.txt
-app
 app_dev.php
 application-dev.yml
 aws-exports.js
