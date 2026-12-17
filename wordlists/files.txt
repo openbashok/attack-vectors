@@ -228,6 +228,7 @@ aab9
 authorized_keys
 pub
 .env.project
+microsoft.exchange.ediscovery.exporttool.application
 moon
 routes.ini
 sftp-config.json
@@ -236,7 +237,6 @@ wp-config.php.orig
 www.zip
 dqgqoeCXckuwPtxov
 local_settings.py
-microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 .env-sample
 .env.sandbox
