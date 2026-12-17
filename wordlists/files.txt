@@ -608,6 +608,7 @@ settings.yml
 solr
 staging.env
 trace
+wiki
 wp-atom
 .env.admin
 .env.private
@@ -670,7 +671,6 @@ v2
 verify
 vertex.json
 wallet.dat
-wiki
 .env.azure
 .env.defaults
 .env.override

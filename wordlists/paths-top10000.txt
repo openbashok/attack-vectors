@@ -845,6 +845,7 @@ solr/
 sources/.env
 var/www/html/.env
 website/.env
+wiki
 wp-content/uploads/pentest_proof_6c9f30.php
 .claude/settings.local.json
 .config/gcloud/credentials.db
@@ -925,7 +926,6 @@ url
 user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
-wiki
 wp-json/
 .azure/accessTokens.json
 .claude/settings.json

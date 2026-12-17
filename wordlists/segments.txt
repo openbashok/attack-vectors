@@ -985,6 +985,7 @@ url_3
 webapi
 webapps
 webconsole
+wiki
 wp-config.php.gz
 www.tar.gz
 zld_product_spec.js
@@ -1046,7 +1047,6 @@ vars
 verify
 version.php
 views
-wiki
 wp-blog-header.php
 wp-config.php.zip
 wp-load.php

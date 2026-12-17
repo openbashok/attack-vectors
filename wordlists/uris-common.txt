@@ -832,6 +832,7 @@ sources/.env
 swagger-ui.html
 swagger/v1/swagger.json
 var/www/html/.env
+wiki
 wp-content/uploads/pentest_proof_6c9f30.php
 .DS_Store
 .git/refs/heads/main
@@ -922,7 +923,6 @@ user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
 website/.env
-wiki
 wp-json/
 .azure/accessTokens.json
 .claude/settings.local.json
