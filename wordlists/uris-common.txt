@@ -30,14 +30,14 @@ laravel/.env
 .git/HEAD
 wp-config.php
 .gitlab-ci.yml
-src/.env
 public/.env
+src/.env
 web/.env
 frontend/.env
 _profiler/phpinfo
 server/.env
-admin/.env
 .env.backup
+admin/.env
 config.js
 security.txt
 secrets.json
@@ -46,9 +46,9 @@ docker-compose.yaml
 site/.env
 credentials.json
 core/.env
+.well-known/security.txt
 html/.env
 test.php
-.well-known/security.txt
 .env.testing
 database.sql
 settings.py
@@ -101,6 +101,7 @@ info
 laravel.log
 settings.json
 sse
+../.env
 app/config/parameters.yml
 blog/.env
 cms/.env
@@ -114,7 +115,6 @@ google-services.json
 local/.env
 media/.env
 new/.env
-../.env
 apps/.env
 main/.env
 mysql.sql

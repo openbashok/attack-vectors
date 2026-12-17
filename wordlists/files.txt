@@ -23,8 +23,8 @@ test
 credentials
 .env.prod
 .env.save
-phpinfo.php
 security.txt
+phpinfo.php
 config.env
 .env.old
 get
@@ -42,8 +42,8 @@ HEAD
 settings.py
 config.js
 sendgrid.env
-info.php
 .env.backup
+info.php
 env
 docker-compose.yml
 database.yml
