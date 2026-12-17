@@ -137,8 +137,8 @@ twilio.env
 aaa9
 login.jsp
 .env.stage
-wp-config.php.bak
 ScreenConnect.ClientSetup.msi
+wp-config.php.bak
 .env.development.local
 version
 aab8
@@ -147,13 +147,13 @@ admin
 logon.html
 health
 .env~
-.env.live
 update
+.env.live
 sh
 id_rsa
+v1
 .env.uat
 sftp.json
-v1
 wp-config.php.old
 .env.jpg
 .env.swp

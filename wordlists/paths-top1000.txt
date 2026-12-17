@@ -238,8 +238,8 @@ tests/
 tmp/
 twilio.env
 aaa9
-wp-config.php.bak
 Bin/ScreenConnect.ClientSetup.msi
+wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
@@ -248,9 +248,9 @@ aab8
 admin/config.php
 phpinfo
 remote/login
+version
 .env.development.local
 favicon.ico/
-version
 login.html
 wp-config.php.old
 .npmrc
@@ -401,6 +401,7 @@ public/.git/config
 public_html/.env
 secrets.py
 terraform.tfvars
+v1
 web/
 .env.docker
 .netrc
@@ -411,7 +412,6 @@ server-status
 src/.git/config
 static../.git/config
 swagger.json
-v1
 .s3cfg
 .ssh/authorized_keys
 .well-known/pki-validation/update
@@ -966,6 +966,7 @@ administrator/manifests/files/joomla.xml
 ai/site-profile.json
 allversions
 api/.env.example
+api/client/update
 api/config.json
 api/shared/config/.env
 api/shared/config/config.env
@@ -997,4 +998,3 @@ cgi-mod/header_logo.cgi
 ci/.env
 cluster/list.query
 com/EasyConnectInstaller.exe
-com/install.exe

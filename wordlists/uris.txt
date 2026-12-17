@@ -240,8 +240,8 @@ tests/
 tmp/
 twilio.env
 aaa9
-wp-config.php.bak
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
@@ -249,9 +249,9 @@ aab8
 .aws/config
 admin/config.php
 phpinfo
+version
 .env.development.local
 favicon.ico/
-version
 login.html
 config.php
 wp-config.php.old
@@ -405,6 +405,7 @@ manager/html
 public/.git/config
 public_html/.env
 secrets.py
+v1
 web/
 wp-config.bak
 .circleci/config.yml
@@ -414,7 +415,6 @@ app/.env.production
 src/.git/config
 static../.git/config
 terraform.tfvars
-v1
 .netrc
 .well-known/pki-validation/update
 assets../.git/config
@@ -965,6 +965,7 @@ administrator/manifests/files/joomla.xml
 ai/site-profile.json
 allversions
 api/.env.example
+api/client/update?arch=amd64&commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17&os=windows
 api/config.json
 api/v1.0/environment
 api/v1/check-version
@@ -1114,7 +1115,6 @@ amplify/team-provider-info.json
 angular/config.json
 api.ipify.org:443
 api/.env.prod
-api/client/update?arch=amd64&commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17&os=windows
 api/shared/config/.env
 api/shared/config/config.env
 api/src/.env
