@@ -201,10 +201,10 @@ swagger.json
 .travis.yml
 ws
 .env.prod.local
-wp-config.php~
-.env.1
 api.ipinfo.io:443
 icanhazip.com:443
+wp-config.php~
+.env.1
 files
 master.key
 %252eenv
