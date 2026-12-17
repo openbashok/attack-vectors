@@ -262,9 +262,9 @@ index.html
 .env.staging.local
 .env.template
 .htpasswd
+Dr0v
 owa/auth/logon.aspx
 .git-credentials
-Dr0v
 .ssh/id_rsa
 login.htm
 login.jsp
@@ -394,6 +394,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
+GponForm/diag_Form
 app/.env.production
 composer.json
 manager/html
@@ -405,7 +406,6 @@ v1
 web/
 .env.docker
 .netrc
-GponForm/diag_Form
 admin
 boaform/admin/formLogin
 server-status
@@ -464,6 +464,7 @@ ecosystem.config.js
 logon/LogonPoint/tmindex.html
 owa/auth/x.js
 server/.env.local
+shell
 solr/admin/cores
 solr/admin/info/system
 sonicui/7/sslvpn-portal/
@@ -479,7 +480,6 @@ app/config/.env
 compose/.env
 current/.env
 register
-shell
 xmlrpc.php
 .env.new
 .env_backup
