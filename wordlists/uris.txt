@@ -1780,6 +1780,7 @@ CHANGELOG.md
 CVS/
 Chai/.env
 Exercise.Frontend/.env
+GponForm/diag_Form?style/
 HUNIV_migration/.env
 Hash/.env
 Helmetjs/.env
@@ -3183,7 +3184,6 @@ Final_Project/kafka_twitter/.env
 Gemfile
 Glimpse.axd
 GoogleService-Info.plist
-GponForm/diag_Form?style/
 Gruntfile.coffee
 Gruntfile.js
 Html/.env
