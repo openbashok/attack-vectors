@@ -419,13 +419,13 @@ static../.git/config
 swagger.json
 terraform.tfvars
 .well-known/pki-validation/update
+GponForm/diag_Form?images/
 assets../.git/config
 config/aws.json
 media../.git/config
 .env.2
 .s3cfg
 .ssh/authorized_keys
-GponForm/diag_Form?images/
 api/.env.local
 backup/.git/config
 composer.lock
@@ -510,6 +510,7 @@ src/.env.local
 v2/_catalog
 weblogin.cgi
 xmlrpc.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockerenv
 .env.bak~
 .env.old~
@@ -543,7 +544,6 @@ credentials.yml
 django/settings.py
 php_info.php
 vpn/js/rdx/core/lang/rdx_en.json.gz
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.prev
 .env.prod.local
 .env.saved
@@ -1188,6 +1188,7 @@ gcloud-credentials.json
 gcp-key.json
 git/.env
 gitlab-ci.yml
+goform/setUsbUnload
 html/index.html
 identity
 identity/jsLibs/IdmBrandingBar.js
@@ -1507,7 +1508,7 @@ gcp/.env
 gemini.env
 global-protect/prelogin.esp
 globalprotect/login.esp
-goform/setUsbUnload
+goform/formWsc
 graphql/.env
 grems-frontend/.env
 hasura/.env
@@ -2019,7 +2020,6 @@ gitlab-ci/.env
 gitlab/.env
 global.asa
 go.mod
-goform/formWsc
 google-ai.json
 google/service-account.json
 havoc/
