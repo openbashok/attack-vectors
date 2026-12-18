@@ -80,11 +80,11 @@ application.properties
 web.config
 package.json
 settings/.env
+sitemap.xml
 v1/.env
 v2/.env
 htdocs/.env
 package-lock.json
-sitemap.xml
 yarn.lock
 .env.php
 backup/.env
@@ -263,9 +263,9 @@ index.html
 .env.staging.local
 .env.template
 .git-credentials
+Dr0v
 owa/auth/logon.aspx
 .ssh/id_rsa
-Dr0v
 login.htm
 login.jsp
 manage/account/login
