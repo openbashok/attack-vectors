@@ -47,8 +47,8 @@ robots.txt
 bin
 aws
 auth
-app_dev.php
 mcp
+app_dev.php
 v1
 backend
 v2
@@ -206,9 +206,9 @@ env.json
 k8s
 library
 platform
+sse
 env-config.js
 requirements.txt
-sse
 stage
 login.html
 .config.yaml

@@ -62,9 +62,9 @@ appsettings.json
 database.yml
 env
 config.php.bak
+mcp
 api/.git/config
 client/.env
-mcp
 .kube/config
 old/.env
 db.sql
@@ -112,18 +112,18 @@ media/.env
 secrets.yaml
 google-services.json
 new/.env
+sse
 apps/.env
 debug/default/view_panel=config
 main/.env
+mcp/
 mysql.sql
 secrets.env
 server.js
-sse
 test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
 login
-mcp/
 project/.env
 sendgrid/.env
 .config.yaml
@@ -201,6 +201,7 @@ v3/.env
 .bedrock/.env
 .claude/.env
 .json
+api/mcp
 beta/
 claude.env
 dev/
@@ -215,7 +216,6 @@ user/.env
 wp-config.php.backup
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini

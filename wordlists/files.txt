@@ -86,9 +86,9 @@ open
 mysql.sql
 server.js
 env.json
+sse
 env-config.js
 requirements.txt
-sse
 login.html
 .config.yaml
 app.log

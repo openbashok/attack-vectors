@@ -64,9 +64,9 @@ config.php.bak
 database.yml
 env
 client/.env
+mcp
 .kube/config
 api/.git/config
-mcp
 db.sql
 old/.env
 site.zip
@@ -118,13 +118,13 @@ apps/.env
 login
 main/.env
 server.js
+sse
+mcp/
 mysql.sql
 secrets.env
-sse
 test
 app_dev.php/_profiler/open
 demo/.env
-mcp/
 project/.env
 sendgrid/.env
 .config.yaml
@@ -201,6 +201,7 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .json
+api/mcp
 beta/
 claude.env
 dev/
@@ -215,7 +216,6 @@ test/
 user/.env
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
