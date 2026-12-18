@@ -279,6 +279,7 @@ service-account.json
 composer.lock
 env.js
 index.js
+shell
 .env.yaml
 .env.yml
 .env_1
@@ -289,7 +290,6 @@ credentials.yml.enc
 graphql
 login.php
 main.js
-shell
 shell20211028
 webui
 wso112233

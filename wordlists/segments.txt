@@ -473,6 +473,7 @@ environments
 framework
 hello.world
 login.esp
+shell
 test.hello
 $(pwd)
 all
@@ -480,7 +481,6 @@ bdd
 db.php
 graphql
 luci
-shell
 wp-config.bak
 .env-example
 .env.docker.dev

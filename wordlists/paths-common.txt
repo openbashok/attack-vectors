@@ -451,6 +451,7 @@ auth.html
 dana-na/nc/nc_gina_ver.txt
 instance/config.py
 service-account.json
+shell
 vendor/.env
 .env.copy
 .env.tmp
@@ -464,7 +465,6 @@ ecosystem.config.js
 logon/LogonPoint/tmindex.html
 owa/auth/x.js
 server/.env.local
-shell
 solr/admin/cores
 solr/admin/info/system
 sonicui/7/sslvpn-portal/
