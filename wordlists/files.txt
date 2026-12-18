@@ -393,6 +393,7 @@ hetong.js
 index.cgi
 main
 wp-config.php.swp
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 application-prod.properties
 application_default_credentials.json
 appsettings.Production.json
@@ -414,7 +415,6 @@ sqlite3.db
 sslvpn_logon.shtml
 wp-config.txt
 wso
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.js
 .env.local.backup
 .env_example

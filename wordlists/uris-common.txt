@@ -568,6 +568,7 @@ static/admin/javascript/hetong.js
 status
 v1/models
 wp-admin/.env
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .boto
 Public/home/js/check.js
 actuator/heapdump
@@ -594,7 +595,6 @@ sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 wp-config.php.swp
 wp-content/debug.log
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.local.backup
 .gitignore
 _static/.env

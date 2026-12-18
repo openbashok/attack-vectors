@@ -568,6 +568,7 @@ static/admin/javascript/hetong.js
 status
 v1/models
 wp-admin/.env
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .boto
 Public/home/js/check.js
 actuator/heapdump
@@ -594,7 +595,6 @@ sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 wp-config.php.swp
 wp-content/debug.log
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.local.backup
 .gitignore
 _static/.env
@@ -8981,6 +8981,7 @@ nmaplowercheck1796236650
 nmaplowercheck1796685085
 nmaplowercheck1796685088
 nmaplowercheck1796685091
+nms_probe_189827.aspx
 nms_probe_217199.aspx
 nms_probe_301582.aspx
 nms_probe_360660.aspx
