@@ -238,8 +238,8 @@ tmp/
 twilio.env
 geoserver/web/
 aaa9
-wp-config.php.bak
 Bin/ScreenConnect.ClientSetup.msi
+wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
@@ -339,6 +339,7 @@ dana-na/auth/url_default/welcome.cgi
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+server-status
 sftp-config.json
 terraform.tfstate.backup
 wp-config.php.orig
@@ -350,7 +351,6 @@ config.py
 config/config.php
 dqgqoeCXckuwPtxov
 local_settings.py
-server-status
 .env.1
 .env.sandbox
 .env.test.local
@@ -859,6 +859,7 @@ url
 var/www/html/.env
 website/.env
 wp-content/uploads/pentest_proof_6c9f30.php
+www.cloudflare.com:443
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.vault
@@ -997,4 +998,3 @@ aws/s3/env.env
 aws/ses/smtp.env
 backup/database.sql
 bootstrap.properties
-c/login

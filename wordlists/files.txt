@@ -135,8 +135,8 @@ tests
 tmp
 twilio.env
 aaa9
-wp-config.php.bak
 ScreenConnect.ClientSetup.msi
+wp-config.php.bak
 .env.stage
 login.jsp
 version
@@ -231,6 +231,7 @@ pub
 microsoft.exchange.ediscovery.exporttool.application
 moon
 routes.ini
+server-status
 sftp-config.json
 terraform.tfstate.backup
 terraform.tfvars
@@ -238,7 +239,6 @@ wp-config.php.orig
 www.zip
 dqgqoeCXckuwPtxov
 local_settings.py
-server-status
 .env-sample
 .env.sandbox
 .env.tmp
@@ -609,6 +609,7 @@ metrics
 out.php
 ovh-backups.json
 pi.php
+pods
 pom.xml
 private.key
 r
@@ -625,6 +626,7 @@ testdomain.com
 trace
 url
 wp-atom
+www.cloudflare.com:443
 .env.azure
 .env.bkp
 .env.private
@@ -666,7 +668,6 @@ onboarding
 openapi.yaml
 paypal.env
 phpversion.php
-pods
 readme.html
 routes
 secrets.js
@@ -792,7 +793,6 @@ transparentpix.gif
 userInfos
 web.config.bak
 www.baidu.com:443
-www.cloudflare.com:443
 .claude.json
 .drone.yml
 .env.credentials
@@ -1227,6 +1227,7 @@ mcp_config.json
 me
 modern
 mysql
+namespaces
 nbproject
 nginx.conf
 nmaplowercheck1792956439
@@ -2342,7 +2343,6 @@ mysqlbackup.sh
 mysqldump.bak
 mysqldump.sql
 myvpn
-namespaces
 networkDiag.cgi
 new.env
 nmaplowercheck1795228276

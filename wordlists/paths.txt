@@ -238,8 +238,8 @@ tmp/
 twilio.env
 geoserver/web/
 aaa9
-wp-config.php.bak
 Bin/ScreenConnect.ClientSetup.msi
+wp-config.php.bak
 .env.production.local
 .env.dist
 aab8
@@ -339,6 +339,7 @@ dana-na/auth/url_default/welcome.cgi
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+server-status
 sftp-config.json
 terraform.tfstate.backup
 wp-config.php.orig
@@ -350,7 +351,6 @@ config.py
 config/config.php
 dqgqoeCXckuwPtxov
 local_settings.py
-server-status
 .env.1
 .env.sandbox
 .env.test.local
@@ -859,6 +859,7 @@ url
 var/www/html/.env
 website/.env
 wp-content/uploads/pentest_proof_6c9f30.php
+www.cloudflare.com:443
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.vault
@@ -1101,7 +1102,6 @@ webroot/.env
 webui/index.html
 wordpress/.env
 www.baidu.com:443
-www.cloudflare.com:443
 xampp/.env
 xml/info.xml
 .claude.json
@@ -1863,6 +1863,7 @@ api/swagger-ui.html
 api/v1/
 api/v1/config
 api/v1/member/root/exist
+api/v1/namespaces
 api/v2/
 api_keys.env
 app-order-client/.env
@@ -2194,6 +2195,7 @@ phppma/index.php
 plugin/webs_model_cfg.js
 plugins/.env
 pmahomme/index.php
+pods
 postmark.env
 prisma/.env
 product/.env
@@ -3846,7 +3848,6 @@ api/tokens
 api/v1/Accounts
 api/v1/download
 api/v1/models
-api/v1/namespaces
 api/v1/namespaces/default/secrets
 api/v1/namespaces/kube-system/configmaps
 api/v1/openapi.json
@@ -5902,7 +5903,6 @@ plugins/.env.save
 plugins/servlet/soap-axis1/confluenceservice-v2
 pma/
 pms/.env
-pods
 pop/.env
 portal/.env.bak
 portal/.env.dev
