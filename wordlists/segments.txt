@@ -261,12 +261,12 @@ plugins
 aaa9
 ws
 .vscode
+Bin
+ScreenConnect.ClientSetup.msi
 login.jsp
 wp-config.php.bak
 .docker
 .env.stage
-Bin
-ScreenConnect.ClientSetup.msi
 remote
 Pages
 wp-includes
@@ -517,6 +517,7 @@ webclient
 .boto
 composer.lock
 docker-compose
+druid
 env.js
 index.js
 javascript
@@ -537,7 +538,6 @@ Gemfile.lock
 bala
 colors
 credentials.yml.enc
-druid
 instance
 list
 login.php

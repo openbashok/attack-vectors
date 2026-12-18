@@ -265,8 +265,8 @@ remote/login
 .env.template
 .htpasswd
 Dr0v
-.git-credentials
 owa/auth/logon.aspx
+.git-credentials
 .ssh/id_rsa
 login.htm
 login.jsp
@@ -483,6 +483,7 @@ app/config/.env
 compose/.env
 config.php.old
 current/.env
+druid/index.html
 index.php
 register
 .env.new
@@ -495,7 +496,6 @@ api/session/properties
 credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-druid/index.html
 laravel/.env.example
 logon/LogonPoint/index.html
 portal/redlion
@@ -8991,6 +8991,7 @@ nms_probe_553235.aspx
 nms_probe_612776.aspx
 nms_probe_684667.aspx
 nms_probe_704172.aspx
+nms_probe_711831.aspx
 nms_probe_750139.aspx
 nms_probe_886659.aspx
 nms_probe_975667.aspx
