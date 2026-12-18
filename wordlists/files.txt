@@ -25,8 +25,8 @@ credentials
 .env.prod
 security.txt
 phpinfo.php
-config.env
 .env.old
+config.env
 get
 ip.cypher.rest:443
 laravel.log
@@ -72,8 +72,8 @@ auth.json
 .env.orig
 aws.yml
 entries
-.env.json
 web
+.env.json
 package.json
 parameters.yml
 web.config
@@ -1151,6 +1151,7 @@ backup.7z
 braintree.env
 buildspec.yml
 c
+cbs
 clientaccesspolicy.xml
 cline_mcp_settings.json
 cmd.exe

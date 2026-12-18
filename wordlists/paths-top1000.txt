@@ -223,6 +223,7 @@ database.config
 demo/
 env.example
 facturacion/.env
+geoserver/web/
 infos/
 kubernetes/secrets.yaml
 php_error.log
@@ -236,7 +237,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi
 wp-config.php.bak

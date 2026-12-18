@@ -223,6 +223,7 @@ database.config
 demo/
 env.example
 facturacion/.env
+geoserver/web/
 infos/
 kubernetes/secrets.yaml
 php_error.log
@@ -236,7 +237,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi
 wp-config.php.bak
@@ -1904,6 +1904,7 @@ boxes/oracle-vagrant-boxes/OLCNE/.env
 braintree.env
 buildspec.yml
 cardea/backend/.env
+cbs/
 cdn/.env
 cgi-bin/account_mgr.cgi
 cgi-bin/main.pl
@@ -2047,6 +2048,7 @@ i18n/component/JS
 id_ecdsa
 images../.git/config
 import/.env
+inc/.env
 include/.env
 index.php.bak
 index.php~
@@ -5268,7 +5270,6 @@ images/index.html
 img../.git/config
 imuva/.env
 imuva/.env.original
-inc/.env
 inc/data/database.sdb
 include/auth.json
 include/cacti.log
@@ -7999,7 +8000,6 @@ cache/original/../.env
 cakephp.zip
 cart/%252eenv
 catalog/.env
-cbs/
 cdk.json
 cert.zip
 cf-template.yaml
