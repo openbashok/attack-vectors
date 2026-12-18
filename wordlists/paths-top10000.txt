@@ -25,9 +25,9 @@ config/.env
 backend/.env
 info.php
 .env.test
+laravel/.env
 .env.development
 docker-compose.yml
-laravel/.env
 .git/HEAD
 wp-config.php
 .gitlab-ci.yml
@@ -63,8 +63,8 @@ appsettings.json
 config.php.bak
 database.yml
 env
-client/.env
 mcp
+client/.env
 .kube/config
 api/.git/config
 db.sql
@@ -114,12 +114,12 @@ cms/.env
 google-services.json
 media/.env
 new/.env
+sse
 apps/.env
 login
 main/.env
-server.js
-sse
 mcp/
+server.js
 mysql.sql
 secrets.env
 test
@@ -189,6 +189,7 @@ images/.env
 login/.env
 v3/.env
 .env.save.1
+api/mcp
 api/test
 cache/.env
 developer/.env
@@ -201,7 +202,6 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .json
-api/mcp
 beta/
 claude.env
 dev/

@@ -204,9 +204,9 @@ server.js
 base
 env.json
 k8s
+sse
 library
 platform
-sse
 env-config.js
 requirements.txt
 stage

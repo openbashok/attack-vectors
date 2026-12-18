@@ -24,8 +24,8 @@ config/.env
 backend/.env
 info.php
 .env.test
-docker-compose.yml
 laravel/.env
+docker-compose.yml
 .env.development
 .git/HEAD
 wp-config.php
@@ -61,8 +61,8 @@ application.yml
 appsettings.json
 database.yml
 env
-config.php.bak
 mcp
+config.php.bak
 api/.git/config
 client/.env
 .kube/config
@@ -110,13 +110,13 @@ cms/.env
 local/.env
 media/.env
 secrets.yaml
-google-services.json
-new/.env
 sse
+google-services.json
+mcp/
+new/.env
 apps/.env
 debug/default/view?panel=config
 main/.env
-mcp/
 mysql.sql
 secrets.env
 server.js
@@ -188,6 +188,7 @@ images/.env
 login/.env
 tmp/.env
 .env.save.1
+api/mcp
 api/test
 cache/.env
 content/.env
@@ -201,7 +202,6 @@ v3/.env
 .bedrock/.env
 .claude/.env
 .json
-api/mcp
 beta/
 claude.env
 dev/
