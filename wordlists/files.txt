@@ -12,8 +12,8 @@ webLanguage
 .env.production
 config.json
 .env.bak
-.env.staging
 login
+.env.staging
 .env.example
 .env.dev
 robots.txt
@@ -72,9 +72,9 @@ auth.json
 .env.orig
 aws.yml
 entries
+web
 .env.json
 parameters.yml
-web
 web.config
 package.json
 sitemap.xml
@@ -89,10 +89,10 @@ env.json
 sse
 env-config.js
 requirements.txt
+login.html
 .config.yaml
 app.log
 aws.env
-login.html
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -137,9 +137,9 @@ twilio.env
 aaa9
 ScreenConnect.ClientSetup.msi
 wp-config.php.bak
-.env.stage
 login.jsp
 version
+.env.stage
 .env.development.local
 .env.sample
 aab8
@@ -167,9 +167,9 @@ config.py
 database.php
 .htpasswd
 about
+login.cgi
 .env.staging.local
 .env.template
-login.cgi
 .git-credentials
 logon.aspx
 welcome.cgi
@@ -179,8 +179,8 @@ Dr0v
 RDWeb
 backup.zip
 .env_sample
-config.yml
 login.htm
+config.yml
 settings.php
 %00.env
 .env.default
@@ -394,6 +394,7 @@ exchange.asmx
 heapdump
 hetong.js
 index.cgi
+liveliness
 showLogin.cc
 wp-config.php.swp
 application-prod.properties
@@ -422,7 +423,6 @@ wso
 .env_example
 access.log
 firebase-adminsdk.json
-liveliness
 main.yml
 prelogin.esp
 setup.cgi

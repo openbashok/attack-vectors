@@ -115,10 +115,10 @@ google-services.json
 media/.env
 new/.env
 apps/.env
+login
 main/.env
 server.js
 sse
-login
 mcp/
 mysql.sql
 secrets.env
@@ -249,15 +249,15 @@ admin/config.php
 phpinfo
 remote/login
 version
+login.html
 .env.development.local
 config.php
 favicon.ico/
-login.html
 .npmrc
 wp-config.php.old
 .env.stage
-.env~
 index.html
+.env~
 .env.live
 .htpasswd
 .env.staging.local
@@ -269,8 +269,8 @@ Dr0v
 login.htm
 login.jsp
 manage/account/login
-.env_sample
 admin/index.html
+.env_sample
 api/
 .env.default
 cgi-bin/login.cgi
@@ -321,12 +321,12 @@ www/.git/config
 backup.tar.gz
 backup.zip
 config/app.php
+doc/index.html
 .env.secret
 admin/.git/config
 config.inc.php
 containers/json
 database/.env
-doc/index.html
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -355,6 +355,7 @@ local_settings.py
 .env.1
 .env.sandbox
 .env.test.local
+admin/login.asp
 autodiscover/autodiscover.json
 configuration/.env
 docker-compose.prod.yml
@@ -366,7 +367,6 @@ vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.docker
 .netrc
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-admin/login.asp
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.local
@@ -393,6 +393,7 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+web/
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.bak
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -407,7 +408,6 @@ public_html/.env
 secrets.py
 swagger.json
 terraform.tfvars
-web/
 admin
 boaform/admin/formLogin
 cgi-bin/authLogin.cgi
@@ -563,6 +563,7 @@ docker/compose/withRedis/.env
 env.js
 ews/exchange.asmx
 health
+health/liveliness
 id_rsa
 includes/config.php
 livewire/update
@@ -607,7 +608,6 @@ deployment.yaml
 firebase-adminsdk.json
 gcp-credentials.json
 graphql
-health/liveliness
 proc/self/environ
 releases/.env
 setup.cgi
@@ -643,6 +643,7 @@ webui
 adminer.sql
 api
 api/settings
+api/v1/version
 appsettings.production.json
 auth1.html
 configuration.php.bak
@@ -983,7 +984,6 @@ api/shared/config/config.env
 api/v1.0/environment
 api/v1/check-version
 api/v1/validate/code
-api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
@@ -5829,6 +5829,7 @@ pages/createpage-entervariables.action
 painel/.env
 panel/.env.1
 panel/.env.2
+panel/.git/config
 panel/phpinfo.php
 pantheon.upstream.yml
 parameters.yml.dist

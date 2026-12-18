@@ -123,6 +123,7 @@ server.js
 test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
+login
 project/.env
 sendgrid/.env
 .config.yaml
@@ -137,7 +138,6 @@ env-config.js
 env.json
 home/.env
 info/
-login
 phpinfo/
 system/.env
 .env.example.php
@@ -250,18 +250,18 @@ admin/config.php
 .aws/config
 phpinfo
 version
+login.html
 .env.development.local
 config.php
 favicon.ico/
-login.html
 .env_
 .npmrc
 wp-config.php.old
 .env.stage
 index.html
 .env.live
-.htpasswd
 remote/login
+.htpasswd
 .env.staging.local
 .env.template
 .git-credentials
@@ -321,12 +321,12 @@ sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
 config/app.php
+doc/index.html
 admin/.git/config
 backup.tar.gz
 backup.zip
 config.inc.php
 database/.env
-doc/index.html
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -355,6 +355,7 @@ www.zip
 .env.sandbox
 .env.test.local
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
+admin/login.asp
 autodiscover/autodiscover.json_@zdi/Powershell
 conf/.env
 configuration/.env
@@ -368,7 +369,6 @@ vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.docker
 GponForm/diag_Form_images/
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-admin/login.asp
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -398,6 +398,7 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+web/
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -410,7 +411,6 @@ manager/html
 public/.git/config
 public_html/.env
 secrets.py
-web/
 wp-config.bak
 .circleci/config.yml
 admin
@@ -562,6 +562,7 @@ env.js
 env.txt
 ews/exchange.asmx
 health
+health/liveliness
 includes/config.php
 livewire/update
 manager/text/list
@@ -606,7 +607,6 @@ cron/.env
 database.php
 deployment.yaml
 firebase-adminsdk.json
-health/liveliness
 mail/.env
 mailer/.env
 proc/self/environ
@@ -646,6 +646,7 @@ adminer.sql
 api
 api/.env.production
 api/settings
+api/v1/version
 application.properties.bak
 appsettings.production.json
 auth1.html
@@ -981,7 +982,6 @@ api/config.json
 api/v1.0/environment
 api/v1/check-version
 api/v1/validate/code
-api/v1/version
 api/v2/about
 api/version
 api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1
@@ -5876,6 +5876,7 @@ pages/createpage-entervariables.action_Spacekey=x
 painel/.env
 panel/.env.1
 panel/.env.2
+panel/.git/config
 panel/phpinfo.php
 pantheon.upstream.yml
 parameters.yml.dist
