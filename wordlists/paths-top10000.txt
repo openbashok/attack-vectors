@@ -157,6 +157,7 @@ twilio/.env.php
 var/.env.local.php
 bot/.env
 configuration.json
+developmentserver/metadatauploader
 server.key
 store/.env
 uploads/.env
@@ -166,7 +167,6 @@ api/v2/.env
 aws.env
 aws.yml
 data/.env
-developmentserver/metadatauploader
 docs/.env
 back/.env
 bak/.env

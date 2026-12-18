@@ -223,12 +223,12 @@ db
 aws.env
 config.dev.php
 configuration.json
+developmentserver
 login.html
+metadatauploader
 server.key
 .env.production.local
-developmentserver
 kubernetes
-metadatauploader
 shared
 bedrock.env
 content

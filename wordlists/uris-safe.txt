@@ -165,13 +165,13 @@ api/v2/.env
 aws.env
 bot/.env
 data/.env
+developmentserver/metadatauploader
 docs/.env
 server.key
 aws.yml
 back/.env
 bak/.env
 credentials.xml
-developmentserver/metadatauploader
 services/.env
 beta/.env
 download/.env

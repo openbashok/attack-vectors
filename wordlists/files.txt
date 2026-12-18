@@ -102,10 +102,10 @@ aws.env
 config.dev.php
 configuration.json
 login.html
+metadatauploader
 server.key
 *
 .env.production.local
-metadatauploader
 bedrock.env
 credentials.xml
 logs
