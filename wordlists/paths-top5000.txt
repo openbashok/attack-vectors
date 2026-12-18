@@ -21,9 +21,9 @@ config.json
 config/.env
 .env.dev
 .env.example
+info.php
 .env.staging
 backend/.env
-info.php
 .env.development
 .env.test
 laravel/.env
@@ -317,11 +317,11 @@ settings.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
+aab9
 backup.tar.gz
 backup.zip
 config/app.php
 .env.secret
-aab9
 admin/.git/config
 config.inc.php
 containers/json
@@ -357,6 +357,7 @@ autodiscover/autodiscover.json
 configuration/.env
 docker-compose.prod.yml
 hello.world
+server-status
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -410,7 +411,6 @@ web/
 admin
 boaform/admin/formLogin
 cgi-bin/authLogin.cgi
-server-status
 src/.git/config
 static../.git/config
 .s3cfg
@@ -3843,6 +3843,7 @@ api/tokens
 api/v1/Accounts
 api/v1/download
 api/v1/models
+api/v1/namespaces
 api/v1/namespaces/default/secrets
 api/v1/namespaces/kube-system/configmaps
 api/v1/openapi.json
@@ -4996,4 +4997,3 @@ files/.env.jpg
 files/FileZilla.xml
 files/auth.json
 files/ldap.debug.txt
-fileweb/.env

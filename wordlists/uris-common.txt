@@ -12,8 +12,8 @@ ip.cypher.rest:443
 .env.save
 app/.env
 .env.old
-.aws/credentials
 phpinfo.php
+.aws/credentials
 .env.prod
 api/.env
 config.json
@@ -319,8 +319,8 @@ settings.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
-config/app.php
 aab9
+config/app.php
 admin/.git/config
 backup.tar.gz
 backup.zip
@@ -414,6 +414,7 @@ wp-config.bak
 admin
 app/.env.production
 cgi-bin/authLogin.cgi
+server-status
 src/.git/config
 static../.git/config
 swagger.json
@@ -446,7 +447,6 @@ files/.git/config
 index.php?option=com_sppagebuilder&task=asset.uploadCustomIcon
 media/.git/config
 project/.git/config
-server-status
 shared/.env
 .env.yaml
 .yarnrc
