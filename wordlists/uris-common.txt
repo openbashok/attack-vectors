@@ -46,8 +46,8 @@ docker-compose.yaml
 core/.env
 site/.env
 credentials.json
-.well-known/security.txt
 test.php
+.well-known/security.txt
 html/.env
 database.sql
 .env.testing
@@ -55,14 +55,14 @@ backup.sql
 dump.sql
 settings.py
 storage/.env
-prod/.env
-storage/logs/laravel.log
 application.yml
 appsettings.json
+prod/.env
+storage/logs/laravel.log
 database.yml
 env
-mcp
 config.php.bak
+mcp
 api/.git/config
 client/.env
 .kube/config
@@ -76,10 +76,10 @@ dev/.env
 terraform.tfstate
 crm/.env
 settings/.env
-package.json
-v2/.env
 web.config
 application.properties
+package.json
+v2/.env
 htdocs/.env
 package-lock.json
 sitemap.xml
@@ -110,20 +110,19 @@ cms/.env
 local/.env
 media/.env
 secrets.yaml
-sse
 google-services.json
-mcp/
 new/.env
+sse
 apps/.env
 debug/default/view?panel=config
 main/.env
+mcp/
 mysql.sql
 secrets.env
 server.js
 test
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
-login
 project/.env
 sendgrid/.env
 .config.yaml
@@ -138,6 +137,7 @@ env-config.js
 env.json
 home/.env
 info/
+login
 phpinfo/
 system/.env
 .env.example.php
@@ -167,11 +167,11 @@ api/v2/.env
 back/.env
 bak/.env
 data/.env
-developmentserver/metadatauploader
 docs/.env
 server.key
 aws.yml
 credentials.xml
+developmentserver/metadatauploader
 services/.env
 bedrock.env
 beta/.env
@@ -188,7 +188,6 @@ images/.env
 login/.env
 tmp/.env
 .env.save.1
-api/mcp
 api/test
 cache/.env
 content/.env
@@ -202,6 +201,7 @@ v3/.env
 .bedrock/.env
 .claude/.env
 .json
+api/mcp
 beta/
 claude.env
 dev/
@@ -223,7 +223,6 @@ database.config
 demo/
 env.example
 facturacion/.env
-geoserver/web/
 index.php?file=../../../../../../../../root/.aws/credentials
 infos/
 k8s/secrets.yaml
@@ -239,6 +238,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 wp-config.php.bak
@@ -246,8 +246,8 @@ wp-config.php.bak
 .env.dist
 aab8
 +CSCOE+/logon.html
-.aws/config
 admin/config.php
+.aws/config
 phpinfo
 version
 .env.development.local
@@ -399,6 +399,7 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+.netrc
 app/.env.local
 composer.json
 config.yaml
@@ -410,7 +411,6 @@ v1
 web/
 wp-config.bak
 .circleci/config.yml
-.netrc
 admin
 app/.env.production
 cgi-bin/authLogin.cgi
@@ -609,6 +609,7 @@ firebase-adminsdk.json
 health/liveliness
 mail/.env
 mailer/.env
+proc/self/environ
 releases/.env
 sites/default/settings.php
 wp-config.txt
@@ -628,7 +629,6 @@ gcp-credentials.json
 graphql
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
-proc/self/environ
 root/.aws/credentials
 sonicui/7/login/
 webui
@@ -1382,6 +1382,7 @@ api/v1/auto_login
 api/v3/meta
 app.config
 app.js.map
+app/.env.stage
 app/.terraform/terraform.tfstate
 app/amplify.yaml
 app/amplify.yml
@@ -1670,6 +1671,7 @@ vendor/phpunit/phpunit/tests/_files/eval-stdin.php
 vod_installer/.env
 vpn
 vue/.env
+web/.env.development
 web/config.php
 web_shell_cmd.gch
 webpack.config.js
@@ -1677,6 +1679,8 @@ webportal.cgi
 webui/.env
 wp/.env
 wrangler.toml
+www/.env.development
+www/.env.sample
 xml
 ztp/cgi-bin/handler
 ~/.aws/config
@@ -1850,7 +1854,6 @@ app/.aws/credentials
 app/.env.live
 app/.env.preprod
 app/.env.qa
-app/.env.stage
 app/.env.swp
 app/config/dev/.env
 app/config/parameters.yml.dist
@@ -2305,7 +2308,6 @@ vue-end/vue-til/.env
 vue_CRM/.env
 web-dist/.env
 web/.env.backup
-web/.env.development
 web/.env.live
 web/.env.preprod
 web/.env.prod
@@ -2332,7 +2334,6 @@ wp-json/batch/v1/
 www/.env.backup
 www/.env.bak
 www/.env.dev
-www/.env.development
 www/.env.dist
 www/.env.example
 www/.env.live
@@ -2342,7 +2343,6 @@ www/.env.preprod
 www/.env.prod
 www/.env.production
 www/.env.qa
-www/.env.sample
 www/.env.save
 www/.env.stage
 www/.env.staging
