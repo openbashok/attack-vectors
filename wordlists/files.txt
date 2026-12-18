@@ -189,8 +189,8 @@ wc.db
 wp-config.php.save
 auth
 .EnV
-sdk
 openapi.json
+sdk
 .env.ci
 Jenkinsfile
 config.inc.php
@@ -271,13 +271,13 @@ api-docs
 authLogin.cgi
 docker-compose.override.yml
 id_dsa
+phpmyadmin
 redirect.php
 service-account.json
 .boto
 composer.lock
 env.js
 index.js
-phpmyadmin
 properties
 .env.yml
 .env_1
@@ -327,6 +327,7 @@ application-prod.yml
 environ
 models
 uploads
+weblogin.cgi
 xmlrpc.php
 .env.new
 .environment
@@ -342,7 +343,6 @@ leaf
 raw
 redlion
 socket.io
-weblogin.cgi
 .dockerenv
 .env.bak~
 .env.db
@@ -357,6 +357,7 @@ _profiler
 database.sqlite
 db.sql.gz
 deployment.yaml
+home.tcl
 hudson
 wp-config.old
 .env.save~
@@ -365,7 +366,6 @@ wp-config.old
 app.db
 database.db
 env.txt
-home.tcl
 human.aspx
 index.jsp
 leafmailer

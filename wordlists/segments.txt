@@ -271,8 +271,8 @@ remote
 Pages
 wp-includes
 files
-health
 version
+health
 .env.development.local
 database
 mail
@@ -330,6 +330,7 @@ login.cgi
 .htpasswd
 backups
 manager
+phpmyadmin
 welcome.cgi
 .env.preprod
 .git-credentials
@@ -340,7 +341,6 @@ StoreWeb
 backup.zip
 citrix
 microsoft-server-activesync
-phpmyadmin
 root
 storeweb
 wsuscontent
@@ -372,8 +372,8 @@ autodiscover
 cloud
 sdk
 .EnV
-public_html
 openapi.json
+public_html
 .conda
 .env.ci
 .local
@@ -565,6 +565,7 @@ gcloud
 nc
 nc_gina_ver.txt
 product
+sitecore
 swagger
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
@@ -595,7 +596,6 @@ metadata
 mifs
 miniconda
 self
-sitecore
 sslvpn-portal
 tmindex.html
 wsman
@@ -615,6 +615,7 @@ management
 pma
 proc
 releases
+weblogin.cgi
 xmlrpc.php
 ~
 .env.new
@@ -643,7 +644,6 @@ smtp
 socket.io
 sources
 vue
-weblogin.cgi
 withMongo
 withPostgres
 .c9
@@ -670,6 +670,7 @@ default_settings
 deployment.yaml
 goform
 heads
+home.tcl
 hudson
 marketing
 nginx
@@ -691,7 +692,6 @@ code
 constantcontact
 database.db
 env.txt
-home.tcl
 human.aspx
 index.jsp
 leafmailer

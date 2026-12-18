@@ -274,9 +274,9 @@ manage/account/login
 admin/index.html
 .env.default
 .env_sample
+api/
 cgi-bin/login.cgi
 RDWeb
-api/
 configuration.php
 wp-config.php.save
 .svn/wc.db
@@ -295,12 +295,12 @@ config/secrets.yml
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api.ipinfo.io:443
 icanhazip.com:443
+openapi.json
 ws
 .env.sample
 .git/index
 HNAP1
 files/
-openapi.json
 wp-config.php_
 .env.config
 .env.uat
@@ -498,6 +498,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 laravel/.env.example
 logon/LogonPoint/index.html
+phpmyadmin/
 portal/redlion
 raw
 sftp.json
@@ -515,6 +516,7 @@ ReportServer
 admin/
 adminer.php
 backups/.env
+cgi-bin/home.tcl
 client/.env.local
 config.yml
 config/application.yml
@@ -522,9 +524,10 @@ config/settings.py
 frontend/.env.local
 hudson
 php/.env
-phpmyadmin/
 protected/.env
+sitecore/login
 var/www/.env
+weblogin.cgi
 wp-config.old
 .env.save_
 .env.zip
@@ -535,14 +538,11 @@ app.js
 app.json
 app/settings.py
 application-prod.yml
-cgi-bin/home.tcl
 config/environment.rb
 credentials.yml
 django/settings.py
 php_info.php
-sitecore/login
 vpn/js/rdx/core/lang/rdx_en.json.gz
-weblogin.cgi
 .env.prev
 .env.prod.local
 .env.saved
