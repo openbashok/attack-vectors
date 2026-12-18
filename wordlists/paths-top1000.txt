@@ -80,11 +80,11 @@ application.properties
 web.config
 package.json
 settings/.env
+sitemap.xml
 v1/.env
 v2/.env
 htdocs/.env
 package-lock.json
-sitemap.xml
 yarn.lock
 .env.php
 backup/.env
@@ -334,6 +334,7 @@ pub/
 server/.git/config
 .env.txt
 .ssh/id_ed25519
+GponForm/diag_Form
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 dana-na/auth/url_default/welcome.cgi
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -346,7 +347,6 @@ wp-config.php.orig
 www.zip
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-GponForm/diag_Form
 conf/.env
 config.py
 config/config.php
@@ -411,6 +411,7 @@ web/
 admin
 boaform/admin/formLogin
 cgi-bin/authLogin.cgi
+shell
 src/.git/config
 static../.git/config
 .s3cfg
@@ -422,7 +423,6 @@ config/aws.json
 docker-compose.override.yml
 media../.git/config
 redirect.php
-shell
 .env.2
 backup/.git/config
 composer.lock
@@ -827,6 +827,7 @@ en/.env
 exapi/.env
 functions/.env
 go
+goform/setUsbUnload
 id_dsa
 include/config.php
 includes/db.php
@@ -898,7 +899,7 @@ enviroments/.env
 enviroments/.env.production
 export.sql
 favicon-32x32.png
-goform/setUsbUnload
+goform/formWsc
 google-credentials.json
 helpdesk/WebObjects/Helpdesk.woa
 horizon
@@ -997,4 +998,3 @@ aws-exports.js
 aws.env.json
 aws/s3/env.env
 aws/ses/smtp.env
-backup/database.sql
