@@ -67,8 +67,8 @@ cgi-bin
 .env.prod
 .env.save
 .env.old
-sendgrid
 phpinfo.php
+sendgrid
 security.txt
 config.env
 server
@@ -187,8 +187,8 @@ package-lock.json
 apis
 secrets.env
 yarn.lock
-cache
 *
+cache
 geoserver
 store
 bak
@@ -652,6 +652,7 @@ deployment
 errors.log
 favicon.png
 function
+hudson
 leaf
 lms
 main.js.map
@@ -680,7 +681,6 @@ database.sqlite
 db.sql.gz
 default_settings
 deployment.yaml
-hudson
 index.jsp
 marketing
 react
@@ -1306,6 +1306,7 @@ allversions
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9600.16384_none_cab888d3aa59446e
 anaconda
 api.env
+api.ipify.org:443
 api_key.txt
 apiv2
 application-dev.yml
@@ -1502,7 +1503,6 @@ _netrc
 admin.cgi
 adminpanel
 agc
-api.ipify.org:443
 apiconfig.json
 app.config
 app.config.json
@@ -1800,6 +1800,7 @@ build.yaml
 bun.lock
 bundle.js.map
 busybox$%7BIFS%7Dwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7Dhttp:
+cbs
 cdw-backend
 centreon
 ch6-mytodo
@@ -2180,7 +2181,6 @@ bitcoind
 blocks
 buildspec.yml
 cardea
-cbs
 cdn
 ch2-mytodo
 ch8-mytodo

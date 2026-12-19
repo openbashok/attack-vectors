@@ -103,10 +103,10 @@ login.html
 config.dev.php
 configuration.json
 server.key
+*
 bedrock.env
 credentials.xml
 metadatauploader
-*
 .env.production.local
 client_secrets.json
 crossdomain.xml
@@ -348,6 +348,7 @@ abc7
 credentials.py
 errors.log
 favicon.png
+hudson
 leaf
 main.js.map
 redlion
@@ -362,7 +363,6 @@ ReportServer
 database.sqlite
 db.sql.gz
 deployment.yaml
-hudson
 index.jsp
 main
 .env.save~
@@ -719,6 +719,7 @@ WebInterface
 accessTokens.json
 allversions
 api.env
+api.ipify.org:443
 api_key.txt
 app_dev.php
 application-dev.yml
@@ -838,7 +839,6 @@ _netrc
 _next
 admin.cgi
 adminer
-api.ipify.org:443
 apiconfig.json
 app.config
 app.config.json
@@ -1009,6 +1009,7 @@ braintree.env
 build.yaml
 bun.lock
 bundle.js.map
+cbs
 chunks
 ci.yaml
 claude_desktop_config.json
@@ -1188,7 +1189,6 @@ azure.json
 backup.7z
 buildspec.yml
 c
-cbs
 clientaccesspolicy.xml
 cline_mcp_settings.json
 cmd.exe

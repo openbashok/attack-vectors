@@ -164,6 +164,7 @@ bot/.env
 data/.env
 server.key
 uploads/.env
+_
 administrator/.env
 aws.yml
 back/.env
@@ -171,7 +172,6 @@ bak/.env
 credentials.xml
 docs/.env
 requirements.txt
-_
 developmentserver/metadatauploader
 services/.env
 bedrock.env
@@ -511,6 +511,7 @@ config/application.yml
 credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
+hudson
 logon/LogonPoint/index.html
 portal/redlion
 sftp.json
@@ -531,7 +532,6 @@ client/.env.local
 config/settings.py
 credentials.yml
 frontend/.env.local
-hudson
 manager/text/list
 php/.env
 protected/.env
@@ -987,6 +987,7 @@ admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
 allversions
+api.ipify.org:443
 api/.env.example
 api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/config.json
@@ -1178,7 +1179,6 @@ _netrc
 _profiler/phpinfo.php
 amplify/team-provider-info.json
 angular/config.json
-api.ipify.org:443
 api/.env.prod
 api/src/.env
 api/v1/config.json
@@ -1524,6 +1524,7 @@ bun.lock
 bundle.js
 bundle.js.map
 cart/.env
+cbs/
 cdw-backend/.env
 centreon/api/latest/platform/versions
 cgi-bin/luci
@@ -1995,7 +1996,6 @@ blog/wp-json/batch/v1
 boxes/oracle-vagrant-boxes/OLCNE/.env
 buildspec.yml
 cardea/backend/.env
-cbs/
 cdn/.env
 cgi-bin/luci/_stok=/locale
 cgi-bin/main.pl

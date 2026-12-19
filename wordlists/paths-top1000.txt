@@ -165,13 +165,13 @@ aws.yml
 data/.env
 requirements.txt
 uploads/.env
+*
 administrator/.env
 back/.env
 bak/.env
 credentials.xml
 developmentserver/metadatauploader
 docs/.env
-*
 services/.env
 bedrock.env
 beta/.env
@@ -513,6 +513,7 @@ credentials.yml
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 frontend/.env.local
+hudson
 logon/LogonPoint/index.html
 portal/redlion
 sftp.json
@@ -530,7 +531,6 @@ app.json
 app/settings.py
 application-prod.yml
 client/.env.local
-hudson
 id_rsa
 manager/text/list
 php/.env
@@ -992,9 +992,9 @@ admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
 allversions
+api.ipify.org:443
 api/.env.example
 api/client/update
 api/config.json
 api/v1.0/environment
 api/v1/check-version
-api/v1/validate/code
