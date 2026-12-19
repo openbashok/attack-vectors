@@ -36,8 +36,8 @@ web/.env
 frontend/.env
 _profiler/phpinfo
 server/.env
-.env.backup
 admin/.env
+.env.backup
 config.js
 security.txt
 www/.env
@@ -64,8 +64,8 @@ env
 config.php.bak
 api/.git/config
 client/.env
-mcp
 .kube/config
+mcp
 old/.env
 db.sql
 site.zip
@@ -73,11 +73,11 @@ site.zip
 .svn/entries
 .env.json
 dev/.env
-sitemap.xml
 terraform.tfstate
 application.properties
 crm/.env
 settings/.env
+sitemap.xml
 web.config
 package.json
 v2/.env
@@ -118,14 +118,12 @@ main/.env
 mysql.sql
 secrets.env
 server.js
-sse
 test
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
-login
-mcp/
 project/.env
 sendgrid/.env
+sse
 .config.yaml
 ?phpinfo=-1
 ?url=.env
@@ -138,6 +136,8 @@ env-config.js
 env.json
 home/.env
 info/
+login
+mcp/
 phpinfo/
 system/.env
 .env.example.php
@@ -166,13 +166,13 @@ api/v2/.env
 back/.env
 bak/.env
 data/.env
-developmentserver/metadatauploader
 docs/.env
 server.key
-*
 aws.yml
 credentials.xml
+developmentserver/metadatauploader
 services/.env
+*
 bedrock.env
 beta/.env
 download/.env
@@ -215,7 +215,6 @@ user/.env
 wp-config.php.backup
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -238,6 +237,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+api/mcp
 geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
@@ -643,6 +643,7 @@ wp-config.php.txt
 .npmrc._default
 127.0.0.1:801
 @vite/client
+RDWeb/Pages/
 adminer.sql
 api
 api/.env.production
@@ -672,7 +673,6 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
-RDWeb/Pages/
 WebInterface/login.html
 _profiler
 admin_login.html

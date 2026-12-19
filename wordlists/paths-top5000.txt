@@ -37,8 +37,8 @@ web/.env
 frontend/.env
 _profiler/phpinfo
 server/.env
-.env.backup
 admin/.env
+.env.backup
 config.js
 secrets.json
 www/.env
@@ -66,8 +66,8 @@ env
 client/.env
 .kube/config
 api/.git/config
-mcp
 db.sql
+mcp
 old/.env
 site.zip
 .env.orig
@@ -77,10 +77,10 @@ dev/.env
 terraform.tfstate
 .env.json
 application.properties
-sitemap.xml
 web.config
 package.json
 settings/.env
+sitemap.xml
 v1/.env
 v2/.env
 htdocs/.env
@@ -115,18 +115,17 @@ google-services.json
 media/.env
 new/.env
 apps/.env
-login
 main/.env
 server.js
+login
 mysql.sql
 secrets.env
-sse
 test
 app_dev.php/_profiler/open
 demo/.env
-mcp/
 project/.env
 sendgrid/.env
+sse
 .config.yaml
 API/.env
 apis/.env
@@ -137,6 +136,7 @@ env-config.js
 env.json
 home/.env
 info/
+mcp/
 phpinfo/
 system/.env
 .env.example.php
@@ -158,7 +158,6 @@ twilio/.env.php
 var/.env.local.php
 aws.env
 configuration.json
-developmentserver/metadatauploader
 server.key
 store/.env
 uploads/.env
@@ -168,11 +167,12 @@ aws.yml
 back/.env
 bak/.env
 data/.env
+developmentserver/metadatauploader
 docs/.env
-*
 credentials.xml
 requirements.txt
 services/.env
+*
 bedrock.env
 beta/.env
 download/.env
@@ -215,7 +215,6 @@ test/
 user/.env
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -236,6 +235,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+api/mcp
 geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi
@@ -642,6 +642,7 @@ webui
 .npmrc._default
 127.0.0.1:801
 @vite/client
+RDWeb/Pages/
 adminer.sql
 api
 api/settings
@@ -675,7 +676,6 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
-RDWeb/Pages/
 WebInterface/login.html
 ___proxy_subdomain_whm/login/
 admin_login.html
