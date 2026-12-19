@@ -72,10 +72,10 @@ db.sql
 auth.json
 aws.yml
 entries
+web
 .env.json
 parameters.yml
 sitemap.xml
-web
 web.config
 package.json
 package-lock.json

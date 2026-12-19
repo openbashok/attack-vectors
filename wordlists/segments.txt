@@ -73,9 +73,9 @@ security.txt
 config.env
 info
 server
-default
 get
 ip.cypher.rest:443
+default
 beta
 staging
 demo
@@ -187,8 +187,8 @@ package-lock.json
 secrets.env
 *
 cache
-yarn.lock
 geoserver
+yarn.lock
 download
 store
 bak
