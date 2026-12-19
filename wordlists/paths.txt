@@ -20,13 +20,13 @@ api/.env
 config.json
 config/.env
 .env.dev
-.env.example
 info.php
+.env.example
 .env.staging
 backend/.env
 .env.development
-.env.test
 .git/HEAD
+.env.test
 docker-compose.yml
 laravel/.env
 wp-config.php
@@ -332,6 +332,7 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 pub/
+server-status
 server/.git/config
 .env.txt
 GponForm/diag_Form
@@ -340,7 +341,6 @@ dana-na/auth/url_default/welcome.cgi
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-server-status
 sftp-config.json
 terraform.tfstate.backup
 wp-config.php.orig
@@ -529,6 +529,7 @@ application-prod.yml
 client/.env.local
 credentials.yml
 hudson
+manager/text/list
 php/.env
 protected/.env
 var/www/.env
@@ -541,7 +542,6 @@ django/settings.py
 env.txt
 human.aspx
 id_rsa
-manager/text/list
 php_info.php
 vpn/js/rdx/core/lang/rdx_en.json.gz
 .boto
@@ -1402,6 +1402,7 @@ api/phpinfo.php
 api/shared/.env
 api/shared/config.env
 api/v1/auto_login
+api/v1/namespaces
 api/v3/meta
 app.config
 app.js.map
@@ -1599,6 +1600,7 @@ phpmyadmin
 pma
 pma/index.php
 pnpm-lock.yaml
+pods
 portal/.env.local
 portal/.env.production
 portal/.env.staging
@@ -1875,7 +1877,6 @@ api/swagger-ui.html
 api/v1/
 api/v1/config
 api/v1/member/root/exist
-api/v1/namespaces
 api/v2/
 api_keys.env
 app-order-client/.env
@@ -2204,7 +2205,6 @@ phppma/index.php
 plugin/webs_model_cfg.js
 plugins/.env
 pmahomme/index.php
-pods
 postmark.env
 prisma/.env
 product/.env

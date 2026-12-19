@@ -102,8 +102,8 @@ ec2-user
 lib
 client
 settings.py
-config.js
 info.php
+config.js
 sendgrid.env
 .env.backup
 prod
@@ -321,12 +321,12 @@ account
 config.py
 database.php
 kyc
+manager
 tools
 .env.template
 .htpasswd
 backups
 login.cgi
-manager
 users
 vpn
 .env.staging.local
@@ -443,6 +443,7 @@ include
 models
 protected
 secrets
+server-status
 wp
 .env.project
 Current
@@ -455,7 +456,6 @@ global-protect
 microsoft.exchange.ediscovery.exporttool.application
 moon
 routes.ini
-server-status
 sftp-config.json
 status
 terraform.tfstate.backup
@@ -509,6 +509,7 @@ api-docs
 assets..
 docker-compose.override.yml
 enviroments
+list
 mailer
 media..
 properties
@@ -528,7 +529,6 @@ druid
 env.js
 index.js
 javascript
-list
 main.js
 openai
 redmine
@@ -680,6 +680,7 @@ marketing
 nginx
 node_modules
 react
+text
 wp-config.old
 .env.save~
 .env.zip
@@ -707,7 +708,6 @@ rdx
 rdx_en.json.gz
 stg
 task
-text
 versions
 wp-2019
 wp-plugins
@@ -1047,6 +1047,7 @@ p
 phpmyadmin3
 phpmyadmin4
 phpmyadmin5
+pods
 projbackend
 sellers.json
 setup.php
@@ -1122,12 +1123,12 @@ license.txt
 llms.txt
 mailer.env
 manifest.json
+namespaces
 out.php
 ovh-backups.json
 password
 pi.php
 plugin-qiankun
-pods
 pom.xml
 private.key
 proxy
@@ -1217,7 +1218,6 @@ meta
 mm-plugin
 mobile
 mysql.php
-namespaces
 nuxt.config.js
 openapi.yaml
 opt
