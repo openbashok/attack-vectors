@@ -76,11 +76,11 @@ dev/.env
 terraform.tfstate
 application.properties
 crm/.env
+sitemap.xml
 web.config
 package-lock.json
 package.json
 settings/.env
-sitemap.xml
 htdocs/.env
 v2/.env
 yarn.lock
@@ -623,6 +623,7 @@ wp-config.php.txt
 .env.gz
 .idea/WebServers.xml
 .ssh/id_ecdsa
+RDWeb/Pages/
 admin/login
 airflow.cfg
 ansible.cfg
@@ -647,7 +648,6 @@ webui
 .npmrc._default
 127.0.0.1:801
 @vite/client
-RDWeb/Pages/
 _profiler
 adminer.sql
 api
@@ -888,6 +888,7 @@ www.cloudflare.com:443
 .env.defaults
 .git/refs/heads/master
 .vault-token
+RDWeb/
 Web/Auth
 __tests__/test-become/.env
 admin/info.php
@@ -975,7 +976,6 @@ App_Themes/Default/Images/favicon.ico
 CFIDE/componentutils/
 CHANGELOG.txt
 IPCamDesc.xml
-RDWeb/
 WebApp/js/UI_String.js
 WebInterface/
 _ignition/health-check
@@ -9046,6 +9046,7 @@ global/.env
 globals.php
 goautodial-agent/astguiclient.php
 goautodial/
+goform/formLogin
 google-services.json_v=18e6211ddafb58bb
 google.com:443
 gql

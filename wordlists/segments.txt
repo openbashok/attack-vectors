@@ -120,10 +120,10 @@ docker-compose.yml
 .svn
 old
 portal
+RDWeb
 crm
 project
 wp-config.php
-RDWeb
 database.yml
 docker
 blog
@@ -182,9 +182,9 @@ web.config
 .claude
 API
 package.json
+sitemap.xml
 package-lock.json
 secrets.env
-sitemap.xml
 apis
 yarn.lock
 *
@@ -270,8 +270,8 @@ wp-config.php.bak
 login.jsp
 health
 .docker
-remote
 Pages
+remote
 wp-includes
 files
 .env.development.local
@@ -495,6 +495,8 @@ mailer
 .env.docker.dev
 application.ini
 common
+formLogin
+goform
 id_dsa
 lang
 live
@@ -505,8 +507,6 @@ static..
 authLogin.cgi
 composer.lock
 docker-compose.override.yml
-formLogin
-goform
 service-account.json
 sitecore
 vue-heroes

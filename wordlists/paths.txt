@@ -79,9 +79,9 @@ terraform.tfstate
 application.properties
 web.config
 package.json
+sitemap.xml
 package-lock.json
 settings/.env
-sitemap.xml
 htdocs/.env
 v1/.env
 v2/.env
@@ -621,6 +621,7 @@ releases/.env
 .env.gz
 .idea/WebServers.xml
 .ssh/id_ecdsa
+RDWeb/Pages/
 admin/login
 airflow.cfg
 ansible.cfg
@@ -650,7 +651,6 @@ wp-config.php.dist
 .vscode/.env
 127.0.0.1:801
 @vite/client
-RDWeb/Pages/
 adminer.sql
 api
 appsettings.production.json
@@ -888,6 +888,7 @@ www.cloudflare.com:443
 .env.defaults
 .mcp.json
 .my.cnf
+RDWeb/
 Web/Auth
 __tests__/test-become/.env
 admin/info.php
@@ -980,7 +981,6 @@ App_Themes/Default/Images/favicon.ico
 CFIDE/componentutils/
 CHANGELOG.txt
 IPCamDesc.xml
-RDWeb/
 WebApp/js/UI_String.js
 WebInterface/
 _ignition/health-check
@@ -8640,6 +8640,7 @@ global/.env
 globals.php
 goautodial-agent/astguiclient.php
 goautodial/
+goform/formLogin
 google.com:443
 gql
 graphql-playground
