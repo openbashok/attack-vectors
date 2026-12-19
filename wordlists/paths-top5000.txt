@@ -327,6 +327,7 @@ backup.zip
 doc/index.html
 pub/
 server-status
+GponForm/diag_Form
 admin/.git/config
 config.inc.php
 containers/json
@@ -338,7 +339,6 @@ server/.git/config
 sftp-config.json
 wp-config.php.orig
 .env.txt
-GponForm/diag_Form
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 conf/.env
 dana-na/auth/url_default/welcome.cgi

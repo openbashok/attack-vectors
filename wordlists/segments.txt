@@ -443,7 +443,9 @@ shell
 webui
 .eNv
 Current
+GponForm
 authorized_keys
+diag_Form
 ec
 ecp
 exporttool
@@ -456,9 +458,7 @@ terraform.tfvars
 wp-config.php.orig
 .env.project
 .env.tmp
-GponForm
 LICENSE
-diag_Form
 global-protect
 local_settings.py
 moon

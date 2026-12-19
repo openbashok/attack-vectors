@@ -229,6 +229,7 @@ pub
 server-status
 .eNv
 authorized_keys
+diag_Form
 microsoft.exchange.ediscovery.exporttool.application
 sftp-config.json
 terraform.tfvars
@@ -236,7 +237,6 @@ wp-config.php.orig
 .env.project
 .env.tmp
 Pages
-diag_Form
 local_settings.py
 moon
 routes.ini
