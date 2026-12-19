@@ -68,8 +68,8 @@ client/.env
 .svn/entries
 api/.git/config
 db.sql
-.env.orig
 mcp
+.env.orig
 old/.env
 site.zip
 crm/.env
@@ -120,13 +120,13 @@ mysql.sql
 secrets.env
 server.js
 login
+sse
 test
 app_dev.php/_profiler/open
 demo/.env
 home/.env
 project/.env
 sendgrid/.env
-sse
 .config.yaml
 API/.env
 apis/.env
@@ -136,6 +136,7 @@ base/.env
 env-config.js
 env.json
 info/
+mcp/
 phpinfo/
 system/.env
 .env.example.php
@@ -152,7 +153,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
 sendgrid/.env.php
 server.key
 store/.env
@@ -495,6 +495,7 @@ config/application.yml
 current/.env
 druid/index.html
 laravel/.env.example
+portal/redlion
 register
 src/.env.local
 .env.new
@@ -515,7 +516,6 @@ docker/compose/withPostgres/.env
 frontend/.env.local
 hudson
 logon/LogonPoint/index.html
-portal/redlion
 sftp.json
 v2/_catalog
 wp-config.old

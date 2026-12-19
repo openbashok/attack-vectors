@@ -88,8 +88,8 @@ server.js
 env.json
 requirements.txt
 env-config.js
-aws.env
 sse
+aws.env
 .config.yaml
 app.log
 .env.example.php
@@ -340,6 +340,7 @@ app.json
 application-prod.yml
 deploy.yml
 models
+redlion
 .pypirc
 Dockerfile
 _catalog
@@ -351,7 +352,6 @@ favicon.png
 hudson
 leaf
 main.js.map
-redlion
 wp-config.old
 .dockerenv
 .env.bak~

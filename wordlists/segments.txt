@@ -51,9 +51,9 @@ v1
 www
 app_dev.php
 backend
+mcp
 credentials
 dev
-mcp
 v2
 storage
 frontend
@@ -209,9 +209,9 @@ library
 requirements.txt
 platform
 env-config.js
+sse
 stage
 aws.env
-sse
 .config.yaml
 app.log
 .env.example.php
@@ -634,6 +634,7 @@ heads
 management
 metrics
 pma
+redlion
 smtp
 upload
 ~
@@ -659,7 +660,6 @@ lms
 main.js.map
 nginx
 react
-redlion
 sources
 vue
 withMongo
