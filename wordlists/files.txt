@@ -24,8 +24,8 @@ test
 .env.save
 credentials
 phpinfo.php
-.env.old
 security.txt
+.env.old
 config.env
 get
 ip.cypher.rest:443

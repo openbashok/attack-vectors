@@ -67,9 +67,9 @@ twilio
 cgi-bin
 .env.save
 phpinfo.php
+security.txt
 sendgrid
 .env.old
-security.txt
 config.env
 server
 info
