@@ -102,9 +102,9 @@ login.html
 .env.sample.php
 config.dev.php
 configuration.json
+metadatauploader
 server.key
 bedrock.env
-metadatauploader
 *
 credentials.xml
 logs
@@ -137,9 +137,9 @@ twilio.env
 aaa9
 .env.stage
 ScreenConnect.ClientSetup.msi
+version
 wp-config.php.bak
 login.jsp
-version
 .env.development.local
 .env.sample
 aab8
@@ -186,9 +186,9 @@ settings.php
 .env.default
 configuration.php
 wc.db
+openapi.json
 wp-config.php.save
 auth
-openapi.json
 .EnV
 sdk
 index
@@ -264,11 +264,11 @@ wp-config.bak
 .env-example
 .env.docker.dev
 application.ini
+phpmyadmin
 secrets.py
 authLogin.cgi
 formLogin
 id_dsa
-phpmyadmin
 .env.development.sample
 .env.travis
 api-docs
@@ -302,6 +302,7 @@ credentials.yml
 env.php
 nc_gina_ver.txt
 system
+weblogin.cgi
 x.js
 .env.copy
 .env_backup
@@ -323,12 +324,12 @@ settings
 socket.io
 sslvpn-portal
 tmindex.html
-weblogin.cgi
 wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 abc6
 abc8
 application-prod.yml
+home.tcl
 models
 uploads
 xmlrpc.php
@@ -343,7 +344,6 @@ credentials.py
 deploy.yml
 errors.log
 favicon.png
-home.tcl
 leaf
 redlion
 .dockerenv

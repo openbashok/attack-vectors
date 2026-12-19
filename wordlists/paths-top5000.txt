@@ -158,6 +158,7 @@ twilio/.env.php
 var/.env.local.php
 aws.env
 configuration.json
+developmentserver/metadatauploader
 server.key
 store/.env
 uploads/.env
@@ -167,7 +168,6 @@ aws.yml
 back/.env
 bak/.env
 data/.env
-developmentserver/metadatauploader
 docs/.env
 *
 credentials.xml
@@ -242,8 +242,8 @@ Bin/ScreenConnect.ClientSetup.msi
 wp-config.php.bak
 .env.production.local
 .env.dist
-.aws/config
 aab8
+.aws/config
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
@@ -270,8 +270,8 @@ login.htm
 login.jsp
 manage/account/login
 admin/index.html
-.env_sample
 api/
+.env_sample
 .env.default
 cgi-bin/login.cgi
 config/database.yml
@@ -287,12 +287,12 @@ actuator/health
 Jenkinsfile
 config/database.php
 config/secrets.yml
+openapi.json
 .env.dev.local
 .htaccess
 .vscode/sftp.json
 api.ipinfo.io:443
 icanhazip.com:443
-openapi.json
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws
 .env.sample
@@ -465,6 +465,7 @@ config.php~
 docker-compose/.env
 ecosystem.config.js
 logon/LogonPoint/tmindex.html
+phpmyadmin/
 raw
 server/.env.local
 socket.io/
@@ -481,11 +482,13 @@ abc8
 actuator/configprops
 api/session/properties
 app/config/.env
+cgi-bin/home.tcl
 compose/.env
 current/.env
 druid/index.html
-phpmyadmin/
 register
+sitecore/login
+weblogin.cgi
 xmlrpc.php
 .env.new
 .env_backup
@@ -497,7 +500,6 @@ admin/
 adminer.php
 auth
 backups/.env
-cgi-bin/home.tcl
 config.yml
 config/application.yml
 config/settings.py
@@ -509,10 +511,8 @@ laravel/.env.example
 logon/LogonPoint/index.html
 portal/redlion
 sftp.json
-sitecore/login
 src/.env.local
 v2/_catalog
-weblogin.cgi
 .dockerenv
 .env.bak~
 .env.old~

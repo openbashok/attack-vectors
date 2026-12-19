@@ -224,12 +224,12 @@ login.html
 .env.sample.php
 config.dev.php
 configuration.json
+developmentserver
+metadatauploader
 server.key
 bedrock.env
 db
-developmentserver
 kubernetes
-metadatauploader
 plugins
 content
 credentials.xml
@@ -261,9 +261,9 @@ compose
 aaa9
 ws
 .env.stage
+version
 Bin
 ScreenConnect.ClientSetup.msi
-version
 .vscode
 wp-config.php.bak
 login.jsp
@@ -278,9 +278,9 @@ files
 .env.sample
 database
 logon.aspx
+aab8
 dana-na
 .config
-aab8
 .env.live
 private
 rdweb
@@ -328,12 +328,12 @@ tools
 .htpasswd
 backups
 login.cgi
+phpmyadmin
 users
 vpn
 .env.staging.local
 .git-credentials
 conf
-phpmyadmin
 Dr0v
 welcome.cgi
 .env.docker
@@ -368,9 +368,9 @@ configuration.php
 json
 testing
 wc.db
+openapi.json
 wp-config.php.save
 autodiscover
-openapi.json
 sdk
 .EnV
 public_html
@@ -519,6 +519,7 @@ redirect.php
 refs
 service-account.json
 session
+sitecore
 vue-heroes
 webclient
 .boto
@@ -532,7 +533,6 @@ javascript
 main.js
 openai
 redmine
-sitecore
 sonicos
 website
 .env.yml
@@ -570,6 +570,7 @@ nc_gina_ver.txt
 product
 self
 swagger
+weblogin.cgi
 x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
@@ -606,7 +607,6 @@ releases
 socket.io
 sslvpn-portal
 tmindex.html
-weblogin.cgi
 wsman
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_18da414ab5fbd672
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
@@ -620,6 +620,7 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_a9a412720117039d
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_daf8cb919299ee7a
 application-prod.yml
 heads
+home.tcl
 management
 pma
 xmlrpc.php
@@ -643,7 +644,6 @@ deployment
 errors.log
 favicon.png
 function
-home.tcl
 leaf
 lms
 metrics
