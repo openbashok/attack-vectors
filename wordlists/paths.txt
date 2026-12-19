@@ -64,13 +64,13 @@ env
 client/.env
 database.yml
 config.php.bak
+mcp
 .kube/config
 old/.env
 .svn/entries
 api/.git/config
 db.sql
 dev/.env
-mcp
 .env.orig
 site.zip
 crm/.env
@@ -126,6 +126,7 @@ system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
+mcp/
 project/.env
 sendgrid/.env
 store/.env
@@ -139,7 +140,6 @@ base/.env
 env-config.js
 env.json
 info/
-mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -216,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -235,7 +236,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-api/mcp
 geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi
@@ -618,6 +618,7 @@ _static/.env
 config
 database.php
 deployment.yaml
+ext-js/app/common/zld_product_spec.js
 proc/self/environ
 releases/.env
 .env.gz
@@ -635,7 +636,6 @@ backend/.git/config
 cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
-ext-js/app/common/zld_product_spec.js
 infophp.php
 nginx/.env
 panel/.env

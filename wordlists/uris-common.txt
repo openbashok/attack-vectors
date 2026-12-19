@@ -62,11 +62,11 @@ storage/logs/laravel.log
 application.yml
 database.yml
 client/.env
+mcp
 config.php.bak
 old/.env
 .kube/config
 api/.git/config
-mcp
 .svn/entries
 db.sql
 dev/.env
@@ -117,14 +117,15 @@ home/.env
 main/.env
 mysql.sql
 secrets.env
+sse
 debug/default/view?panel=config
 server.js
-sse
 system/.env
 test
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
 login
+mcp/
 project/.env
 sendgrid/.env
 store/.env
@@ -140,7 +141,6 @@ base/.env
 env-config.js
 env.json
 info/
-mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -216,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -237,7 +238,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-api/mcp
 geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
@@ -264,9 +264,9 @@ index.html
 .htpasswd
 remote/login
 .env.staging.local
+Dr0v
 .env.template
 .ssh/id_rsa
-Dr0v
 login.htm
 login.jsp
 manage/account/login
@@ -617,6 +617,7 @@ config
 database.php
 deployment.yaml
 env/.env
+ext-js/app/common/zld_product_spec.js
 gcp-credentials.json
 graphql
 proc/self/environ
@@ -636,7 +637,6 @@ backend/.git/config
 cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
-ext-js/app/common/zld_product_spec.js
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
 panel/.env
