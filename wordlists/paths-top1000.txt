@@ -26,9 +26,9 @@ info.php
 backend/.env
 .env.development
 .env.test
+.git/HEAD
 docker-compose.yml
 laravel/.env
-.git/HEAD
 wp-config.php
 .gitlab-ci.yml
 public/.env
@@ -242,8 +242,8 @@ Bin/ScreenConnect.ClientSetup.msi
 wp-config.php.bak
 .env.production.local
 .env.dist
-aab8
 .aws/config
+aab8
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
@@ -261,11 +261,11 @@ index.html
 .env.live
 .htpasswd
 .env.staging.local
-.env.template
 .git-credentials
+.env.template
+.ssh/id_rsa
 Dr0v
 owa/auth/logon.aspx
-.ssh/id_rsa
 login.htm
 login.jsp
 manage/account/login
@@ -323,6 +323,7 @@ backup.zip
 config/app.php
 doc/index.html
 .env.secret
+.ssh/id_ed25519
 admin/.git/config
 config.inc.php
 containers/json
@@ -333,7 +334,6 @@ phpunit/src/Util/PHP/eval-stdin.php
 pub/
 server/.git/config
 .env.txt
-.ssh/id_ed25519
 GponForm/diag_Form
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 dana-na/auth/url_default/welcome.cgi
@@ -520,6 +520,7 @@ weblogin.cgi
 .env.www
 .pypirc
 .ssh/config
+.ssh/id_dsa
 Dockerfile
 ReportServer
 app.js
@@ -534,12 +535,13 @@ var/www/.env
 wp-config.old
 .env.save~
 .env.zip
-.ssh/id_dsa
 app.json
 config/environment.rb
 django/settings.py
 env.txt
 human.aspx
+id_rsa
+manager/text/list
 php_info.php
 vpn/js/rdx/core/lang/rdx_en.json.gz
 .boto
@@ -564,10 +566,8 @@ env.js
 ews/exchange.asmx
 health
 health/liveliness
-id_rsa
 includes/config.php
 livewire/update
-manager/text/list
 myapp/settings.py
 php.php
 private/.env
@@ -596,6 +596,7 @@ mail/.env
 mailer/.env
 owa/
 production/.env
+setup.cgi
 sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 wp-config.txt
@@ -611,13 +612,13 @@ gcp-credentials.json
 graphql
 proc/self/environ
 releases/.env
-setup.cgi
 sites/default/settings.php
 wp-config.php.txt
 wp-content/uploads/
 .env.gz
 .github/workflows/main.yml
 .idea/WebServers.xml
+.ssh/id_ecdsa
 _profiler
 admin/login
 airflow.cfg
@@ -637,7 +638,6 @@ webui
 .envrc
 .gitmodules
 .npmrc._default
-.ssh/id_ecdsa
 127.0.0.1:801
 @vite/client
 adminer.sql
@@ -868,6 +868,7 @@ www.cloudflare.com:443
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.vault
+.gitconfig
 .mcp.json
 .my.cnf
 .vault-token
@@ -952,7 +953,6 @@ zabbix/favicon.ico
 .env1
 .env_production
 .envs
-.gitconfig
 .github/.env
 .github/workflows/build.yml
 .gitlab-ci/.env
