@@ -73,9 +73,9 @@ security.txt
 config.env
 server
 info
-default
 get
 ip.cypher.rest:443
+default
 beta
 staging
 demo
@@ -186,10 +186,10 @@ workflows
 apis
 package-lock.json
 secrets.env
-cache
-yarn.lock
 *
+cache
 geoserver
+yarn.lock
 bak
 download
 store
@@ -1092,6 +1092,7 @@ META-INF
 Panels.txt
 _ignition
 afasio
+ai
 amplify.yaml
 amplify.yml
 ansible
@@ -1179,7 +1180,6 @@ Pipfile.lock
 README.md
 WebObjects
 agents
-ai
 api-gateway
 app.env
 archive
@@ -1235,6 +1235,7 @@ readme.html
 secrets.js
 settings.local.json
 signin
+site-profile.json
 soap
 sphere1.png
 ssl
@@ -1419,7 +1420,6 @@ security.yml
 services.php
 ses
 shopify
-site-profile.json
 soap-axis
 spotbills
 spreadsheet

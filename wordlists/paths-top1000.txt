@@ -169,10 +169,10 @@ bak/.env
 data/.env
 developmentserver/metadatauploader
 docs/.env
+*
 credentials.xml
 requirements.txt
 services/.env
-*
 bedrock.env
 beta/.env
 download/.env
@@ -881,6 +881,7 @@ Web/Auth
 __tests__/test-become/.env
 admin/info.php
 admin/login/livewire/update
+ai/site-profile.json
 api/.env.staging
 api/health
 app
@@ -974,7 +975,6 @@ admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
-ai/site-profile.json
 allversions
 api/.env.example
 api/client/update

@@ -72,9 +72,9 @@ db.sql
 aws.yml
 entries
 auth.json
+web
 .env.json
 parameters.yml
-web
 web.config
 package.json
 sitemap.xml
@@ -105,8 +105,8 @@ configuration.json
 server.key
 bedrock.env
 metadatauploader
-credentials.xml
 *
+credentials.xml
 logs
 .json
 client_secrets.json
@@ -682,6 +682,7 @@ routes
 secrets.js
 settings.local.json
 signin
+site-profile.json
 sphere1.png
 two-factor-challenge
 user
@@ -790,7 +791,6 @@ schema.rb
 secret_token.rb
 security.yml
 services.php
-site-profile.json
 ssl.key
 status.cgi
 status.php

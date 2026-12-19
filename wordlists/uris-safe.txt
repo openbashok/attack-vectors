@@ -168,11 +168,11 @@ bak/.env
 data/.env
 docs/.env
 server.key
+_
 aws.yml
 credentials.xml
 developmentserver/metadatauploader
 services/.env
-_
 bedrock.env
 beta/.env
 download/.env
@@ -246,8 +246,8 @@ wp-config.php.bak
 .env.dist
 aab8
 +CSCOE+/logon.html
-.aws/config
 admin/config.php
+.aws/config
 phpinfo
 version
 login.html
@@ -872,6 +872,7 @@ __tests__/test-become/.env
 actuator
 admin/info.php
 admin/login/livewire/update
+ai/site-profile.json
 api-docs
 api/.env.staging
 api/config.env
@@ -974,7 +975,6 @@ admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
-ai/site-profile.json
 allversions
 api/.env.example
 api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
