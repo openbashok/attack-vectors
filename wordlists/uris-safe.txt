@@ -73,11 +73,11 @@ site.zip
 .svn/entries
 .env.json
 dev/.env
+sitemap.xml
 terraform.tfstate
 application.properties
 crm/.env
 settings/.env
-sitemap.xml
 web.config
 package.json
 v2/.env
@@ -171,10 +171,10 @@ server.key
 _
 aws.yml
 credentials.xml
+developmentserver/metadatauploader
 services/.env
 bedrock.env
 beta/.env
-developmentserver/metadatauploader
 download/.env
 requirements.txt
 saas/.env
@@ -627,6 +627,7 @@ cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
 env/.env
+ext-js/app/common/zld_product_spec.js
 gcp-credentials.json
 graphql
 index.php_columns=id%2Cname_ctrl=frontentityselect_entity=list_join=none_offset=0_option=com_acym_perCalls=1_task=loadEntityFront
@@ -653,7 +654,6 @@ auth1.html
 configuration.php.bak
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
-ext-js/app/common/zld_product_spec.js
 index.do
 portal/
 sslvpn/Login/Login

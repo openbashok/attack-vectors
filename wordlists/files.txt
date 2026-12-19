@@ -14,8 +14,8 @@ config.json
 .env.bak
 login
 .env.staging
-.env.example
 robots.txt
+.env.example
 .env.dev
 mcp
 secrets.yaml
@@ -74,10 +74,10 @@ aws.yml
 entries
 .env.json
 parameters.yml
+sitemap.xml
 web
 web.config
 package.json
-sitemap.xml
 package-lock.json
 secrets.env
 yarn.lock
@@ -104,9 +104,9 @@ config.dev.php
 configuration.json
 server.key
 bedrock.env
+metadatauploader
 *
 credentials.xml
-metadatauploader
 logs
 .env.production.local
 .json
@@ -456,6 +456,7 @@ swagger-ui.html
 welcome
 wp-1ogin_bak
 wpconfig_bak
+zld_product_spec.js
 .env.production.backup
 .gitmodules
 .npmrc._default
@@ -480,7 +481,6 @@ sslvpnLogin.html
 storage.yml
 stripe.env
 wp-config.php.dist
-zld_product_spec.js
 .env1
 .js.map
 .npmignore

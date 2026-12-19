@@ -40,8 +40,8 @@ logs
 public
 laravel
 .env.staging
-.env.example
 robots.txt
+.env.example
 .env.dev
 home
 aws
@@ -177,11 +177,11 @@ node
 .claude
 .env.json
 parameters.yml
+sitemap.xml
 web.config
 workflows
 API
 package.json
-sitemap.xml
 apis
 package-lock.json
 secrets.env
@@ -227,12 +227,12 @@ configuration.json
 server.key
 bedrock.env
 db
+developmentserver
 kubernetes
+metadatauploader
 plugins
 content
 credentials.xml
-developmentserver
-metadatauploader
 saas
 .env.production.local
 .json
@@ -490,6 +490,7 @@ wp-config.bak
 .env-example
 .env.docker.dev
 application.ini
+common
 lang
 live
 pki-validation
@@ -498,7 +499,6 @@ secrets.py
 wordpress
 .env.qa
 authLogin.cgi
-common
 formLogin
 goform
 id_dsa
@@ -840,6 +840,7 @@ config.toml
 cp
 deployment-config.json
 exapi
+ext-js
 infophp.php
 latest
 login.action
@@ -859,6 +860,7 @@ welcome
 wp-1ogin_bak
 wpconfig_bak
 xml
+zld_product_spec.js
 %2e%2e
 .env.production.backup
 .envs
@@ -893,7 +895,6 @@ develop
 dump.sql.gz
 email
 en-US
-ext-js
 firebase
 functions
 gists
@@ -923,7 +924,6 @@ stripe.env
 usr
 wiki
 wp-config.php.dist
-zld_product_spec.js
 +CSCOT+
 ....
 .env1

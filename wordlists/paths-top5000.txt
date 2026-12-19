@@ -77,10 +77,10 @@ dev/.env
 terraform.tfstate
 .env.json
 application.properties
+sitemap.xml
 web.config
 package.json
 settings/.env
-sitemap.xml
 v1/.env
 v2/.env
 htdocs/.env
@@ -167,10 +167,10 @@ aws.yml
 back/.env
 bak/.env
 data/.env
+developmentserver/metadatauploader
 docs/.env
 *
 credentials.xml
-developmentserver/metadatauploader
 requirements.txt
 services/.env
 bedrock.env
@@ -629,6 +629,7 @@ backend/.git/config
 cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
+ext-js/app/common/zld_product_spec.js
 infophp.php
 redfish/v1/
 root/.aws/credentials
@@ -650,7 +651,6 @@ configuration.php.bak
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 dump.sql.gz
-ext-js/app/common/zld_product_spec.js
 index.do
 lib/.env
 nginx/.env
