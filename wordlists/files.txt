@@ -12,8 +12,8 @@ webLanguage
 .env.production
 config.json
 .env.bak
-.env.staging
 login
+.env.staging
 .env.example
 robots.txt
 .env.dev
@@ -199,6 +199,7 @@ config.inc.php
 swagger.json
 .htaccess
 json
+wp-login.php
 .env.1
 .travis.yml
 api.ipinfo.io:443
@@ -212,7 +213,6 @@ master.key
 .s3cfg
 aws.json
 backup.tar.gz
-wp-login.php
 aab9
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 .%65%6e%76
@@ -256,13 +256,13 @@ test.hello
 Login
 db.php
 downloads
+html
 register
 shell
 wp-config.bak
 .env-example
 .env.docker.dev
 application.ini
-html
 secrets.py
 .env.qa
 authLogin.cgi

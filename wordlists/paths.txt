@@ -115,9 +115,9 @@ google-services.json
 media/.env
 new/.env
 apps/.env
+login
 main/.env
 server.js
-login
 mysql.sql
 secrets.env
 sse
@@ -382,6 +382,7 @@ downloads/
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
+manager/html
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -402,7 +403,6 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 app/.env.production
 composer.json
-manager/html
 public/.git/config
 public_html/.env
 secrets.py
@@ -578,6 +578,7 @@ v1/models
 wp-admin/.env
 wp-config.php.swp
 wp-content/debug.log
+wp-login.php
 Public/home/js/check.js
 api/v1/.env
 app/etc/env.php
@@ -614,7 +615,6 @@ setup.cgi
 sites/default/settings.php
 wp-config.php.txt
 wp-content/uploads/
-wp-login.php
 .env.gz
 .github/workflows/main.yml
 .idea/WebServers.xml
@@ -812,6 +812,7 @@ app/etc/local.xml
 awstats/.env
 backend/.env.production
 backup.tar
+blog/wp-login.php
 blogs/.env
 bootstrap/.env
 cdn-cgi/trace
@@ -860,7 +861,9 @@ sources/.env
 url
 var/www/html/.env
 website/.env
+wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
+wp/wp-login.php
 www.cloudflare.com:443
 .claude/settings.local.json
 .config/gcloud/credentials.db
@@ -882,7 +885,6 @@ authorized_keys
 aws-ses.json
 aws.json
 aws/.env
-blog/wp-login.php
 bootstrap.yml
 bootstrap/cache/config.php
 cgi-bin/cstecgi.cgi
@@ -938,10 +940,8 @@ two-factor-challenge
 user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
-wordpress/wp-login.php
 wp-json
 wp-json/
-wp/wp-login.php
 zabbix/favicon.ico
 .azure/accessTokens.json
 .claude/settings.json
@@ -8258,6 +8258,7 @@ configuration.php.old
 confluence/rpc/soap-axis/confluenceservice-v2
 console/api/setup
 console/dashboard/executorCount
+console/login/LoginForm.jsp
 constants.php
 constants.py
 consul/config.json

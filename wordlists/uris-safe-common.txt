@@ -46,8 +46,8 @@ www/.env
 core/.env
 site/.env
 credentials.json
-test.php
 .well-known/security.txt
+test.php
 html/.env
 database.sql
 .env.testing
@@ -77,9 +77,9 @@ terraform.tfstate
 application.properties
 crm/.env
 settings/.env
+sitemap.xml
 web.config
 package.json
-sitemap.xml
 v2/.env
 htdocs/.env
 package-lock.json
@@ -122,6 +122,7 @@ sse
 test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
+login
 mcp/
 project/.env
 sendgrid/.env
@@ -137,7 +138,6 @@ env-config.js
 env.json
 home/.env
 info/
-login
 phpinfo/
 system/.env
 .env.example.php
@@ -386,6 +386,7 @@ index.php_s=/index/_think_app/invokefunction_function=call_user_func_array_vars_
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
+manager/html
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -407,7 +408,6 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.local
 composer.json
 config.yaml
-manager/html
 public/.git/config
 public_html/.env
 secrets.py
@@ -597,6 +597,7 @@ sites/all/libraries/mailchimp/.env
 sslvpn_logon.shtml
 wp-config.php.swp
 wp-content/debug.log
+wp-login.php
 .env.local.backup
 .gitignore
 _static/.env
@@ -634,7 +635,6 @@ root/.aws/credentials
 sonicui/7/login/
 webui
 wp-config.php.txt
-wp-login.php
 .env.production.backup
 .envrc
 .gitmodules
@@ -808,6 +808,7 @@ appsettings.Development.json
 auth_url=http://testdomain.com
 backend/.env.production
 backup.sql.gz
+blog/wp-login.php
 blogs/.env
 boaform/admin/formLogin_username=adminisp_psd=adminisp
 bootstrap/.env
@@ -853,7 +854,9 @@ swagger-ui.html
 swagger/v1/swagger.json
 url_url=//testdomain.com
 var/www/html/.env
+wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
+wp/wp-login.php
 www.cloudflare.com:443
 .DS_Store
 .git/refs/heads/master
@@ -876,7 +879,6 @@ aws-ses.json
 aws.json
 awstats/.env
 backup.tar
-blog/wp-login.php
 boaform/admin/formLogin_username=admin_psd=admin
 bootstrap/cache/config.php
 cgi-bin/cstecgi.cgi
@@ -934,10 +936,8 @@ user/.env.staging
 vendor/laravel/.env
 vpnsvc/connect.cgi
 website/.env
-wordpress/wp-login.php
 wp-json
 wp-json/
-wp/wp-login.php
 zabbix/favicon.ico
 .azure/accessTokens.json
 .claude/settings.local.json
