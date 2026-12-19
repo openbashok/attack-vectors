@@ -360,9 +360,11 @@ wp-config.old
 .env.www
 .gitignore
 ReportServer
+autodiscover.xml
 database.sqlite
 db.sql.gz
 deployment.yaml
+exchange.asmx
 index.jsp
 main
 .env.save~
@@ -396,10 +398,8 @@ wp-config.php.swp
 .env_prod
 .yarnrc.yml
 application-prod.properties
-autodiscover.xml
 db.sqlite
 db.sqlite3
-exchange.asmx
 gcp-credentials.json
 hetong.js
 index.cgi

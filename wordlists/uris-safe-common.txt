@@ -527,10 +527,12 @@ wp-config.old
 Dockerfile
 ReportServer
 app.json
+autodiscover/autodiscover.xml
 backups/.env
 client/.env.local
 config/settings.py
 credentials.yml
+ews/exchange.asmx
 frontend/.env.local
 manager/text/list
 php/.env
@@ -562,14 +564,12 @@ api/v1/.env
 app/etc/env.php
 appsettings.Production.json
 audio/.env
-autodiscover/autodiscover.xml
 development/.env
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.js
 env.txt
-ews/exchange.asmx
 health/liveliness
 livewire/update
 myapp/settings.py

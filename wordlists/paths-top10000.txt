@@ -530,7 +530,9 @@ app.js
 app.json
 app/settings.py
 application-prod.yml
+autodiscover/autodiscover.xml
 client/.env.local
+ews/exchange.asmx
 id_rsa
 manager/text/list
 php/.env
@@ -564,7 +566,6 @@ api/v1/.env
 app/etc/env.php
 application-prod.properties
 audio/.env
-autodiscover/autodiscover.xml
 cron/.env
 db.sql.gz
 docker/compose/.env
@@ -572,7 +573,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.js
 env/.env
-ews/exchange.asmx
 health/liveliness
 livewire/update
 mail/.env

@@ -362,6 +362,7 @@ cloud
 s3
 wc.db
 %00.env
+autodiscover
 openapi.json
 production
 wp-json
@@ -370,7 +371,6 @@ wp-json
 json
 testing
 wp-config.php.save
-autodiscover
 public_html
 sdk
 .EnV
@@ -676,11 +676,14 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_d12d0a73a17fad
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_d589038f9a88fb49
 amp_conf
 audio
+autodiscover.xml
 composer
 database.sqlite
 db.sql.gz
 default_settings
 deployment.yaml
+ews
+exchange.asmx
 index.jsp
 marketing
 react
@@ -733,15 +736,12 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .yarnrc.yml
 _static
 application-prod.properties
-autodiscover.xml
 awstats
 bedrock
 ci
 db.sqlite
 db.sqlite3
 en
-ews
-exchange.asmx
 gcp-credentials.json
 hetong.js
 index.cgi
