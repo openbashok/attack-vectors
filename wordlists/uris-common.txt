@@ -65,9 +65,9 @@ config.php.bak
 .kube/config
 api/.git/config
 client/.env
+mcp
 .svn/entries
 db.sql
-mcp
 old/.env
 .env.orig
 site.zip
@@ -118,6 +118,7 @@ mysql.sql
 secrets.env
 debug/default/view?panel=config
 server.js
+sse
 test
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
@@ -125,7 +126,6 @@ home/.env
 login
 project/.env
 sendgrid/.env
-sse
 .config.yaml
 ?phpinfo=-1
 ?url=.env
@@ -157,6 +157,7 @@ store/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+*
 api/v2/.env
 auth/.env
 aws.env
@@ -164,7 +165,6 @@ bot/.env
 data/.env
 server.key
 uploads/.env
-*
 administrator/.env
 aws.yml
 back/.env
@@ -243,8 +243,8 @@ aaa9
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 wp-config.php.bak
 .env.production.local
-.env.dist
 aab8
+.env.dist
 +CSCOE+/logon.html
 admin/config.php
 .aws/config
@@ -615,6 +615,7 @@ config
 database.php
 deployment.yaml
 env/.env
+gcp-credentials.json
 graphql
 proc/self/environ
 releases/.env
@@ -633,7 +634,6 @@ cgi-bin/welcome
 cgi-mod/index.cgi
 deployment-config.json
 ext-js/app/common/zld_product_spec.js
-gcp-credentials.json
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
 redfish/v1/
@@ -667,6 +667,7 @@ sslvpnLogin.html
 users/sign_in
 wp-config.php.dist
 +CSCOT+/oem-customization?app=AnyConnect&type=oem&platform=..&resource-type=..&name=%2BCSCOE%2B/portal_inc.lua
+.config/gcloud/application_default_credentials.json
 .env.aws
 .env.qa
 .vscode/.env
@@ -682,6 +683,7 @@ Orion/Login.aspx
 RASHTML5Gateway/
 WebInterface/login.html
 admin_login.html
+ads.txt
 api/config.php
 api/metrics/run
 api/sonicos/auth
@@ -743,14 +745,12 @@ webconsole
 webui/
 wp-admin/
 .c9/metadata/environment/.env
-.config/gcloud/application_default_credentials.json
 .env_example
 Pipfile.lock
 actuator/logfile
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
-ads.txt
 api/config
 app/etc/local.xml
 application.yaml
@@ -915,6 +915,7 @@ enviroments/.env
 enviroments/.env.production
 export.sql
 favicon-32x32.png
+gcp-key.json
 goform/formWsc
 google-credentials.json
 graphiql
@@ -1064,7 +1065,6 @@ extender.html
 fedex/.env
 fog/management/index.php?node=client&sub=logininfo
 front/.env
-gcp-key.json
 geoserver/
 geoserver/index.html
 geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage

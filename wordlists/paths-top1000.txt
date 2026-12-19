@@ -68,8 +68,8 @@ client/.env
 .svn/entries
 api/.git/config
 db.sql
-.env.orig
 mcp
+.env.orig
 old/.env
 site.zip
 crm/.env
@@ -120,13 +120,13 @@ login
 mysql.sql
 secrets.env
 server.js
+sse
 test
 app_dev.php/_profiler/open
 demo/.env
 home/.env
 project/.env
 sendgrid/.env
-sse
 .config.yaml
 API/.env
 apis/.env
@@ -159,13 +159,13 @@ store/.env
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+*
 api/v2/.env
 aws.env
 aws.yml
 data/.env
 requirements.txt
 uploads/.env
-*
 administrator/.env
 back/.env
 bak/.env
@@ -242,8 +242,8 @@ Bin/ScreenConnect.ClientSetup.msi
 wp-config.php.bak
 .env.production.local
 .env.dist
-.aws/config
 aab8
+.aws/config
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
@@ -595,6 +595,7 @@ config.inc.php.bak
 config.php.save
 dist/.env
 firebase-adminsdk.json
+gcp-credentials.json
 graphql
 i.php
 local.py
@@ -615,7 +616,6 @@ api/.env.production
 config
 database.php
 deployment.yaml
-gcp-credentials.json
 proc/self/environ
 releases/.env
 .env.gz
@@ -639,6 +639,7 @@ root/.aws/credentials
 sonicui/7/login/
 webui
 wp-config.php.dist
+.config/gcloud/application_default_credentials.json
 .env.aws
 .env.production.backup
 .env.qa
@@ -674,7 +675,6 @@ sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
 +CSCOT+/oem-customization
-.config/gcloud/application_default_credentials.json
 .vscode/ftp-sync.json
 .well-known/robots.txt
 AHT/AHT_UI/public/js/app.min.js
@@ -688,6 +688,7 @@ RASHTML5Gateway/
 WebInterface/login.html
 ___proxy_subdomain_whm/login/
 admin_login.html
+ads.txt
 api/config.php
 api/metrics/run
 api/sonicos/auth
@@ -759,7 +760,6 @@ actuator/logfile
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
-ads.txt
 api-docs
 api/config
 api/config.env
@@ -918,6 +918,7 @@ enviroments/.env
 enviroments/.env.production
 export.sql
 favicon-32x32.png
+gcp-key.json
 goform/formWsc
 google-credentials.json
 graphiql
@@ -997,4 +998,3 @@ api/.env.example
 api/client/update
 api/config.json
 api/v1.0/environment
-api/v1/check-version

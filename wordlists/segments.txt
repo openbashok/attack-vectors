@@ -184,10 +184,10 @@ package.json
 sitemap.xml
 API
 package-lock.json
+*
 apis
 secrets.env
 yarn.lock
-*
 cache
 geoserver
 store
@@ -209,8 +209,8 @@ library
 requirements.txt
 platform
 env-config.js
-stage
 sse
+stage
 .config.yaml
 app.log
 aws.env
@@ -257,8 +257,8 @@ php_error.log
 pos
 readme.md
 twilio.env
-compose
 aaa9
+compose
 ws
 version
 .env.stage
@@ -537,6 +537,7 @@ credentials.yml.enc
 docker-compose
 druid
 env.js
+gcloud
 index.js
 instance
 javascript
@@ -551,7 +552,6 @@ bala
 bootstrap
 colors
 env.php
-gcloud
 inc
 login.php
 mailchimp
@@ -693,6 +693,7 @@ Public
 WEB-INF
 admin-app
 app.db
+application_default_credentials.json
 applinks
 appsettings.Production.json
 babel-plugin-dotenv
@@ -732,7 +733,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .yarnrc.yml
 _static
 application-prod.properties
-application_default_credentials.json
 autodiscover.xml
 awstats
 bedrock
@@ -742,6 +742,7 @@ db.sqlite3
 en
 ews
 exchange.asmx
+gcp-credentials.json
 hetong.js
 index.cgi
 liveliness
@@ -777,7 +778,6 @@ dbadmin
 end
 firebase-adminsdk.json
 fw
-gcp-credentials.json
 i.php
 lara
 local.py
@@ -954,6 +954,7 @@ ___proxy_subdomain_whm
 __fixtures__
 _ignition
 admin_login.html
+ads.txt
 app-ads.txt
 app.min.js
 app.sqlite
@@ -1030,7 +1031,6 @@ ztp_gate.php
 Pipfile.lock
 _debugbar
 admin.php
-ads.txt
 angular
 ansible
 backup.bak
@@ -1223,6 +1223,7 @@ favicon-32x32.png
 filesystems.php
 formWsc
 gcp
+gcp-key.json
 gemini.json
 google-credentials.json
 graphiql
@@ -1358,7 +1359,6 @@ favicon-abe32304.png
 fog
 front-app
 front-empathy
-gcp-key.json
 gcp.json
 google-api-private-key.json
 gst_system

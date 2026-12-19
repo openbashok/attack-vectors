@@ -369,6 +369,7 @@ main
 .env.zip
 .envrc
 app.db
+application_default_credentials.json
 appsettings.Production.json
 ci.yml
 database.db
@@ -395,11 +396,11 @@ wp-config.php.swp
 .env_prod
 .yarnrc.yml
 application-prod.properties
-application_default_credentials.json
 autodiscover.xml
 db.sqlite
 db.sqlite3
 exchange.asmx
+gcp-credentials.json
 hetong.js
 index.cgi
 liveliness
@@ -412,7 +413,6 @@ config.inc.php.bak
 config.php.save
 firebase-adminsdk.json
 fw
-gcp-credentials.json
 i.php
 js
 local.py
@@ -499,6 +499,7 @@ Login.jsp
 Login.xhtml
 RASHTML5Gateway
 admin_login.html
+ads.txt
 app-ads.txt
 app.min.js
 app.sqlite
@@ -552,7 +553,6 @@ www.tar.gz
 Auth
 Pipfile.lock
 admin.php
-ads.txt
 backup.bak
 backup.tgz
 build.gradle
@@ -673,6 +673,7 @@ export.sql
 favicon-32x32.png
 filesystems.php
 formWsc
+gcp-key.json
 gemini.json
 google-credentials.json
 graphiql
@@ -760,7 +761,6 @@ example.env
 extender.html
 favicon-19fbef86.svg
 favicon-abe32304.png
-gcp-key.json
 gcp.json
 geoserver
 google-api-private-key.json
