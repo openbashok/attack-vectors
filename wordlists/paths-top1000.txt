@@ -64,8 +64,8 @@ env
 client/.env
 database.yml
 config.php.bak
-mcp
 .kube/config
+mcp
 old/.env
 .svn/entries
 api/.git/config
@@ -117,16 +117,15 @@ laravel.log
 main/.env
 media/.env
 home/.env
-login
 mysql.sql
 secrets.env
 server.js
+login
 sse
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
-mcp/
 project/.env
 sendgrid/.env
 store/.env
@@ -140,6 +139,7 @@ base/.env
 env-config.js
 env.json
 info/
+mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -166,7 +166,6 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
-*
 back/.env
 bak/.env
 beta/.env
@@ -174,12 +173,13 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-developmentserver/metadatauploader
+*
 services/.env
 v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -216,7 +216,6 @@ test/
 user/.env
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -236,6 +235,7 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+api/mcp
 geoserver/web/
 aaa9
 Bin/ScreenConnect.ClientSetup.msi
@@ -622,6 +622,7 @@ ext-js/app/common/zld_product_spec.js
 proc/self/environ
 releases/.env
 .env.gz
+.env.production.backup
 .idea/WebServers.xml
 .ssh/id_ecdsa
 RDWeb/Pages/
@@ -646,7 +647,6 @@ webui
 wp-config.php.dist
 .config/gcloud/application_default_credentials.json
 .env.aws
-.env.production.backup
 .envrc
 .gitmodules
 .npmrc._default
@@ -726,6 +726,7 @@ jsp/index.jsp
 login.action
 logon/LogonPoint/custom.html
 main.js
+metrics
 mftp
 mifs/login.jsp
 mifs/user/login.jsp
@@ -790,7 +791,6 @@ index.htm
 install.php
 js/.env
 login.php
-metrics
 new/.env.production
 next
 private.key
@@ -933,6 +933,7 @@ icons/sphere1.png
 id_ed25519
 id_rsa.pub
 images/
+images/transparentpix.gif
 index.jsp
 language/en-GB/en-GB.xml
 llms.txt
@@ -997,4 +998,3 @@ admin/assets/js/views/login.js
 admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
-administrator/manifests/files/joomla.xml
