@@ -238,8 +238,8 @@ tests/
 tmp/
 twilio.env
 api/mcp
-geoserver/web/
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
+geoserver/web/
 aaa9
 wp-config.php.bak
 .env.production.local
