@@ -72,8 +72,8 @@ config.php.bak
 .env.orig
 aws.yml
 entries
-web.config
 sitemap.xml
+web.config
 auth.json
 .env.json
 package.json
@@ -160,9 +160,9 @@ sftp.json
 wp-config.php.old
 .env.jpg
 .env.dev.local
+HNAP1
 .git-credentials
 .htpasswd
-HNAP1
 database.php
 %2eenv
 .env.config

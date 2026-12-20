@@ -171,9 +171,9 @@ config.php.bak
 .env.orig
 aws.yml
 entries
+sitemap.xml
 web.config
 wp-admin
-sitemap.xml
 auth.json
 node
 service
@@ -309,13 +309,13 @@ console
 .env.jpg
 sites
 .env.dev.local
+HNAP1
 about
 manage
 php
 sql
 .git-credentials
 .htpasswd
-HNAP1
 database.php
 modules
 %2eenv

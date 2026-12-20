@@ -47,9 +47,9 @@ security.txt
 core/.env
 site/.env
 credentials.json
+.well-known/security.txt
 database.sql
 test.php
-.well-known/security.txt
 appsettings.json
 backup.sql
 dump.sql
@@ -73,10 +73,10 @@ application.properties
 db.sql
 dev/.env
 mcp
+sitemap.xml
 web.config
 .env.orig
 site.zip
-sitemap.xml
 crm/.env
 .env.json
 package.json
@@ -489,6 +489,7 @@ xmlrpc.php
 .env_backup
 .env_old
 .github/workflows/deploy.yml
+HNAP1/
 abc6
 abc8
 adminer.php
@@ -508,7 +509,6 @@ v2/_catalog
 .pypirc
 .ssh/config
 Dockerfile
-HNAP1/
 RDWeb/Pages
 abc7
 admin/

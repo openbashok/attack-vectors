@@ -45,8 +45,8 @@ docker-compose.yaml
 secrets.json
 core/.env
 site/.env
-credentials.json
 .well-known/security.txt
+credentials.json
 database.sql
 appsettings.json
 backup.sql
@@ -67,12 +67,12 @@ config.php.bak
 old/.env
 api/.git/config
 mcp
+sitemap.xml
 terraform.tfstate
 .svn/entries
 application.properties
 db.sql
 dev/.env
-sitemap.xml
 web.config
 .env.orig
 site.zip
@@ -488,6 +488,7 @@ wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env_backup
 .env_old
+HNAP1/
 abc6
 abc8
 actuator/configprops
@@ -505,7 +506,6 @@ v2/_catalog
 xmlrpc.php
 .env.new
 .github/workflows/deploy.yml
-HNAP1/
 RDWeb/Pages
 abc7
 admin/
