@@ -312,13 +312,14 @@ config/master.key
 .ssh/id_ed25519
 .travis.yml
 build/.env
+aab9
 app/.git/config
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 settings.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
-aab9
 config/app.php
 database/.env
+server-status
 terraform.tfstate.backup
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
@@ -328,7 +329,6 @@ backup.zip
 config/config.php
 doc/index.html
 pub/
-server-status
 .env.docker
 .netrc
 GponForm/diag_Form
@@ -510,6 +510,7 @@ v2/_catalog
 .ssh/config
 Dockerfile
 RDWeb/Pages
+ReportServer
 abc7
 admin/
 config/settings.py
@@ -529,7 +530,6 @@ wp-config.old
 .env.temp
 .env.www
 .ssh/id_dsa
-ReportServer
 api/v1/.env
 app.json
 app/settings.py
