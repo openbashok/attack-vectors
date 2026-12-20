@@ -270,8 +270,8 @@ wp-config.php.bak
 .docker
 health
 login.jsp
-Pages
 remote
+Pages
 wp-includes
 .env.sample
 database

@@ -194,10 +194,10 @@ sdk
 index
 .EnV
 id_ed25519
+ws
 .env.ci
 Jenkinsfile
 swagger.json
-ws
 .htaccess
 config.inc.php
 .travis.yml

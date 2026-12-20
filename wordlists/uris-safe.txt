@@ -556,6 +556,7 @@ id_rsa
 php_info.php
 proc/self/environ
 production/.env
+remote/login_lang=en
 status
 vpn/js/rdx/core/lang/rdx_en.json.gz
 .env.prev
@@ -602,7 +603,6 @@ mailer/.env
 owa/
 php.php
 private/.env
-remote/login_lang=en
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml

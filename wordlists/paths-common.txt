@@ -247,8 +247,8 @@ aab8
 +CSCOE+/logon.html
 admin/config.php
 phpinfo
-version
 remote/login
+version
 .npmrc
 config.php
 login.html
@@ -291,13 +291,13 @@ Jenkinsfile
 .git/index
 .htaccess
 .vscode/sftp.json
+ws
 .env.dev.local
 .env.sample
 .git/logs/HEAD
 api.ipinfo.io:443
 icanhazip.com:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-ws
 HNAP1
 docker/.env
 wp-config.php~
