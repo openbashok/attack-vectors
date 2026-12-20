@@ -106,10 +106,10 @@ server.key
 bedrock.env
 credentials.xml
 login.html
+metadatauploader
 client_secrets.json
 crossdomain.xml
 logs
-metadatauploader
 .json
 config.ini
 dev

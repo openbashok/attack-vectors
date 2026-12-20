@@ -174,12 +174,12 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
+developmentserver/metadatauploader
 services/.env
 v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
-developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -265,8 +265,8 @@ index.html
 .env.staging.local
 .env.template
 Dr0v
-owa/auth/logon.aspx
 api/
+owa/auth/logon.aspx
 login.htm
 login.jsp
 manage/account/login
@@ -279,11 +279,11 @@ cgi-bin/login.cgi
 actuator/env
 wp-config.php.save
 configuration.php
+openapi.json
 sdk
 RDWeb
 actuator/health
 config/database.php
-openapi.json
 .env.swp
 config/secrets.yml
 .docker/config.json

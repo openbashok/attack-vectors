@@ -229,11 +229,11 @@ bedrock.env
 credentials.xml
 login.html
 content
+developmentserver
+metadatauploader
 client_secrets.json
 crossdomain.xml
 db
-developmentserver
-metadatauploader
 saas
 .json
 config.ini
@@ -359,8 +359,8 @@ Login
 LogonPoint
 configuration.php
 logon
-secure
 openapi.json
+secure
 s3
 testing
 wc.db

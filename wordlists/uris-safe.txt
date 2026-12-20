@@ -179,13 +179,13 @@ tmp/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
 v3/.env
 app.log
 config.ini
-developmentserver/metadatauploader
 images/.env
 login/.env
 .env.save.1
