@@ -73,8 +73,8 @@ config.php.bak
 aws.yml
 entries
 web.config
-auth.json
 sitemap.xml
+auth.json
 .env.json
 package.json
 secrets.env
@@ -169,18 +169,18 @@ database.php
 .env.preprod
 about
 config.py
+login.cgi
 .env.docker
 .env.template
-login.cgi
 .env.staging.local
 Dr0v
 logon.aspx
 RDWeb
 backup.zip
+login.htm
 welcome.cgi
 .env_sample
 config.yml
-login.htm
 settings.php
 configuration.php
 openapi.json
@@ -1034,6 +1034,7 @@ data
 defaul1
 dev.secret.exs
 device.rsp
+device_service
 doh
 download.php
 dump.bak
@@ -1217,7 +1218,6 @@ default.json
 default.jsp
 deploy.json
 development.yml
-device_service
 docker-compose.dev.yml
 docker-compose.staging.yml
 docker.env

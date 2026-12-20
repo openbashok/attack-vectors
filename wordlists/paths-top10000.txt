@@ -76,8 +76,8 @@ mcp
 web.config
 .env.orig
 site.zip
-crm/.env
 sitemap.xml
+crm/.env
 .env.json
 package.json
 v1/.env
@@ -117,10 +117,10 @@ laravel.log
 main/.env
 media/.env
 home/.env
+login
 mysql.sql
 secrets.env
 server.js
-login
 system/.env
 test
 app_dev.php/_profiler/open
@@ -256,9 +256,9 @@ login.html
 favicon.ico/
 wp-config.php.old
 .env.stage
+index.html
 .git-credentials
 .htpasswd
-index.html
 .env.live
 .env~
 .ssh/id_rsa
@@ -268,9 +268,9 @@ Dr0v
 owa/auth/logon.aspx
 api/
 login.htm
-login.jsp
 manage/account/login
 admin/index.html
+login.jsp
 config/database.yml
 .env_sample
 cgi-bin/login.cgi
@@ -1721,6 +1721,7 @@ old/.env.production
 old/.env.staging
 old/aws_config
 one.one.one.one:443
+onvif/device_service
 openai.json
 openai/.env
 opencart/.env
@@ -2273,7 +2274,6 @@ notifications/.env
 oauth/.env
 old/
 old/phpinfo.php
-onvif/device_service
 op/1_md/1/1/1/1/9
 openai.config
 opencode.json
