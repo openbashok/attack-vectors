@@ -265,8 +265,8 @@ index.html
 .env.staging.local
 .env.template
 Dr0v
-api/
 owa/auth/logon.aspx
+api/
 login.htm
 login.jsp
 manage/account/login
@@ -615,6 +615,7 @@ wp-content/uploads/
 .environment
 .github/workflows/main.yml
 .gitignore
+RDWeb/Pages/
 _profiler
 _static/.env
 config
@@ -628,7 +629,6 @@ releases/.env
 .git/refs/heads/master
 .idea/WebServers.xml
 .ssh/id_ecdsa
-RDWeb/Pages/
 actuator/logfile
 admin/login
 airflow.cfg

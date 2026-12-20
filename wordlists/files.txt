@@ -174,9 +174,9 @@ config.py
 login.cgi
 .env.staging.local
 Dr0v
+logon.aspx
 RDWeb
 backup.zip
-logon.aspx
 welcome.cgi
 .env_sample
 config.yml
@@ -230,6 +230,7 @@ pub
 server-status
 .eNv
 .netrc
+Pages
 authorized_keys
 diag_Form
 microsoft.exchange.ediscovery.exporttool.application
@@ -238,7 +239,6 @@ terraform.tfvars
 wp-config.php.orig
 .env.project
 .env.tmp
-Pages
 local_settings.py
 moon
 routes.ini

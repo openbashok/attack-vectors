@@ -46,8 +46,8 @@ secrets.json
 core/.env
 site/.env
 credentials.json
-database.sql
 .well-known/security.txt
+database.sql
 appsettings.json
 backup.sql
 test.php
@@ -268,10 +268,10 @@ remote/login
 Dr0v
 .env.template
 api/
+owa/auth/logon.aspx
 login.htm
 login.jsp
 manage/account/login
-owa/auth/logon.aspx
 admin/index.html
 config/database.yml
 .env_sample
@@ -613,6 +613,7 @@ wp-login.php
 .environment
 .github/workflows/main.yml
 .gitignore
+RDWeb/Pages/
 _static/.env
 config
 database.php
@@ -628,7 +629,6 @@ wp-config.php.txt
 .env.qa
 .idea/WebServers.xml
 .ssh/id_ecdsa
-RDWeb/Pages/
 actuator/logfile
 admin/login
 airflow.cfg

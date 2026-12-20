@@ -68,8 +68,8 @@ cgi-bin
 .env.save
 phpinfo.php
 .env.old
-sendgrid
 security.txt
+sendgrid
 config.env
 server
 default
@@ -269,8 +269,8 @@ wp-config.php.bak
 .vscode
 .docker
 login.jsp
-health
 Pages
+health
 remote
 wp-includes
 .env.sample
