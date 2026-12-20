@@ -72,10 +72,10 @@ security.txt
 sendgrid
 config.env
 server
-default
-info
 get
 ip.cypher.rest:443
+default
+info
 beta
 staging
 tmp
@@ -191,8 +191,8 @@ yarn.lock
 cache
 store
 bak
-download
 geoserver
+download
 v3
 bot
 google-services.json

@@ -78,8 +78,8 @@ auth.json
 .env.json
 package.json
 secrets.env
-package-lock.json
 web
+package-lock.json
 yarn.lock
 google-services.json
 open
