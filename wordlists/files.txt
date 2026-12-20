@@ -24,8 +24,8 @@ test
 credentials
 .env.save
 phpinfo.php
-.env.old
 security.txt
+.env.old
 config.env
 get
 ip.cypher.rest:443
@@ -70,9 +70,9 @@ site.zip
 db.sql
 config.php.bak
 .env.orig
+sitemap.xml
 aws.yml
 entries
-sitemap.xml
 web.config
 auth.json
 .env.json

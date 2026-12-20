@@ -46,8 +46,8 @@ docker-compose.yaml
 security.txt
 core/.env
 site/.env
-credentials.json
 .well-known/security.txt
+credentials.json
 database.sql
 test.php
 appsettings.json
@@ -66,6 +66,7 @@ client/.env
 database.yml
 config.php.bak
 old/.env
+sitemap.xml
 terraform.tfstate
 .svn/entries
 api/.git/config
@@ -73,7 +74,6 @@ application.properties
 db.sql
 dev/.env
 mcp
-sitemap.xml
 web.config
 .env.orig
 site.zip
@@ -604,6 +604,7 @@ graphql
 i.php
 local.py
 owa/
+redfish/v1/
 setup.cgi
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
@@ -623,7 +624,6 @@ config
 database.php
 deployment.yaml
 ext-js/app/common/zld_product_spec.js
-redfish/v1/
 releases/.env
 .env.gz
 .env.production.backup

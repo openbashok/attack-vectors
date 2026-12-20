@@ -67,8 +67,8 @@ twilio
 cgi-bin
 .env.save
 phpinfo.php
-.env.old
 security.txt
+.env.old
 sendgrid
 config.env
 server
@@ -169,9 +169,9 @@ site.zip
 db.sql
 config.php.bak
 .env.orig
+sitemap.xml
 aws.yml
 entries
-sitemap.xml
 web.config
 wp-admin
 auth.json
@@ -723,6 +723,7 @@ phpMyAdmin
 php_info.php
 rdx
 rdx_en.json.gz
+redfish
 stg
 task
 telescope
@@ -753,7 +754,6 @@ index.cgi
 liveliness
 myadmin
 myapp
-redfish
 reports
 rpc
 script

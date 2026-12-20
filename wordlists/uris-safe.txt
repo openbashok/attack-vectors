@@ -65,9 +65,9 @@ database.yml
 client/.env
 config.php.bak
 old/.env
+sitemap.xml
 api/.git/config
 mcp
-sitemap.xml
 terraform.tfstate
 .svn/entries
 application.properties
@@ -603,6 +603,7 @@ mailer/.env
 owa/
 php.php
 private/.env
+redfish/v1/
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml
@@ -623,7 +624,6 @@ env/.env
 ext-js/app/common/zld_product_spec.js
 gcp-credentials.json
 graphql
-redfish/v1/
 releases/.env
 wp-config.php.txt
 .env.gz
