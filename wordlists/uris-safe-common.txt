@@ -66,13 +66,13 @@ client/.env
 config.php.bak
 old/.env
 api/.git/config
+mcp
 sitemap.xml
 terraform.tfstate
 .svn/entries
 application.properties
 db.sql
 dev/.env
-mcp
 web.config
 .env.orig
 site.zip
@@ -123,8 +123,10 @@ system/.env
 test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
+login
 project/.env
 sendgrid/.env
+sse
 store/.env
 .config.yaml
 API/.env
@@ -138,9 +140,7 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
-sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -155,6 +155,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+mcp/
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -163,7 +164,6 @@ auth/.env
 aws.env
 bot/.env
 data/.env
-mcp/
 server.key
 aws.yml
 back/.env
@@ -251,8 +251,8 @@ admin/config.php
 phpinfo
 version
 config.php
-.npmrc
 login.html
+.npmrc
 .env.development.local
 favicon.ico/
 .env_
@@ -266,13 +266,13 @@ index.html
 remote/login
 .env.staging.local
 Dr0v
-.env.template
-api/
 login.htm
 manage/account/login
-owa/auth/logon.aspx
+.env.template
 admin/index.html
+api/
 login.jsp
+owa/auth/logon.aspx
 cgi-bin/login.cgi
 config/database.yml
 .env_sample
@@ -325,6 +325,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 www/.git/config
 config/config.php
 doc/index.html
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 pub/
 terraform.tfstate.backup
 .env.docker
@@ -333,7 +334,6 @@ admin/.git/config
 backup.tar.gz
 backup.zip
 config.inc.php
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
