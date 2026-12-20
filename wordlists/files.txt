@@ -6,8 +6,8 @@ eval-stdin.php
 index.php
 login.asp
 .env.local
-.env.php
 phpinfo
+.env.php
 .env.production
 webLanguage
 config.json
@@ -24,8 +24,8 @@ test
 credentials
 .env.save
 phpinfo.php
-security.txt
 .env.old
+security.txt
 config.env
 get
 ip.cypher.rest:443
@@ -70,16 +70,16 @@ site.zip
 db.sql
 config.php.bak
 .env.orig
-sitemap.xml
 aws.yml
 entries
+sitemap.xml
 web.config
-auth.json
-.env.json
-package.json
 secrets.env
-web
+.env.json
+auth.json
+package.json
 package-lock.json
+web
 yarn.lock
 google-services.json
 open
@@ -89,9 +89,9 @@ env.json
 requirements.txt
 aws.env
 env-config.js
-sse
 .config.yaml
 app.log
+sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -101,15 +101,15 @@ app.log
 .env.sample.php
 config.dev.php
 configuration.json
-login.html
 server.key
-*
+login.html
 bedrock.env
 credentials.xml
-metadatauploader
+*
 client_secrets.json
 crossdomain.xml
 logs
+metadatauploader
 .json
 config.ini
 dev
@@ -119,8 +119,8 @@ beta
 log
 php_errors.log
 staging
-.env.production.local
 claude.env
+.env.production.local
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -150,8 +150,8 @@ admin
 health
 .env.uat
 id_rsa
-update
 .env.swp
+update
 sh
 .npmrc
 v1
@@ -209,10 +209,10 @@ wp-config.php~
 .env.2
 .env.prod.local
 files
+.env.qa
 aws.json
 master.key
 %252eenv
-.env.qa
 .s3cfg
 app.js
 backup.tar.gz
@@ -654,6 +654,7 @@ trace
 wp-atom
 www.cloudflare.com:443
 .env.defaults
+.env.override
 .mcp.json
 .my.cnf
 FileZilla.xml
@@ -709,7 +710,6 @@ verify
 vertex.json
 wallet.dat
 .env.dusk.local
-.env.override
 .env.sendgrid
 .env.stripe
 .env2
@@ -937,6 +937,7 @@ xmldata
 .env-prod
 .env.
 .env.bk
+.env.blank
 .env.brevo
 .env.database
 .env.email
@@ -1154,9 +1155,9 @@ xml
 .env-template
 .env..
 .env.auth
-.env.blank
 .env.debug
 .env.disabled
+.env.github
 .env.local.bak
 .env.openai
 .env.pipeline
@@ -1211,6 +1212,7 @@ config.php.swo
 config.php.swp
 database.js
 database.tar.gz
+db.env
 dbadmin
 default.asp
 default.jsa
@@ -1694,7 +1696,6 @@ wwwroot.zip
 .env.gemini
 .env.generated
 .env.git
-.env.github
 .env.google
 .env.hide
 .env.html
@@ -1741,6 +1742,7 @@ wwwroot.zip
 .env.oauth
 .env.old.1
 .env.old.bak
+.env.old_staging
 .env.original.bak
 .env.paypal
 .env.pgsql
@@ -1842,6 +1844,7 @@ wwwroot.zip
 .env:80
 .envDev
 .env_
+.env_1.bak
 .env_2
 .env_admin
 .env_archive
@@ -2069,6 +2072,7 @@ aws-ses.env
 aws-sns.env
 aws.sh
 aws_credentials.env
+aws_keys.env
 aws_ses.env
 awstats.conf
 awv
@@ -2188,7 +2192,6 @@ database.yml.backup
 database_credentials.inc
 db.7z
 db.bak
-db.env
 db.tgz
 db.xml
 db1.db
