@@ -257,10 +257,10 @@ php_error.log
 pos
 readme.md
 twilio.env
-aaa9
-compose
 Bin
 ScreenConnect.ClientSetup.msi
+aaa9
+compose
 version
 ws
 .env.stage
