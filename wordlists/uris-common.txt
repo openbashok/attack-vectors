@@ -139,6 +139,7 @@ base/.env
 env-config.js
 env.json
 info/
+login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -154,7 +155,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-login
 mcp/
 sendgrid/.env.php
 test/.env.php
@@ -615,6 +615,7 @@ wp-login.php
 .gitignore
 RDWeb/Pages/
 _static/.env
+api/v1/version
 config
 database.php
 deployment.yaml
@@ -622,6 +623,7 @@ env/.env
 ext-js/app/common/zld_product_spec.js
 gcp-credentials.json
 graphql
+redfish/v1/
 releases/.env
 wp-config.php.txt
 .env.gz
@@ -634,7 +636,6 @@ admin/login
 airflow.cfg
 ansible.cfg
 api/settings
-api/v1/version
 backend/.git/config
 cgi-bin/welcome
 cgi-mod/index.cgi
@@ -642,7 +643,6 @@ deployment-config.json
 index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront
 infophp.php
 panel/.env
-redfish/v1/
 root/.aws/credentials
 sonicui/7/login/
 webui
@@ -694,6 +694,7 @@ WebInterface/login.html
 admin_login.html
 ads.txt
 api/.env.staging
+api/config
 api/config.php
 api/metrics/run
 api/sonicos/auth
@@ -760,13 +761,15 @@ webui/
 wp-admin/
 .c9/metadata/environment/.env
 .env_example
+?redirect=http://testdomain.com
+?url=http://testdomain.com
 Pipfile.lock
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 administrator/
-api/config
 app/etc/local.xml
 application.yaml
+auth?url=http://testdomain.com
 backup.bak
 backup.sql.gz
 backup.tgz
@@ -782,11 +785,22 @@ debug/vars
 favicon.png
 forgot-password
 frontend/.git/config
+go?url=http://testdomain.com
 index.htm
 install.php
 login.php
 main.js
 next.config.js
+next?next=http://testdomain.com
+out.php?url=http://testdomain.com
+r?url=http://testdomain.com
+redirect-to?url=http://testdomain.com
+redirect.php?goto=http://testdomain.com
+redirect.php?u=http://testdomain.com
+redirect.php?url=http://testdomain.com
+redirect///testdomain.com
+redirect/?url=http://testdomain.com
+redirect?url=http://testdomain.com
 redmine/.env
 serverless.yaml
 serverless.yml
@@ -798,6 +812,7 @@ studioserver/.git/config
 swagger-ui.html
 tests/.env
 tools/.env
+url?url=//testdomain.com
 web/.git/config
 wiki
 wordpress/.env
@@ -821,8 +836,6 @@ www.tar.gz
 .env.vault
 .gitconfig
 .pgpass
-?redirect=http://testdomain.com
-?url=http://testdomain.com
 RDWeb/Pages/en-US/login.aspx
 actuator
 admin-app/.env
@@ -830,8 +843,8 @@ admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 api-docs
 api/config.env
+api/health
 app/.env.example
-auth?url=http://testdomain.com
 aws.json
 awstats/.env
 blog/wp-login.php
@@ -851,7 +864,6 @@ en/.env
 engine/.env
 exapi/.env
 functions/.env
-go?url=http://testdomain.com
 goform/setUsbUnload
 horizon
 id_dsa
@@ -865,29 +877,19 @@ license.txt
 master/.env
 modules/faxnew/lang/
 new/.env.production
-next?next=http://testdomain.com
-out.php?url=http://testdomain.com
 password/reset
 phpmyadmin/config.inc.php
 pi.php
 pom.xml
+por/login_psw.csp
 private.key
 psnlink/.env
 public/.env.local
 public/.env.production
 public/.env.staging
-r?url=http://testdomain.com
-redirect-to?url=http://testdomain.com
-redirect.php?goto=http://testdomain.com
-redirect.php?u=http://testdomain.com
-redirect.php?url=http://testdomain.com
-redirect///testdomain.com
-redirect/?url=http://testdomain.com
-redirect?url=http://testdomain.com
 root/.aws/config
 script/.env
 swagger/v1/swagger.json
-url?url=//testdomain.com
 var/www/html/.env
 website/.env
 wordpress/wp-login.php
@@ -903,7 +905,6 @@ __tests__/test-become/.env
 admin/info.php
 admin/login/livewire/update
 ai/site-profile.json
-api/health
 app
 auth/register
 authorized_keys
@@ -937,6 +938,7 @@ images/
 images/transparentpix.gif
 index.jsp
 infra/.env
+kylin/
 language/en-GB/en-GB.xml
 llms.txt
 local.settings.json
@@ -948,7 +950,6 @@ onboarding
 openapi.yaml
 p/login/
 phpversion.php
-por/login_psw.csp
 register/livewire/update
 resources/.env
 rest/.env
@@ -1086,6 +1087,7 @@ geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage
 gradle.properties
 gunicorn.conf.py
 home.tar.gz
+html/index.html
 human.aspx?arg12=infotech
 id_ed25519
 id_rsa.pub
@@ -1095,7 +1097,6 @@ index.plx?app=eup
 info.asp
 ise/img/rm-logo_small.png
 k8s/.env
-kylin/
 laravel/.env.local
 laravel/.env.production
 laravel/.env.staging
@@ -1263,7 +1264,6 @@ gemini.env
 git/.env
 gitlab-ci.yml
 html/.git/config
-html/index.html
 identity
 identity/jsLibs/IdmBrandingBar.js
 index.js
@@ -1961,6 +1961,7 @@ MyAdmin/index.php?lang=en
 PMA/index.php?lang=en
 Pipfile
 Socketio/.env
+System/Ping
 Travel_form/.env
 __/firebase/init.json
 __phpmyadmin/index.php?lang=en

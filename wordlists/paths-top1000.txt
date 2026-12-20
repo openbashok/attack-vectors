@@ -120,11 +120,11 @@ home/.env
 mysql.sql
 secrets.env
 server.js
+login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
-login
 project/.env
 sendgrid/.env
 sse
@@ -395,6 +395,7 @@ public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 public_html/.env
 rdweb
+redirect.php
 swagger.json
 terraform.tfvars
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -426,7 +427,6 @@ Gemfile.lock
 assets../.git/config
 backup/.git/config
 media../.git/config
-redirect.php
 shared/.env
 .env.yml
 .ftpconfig
@@ -494,6 +494,7 @@ abc8
 adminer.php
 api/session/properties
 app.js
+auth
 compose/.env
 config.yml
 config/application.yml
@@ -511,7 +512,6 @@ HNAP1/
 RDWeb/Pages
 abc7
 admin/
-auth
 config/settings.py
 credentials.py
 credentials.yml
@@ -618,10 +618,12 @@ wp-content/uploads/
 RDWeb/Pages/
 _profiler
 _static/.env
+api/v1/version
 config
 database.php
 deployment.yaml
 ext-js/app/common/zld_product_spec.js
+redfish/v1/
 releases/.env
 .env.gz
 .env.production.backup
@@ -634,7 +636,6 @@ admin/login
 airflow.cfg
 ansible.cfg
 api/settings
-api/v1/version
 application.properties.bak
 appsettings.Development.json
 backend/.git/config
@@ -644,7 +645,6 @@ deployment-config.json
 infophp.php
 nginx/.env
 panel/.env
-redfish/v1/
 root/.aws/credentials
 sonicui/7/login/
 webui
@@ -659,6 +659,7 @@ wp-config.php.dist
 @vite/client
 adminer.sql
 api
+api/config
 appsettings.production.json
 auth1.html
 aws/credentials
@@ -697,7 +698,6 @@ WebInterface/login.html
 admin_login.html
 ads.txt
 api/.env.staging
-api/config
 api/config.php
 api/metrics/run
 api/sonicos/auth
@@ -735,6 +735,7 @@ metrics
 mftp
 mifs/login.jsp
 mifs/user/login.jsp
+next
 next.config.js
 parameters.yml
 php/login.php
@@ -791,14 +792,20 @@ favicon.png
 forgot-password
 frontend/.git/config
 functions/.env
+go
 id_dsa
 index.htm
 install.php
 js/.env
 login.php
 new/.env.production
-next
+out.php
 private.key
+r
+redirect
+redirect-to
+redirect/
+redirect///testdomain.com
 redmine/.env
 setup.php
 site.sql
@@ -807,6 +814,7 @@ solr/
 studioserver/.git/config
 swagger/v1/swagger.json
 tests/.env
+url
 web/.git/config
 website/.env
 wiki
@@ -832,6 +840,7 @@ RDWeb/Pages/en-US/login.aspx
 admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
+api/health
 app/.env.example
 aws.json
 backup.tar
@@ -853,7 +862,6 @@ dns-query
 en/.env
 engine/.env
 exapi/.env
-go
 goform/setUsbUnload
 horizon
 include/config.php
@@ -866,24 +874,18 @@ logs/error.log
 master/.env
 modules/faxnew/lang/
 openapi.yaml
-out.php
 password/reset
 phpmyadmin/config.inc.php
 pi.php
 pom.xml
+por/login_psw.csp
 psnlink/.env
 public/.env.local
 public/.env.production
 public/.env.staging
-r
-redirect
-redirect-to
-redirect/
-redirect///testdomain.com
 root/.aws/config
 script/.env
 scripts/.env
-url
 var/www/html/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
@@ -900,7 +902,6 @@ __tests__/test-become/.env
 admin/info.php
 admin/login/livewire/update
 ai/site-profile.json
-api/health
 api/shared/config/.env
 api/shared/config/config.env
 app
@@ -938,6 +939,7 @@ id_rsa.pub
 images/
 images/transparentpix.gif
 index.jsp
+kylin/
 language/en-GB/en-GB.xml
 llms.txt
 local.settings.json
@@ -950,7 +952,6 @@ nuxt.config.js
 onboarding
 p/login/
 phpversion.php
-por/login_psw.csp
 register/livewire/update
 resources/.env
 rest/.env
@@ -997,4 +998,3 @@ access.log
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/phpinfo.php
