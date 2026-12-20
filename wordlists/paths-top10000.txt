@@ -236,8 +236,8 @@ tests/
 tmp/
 twilio.env
 api/mcp
-geoserver/web/
 Bin/ScreenConnect.ClientSetup.msi
+geoserver/web/
 aaa9
 wp-config.php.bak
 .env.production.local
@@ -263,8 +263,8 @@ index.html
 .env~
 .ssh/id_rsa
 .env.staging.local
-.env.template
 Dr0v
+.env.template
 login.htm
 manage/account/login
 owa/auth/logon.aspx

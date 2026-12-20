@@ -263,9 +263,9 @@ index.html
 .git-credentials
 .htpasswd
 .ssh/id_rsa
+Dr0v
 remote/login
 .env.staging.local
-Dr0v
 login.htm
 manage/account/login
 .env.template
