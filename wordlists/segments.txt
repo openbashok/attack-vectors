@@ -173,9 +173,9 @@ wp-admin
 aws.yml
 entries
 auth.json
+sitemap.xml
 node
 service
-sitemap.xml
 web.config
 .env.json
 back
@@ -262,8 +262,8 @@ compose
 Bin
 ScreenConnect.ClientSetup.msi
 ws
-.env.stage
 version
+.env.stage
 mail
 .vscode
 wp-config.php.bak
@@ -319,6 +319,7 @@ modules
 .env.preprod
 HNAP1
 backups
+phpmyadmin
 .git-credentials
 .htpasswd
 account
@@ -326,7 +327,6 @@ config.py
 database.php
 kyc
 manager
-phpmyadmin
 .env.template
 conf
 etc
@@ -360,13 +360,13 @@ LogonPoint
 configuration.php
 logon
 secure
+openapi.json
 s3
 testing
 wc.db
 %00.env
 .env.default
 autodiscover
-openapi.json
 wp-json
 .cache
 json
@@ -506,6 +506,7 @@ live
 pki-validation
 refs
 secrets.py
+sitecore
 static..
 .environment
 composer.lock
@@ -515,7 +516,6 @@ index.js
 javascript
 main.js
 service-account.json
-sitecore
 vue-heroes
 .env.development.sample
 .env.travis
@@ -547,6 +547,7 @@ gcloud
 instance
 openai
 sonicos
+weblogin.cgi
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
 .env.aws
 .env.db
@@ -562,7 +563,6 @@ mailchimp
 market
 self
 shell20211028
-weblogin.cgi
 wso112233
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_ef6ed2fb18694515
@@ -579,6 +579,7 @@ configprops
 cores
 environ
 heads
+home.tcl
 nc
 nc_gina_ver.txt
 node_modules
@@ -603,7 +604,6 @@ ecosystem.config.js
 environment.rb
 envs
 error.aspx
-home.tcl
 img
 jsp
 mcp.json
