@@ -554,6 +554,7 @@ human.aspx
 includes/config.php
 php_info.php
 production/.env
+status
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.swp
 wp-content/debug.log
@@ -585,7 +586,6 @@ php.php
 private/.env
 showLogin.cc
 static/admin/javascript/hetong.js
-status
 v1/models
 wp-admin/.env
 wp-config.txt

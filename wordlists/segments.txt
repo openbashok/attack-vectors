@@ -454,6 +454,7 @@ microsoft.exchange.ediscovery.exporttool.application
 models
 protected
 sftp-config.json
+status
 terraform.tfvars
 wp-config.php.orig
 .env.project
@@ -463,7 +464,6 @@ global-protect
 local_settings.py
 moon
 routes.ini
-status
 terraform.tfstate.backup
 url_default
 wordpress
@@ -1406,6 +1406,7 @@ myaccount
 mysqlmanager
 nas_sharing.cgi
 nextjs
+nginx_status
 nuxt
 opencart
 org.geoserver.web.AboutGeoServerPage
@@ -1459,6 +1460,7 @@ srv6_controller
 ssl.key
 status.cgi
 status.php
+stub_status
 tos
 translation
 userInfos
@@ -1584,7 +1586,6 @@ my
 nbproject
 netlify.toml
 newsite
-nginx_status
 objects
 output
 p.php
@@ -1617,7 +1618,6 @@ setup
 sitecore.version.xml
 ssi.cgi
 statement
-stub_status
 sugar_version.json
 team-provider-info.json
 template.yaml

@@ -246,6 +246,7 @@ autodiscover.json
 composer.json
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
+status
 .env-sample
 .env.sandbox
 .netrc
@@ -256,7 +257,6 @@ html
 login.esp
 phpmyadmin
 rdweb
-status
 test.hello
 wp-config.bak
 Login
@@ -791,6 +791,7 @@ mailgun.env
 manager
 miin
 nas_sharing.cgi
+nginx_status
 org.geoserver.web.AboutGeoServerPage
 param.cgi
 parameters.yml.dist
@@ -816,6 +817,7 @@ ssl.key
 static
 status.cgi
 status.php
+stub_status
 swagger
 userInfos
 values.yaml
@@ -896,7 +898,6 @@ login.do
 main.pl
 mainfunction.cgi
 netlify.toml
-nginx_status
 p.php
 packed-refs
 passwd
@@ -914,7 +915,6 @@ service_account.json
 settings.js
 sitecore.version.xml
 statement
-stub_status
 sugar_version.json
 swagger-ui
 team-provider-info.json
