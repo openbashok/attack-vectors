@@ -110,9 +110,9 @@ dev
 client_secrets.json
 crossdomain.xml
 logs
+metadatauploader
 .json
 config.ini
-metadatauploader
 wp-config.php.backup
 .env.save.1
 beta
@@ -258,12 +258,12 @@ test.hello
 .env.sandbox
 api-docs
 downloads
+formLogin
 html
 login.esp
 rdweb
 Login
 db.php
-formLogin
 main.js
 redirect.php
 register
