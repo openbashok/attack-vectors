@@ -71,11 +71,11 @@ config.php.bak
 old/.env
 terraform.tfstate
 api/.git/config
+mcp
 web.config
 .svn/entries
 crm/.env
 db.sql
-mcp
 package.json
 site.zip
 .env.json
@@ -125,6 +125,7 @@ app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
 project/.env
 sendgrid/.env
+sse
 store/.env
 .config.yaml
 ?phpinfo=-1
@@ -138,8 +139,8 @@ base/.env
 env-config.js
 env.json
 info/
+login
 phpinfo/
-sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -154,7 +155,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-login
+mcp/
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -163,7 +164,6 @@ auth/.env
 aws.env
 bot/.env
 data/.env
-mcp/
 server.key
 *
 aws.yml
@@ -185,6 +185,7 @@ static/.env
 v3/.env
 app.log
 config.ini
+dev/
 developmentserver/metadatauploader
 images/.env
 login/.env
@@ -205,7 +206,6 @@ wp-config.php.backup
 .json
 beta/
 claude.env
-dev/
 frontend/web/debug/default/view
 log/
 log/.env
@@ -361,6 +361,7 @@ conf/.env
 config.py
 dqgqoeCXckuwPtxov
 local_settings.py
+web/
 www.zip
 .env.sandbox
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
@@ -407,7 +408,6 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-web/
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -479,6 +479,7 @@ wp-content/.env
 .env.tmp
 .env_1
 _layouts/15/error.aspx
+admin/
 api/v1/.env
 config.php~
 druid/index.html
@@ -512,7 +513,6 @@ xmlrpc.php
 RDWeb/Pages
 ReportServer
 abc7
-admin/
 adminer.php
 app.js
 config.yml
@@ -532,6 +532,7 @@ wp-config.php.swp
 .env.www
 .pypirc
 .ssh/config
+@vite/client
 Dockerfile
 app.json
 auth.json
@@ -572,7 +573,6 @@ wp-config.php.txt
 .env.toml
 .env_prod
 .yarnrc.yml
-@vite/client
 actuator/heapdump
 api/settings
 app/etc/env.php
@@ -636,6 +636,7 @@ env/.env
 ext-js/app/common/zld_product_spec.js
 gcp-credentials.json
 graphql
+portal/
 releases/.env
 .env.gz
 .env.production.backup
@@ -679,7 +680,6 @@ dana-cached/hc/HostCheckerInstaller.osx
 db.php
 index.do
 kubeconfig
-portal/
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -853,6 +853,7 @@ app.env
 app/.env.example
 awstats/.env
 blog/wp-login.php
+boaform/admin/formLogin?username=admin&psd=admin
 boaform/admin/formLogin?username=adminisp&psd=adminisp
 bootstrap/.env
 clients
@@ -861,6 +862,7 @@ config/databases.yml
 config/db.php
 contact
 cronlab/.env
+dashboard/
 database.php.bak
 dbconfig.php
 debug
@@ -919,7 +921,6 @@ authorized_keys
 aws-exports.js
 aws-ses.json
 backup.tar
-boaform/admin/formLogin?username=admin&psd=admin
 cgi-bin/cstecgi.cgi
 cloud/.env
 config/.env.local
@@ -1076,7 +1077,6 @@ core/Datavase/.env
 cp/.env
 cslu/v1/core/conf
 dana-na
-dashboard/
 dashboard/favicon.ico
 db.py
 db/.env
@@ -1842,6 +1842,7 @@ theme/.env
 tmui/login.jsp
 typo3/.env
 ubuntu/.env
+ui/
 var/.env
 var/log/nginx/error.log
 var/task/amplify.yaml
@@ -2023,6 +2024,7 @@ api/v1/member/root/exist
 api/v2/
 app-order-client/.env
 app.zip
+app/
 app/config/dev/.env
 app/credentials.json
 app/ui/login.jsp

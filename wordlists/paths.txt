@@ -120,13 +120,14 @@ media/.env
 mysql.sql
 secrets.env
 server.js
+login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
-login
 project/.env
 sendgrid/.env
+sse
 store/.env
 .config.yaml
 API/.env
@@ -139,7 +140,6 @@ env-config.js
 env.json
 info/
 phpinfo/
-sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -156,6 +156,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -164,7 +165,6 @@ var/.env.local.php
 aws.env
 aws.yml
 data/.env
-mcp/
 requirements.txt
 *
 back/.env
@@ -186,6 +186,7 @@ static/.env
 app.log
 config.ini
 content/.env
+dev/
 images/.env
 login/.env
 wp-config.php.backup
@@ -204,7 +205,6 @@ stage/.env
 .json
 beta/
 claude.env
-dev/
 frontend/web/debug/default/view
 k8s/secrets.yaml
 log/
@@ -361,6 +361,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.py
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
+web/
 .env.sandbox
 ___proxy_subdomain_whm/login/
 admin/login.asp
@@ -405,17 +406,16 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-web/
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .ftpconfig
+boaform/admin/formLogin
 cgi-bin/authLogin.cgi
 secrets.py
 admin
 api/.env.local
-boaform/admin/formLogin
 composer.lock
 config/aws.json
 docker-compose.override.yml
@@ -474,6 +474,7 @@ web/.env.local
 .env.tmp
 .env_1
 _layouts/15/error.aspx
+admin/
 api/v1/.env
 backups/.env
 config.php.old
@@ -516,7 +517,6 @@ Dockerfile
 RDWeb/Pages
 ReportServer
 abc7
-admin/
 config/settings.py
 credentials.py
 credentials.yml
@@ -536,6 +536,7 @@ wp-config.old
 .env.temp
 .env.www
 .ssh/id_dsa
+@vite/client
 app.json
 app/settings.py
 application-prod.yml
@@ -574,7 +575,6 @@ wp-content/debug.log
 .env.toml
 .env_prod
 .yarnrc.yml
-@vite/client
 api/.env.production
 api/config
 api/settings
@@ -633,6 +633,7 @@ config
 database.php
 deployment.yaml
 ext-js/app/common/zld_product_spec.js
+portal/
 releases/.env
 .env.gz
 .env.production.backup
@@ -686,7 +687,6 @@ laravel/core/.env
 lib/.env
 new/.env.local
 new/.env.staging
-portal/
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -859,6 +859,7 @@ config/databases.yml
 config/db.php
 contact
 cronlab/.env
+dashboard/
 database.php.bak
 dbconfig.php
 debug
@@ -1083,7 +1084,6 @@ core/Datavase/.env
 cp/.env
 cslu/v1/core/conf
 dana-na
-dashboard/
 dashboard/favicon.ico
 dashboard/phpinfo.php
 db.py
@@ -1852,6 +1852,7 @@ theme/.env
 tmui/login.jsp
 typo3/.env
 ubuntu/.env
+ui/
 user.cgi
 utils/.env
 var/log/nginx/error.log
@@ -2032,6 +2033,7 @@ api/v1/
 api/v1/member/root/exist
 api/v2/
 app-order-client/.env
+app/
 app/config/dev/.env
 app/credentials.json
 app/ui/login.jsp
@@ -3256,6 +3258,7 @@ $(pwd)/.env.staging
 @core/.env
 @fs/.env.local
 @fs/root/.env
+@id/__vite-browser-external:NxTest
 ADMIN/.env
 ADMIN/sendgrid.env
 ADMINISTRATOR/.env
@@ -3515,6 +3518,8 @@ admin/.environment
 admin/.envpriv
 admin/.envrc
 admin/.env~
+admin/@id/__vite-browser-external:NxTest
+admin/@vite/client
 admin/ajax.php
 admin/auth.json
 admin/backend/.env
@@ -4062,6 +4067,8 @@ app/.env.key
 app/.env.pem
 app/.env.tmp
 app/.env/api/.env/.env.example
+app/@id/__vite-browser-external:NxTest
+app/@vite/client
 app/Model/app.db
 app/Model/database.db
 app/Model/production.db
@@ -4510,12 +4517,15 @@ ckeditor/.travis.yml
 classes/.env
 cli/.env
 cli/sendgrid.env
+client/
 client/.env.bak
 client/.env.dev
 client/.env.dist
 client/.env.exemple
 client/.env.production
 client/.env.staging
+client/@id/__vite-browser-external:NxTest
+client/@vite/client
 client/config.env
 client/mutual-fund-app/.env
 client_billing/authorizenet/.env
@@ -4700,6 +4710,9 @@ configurationtion/.env
 configurationtionura/.env
 connect/.env
 connector/.env
+console/
+console/@id/__vite-browser-external:NxTest
+console/@vite/client
 console/login/getpwd
 console/phpinfo.php
 consul/config.json
@@ -4787,6 +4800,8 @@ dash/.env
 dashboard
 dashboard/.env.credentials
 dashboard/.env~
+dashboard/@id/__vite-browser-external:NxTest
+dashboard/@vite/client
 dashboard/env-config.js
 data.bak
 data/.env.example
@@ -4926,6 +4941,8 @@ dev/.env.old
 dev/.env.prod
 dev/.env0
 dev/.env~
+dev/@id/__vite-browser-external:NxTest
+dev/@vite/client
 dev/auth.json
 dev/config.env
 dev/intranet-broken/.env
@@ -6082,6 +6099,8 @@ portal/.env.bak
 portal/.env.dev
 portal/.env.dist
 portal/.env.jpg
+portal/@id/__vite-browser-external:NxTest
+portal/@vite/client
 portal/api/.env
 portal/config.env
 portal2/.env
@@ -7030,7 +7049,8 @@ u/gevorg.hakobyan/blog/.env
 uRTime-Support/.env
 uSeRs/.EnV
 uat/.env
-ui/
+ui/@id/__vite-browser-external:NxTest
+ui/@vite/client
 ui/login.action
 ui_config.properties
 umgebung/.env
@@ -7137,7 +7157,10 @@ verify/laravel/.env
 vestibular/.env
 vestibular/vestibulares/.env
 vestibulares/.env
+vite/
 vite/.env
+vite/@id/__vite-browser-external:NxTest
+vite/@vite/client
 vm-docker-compose/.env
 vod_installer/sendgrid.env
 voip/.env
@@ -7161,6 +7184,8 @@ web.public/.env
 web.public/admin/.env
 web/.env.jpg
 web/.env~
+web/@id/__vite-browser-external:NxTest
+web/@vite/client
 web/auth.json
 web/cgi-bin/usbinteract.cgi
 web/config.env
@@ -8393,7 +8418,6 @@ app.py
 app.rar
 app.tar.gz
 app.tgz
-app/
 app/.env.aws
 app/.env.conf
 app/.env.config

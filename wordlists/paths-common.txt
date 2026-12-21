@@ -120,13 +120,14 @@ media/.env
 mysql.sql
 secrets.env
 server.js
+login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
-login
 project/.env
 sendgrid/.env
+sse
 store/.env
 .config.yaml
 API/.env
@@ -139,7 +140,6 @@ env-config.js
 env.json
 info/
 phpinfo/
-sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -156,6 +156,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -164,7 +165,6 @@ var/.env.local.php
 aws.env
 aws.yml
 data/.env
-mcp/
 requirements.txt
 *
 back/.env
@@ -186,6 +186,7 @@ static/.env
 app.log
 config.ini
 content/.env
+dev/
 images/.env
 login/.env
 wp-config.php.backup
@@ -204,7 +205,6 @@ stage/.env
 .json
 beta/
 claude.env
-dev/
 frontend/web/debug/default/view
 k8s/secrets.yaml
 log/
@@ -361,6 +361,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.py
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
+web/
 .env.sandbox
 ___proxy_subdomain_whm/login/
 admin/login.asp
@@ -405,17 +406,16 @@ testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-web/
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .ftpconfig
+boaform/admin/formLogin
 cgi-bin/authLogin.cgi
 secrets.py
 admin
 api/.env.local
-boaform/admin/formLogin
 composer.lock
 config/aws.json
 docker-compose.override.yml
@@ -474,6 +474,7 @@ web/.env.local
 .env.tmp
 .env_1
 _layouts/15/error.aspx
+admin/
 api/v1/.env
 backups/.env
 config.php.old
@@ -516,7 +517,6 @@ Dockerfile
 RDWeb/Pages
 ReportServer
 abc7
-admin/
 config/settings.py
 credentials.py
 credentials.yml
@@ -536,6 +536,7 @@ wp-config.old
 .env.temp
 .env.www
 .ssh/id_dsa
+@vite/client
 app.json
 app/settings.py
 application-prod.yml
@@ -574,7 +575,6 @@ wp-content/debug.log
 .env.toml
 .env_prod
 .yarnrc.yml
-@vite/client
 api/.env.production
 api/config
 api/settings
@@ -633,6 +633,7 @@ config
 database.php
 deployment.yaml
 ext-js/app/common/zld_product_spec.js
+portal/
 releases/.env
 .env.gz
 .env.production.backup
@@ -686,7 +687,6 @@ laravel/core/.env
 lib/.env
 new/.env.local
 new/.env.staging
-portal/
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -859,6 +859,7 @@ config/databases.yml
 config/db.php
 contact
 cronlab/.env
+dashboard/
 database.php.bak
 dbconfig.php
 debug
@@ -1083,7 +1084,6 @@ core/Datavase/.env
 cp/.env
 cslu/v1/core/conf
 dana-na
-dashboard/
 dashboard/favicon.ico
 dashboard/phpinfo.php
 db.py
@@ -1852,6 +1852,7 @@ theme/.env
 tmui/login.jsp
 typo3/.env
 ubuntu/.env
+ui/
 user.cgi
 utils/.env
 var/log/nginx/error.log
@@ -2032,6 +2033,7 @@ api/v1/
 api/v1/member/root/exist
 api/v2/
 app-order-client/.env
+app/
 app/config/dev/.env
 app/credentials.json
 app/ui/login.jsp

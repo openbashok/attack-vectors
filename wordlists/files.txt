@@ -78,8 +78,8 @@ secrets.env
 package.json
 auth.json
 .env.json
-package-lock.json
 web
+package-lock.json
 yarn.lock
 google-services.json
 open
@@ -89,9 +89,9 @@ aws.env
 env.json
 requirements.txt
 env-config.js
+sse
 .config.yaml
 app.log
-sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -106,13 +106,13 @@ server.key
 bedrock.env
 credentials.xml
 login.html
+dev
 client_secrets.json
 crossdomain.xml
 logs
 metadatauploader
 .json
 config.ini
-dev
 wp-config.php.backup
 .env.save.1
 beta
@@ -145,8 +145,8 @@ login.jsp
 .env.development.local
 aab8
 logon.html
-.env~
 admin
+.env~
 health
 .env.uat
 id_rsa
@@ -181,6 +181,7 @@ backup.zip
 openapi.json
 welcome.cgi
 .env_sample
+client
 config.yml
 settings.php
 configuration.php
@@ -262,6 +263,7 @@ rdweb
 test.hello
 Login
 db.php
+formLogin
 main.js
 redirect.php
 register
@@ -271,11 +273,9 @@ shell
 .ftpconfig
 application.ini
 authLogin.cgi
-formLogin
 id_dsa
 secrets.py
 .environment
-client
 composer.lock
 docker-compose.override.yml
 env.php
@@ -295,6 +295,7 @@ settings
 .boto
 .env.db
 .env.yml
+console
 credentials.yml
 credentials.yml.enc
 env.js
@@ -302,6 +303,7 @@ graphql
 home.tcl
 list
 .env_1
+__vite-browser-external:NxTest
 bala
 login.php
 main
@@ -315,7 +317,6 @@ x.js
 .yarnrc
 _profiler
 auth.html
-console
 cores
 nc_gina_ver.txt
 .env.new
@@ -439,6 +440,7 @@ wso
 .env.log
 access.log
 master
+portal
 prelogin.esp
 smtp.env
 swagger-ui.html
@@ -455,6 +457,7 @@ administrator
 airflow.cfg
 ansible.cfg
 api_keys.env
+app
 application.properties.bak
 appsettings.Development.json
 awstats.pl
@@ -489,13 +492,13 @@ appsettings.production.json
 auth1.html
 bitbucket-pipelines.yml
 configuration.php.bak
+dashboard
 debug
 dump.sql.gz
 id_rsa.pub
 index.do
 next
 openai.json
-portal
 prod.env
 remote
 sign_in
@@ -517,7 +520,6 @@ Login.jsp
 Login.xhtml
 RASHTML5Gateway
 admin_login.html
-app
 app-ads.txt
 app.env
 app.min.js
@@ -582,7 +584,6 @@ build.gradle
 bundle.js
 contact
 credentials.db
-dashboard
 database.zip
 db.tar.gz
 db.zip
@@ -1135,6 +1136,7 @@ token
 token.json
 token_info.json
 tokens
+ui
 user.cgi
 vpn
 web.xml
@@ -2666,7 +2668,6 @@ translate.bak
 translate.sql
 tunnel
 twenty
-ui
 ui_config.properties
 update.sh
 updater.log
@@ -2692,6 +2693,7 @@ vdesk
 vendor.app.js
 vendor.js.map
 ventrilo_srv.ini
+vite
 vitogate.cgi
 vonage.env
 vpn.log
