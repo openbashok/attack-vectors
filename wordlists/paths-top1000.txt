@@ -216,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+Bin/ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -235,10 +236,9 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi
+aaa9
 api/mcp
 geoserver/web/
-aaa9
 wp-config.php.bak
 .aws/config
 .env.production.local

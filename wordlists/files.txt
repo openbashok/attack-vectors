@@ -120,6 +120,7 @@ log
 php_errors.log
 staging
 claude.env
+ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -133,7 +134,6 @@ temp
 tests
 tmp
 twilio.env
-ScreenConnect.ClientSetup.msi
 .env.production.local
 aaa9
 .env.stage
@@ -929,6 +929,7 @@ swagger-ui
 team-provider-info.json
 template.yaml
 token.env
+version.json
 vpntunnel
 webfig
 webpack.config.js
@@ -1140,7 +1141,6 @@ token_info.json
 tokens
 ui
 user.cgi
-version.json
 vpn
 web.xml
 web_shell_cmd.gch
@@ -2128,6 +2128,7 @@ cache
 card_scan.php
 categories
 cfcache.map
+cgi-bin
 cgi-bin.env
 channel.php
 check.php

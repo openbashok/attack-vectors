@@ -216,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+Bin/ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -235,10 +236,9 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi
+aaa9
 api/mcp
 geoserver/web/
-aaa9
 wp-config.php.bak
 .aws/config
 .env.production.local
@@ -4204,6 +4204,7 @@ authentication/auth.json
 autoupgrade/.env
 avastar/.env
 avatar/staging/.env
+awcuser/cgi-bin/
 awcuser/cgi-bin/vcs
 aws-bedrock.config
 aws-bedrock.env
@@ -4996,4 +4997,3 @@ django/.env.prod
 django/config/.env
 django_app/.env
 django_app/.env.prod
-django_project_path/.env.example
