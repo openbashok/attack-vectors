@@ -264,8 +264,8 @@ index.html
 .env~
 .ssh/id_rsa
 .env.template
-remote/login
 Dr0v
+remote/login
 api/
 config/database.yml
 login.htm

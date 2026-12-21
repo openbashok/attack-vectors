@@ -172,8 +172,8 @@ login.cgi
 .env.preprod
 about
 config.py
-.env.staging.local
 Dr0v
+.env.staging.local
 login.htm
 client
 logon.aspx

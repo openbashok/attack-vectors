@@ -263,9 +263,9 @@ index.html
 .ssh/id_rsa
 .env~
 .env.template
+Dr0v
 config/database.yml
 .env.staging.local
-Dr0v
 api/
 login.htm
 manage/account/login
