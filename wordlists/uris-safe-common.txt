@@ -64,11 +64,11 @@ storage/logs/laravel.log
 database.yml
 client/.env
 config.php.bak
+mcp
 old/.env
 terraform.tfstate
 api/.git/config
 application.properties
-mcp
 sitemap.xml
 web.config
 .svn/entries
@@ -119,6 +119,7 @@ mysql.sql
 secrets.env
 debug/default/view_panel=config
 server.js
+sse
 system/.env
 test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
@@ -126,7 +127,6 @@ demo/.env
 login
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 API/.env
@@ -140,6 +140,7 @@ base/.env
 env-config.js
 env.json
 info/
+mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -155,7 +156,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -165,6 +165,7 @@ aws.env
 bot/.env
 data/.env
 server.key
+_
 aws.yml
 back/.env
 bak/.env
@@ -173,7 +174,6 @@ credentials.xml
 docs/.env
 requirements.txt
 temp/.env
-_
 services/.env
 tmp/.env
 bedrock.env
@@ -760,6 +760,7 @@ webapps/login
 webclient/Login.xhtml
 webconsole
 webui/
+wiki
 wp-admin/
 .c9/metadata/environment/.env
 .env_example
@@ -814,7 +815,6 @@ tests/.env
 tools/.env
 url_url=//testdomain.com
 web/.git/config
-wiki
 wordpress/.env
 wp-blog-header.php
 wp-config.php.gz

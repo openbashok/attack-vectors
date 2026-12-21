@@ -67,13 +67,13 @@ database.yml
 config.php.bak
 terraform.tfstate
 application.properties
+mcp
 old/.env
 web.config
 .svn/entries
 api/.git/config
 db.sql
 dev/.env
-mcp
 sitemap.xml
 .env.orig
 site.zip
@@ -121,13 +121,13 @@ login
 mysql.sql
 secrets.env
 server.js
+sse
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 API/.env
@@ -139,6 +139,7 @@ base/.env
 env-config.js
 env.json
 info/
+mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -156,7 +157,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -166,6 +166,7 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
+*
 back/.env
 bak/.env
 beta/.env
@@ -173,7 +174,6 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-*
 developmentserver/metadatauploader
 services/.env
 v3/.env
@@ -761,6 +761,7 @@ webapps/login
 webclient/Login.xhtml
 webconsole
 webui/
+wiki
 wp-admin/
 wp-config.php.gz
 www.tar.gz
@@ -817,7 +818,6 @@ tests/.env
 url
 web/.git/config
 website/.env
-wiki
 wordpress/.env
 wp-blog-header.php
 wp-config.php.zip

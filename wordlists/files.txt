@@ -103,9 +103,9 @@ config.dev.php
 configuration.json
 login.html
 server.key
+*
 bedrock.env
 credentials.xml
-*
 metadatauploader
 client_secrets.json
 crossdomain.xml
@@ -558,6 +558,7 @@ tfa
 updates
 versions
 webconsole
+wiki
 wp-config.php.gz
 www.tar.gz
 .dockercfg
@@ -599,7 +600,6 @@ testdomain.com
 url
 vars
 version.php
-wiki
 wp-blog-header.php
 wp-config.php.zip
 wp-content
@@ -2010,6 +2010,7 @@ Trace.axd
 ViewUserInfo.php
 WS_FTP.LOG
 WriteFacMac
+ZmSettings.js
 \.\.env
 \\.env
 _.env

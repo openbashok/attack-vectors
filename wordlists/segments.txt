@@ -52,8 +52,8 @@ www
 dev
 app_dev.php
 credentials
-bin
 mcp
+bin
 v2
 storage
 env
@@ -144,9 +144,9 @@ actuator
 secrets.json
 administrator
 dump.sql
+js
 terraform.tfstate
 error.log
-js
 debug.log
 docker-compose.yaml
 new
@@ -187,8 +187,8 @@ package-lock.json
 workflows
 apis
 yarn.lock
-cache
 *
+cache
 store
 bak
 download
@@ -883,6 +883,7 @@ stripe.env
 symfony
 webapps
 welcome
+wiki
 wp-1ogin_bak
 wp-config.php.dist
 wpconfig_bak
@@ -944,7 +945,6 @@ sslvpnLogin.html
 storage.yml
 stripe
 usr
-wiki
 +CSCOT+
 .composer
 .dev.env
@@ -1245,6 +1245,7 @@ member
 meta
 mm-plugin
 mobile
+model
 mongodb
 mysql.php
 nuxt.config.js
@@ -1584,7 +1585,6 @@ mailjet.env
 main.pl
 manual
 middleware
-model
 monitor
 monitoring
 my
@@ -2036,6 +2036,7 @@ service-worker.js
 servlet
 sessions
 settings.ini
+share
 site_cg
 sitio
 slr
@@ -3361,6 +3362,7 @@ ViewUserInfo.php
 WS_FTP.LOG
 WordPressCore
 WriteFacMac
+ZmSettings.js
 \.\.env
 \\.env
 _
@@ -4586,7 +4588,6 @@ settings.py.bak
 settings.yaml
 sftp.ini
 shards.html
-share
 shells
 shibboleth
 ship
@@ -4950,6 +4951,7 @@ xprober.php
 xx.php
 xxx.php
 yiiold
+zimbraMail
 zipkin
 zmusic-frontend
 ~admin
