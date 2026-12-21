@@ -97,9 +97,9 @@ temp
 html
 index.html
 info.php
+.well-known
 owa
 .env.backup
-.well-known
 client
 prod
 lib
@@ -172,9 +172,9 @@ config.php.bak
 web.config
 aws.yml
 entries
+sitemap.xml
 auth.json
 package.json
-sitemap.xml
 node
 secrets.env
 service
@@ -191,8 +191,8 @@ yarn.lock
 *
 store
 bak
-download
 geoserver
+download
 v3
 bot
 google-services.json

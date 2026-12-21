@@ -50,8 +50,8 @@ site/.env
 appsettings.json
 test.php
 credentials.json
-.env.testing
 .well-known/security.txt
+.env.testing
 backup.sql
 dump.sql
 storage/.env
@@ -76,9 +76,9 @@ web.config
 api/.git/config
 db.sql
 mcp
+sitemap.xml
 package.json
 site.zip
-sitemap.xml
 .env.json
 app/config/parameters.yml
 v1/.env
@@ -166,6 +166,7 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
+*
 back/.env
 bak/.env
 beta/.env
@@ -173,7 +174,6 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-*
 developmentserver/metadatauploader
 services/.env
 v3/.env

@@ -73,13 +73,13 @@ config.php.bak
 web.config
 aws.yml
 entries
+sitemap.xml
 auth.json
 package.json
-sitemap.xml
 secrets.env
 .env.json
-package-lock.json
 web
+package-lock.json
 yarn.lock
 google-services.json
 open
@@ -103,9 +103,9 @@ config.dev.php
 configuration.json
 server.key
 login.html
+*
 bedrock.env
 credentials.xml
-*
 metadatauploader
 client_secrets.json
 crossdomain.xml
