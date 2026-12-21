@@ -70,12 +70,12 @@ config.php.bak
 old/.env
 terraform.tfstate
 api/.git/config
-mcp
 sitemap.xml
 web.config
 .svn/entries
 crm/.env
 db.sql
+mcp
 package.json
 site.zip
 .env.json
@@ -125,7 +125,6 @@ app_dev.php/_profiler/open?file=app/config/parameters.yml
 demo/.env
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 ?phpinfo=-1
@@ -139,8 +138,8 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
+sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -155,7 +154,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
+login
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -164,8 +163,8 @@ auth/.env
 aws.env
 bot/.env
 data/.env
+mcp/
 server.key
-*
 aws.yml
 back/.env
 bak/.env
@@ -174,18 +173,19 @@ credentials.xml
 docs/.env
 requirements.txt
 temp/.env
+*
 services/.env
 tmp/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
-developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
 v3/.env
 app.log
 config.ini
+developmentserver/metadatauploader
 images/.env
 login/.env
 .env.save.1
@@ -344,6 +344,7 @@ phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 server/.git/config
 .env.txt
+autodiscover/autodiscover.json?@zdi/Powershell
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 dana-na/auth/url_default/welcome.cgi
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
@@ -356,7 +357,6 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.1
 .env.test.local
-autodiscover/autodiscover.json?@zdi/Powershell
 conf/.env
 config.py
 dqgqoeCXckuwPtxov
@@ -551,6 +551,7 @@ protected/.env
 var/www/.env
 .env.save~
 .env.zip
+.env_dev
 .github/workflows/ci.yml
 .ssh/id_dsa
 app/settings.py
@@ -569,7 +570,6 @@ wp-config.php.txt
 .env.prod.local
 .env.saved
 .env.toml
-.env_dev
 .env_prod
 .yarnrc.yml
 @vite/client
@@ -1309,6 +1309,8 @@ private.pem
 progs/homepage
 public/.env.development
 public/.env.live
+public/.env.swp
+public/.env.uat
 public/static/favicon.png
 rails/info/properties
 react/config.json
@@ -1756,8 +1758,6 @@ project/.env.staging
 pub/.env
 public/.env.preprod
 public/.env.qa
-public/.env.swp
-public/.env.uat
 public/config.json
 qa/.env
 qa/.env.local
@@ -1909,10 +1909,12 @@ $(pwd)/.env.production
 .eNv
 .env-dist
 .env.
+.env.api
 .env.conf
 .env.debug
 .env.github
 .env.previous
+.env.stg
 .env.tar.gz
 .env;
 .ghc.environment

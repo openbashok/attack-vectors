@@ -73,25 +73,25 @@ config.php.bak
 web.config
 aws.yml
 entries
-sitemap.xml
-auth.json
-package.json
 secrets.env
+sitemap.xml
+package.json
+auth.json
 .env.json
-web
 package-lock.json
+web
 yarn.lock
 google-services.json
 open
 mysql.sql
 server.js
+aws.env
 env.json
 requirements.txt
-aws.env
 env-config.js
-sse
 .config.yaml
 app.log
+sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -102,14 +102,14 @@ app.log
 config.dev.php
 configuration.json
 server.key
-login.html
-*
 bedrock.env
 credentials.xml
-metadatauploader
+login.html
+*
 client_secrets.json
 crossdomain.xml
 logs
+metadatauploader
 .json
 config.ini
 dev
@@ -140,8 +140,8 @@ aaa9
 wp-config.php.bak
 version
 login.jsp
-.env.live
 .env.sample
+.env.live
 .env.development.local
 aab8
 logon.html
@@ -188,11 +188,11 @@ wp-config.php.save
 wc.db
 %00.env
 .env.default
+.env.1
 Jenkinsfile
 auth
 index
 sdk
-.env.1
 id_ed25519
 .EnV
 json
@@ -242,11 +242,11 @@ phpmyadmin
 terraform.tfvars
 wp-config.bak
 .env.project
+autodiscover.json
 local_settings.py
 moon
 routes.ini
 www.zip
-autodiscover.json
 composer.json
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
@@ -377,6 +377,7 @@ index.jsp
 wp-config.php.txt
 .env.save~
 .env.zip
+.env_dev
 .envrc
 app.db
 application_default_credentials.json
@@ -397,12 +398,12 @@ wp-2019
 .env.prev
 .env.saved
 .env.toml
-.env_dev
 .env_prod
 .yarnrc.yml
 application-prod.properties
 db.sqlite
 db.sqlite3
+env.env
 gcp-credentials.json
 hetong.js
 index.cgi
@@ -416,7 +417,6 @@ wp-config.txt
 check.js
 config.inc.php.bak
 config.php.save
-env.env
 firebase-adminsdk.json
 fw
 local.py
@@ -424,6 +424,7 @@ logfile
 main.yml
 owa
 production.db
+settings.env
 setup.cgi
 sqlite.db
 sqlite3.db
@@ -471,7 +472,6 @@ private.pem
 production.sqlite
 runtime-env.js
 schema.prisma
-settings.env
 stripe.env
 welcome
 wp-1ogin_bak
@@ -503,6 +503,7 @@ storage.yml
 telescope
 .dev.env
 .env.pem
+.env.secrets
 .env1
 .js.map
 .npmignore
@@ -568,7 +569,6 @@ www.tar.gz
 .env.azure
 .env.credentials
 .env.private
-.env.secrets
 .env.vault
 .env_bak
 .pgpass
@@ -871,6 +871,7 @@ conf.json
 config.ts
 connectionstrings.config
 credentials.bak
+credentials.env
 database.sql.gz
 database.yaml
 db_backup.sql
@@ -1032,7 +1033,6 @@ claude_desktop_config.json
 client_secret.json
 config.codekit3
 context.xml
-credentials.env
 credentials.yaml
 current
 data
@@ -1130,6 +1130,7 @@ sqlnet.log
 superset_config.py
 sw.js
 system.log
+test.env
 token
 token.json
 token_info.json
@@ -1150,6 +1151,7 @@ xml
 %2f.env.production
 %3Cinvalid%3Ehello.html
 %c0
+..env
 .aider.conf.yml
 .bash_history
 .bzr
@@ -1159,6 +1161,7 @@ xml
 .env-dist
 .env-template
 .env..
+.env.api
 .env.auth
 .env.debug
 .env.disabled
@@ -1166,7 +1169,11 @@ xml
 .env.openai
 .env.pipeline
 .env.previous
+.env.stg
 .env.tar.gz
+.env0.1
+.env0.2
+.env:80
 .env_orig
 .firebaserc
 .ghc.environment
@@ -1202,6 +1209,7 @@ apply
 appveyor.yml
 authenticate
 aws-secret.yaml
+aws_credentials.env
 azure-pipelines.yml
 azure.json
 backup.7z
@@ -1325,7 +1333,6 @@ sunrise
 system.php
 temp.php
 template.env
-test.env
 test.yaml
 test.yml
 test_smtp.py
@@ -1356,7 +1363,6 @@ wwwroot.zip
 ..%2F.env
 ..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5cwindows%5cwin.ini
 ..%c0%af..%c0%af..%c0%af..%c0%af..%c0%af..%c0%af.env
-..env
 .Dockerfile
 .ENV.EXAMPLE
 .ENV.example
@@ -1635,7 +1641,6 @@ wwwroot.zip
 .env.7zip
 .env.EXAMPLE
 .env.algolia
-.env.api
 .env.api.json
 .env.app
 .env.appproxy
@@ -1812,7 +1817,6 @@ wwwroot.zip
 .env.stage.jpg
 .env.staging.jpg
 .env.staging.json
-.env.stg
 .env.storage
 .env.studio
 .env.suspected
@@ -1844,9 +1848,6 @@ wwwroot.zip
 .env.xml
 .env.zinerak
 .env.zip.bak
-.env0.1
-.env0.2
-.env:80
 .envDev
 .env_
 .env_1.bak
@@ -1872,6 +1873,7 @@ wwwroot.zip
 .env_local
 .env_mail_admin
 .env_mail_login
+.env_mail_server
 .env_middleware
 .env_modules
 .env_oauth
@@ -2077,7 +2079,6 @@ aws-credentials.env
 aws-ses.env
 aws-sns.env
 aws.sh
-aws_credentials.env
 aws_keys.env
 aws_ses.env
 awstats.conf

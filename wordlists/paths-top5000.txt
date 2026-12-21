@@ -62,9 +62,9 @@ html/.env
 prod/.env
 .kube/config
 settings.py
+dev/.env
 client/.env
 database.yml
-dev/.env
 .env.orig
 application.properties
 config.php.bak
@@ -75,8 +75,8 @@ web.config
 .svn/entries
 api/.git/config
 db.sql
-mcp
 sitemap.xml
+mcp
 package.json
 site.zip
 .env.json
@@ -120,14 +120,13 @@ media/.env
 mysql.sql
 secrets.env
 server.js
-login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
+login
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 API/.env
@@ -140,6 +139,7 @@ env-config.js
 env.json
 info/
 phpinfo/
+sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -156,7 +156,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -165,8 +164,8 @@ var/.env.local.php
 aws.env
 aws.yml
 data/.env
+mcp/
 requirements.txt
-*
 back/.env
 bak/.env
 beta/.env
@@ -174,12 +173,13 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-developmentserver/metadatauploader
+*
 services/.env
 v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -345,6 +345,7 @@ phpunit/src/Util/PHP/eval-stdin.php
 server/.git/config
 wp-config.bak
 .env.txt
+autodiscover/autodiscover.json
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 conf/.env
 dana-na/auth/url_default/welcome.cgi
@@ -357,7 +358,6 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.1
 .env.test.local
-autodiscover/autodiscover.json
 config.py
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
@@ -552,6 +552,7 @@ var/www/.env
 wp-config.php.txt
 .env.save~
 .env.zip
+.env_dev
 .github/workflows/ci.yml
 _profiler
 actuator/heapdump
@@ -571,11 +572,11 @@ wp-content/debug.log
 .env.prod.local
 .env.saved
 .env.toml
-.env_dev
 .env_prod
 .yarnrc.yml
 @vite/client
 api/.env.production
+api/config
 api/settings
 app/etc/env.php
 application-prod.properties
@@ -604,7 +605,6 @@ wp-login.php
 .git/refs/heads/main
 Public/home/js/check.js
 actuator/logfile
-api/config
 auth/login
 config.inc.php.bak
 config.php.save
@@ -1321,6 +1321,8 @@ partymgr/control/main
 progs/homepage
 public/.env.development
 public/.env.live
+public/.env.swp
+public/.env.uat
 public/static/favicon.png
 rails/info/properties
 react/config.json
@@ -1768,8 +1770,6 @@ project/.env.staging
 pub/.env
 public/.env.preprod
 public/.env.qa
-public/.env.swp
-public/.env.uat
 public/config.json
 qa/.env
 qa/.env.local
@@ -1921,11 +1921,13 @@ $(pwd)/.env.production
 .env%00
 .env%20
 .env-dist
+.env.api
 .env.conf
 .env.debug
 .env.github
 .env.openai
 .env.previous
+.env.stg
 .env.tar.gz
 .firebaserc
 .ghc.environment
@@ -2822,7 +2824,6 @@ $(pwd)/.env.staging
 .env.BAK
 .env.EXAMPLE
 .env.algolia
-.env.api
 .env.api.json
 .env.app
 .env.auth
@@ -2993,7 +2994,6 @@ $(pwd)/.env.staging
 .env.stage.jpg
 .env.staging.jpg
 .env.staging.json
-.env.stg
 .env.storage
 .env.suspected
 .env.swn
@@ -3059,6 +3059,7 @@ $(pwd)/.env.staging
 .env_local
 .env_mail_admin
 .env_mail_login
+.env_mail_server
 .env_middleware
 .env_modules
 .env_oauth
@@ -3945,6 +3946,7 @@ api/cgi-bin/.env
 api/conf/.env
 api/config.dev.env
 api/config.js
+api/config/
 api/contents/.env
 api/contents/.env.local
 api/contents/.env.production
@@ -4995,5 +4997,3 @@ docs/.env.conf
 docs/.env.example
 docs/.env.local
 docs/.env.prod
-document/.env
-document/sendgrid.env
