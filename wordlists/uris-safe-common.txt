@@ -46,8 +46,8 @@ www/.env
 secrets.json
 database.sql
 site/.env
-.well-known/security.txt
 appsettings.json
+.well-known/security.txt
 credentials.json
 test.php
 .env.testing
@@ -64,18 +64,18 @@ settings.py
 database.yml
 client/.env
 dev/.env
-sitemap.xml
 .env.orig
 application.properties
 config.php.bak
 old/.env
+sitemap.xml
 terraform.tfstate
 api/.git/config
-mcp
 web.config
 .svn/entries
 crm/.env
 db.sql
+mcp
 package.json
 site.zip
 .env.json
@@ -125,7 +125,6 @@ app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 API/.env
@@ -139,8 +138,8 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
+sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -155,7 +154,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
+login
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -164,8 +163,8 @@ auth/.env
 aws.env
 bot/.env
 data/.env
+mcp/
 server.key
-_
 aws.yml
 back/.env
 bak/.env
@@ -174,6 +173,7 @@ credentials.xml
 docs/.env
 requirements.txt
 temp/.env
+_
 services/.env
 tmp/.env
 bedrock.env
@@ -186,7 +186,6 @@ v3/.env
 app.log
 config.ini
 dev/
-developmentserver/metadatauploader
 images/.env
 login/.env
 .env.save.1
@@ -194,6 +193,7 @@ api/test
 cache/.env
 content/.env
 developer/.env
+developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -565,6 +565,7 @@ id_rsa
 production/.env
 remote/login_lang=en
 status
+v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.txt
 .env.prev
@@ -587,10 +588,10 @@ health/liveliness
 infophp.php
 livewire/update
 myapp/settings.py
+redfish/v1/
 root/.aws/credentials
 showLogin.cc
 static/admin/javascript/hetong.js
-v1/models
 wp-admin/.env
 wp-content/debug.log
 .boto
@@ -613,7 +614,6 @@ mail/.env
 nginx/.env
 owa/
 private/.env
-redfish/v1/
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml
@@ -665,6 +665,7 @@ webui
 adminer.sql
 ads.txt
 api
+app-ads.txt
 application.properties.bak
 appsettings.Development.json
 appsettings.production.json
@@ -708,7 +709,6 @@ api/sonicos/auth
 api/sonicos/tfa
 api/v2/cmdb/system/admin
 api/v2/cmdb/system/admin/admin
-app-ads.txt
 app/config.php
 appliance
 auth
@@ -1322,6 +1322,7 @@ secret/config.json
 secrets/config.json
 service-account-credentials.json
 service_account.json
+shared/.env.backup
 shared/.env.bak
 shared/.env.dev
 shared/.env.development
@@ -1331,6 +1332,7 @@ shared/.env.local
 shared/.env.old
 shared/.env.prod
 shared/.env.production
+shared/.env.sample
 shared/.env.save
 shared/.env.stage
 shared/.env.swp
@@ -1805,11 +1807,9 @@ settings
 settings.ini
 settings.js
 setup/.env
-shared/.env.backup
 shared/.env.example
 shared/.env.preprod
 shared/.env.qa
-shared/.env.sample
 shared/.env.staging
 shop/.env.local
 shop/.env.production
@@ -2370,6 +2370,7 @@ search/.env
 secrets.toml
 secure/.env
 server.crt
+serverless.env.yml
 serviceAccountCredentials.json
 services/deployment-agent/.env
 services/minio/.env

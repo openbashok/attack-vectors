@@ -68,10 +68,10 @@ database.yml
 .env.orig
 application.properties
 config.php.bak
-sitemap.xml
 terraform.tfstate
 crm/.env
 old/.env
+sitemap.xml
 web.config
 .svn/entries
 api/.git/config
@@ -120,14 +120,13 @@ media/.env
 mysql.sql
 secrets.env
 server.js
-login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
+login
 project/.env
 sendgrid/.env
-sse
 store/.env
 .config.yaml
 API/.env
@@ -140,6 +139,7 @@ env-config.js
 env.json
 info/
 phpinfo/
+sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -156,7 +156,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -165,8 +164,8 @@ var/.env.local.php
 aws.env
 aws.yml
 data/.env
+mcp/
 requirements.txt
-*
 back/.env
 bak/.env
 beta/.env
@@ -174,12 +173,12 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
+*
 services/.env
 v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
-developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -187,6 +186,7 @@ app.log
 config.ini
 content/.env
 dev/
+developmentserver/metadatauploader
 images/.env
 login/.env
 wp-config.php.backup
@@ -566,6 +566,7 @@ health
 human.aspx
 production/.env
 status
+v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-content/debug.log
 .boto
@@ -595,10 +596,10 @@ mail/.env
 myapp/settings.py
 nginx/.env
 private/.env
+redfish/v1/
 root/.aws/credentials
 showLogin.cc
 static/admin/javascript/hetong.js
-v1/models
 wp-admin/.env
 wp-config.txt
 wp-login.php
@@ -614,7 +615,6 @@ gcp-credentials.json
 graphql
 local.py
 owa/
-redfish/v1/
 setup.cgi
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
@@ -665,6 +665,7 @@ wp-config.php.dist
 adminer.sql
 ads.txt
 api
+app-ads.txt
 appsettings.production.json
 auth1.html
 aws.json
@@ -711,7 +712,6 @@ api/sonicos/auth
 api/sonicos/tfa
 api/v2/cmdb/system/admin
 api/v2/cmdb/system/admin/admin
-app-ads.txt
 app/config.php
 appliance
 application.yaml
@@ -1338,6 +1338,7 @@ server-info.php
 server.php
 service-account-credentials.json
 service_account.json
+shared/.env.backup
 shared/.env.bak
 shared/.env.dev
 shared/.env.development
@@ -1347,6 +1348,7 @@ shared/.env.local
 shared/.env.old
 shared/.env.prod
 shared/.env.production
+shared/.env.sample
 shared/.env.save
 shared/.env.stage
 shared/.env.swp
@@ -1809,11 +1811,9 @@ settings
 settings.ini
 settings.js
 setup/.env
-shared/.env.backup
 shared/.env.example
 shared/.env.preprod
 shared/.env.qa
-shared/.env.sample
 shared/.env.staging
 shop/.env.local
 shop/.env.production
@@ -2094,6 +2094,7 @@ config.php.swo
 config.php.swp
 config/.aws/credentials
 config/.env.development
+config/.env.prod
 config/azure.yaml
 config/bedrock.yml
 config/credentials
@@ -2255,6 +2256,7 @@ members/.env
 meta
 micro-app-react/.env
 microservice/.env
+migrations/.env
 mobile/.env
 model/.env
 module/.env
@@ -2387,6 +2389,7 @@ secure/.env
 security/.env
 server-info
 server.crt
+serverless.env.yml
 serviceAccountCredentials.json
 services/deployment-agent/.env
 services/minio/.env
