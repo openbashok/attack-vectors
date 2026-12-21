@@ -70,11 +70,11 @@ parameters.yml
 site.zip
 db.sql
 config.php.bak
+sitemap.xml
 web.config
 aws.yml
 entries
 secrets.env
-sitemap.xml
 package.json
 auth.json
 .env.json
@@ -543,6 +543,7 @@ gradle.properties
 index.js.map
 leafmailer2.8
 local.settings.json
+locale
 manifest.json
 metrics
 mftp
@@ -589,7 +590,6 @@ forgot-password
 go
 index.htm
 install.php
-locale
 out.php
 pods
 private.key

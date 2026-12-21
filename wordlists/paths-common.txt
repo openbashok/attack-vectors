@@ -49,8 +49,8 @@ database.sql
 site/.env
 appsettings.json
 test.php
-credentials.json
 .well-known/security.txt
+credentials.json
 .env.testing
 backup.sql
 dump.sql
@@ -68,6 +68,7 @@ database.yml
 .env.orig
 application.properties
 config.php.bak
+sitemap.xml
 terraform.tfstate
 crm/.env
 old/.env
@@ -75,7 +76,6 @@ web.config
 .svn/entries
 api/.git/config
 db.sql
-sitemap.xml
 mcp
 package.json
 site.zip
@@ -719,6 +719,7 @@ auth/admin/master/console/
 authorization.do
 backup.sql.gz
 blogs/.env
+cgi-bin/luci/;stok=/locale
 client
 configurations
 configurations.do
@@ -787,7 +788,6 @@ backup.bak
 backup.tgz
 build.gradle
 cdn-cgi/trace
-cgi-bin/luci/;stok=/locale
 core/app/.env
 database.zip
 db.tar.gz
