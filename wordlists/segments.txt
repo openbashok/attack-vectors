@@ -946,6 +946,7 @@ sign_in
 sslvpnLogin.html
 storage.yml
 stripe
+trace
 +CSCOT+
 .composer
 .dev.env
@@ -1031,7 +1032,6 @@ start.htm
 template
 terraform
 tfa
-trace
 ubuntu
 updates
 url_2
@@ -1062,6 +1062,7 @@ boxes
 build.gradle
 bundle.js
 c
+cdn-cgi
 credentials.db
 cwd
 database.zip
@@ -1134,7 +1135,6 @@ back-end
 backup.tar
 bedrock.json
 cacti.log
-cdn-cgi
 claude.json
 coffee
 community

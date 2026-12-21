@@ -599,6 +599,7 @@ setup.php
 site.sql
 solr
 testdomain.com
+trace
 url
 vars
 version.php
@@ -653,7 +654,6 @@ service-account-credentials.json
 setUsbUnload
 settings.yml
 staging.env
-trace
 wp-atom
 www.cloudflare.com:443
 .env.defaults

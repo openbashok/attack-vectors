@@ -781,6 +781,7 @@ backup.bak
 backup.sql.gz
 backup.tgz
 build.gradle
+cdn-cgi/trace
 core/app/.env
 database.zip
 db.tar.gz
@@ -854,7 +855,6 @@ awstats/.env
 blog/wp-login.php
 boaform/admin/formLogin_username=adminisp_psd=adminisp
 bootstrap/.env
-cdn-cgi/trace
 clients
 config.xml
 config/databases.yml

@@ -786,6 +786,7 @@ awstats/.env
 backup.bak
 backup.tgz
 build.gradle
+cdn-cgi/trace
 cgi-bin/luci/;stok=/locale
 core/app/.env
 database.zip
@@ -850,7 +851,6 @@ app/.env.example
 backup.tar
 blog/wp-login.php
 bootstrap/.env
-cdn-cgi/trace
 clients
 config.xml
 config/.env.local
