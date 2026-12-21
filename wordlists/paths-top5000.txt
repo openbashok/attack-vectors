@@ -37,8 +37,8 @@ web/.env
 frontend/.env
 _profiler/phpinfo
 server/.env
-.env.backup
 admin/.env
+.env.backup
 config.js
 secrets.json
 www/.env
@@ -48,9 +48,9 @@ core/.env
 site/.env
 credentials.json
 database.sql
-.well-known/security.txt
 appsettings.json
 test.php
+.well-known/security.txt
 backup.sql
 dump.sql
 application.yml
@@ -67,16 +67,16 @@ database.yml
 application.properties
 config.php.bak
 terraform.tfstate
-mcp
 old/.env
 web.config
 .svn/entries
 api/.git/config
 db.sql
 dev/.env
-sitemap.xml
+mcp
 .env.orig
 site.zip
+sitemap.xml
 crm/.env
 .env.json
 package.json
@@ -117,17 +117,17 @@ laravel.log
 main/.env
 media/.env
 home/.env
-login
 mysql.sql
 secrets.env
 server.js
-sse
+login
 system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
 project/.env
 sendgrid/.env
+sse
 store/.env
 .config.yaml
 API/.env
@@ -139,7 +139,6 @@ base/.env
 env-config.js
 env.json
 info/
-mcp/
 phpinfo/
 uploads/.env
 .env.example.php
@@ -157,6 +156,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+mcp/
 sendgrid/.env.php
 server.key
 test/.env.php
@@ -166,7 +166,6 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
-*
 back/.env
 bak/.env
 beta/.env
@@ -174,12 +173,13 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-developmentserver/metadatauploader
+*
 services/.env
 v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -476,6 +476,7 @@ actuator/configprops
 backups/.env
 config.php.old
 config.php~
+druid/index.html
 ecosystem.config.js
 logon/LogonPoint/tmindex.html
 raw
@@ -499,7 +500,6 @@ auth
 compose/.env
 config.yml
 config/application.yml
-druid/index.html
 laravel/.env.example
 portal/redlion
 register
@@ -1189,6 +1189,7 @@ xml/info.xml
 .env.azure
 .env.bkp
 .env.js
+.env.keys
 .env.mail
 .env/
 .git/COMMIT_EDITMSG
@@ -1405,7 +1406,6 @@ $(pwd)/terraform.tfvars
 .env.firebase
 .env.heroku
 .env.ini
-.env.keys
 .env.mailgun
 .env.mailjet
 .env.mysql
@@ -1912,6 +1912,7 @@ $(pwd)/.env.production
 .eNv
 .env%00
 .env%20
+.env-dist
 .env.conf
 .env.debug
 .env.github
@@ -2635,7 +2636,6 @@ $(pwd)/.env.staging
 .env-development.bak
 .env-devops
 .env-disabled
-.env-dist
 .env-django
 .env-do
 .env-doc.env
