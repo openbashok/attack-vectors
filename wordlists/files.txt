@@ -309,6 +309,7 @@ shell20211028
 system
 webui
 wso112233
+x.js
 .env_backup
 .remote-sync.json
 .yarnrc
@@ -317,7 +318,6 @@ auth.html
 console
 cores
 nc_gina_ver.txt
-x.js
 .env.new
 .env_old
 Dashboard.jspa
@@ -502,6 +502,7 @@ sign_in
 sslvpnLogin.html
 storage.yml
 telescope
+trace
 .dev.env
 .env.pem
 .env.secrets
@@ -599,7 +600,6 @@ setup.php
 site.sql
 solr
 testdomain.com
-trace
 url
 vars
 version.php

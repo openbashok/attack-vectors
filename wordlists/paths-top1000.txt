@@ -454,6 +454,7 @@ docker-compose/.env
 files/.git/config
 instance/config.py
 media/.git/config
+owa/auth/x.js
 project/.git/config
 service-account.json
 wp-content/.env
@@ -465,7 +466,6 @@ auth.html
 current/.env
 dana-na/nc/nc_gina_ver.txt
 includes/config.php
-owa/auth/x.js
 proc/self/environ
 server/.env.local
 solr/admin/cores
@@ -672,6 +672,7 @@ backend/.env.production
 backup/database.sql
 bitbucket-pipelines.yml
 bootstrap/cache/config.php
+cdn-cgi/trace
 config/mail.php
 configuration.php.bak
 dana-cached/hc/HostCheckerInstaller.osx
@@ -787,7 +788,6 @@ awstats/.env
 backup.bak
 backup.tgz
 build.gradle
-cdn-cgi/trace
 core/app/.env
 database.zip
 db.tar.gz

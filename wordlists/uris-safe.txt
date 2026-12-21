@@ -458,6 +458,7 @@ files/.git/config
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 instance/config.py
 media/.git/config
+owa/auth/x.js
 project/.git/config
 vendor/.env
 .env.yaml
@@ -469,7 +470,6 @@ current/.env
 dana-na/nc/nc_gina_ver.txt
 deploy/.env
 includes/config.php
-owa/auth/x.js
 proc/self/environ
 server/.env.local
 service-account.json
@@ -672,6 +672,7 @@ aws.json
 backend/.env.production
 backup/database.sql
 bootstrap/cache/config.php
+cdn-cgi/trace
 config/mail.php
 configuration.php.bak
 dana-cached/hc/HostCheckerInstaller.osx
@@ -781,7 +782,6 @@ backup.bak
 backup.sql.gz
 backup.tgz
 build.gradle
-cdn-cgi/trace
 core/app/.env
 database.zip
 db.tar.gz
