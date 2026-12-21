@@ -102,10 +102,10 @@ sse
 config.dev.php
 configuration.json
 server.key
+*
 bedrock.env
 credentials.xml
 login.html
-*
 client_secrets.json
 crossdomain.xml
 logs
@@ -484,6 +484,7 @@ Default.aspx
 HostCheckerInstaller.osx
 actuator
 adminer.sql
+ads.txt
 appsettings.production.json
 auth1.html
 bitbucket-pipelines.yml
@@ -515,7 +516,6 @@ Login.jsp
 Login.xhtml
 RASHTML5Gateway
 admin_login.html
-ads.txt
 app
 app-ads.txt
 app.env

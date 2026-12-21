@@ -43,8 +43,8 @@ config.js
 docker-compose.yaml
 core/.env
 secrets.json
-www/.env
 security.txt
+www/.env
 database.sql
 site/.env
 appsettings.json
@@ -166,6 +166,7 @@ aws.yml
 data/.env
 mcp/
 requirements.txt
+*
 back/.env
 bak/.env
 beta/.env
@@ -173,7 +174,6 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-*
 services/.env
 v3/.env
 bedrock.env
@@ -662,6 +662,7 @@ wp-config.php.dist
 .vscode/.env
 127.0.0.1:801
 adminer.sql
+ads.txt
 api
 appsettings.production.json
 auth1.html
@@ -702,7 +703,6 @@ RASHTML5Gateway/
 WebInterface/login.html
 admin/info.php
 admin_login.html
-ads.txt
 api/.env.staging
 api/config.php
 api/metrics/run
@@ -8628,6 +8628,7 @@ cache/original/../.env
 cakephp.zip
 cart/%252eenv
 catalog/.env
+cbs/Logon.do
 cdk.json
 cert.zip
 cf-template.yaml
@@ -9456,4 +9457,3 @@ opencart.zip
 opencode-zen/.env
 opencode/.env
 openrouter-config.json
-openrouter/.env

@@ -187,9 +187,9 @@ cache
 package-lock.json
 apis
 yarn.lock
+*
 store
 workflows
-*
 bak
 download
 geoserver
@@ -353,6 +353,7 @@ StoreWeb
 citrix
 cloud
 config.yml
+json
 microsoft-server-activesync
 production
 settings.php
@@ -361,7 +362,6 @@ wsuscontent
 Login
 LogonPoint
 configuration.php
-json
 logon
 wp-config.php.save
 autodiscover
@@ -905,6 +905,7 @@ xml
 Default.aspx
 HostCheckerInstaller.osx
 adminer.sql
+ads.txt
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9232.17020_none_af63048d2745eb39
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9248.17035_none_b071d561265248e8
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9264.16426_none_b4cdce7d1f5b96c5
@@ -973,7 +974,6 @@ RASHTML5Gateway
 __fixtures__
 _ignition
 admin_login.html
-ads.txt
 app-ads.txt
 app.env
 app.min.js
@@ -1538,6 +1538,7 @@ aws.yaml
 backup.env
 bedrock.config
 buckets
+cbs
 cf_scripts
 charts
 ckeditor.js
@@ -1828,7 +1829,6 @@ build.yaml
 bun.lock
 bundle.js.map
 busybox$%7BIFS%7Dwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7Dhttp:
-cbs
 cdw-backend
 centreon
 ch6-mytodo
