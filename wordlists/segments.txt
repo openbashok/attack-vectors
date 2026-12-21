@@ -256,9 +256,9 @@ php_error.log
 pos
 readme.md
 twilio.env
-.env.production.local
 Bin
 ScreenConnect.ClientSetup.msi
+.env.production.local
 aaa9
 compose
 version
@@ -322,11 +322,11 @@ sql
 .env.config
 .env.template
 account
+login.cgi
 modules
 %2eenv
 .env.docker
 .env.preprod
-login.cgi
 config.py
 etc
 kyc
