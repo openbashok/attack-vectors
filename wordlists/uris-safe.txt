@@ -493,6 +493,7 @@ wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env_backup
 .env_old
+@vite/client
 HNAP1/
 abc6
 abc8
@@ -532,7 +533,6 @@ wp-config.php.swp
 .env.www
 .pypirc
 .ssh/config
-@vite/client
 Dockerfile
 app.json
 auth.json
@@ -846,6 +846,7 @@ actuator
 admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
+ai/site-profile.json
 api-docs
 api/config.env
 api/health
@@ -914,7 +915,6 @@ __tests__/test-become/.env
 _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
-ai/site-profile.json
 app
 auth/register
 authorized_keys
@@ -1695,6 +1695,7 @@ javascript/validation/OEM.js
 jolokia
 jolokia/list
 js/config.js
+js/zimbraMail/share/model/ZmSettings.js
 keycloak.json
 kibana/.env
 kubernetes/.env
@@ -5573,7 +5574,6 @@ js/app.js
 js/chunk-vendors.js
 js/env/.hidden.env
 js/salesforce.js
-js/zimbraMail/share/model/ZmSettings.js
 jsapi_ticket.json
 jsconfig.json
 json/_fields=status,query,country,countryCode,isp,proxy,hosting

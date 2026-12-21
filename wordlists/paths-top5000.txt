@@ -493,6 +493,7 @@ xmlrpc.php
 .env_backup
 .env_old
 .github/workflows/deploy.yml
+@vite/client
 HNAP1/
 abc6
 abc8
@@ -536,7 +537,6 @@ wp-config.old
 .env.temp
 .env.www
 .ssh/id_dsa
-@vite/client
 app.json
 app/settings.py
 application-prod.yml
@@ -845,6 +845,7 @@ Web/Auth
 admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
+ai/site-profile.json
 api/health
 app.env
 app/.env.example
@@ -910,7 +911,6 @@ __tests__/test-become/.env
 _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
-ai/site-profile.json
 api/shared/config/.env
 api/shared/config/config.env
 app
@@ -1698,6 +1698,7 @@ javascript/validation/OEM.js
 jolokia
 jolokia/list
 js/config.js
+js/zimbraMail/share/model/ZmSettings.js
 keycloak.json
 kibana/.env
 kubernetes/.env
@@ -4996,4 +4997,3 @@ django_app/.env.prod
 django_project_path/.env.example
 dnslookup.cgi
 dnsmasq.conf
-doae-production/.env

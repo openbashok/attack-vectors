@@ -89,8 +89,8 @@ log
 .env.development
 backup
 HEAD
-view
 client
+view
 .env.dist
 .env.local.php
 static
@@ -144,10 +144,10 @@ services
 secrets.json
 administrator
 dump.sql
+js
 terraform.tfstate
 docker-compose.yaml
 error.log
-js
 new
 debug.log
 user
@@ -395,6 +395,7 @@ doc
 proc
 .idea
 .travis.yml
+@vite
 api.ipinfo.io:443
 aws.json
 icanhazip.com:443
@@ -410,7 +411,6 @@ secrets
 self
 .env.prod.local
 .s3cfg
-@vite
 app.js
 evox
 livewire
@@ -1057,6 +1057,7 @@ ztp_gate.php
 Pipfile.lock
 _debugbar
 admin.php
+ai
 angular
 ansible
 api-gateway
@@ -1082,6 +1083,7 @@ index.htm
 install.php
 language
 localhost
+model
 onboarding
 oracle-vagrant-boxes
 out.php
@@ -1130,7 +1132,6 @@ Json
 META-INF
 Panels.txt
 afasio
-ai
 amplify.yaml
 amplify.yml
 back-end
@@ -1188,6 +1189,7 @@ service-account-credentials.json
 setUsbUnload
 settings.yml
 sistema
+site-profile.json
 ssl
 staging.env
 stats
@@ -1252,7 +1254,6 @@ member
 meta
 mm-plugin
 mobile
-model
 mongodb
 mysql.php
 nextjs
@@ -1266,7 +1267,6 @@ secrets.js
 services.php
 settings.local.json
 signin
-site-profile.json
 soap
 sphere1.png
 sysadmin
@@ -1459,6 +1459,7 @@ secret_token.rb
 security.yml
 ses
 ses.env
+share
 shopify
 smtp.php
 soap-axis
@@ -1757,6 +1758,7 @@ Staging
 Tagging
 V1
 XXxxX
+ZmSettings.js
 __vite-browser-external:%60);%7D%7D;import.meta.glob('.
 _cluster
 _config
@@ -2043,7 +2045,6 @@ service-worker.js
 servlet
 sessions
 settings.ini
-share
 site_cg
 sitio
 slr
@@ -2114,6 +2115,7 @@ wszool
 xipada
 xqsystem
 yiicarwx
+zimbraMail
 ztp
 %2F.aws%2Fcredentials
 %2F.git%2Fconfig
@@ -3375,7 +3377,6 @@ ViewUserInfo.php
 WS_FTP.LOG
 WordPressCore
 WriteFacMac
-ZmSettings.js
 \.\.env
 \\.env
 _
@@ -4961,7 +4962,6 @@ xprober.php
 xx.php
 xxx.php
 yiiold
-zimbraMail
 zipkin
 zmusic-frontend
 ~admin
