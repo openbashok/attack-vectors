@@ -91,6 +91,7 @@ requirements.txt
 env-config.js
 .config.yaml
 app.log
+sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -101,7 +102,6 @@ app.log
 config.dev.php
 configuration.json
 server.key
-sse
 bedrock.env
 credentials.xml
 login.html

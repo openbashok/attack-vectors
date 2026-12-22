@@ -53,8 +53,8 @@ www
 v1
 app_dev.php
 storage
-v2
 mcp
+v2
 bin
 env
 frontend
@@ -212,6 +212,7 @@ platform
 env-config.js
 .config.yaml
 app.log
+sse
 ssssssssssssssssssssssssssssssssssssssss
 .env.example.php
 .env.php-backup
@@ -223,7 +224,6 @@ ssssssssssssssssssssssssssssssssssssssss
 config.dev.php
 configuration.json
 server.key
-sse
 kubernetes
 bedrock.env
 credentials.xml

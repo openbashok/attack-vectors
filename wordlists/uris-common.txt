@@ -139,6 +139,7 @@ env-config.js
 env.json
 info/
 phpinfo/
+sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -155,7 +156,6 @@ configuration.json
 library/.env
 login
 sendgrid/.env.php
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -163,6 +163,7 @@ auth/.env
 aws.env
 bot/.env
 data/.env
+mcp/
 server.key
 aws.yml
 back/.env
@@ -170,7 +171,6 @@ bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 requirements.txt
 temp/.env
 *
@@ -238,8 +238,8 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-aaa9
 api/mcp
+aaa9
 geoserver/web/
 wp-config.php.bak
 .env.production.local
