@@ -358,6 +358,7 @@ web/
 wp-config.bak
 .env.1
 .env.test.local
+GponForm/diag_Form_images/
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 admin/login.asp
 conf/.env
@@ -372,7 +373,6 @@ vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 www.zip
 .env.sandbox
-GponForm/diag_Form_images/
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -564,6 +564,7 @@ health
 id_rsa
 production/.env
 remote/login_lang=en
+static/admin/javascript/hetong.js
 status
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -574,6 +575,7 @@ wp-config.php.txt
 .env.toml
 .env_prod
 .yarnrc.yml
+Public/home/js/check.js
 actuator/heapdump
 api/settings
 app/etc/env.php
@@ -591,11 +593,9 @@ myapp/settings.py
 redfish/v1/
 root/.aws/credentials
 showLogin.cc
-static/admin/javascript/hetong.js
 wp-admin/.env
 wp-content/debug.log
 .boto
-Public/home/js/check.js
 ___proxy_subdomain_whm/login/
 ___proxy_subdomain_whm/login/_login_only=1
 _profiler

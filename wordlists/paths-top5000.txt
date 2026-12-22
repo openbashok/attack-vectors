@@ -331,6 +331,7 @@ database/.env
 doc/index.html
 www/.git/config
 .env.secret
+GponForm/diag_Form
 app/.env.local
 backup.tar.gz
 backup.zip
@@ -339,7 +340,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 pub/
-GponForm/diag_Form
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config.inc.php
@@ -565,6 +565,7 @@ env.txt
 health
 human.aspx
 production/.env
+static/admin/javascript/hetong.js
 status
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -576,6 +577,7 @@ wp-content/debug.log
 .env.toml
 .env_prod
 .yarnrc.yml
+Public/home/js/check.js
 api/.env.production
 api/config
 api/settings
@@ -599,12 +601,10 @@ private/.env
 redfish/v1/
 root/.aws/credentials
 showLogin.cc
-static/admin/javascript/hetong.js
 wp-admin/.env
 wp-config.txt
 wp-login.php
 .git/refs/heads/main
-Public/home/js/check.js
 actuator/logfile
 auth/login
 config.inc.php.bak

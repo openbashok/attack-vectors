@@ -92,8 +92,8 @@ HEAD
 client
 view
 .env.local.php
-.env.dist
 static
+.env.dist
 temp
 html
 index.html
@@ -144,9 +144,9 @@ services
 secrets.json
 administrator
 dump.sql
+js
 terraform.tfstate
 docker-compose.yaml
-js
 error.log
 new
 debug.log
@@ -450,6 +450,8 @@ sonicui
 .env.tmp
 7
 Current
+GponForm
+diag_Form
 ec
 ecp
 exporttool
@@ -459,10 +461,8 @@ protected
 shell
 webui
 .eNv
-GponForm
 LICENSE
 authorized_keys
-diag_Form
 environ
 include
 status
@@ -516,6 +516,7 @@ application.ini
 authLogin.cgi
 goform
 id_dsa
+javascript
 lang
 live
 pki-validation
@@ -528,7 +529,6 @@ docker-compose
 docker-compose.override.yml
 env.php
 index.js
-javascript
 service-account.json
 vue-heroes
 weblogin.cgi
@@ -683,6 +683,7 @@ wp-config.old
 .env.temp
 .env.www
 .gitignore
+Public
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_d12d0a73a17fad6c
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_d589038f9a88fb49
 amp_conf
@@ -706,7 +707,6 @@ wp-config.php.txt
 .env_dev
 .envrc
 1.0
-Public
 WEB-INF
 admin-app
 app.db
@@ -723,6 +723,7 @@ database.db
 dbadmin
 env.txt
 heapdump
+hetong.js
 human.aspx
 id_ecdsa
 leafmailer
@@ -752,13 +753,13 @@ amplify
 application-prod.properties
 awstats
 bedrock
+check.js
 clients
 db.sqlite
 db.sqlite3
 en
 env.env
 gcp-credentials.json
-hetong.js
 index.cgi
 infophp.php
 liveliness
@@ -787,7 +788,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15744.551_none_e43af837be6f8353
 acme-challenge
 adminer
 batch
-check.js
 classes
 config.inc.php.bak
 config.php.save
