@@ -260,8 +260,8 @@ twilio.env
 plugins
 .env.production.local
 aaa9
-compose
 version
+compose
 ws
 .env.stage
 wp-config.php.bak
@@ -307,6 +307,7 @@ wp-config.php.old
 css
 api:80
 manage
+phpmyadmin
 .env.jpg
 .git-credentials
 backups
@@ -320,7 +321,6 @@ account
 login.cgi
 modules
 php
-phpmyadmin
 sql
 .env.config
 .env.preprod
@@ -329,15 +329,16 @@ etc
 %2eenv
 .env.docker
 conf
+manager
 config.py
 kyc
-manager
 root
 Dr0v
 panel
 tools
 .env.staging.local
 login.htm
+openapi.json
 users
 vpn
 solr
@@ -345,7 +346,6 @@ _next
 backup.zip
 cloud
 json
-openapi.json
 secure
 welcome.cgi
 .env_sample
@@ -476,6 +476,7 @@ local_settings.py
 mailer
 moon
 routes.ini
+sitecore
 url_default
 webpages
 wordpress
@@ -500,7 +501,6 @@ graphql
 login.esp
 luci
 main.js
-sitecore
 $(pwd)
 .env-example
 all
@@ -510,6 +510,7 @@ db.php
 javascript
 redirect
 redirect.php
+weblogin.cgi
 .env.aws
 .env.docker.dev
 .ftpconfig
@@ -529,10 +530,10 @@ composer.lock
 docker-compose
 docker-compose.override.yml
 env.php
+home.tcl
 index.js
 service-account.json
 vue-heroes
-weblogin.cgi
 .env.copy
 .env.development.sample
 .env.travis
@@ -558,7 +559,6 @@ credentials.yml
 credentials.yml.enc
 env.js
 gcloud
-home.tcl
 instance
 nginx
 openai

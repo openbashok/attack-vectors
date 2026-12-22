@@ -263,10 +263,10 @@ index.html
 .ssh/id_rsa
 .env~
 .env.template
+api/
 Dr0v
 config/database.yml
 .env.staging.local
-api/
 login.htm
 manage/account/login
 admin/index.html
@@ -274,9 +274,9 @@ login.jsp
 owa/auth/logon.aspx
 actuator/env
 cgi-bin/login.cgi
+openapi.json
 wp-config.php.save
 .env_sample
-openapi.json
 .env.default
 .svn/wc.db
 config/database.php
@@ -364,6 +364,7 @@ config.py
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
 hello.world
+manager/html
 test.hello
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -387,7 +388,6 @@ downloads/
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
-manager/html
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -405,6 +405,7 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .s3cfg
 boaform/admin/formLogin
 composer.json
+phpmyadmin/
 public/.git/config
 rdweb
 redirect.php
@@ -416,13 +417,15 @@ cgi-bin/authLogin.cgi
 secrets.py
 admin
 api/.env.local
+cgi-bin/home.tcl
 composer.lock
 config/aws.json
 docker-compose.override.yml
-phpmyadmin/
 shell
+sitecore/login
 src/.git/config
 static../.git/config
+weblogin.cgi
 .env.2
 .env.copy
 .ssh/authorized_keys
@@ -437,13 +440,10 @@ webpages/login.html
 .vscode/settings.json
 actuator/configprops
 backend/.env.local
-cgi-bin/home.tcl
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
-sitecore/login
 vendor/.env
-weblogin.cgi
 cms/.git/config
 config/.git/config
 core/.git/config
