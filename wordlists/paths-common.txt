@@ -78,9 +78,9 @@ db.sql
 package.json
 site.zip
 sitemap.xml
-mcp
 .env.json
 app/config/parameters.yml
+mcp
 v1/.env
 v2/.env
 package-lock.json
@@ -124,7 +124,6 @@ system/.env
 test
 app_dev.php/_profiler/open
 demo/.env
-login
 project/.env
 sendgrid/.env
 store/.env
@@ -138,6 +137,7 @@ base/.env
 env-config.js
 env.json
 info/
+login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -157,7 +157,6 @@ configuration.json
 library/.env
 sendgrid/.env.php
 server.key
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -165,17 +164,18 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
+sse
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 temp/.env
 tmp/.env
-*
+mcp/
 services/.env
 v3/.env
+*
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -186,15 +186,14 @@ app.log
 config.ini
 content/.env
 dev/
-developmentserver/metadatauploader
 images/.env
 login/.env
 wp-config.php.backup
 .env.save.1
-Bin/ScreenConnect.ClientSetup.msi
 api/test
 cache/.env
 developer/.env
+developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -204,6 +203,7 @@ stage/.env
 .bedrock/.env
 .claude/.env
 .json
+Bin/ScreenConnect.ClientSetup.msi
 beta/
 claude.env
 frontend/web/debug/default/view
@@ -396,6 +396,7 @@ public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -411,7 +412,6 @@ rdweb
 redirect.php
 swagger.json
 terraform.tfvars
-v1
 .ftpconfig
 cgi-bin/authLogin.cgi
 secrets.py
@@ -1322,6 +1322,8 @@ partymgr/control/main
 progs/homepage
 public/.env.development
 public/.env.live
+public/.env.preprod
+public/.env.qa
 public/.env.swp
 public/.env.uat
 public/static/favicon.png
@@ -1344,9 +1346,11 @@ shared/.env.bak
 shared/.env.dev
 shared/.env.development
 shared/.env.dist
+shared/.env.example
 shared/.env.live
 shared/.env.local
 shared/.env.old
+shared/.env.preprod
 shared/.env.prod
 shared/.env.production
 shared/.env.qa
@@ -1781,8 +1785,6 @@ project/.env.local
 project/.env.production
 project/.env.staging
 pub/.env
-public/.env.preprod
-public/.env.qa
 public/config.json
 qa/.env
 qa/.env.local
@@ -1821,8 +1823,6 @@ settings
 settings.ini
 settings.js
 setup/.env
-shared/.env.example
-shared/.env.preprod
 shop/.env.local
 shop/.env.production
 shop/.env.staging
@@ -2431,6 +2431,7 @@ static/js/config.js
 static/js/main.js
 staticfiles/.env
 storage/.aws/credentials
+storage/app/.env
 stripe-credentials.json
 stylesheets/.env
 swagger
