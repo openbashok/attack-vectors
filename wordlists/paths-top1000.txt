@@ -120,6 +120,7 @@ media/.env
 mysql.sql
 secrets.env
 server.js
+login
 system/.env
 test
 app_dev.php/_profiler/open
@@ -137,7 +138,6 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -236,9 +236,9 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
+aaa9
 api/mcp
 geoserver/web/
-aaa9
 wp-config.php.bak
 .aws/config
 .env.production.local
@@ -262,14 +262,14 @@ index.html
 .htpasswd
 .ssh/id_rsa
 .env~
-.env.template
 api/
+.env.template
+manage/account/login
 Dr0v
+admin/index.html
 config/database.yml
 login.htm
-manage/account/login
 .env.staging.local
-admin/index.html
 login.jsp
 owa/auth/logon.aspx
 actuator/env
@@ -289,6 +289,7 @@ sdk
 RDWeb
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.swp
+aab9
 config/secrets.yml
 .git/index
 .git/logs/HEAD
@@ -301,7 +302,6 @@ api.ipinfo.io:443
 config/master.key
 icanhazip.com:443
 HNAP1
-aab9
 docker/.env
 .env.uat
 evox/about
@@ -393,6 +393,7 @@ phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+swagger.json
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -405,15 +406,14 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
 boaform/admin/formLogin
+cgi-bin/authLogin.cgi
 composer.json
 phpmyadmin/
 public/.git/config
 rdweb
 redirect.php
-swagger.json
 terraform.tfvars
 .ftpconfig
-cgi-bin/authLogin.cgi
 secrets.py
 admin
 api/.env.local
@@ -461,6 +461,7 @@ wp-content/.env
 .env.yaml
 .remote-sync.json
 .yarnrc
+admin/
 app/config/.env
 auth.html
 current/.env
@@ -474,7 +475,7 @@ web/.env.local
 .env.tmp
 .env_1
 _layouts/15/error.aspx
-admin/
+api/session/properties
 api/v1/.env
 backups/.env
 config.php.old
@@ -482,6 +483,7 @@ config.php~
 druid/index.html
 ecosystem.config.js
 logon/LogonPoint/tmindex.html
+portal/redlion
 raw
 socket.io/
 sonicui/7/sslvpn-portal/
@@ -498,7 +500,6 @@ HNAP1/
 abc6
 abc8
 adminer.php
-api/session/properties
 app.js
 auth
 compose/.env
@@ -507,7 +508,6 @@ config/application.yml
 hudson
 laravel/.env.example
 php_info.php
-portal/redlion
 register
 src/.env.local
 v2/_catalog
@@ -568,6 +568,7 @@ env.txt
 health
 human.aspx
 production/.env
+showLogin.cc
 status
 v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -597,10 +598,10 @@ livewire/update
 mail/.env
 myapp/settings.py
 nginx/.env
+owa/
 private/.env
 redfish/v1/
 root/.aws/credentials
-showLogin.cc
 wp-admin/.env
 wp-config.txt
 wp-login.php
@@ -610,11 +611,11 @@ auth/login
 config.inc.php.bak
 config.php.save
 dist/.env
+ext-js/app/common/zld_product_spec.js
 firebase-adminsdk.json
 gcp-credentials.json
 graphql
 local.py
-owa/
 setup.cgi
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
@@ -632,7 +633,6 @@ api/v1/version
 config
 database.php
 deployment.yaml
-ext-js/app/common/zld_product_spec.js
 portal/
 releases/.env
 .env.gz
@@ -677,6 +677,7 @@ bootstrap/cache/config.php
 cdn-cgi/trace
 config/mail.php
 configuration.php.bak
+console
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 docker/app/.env
@@ -702,6 +703,7 @@ Login.jsp
 Login/Login
 Orion/Login.aspx
 RASHTML5Gateway/
+Web/Auth
 WebInterface/login.html
 admin/info.php
 admin_login.html
@@ -725,12 +727,12 @@ client
 configurations
 configurations.do
 connect.php
-console
 dana-na/auth/url_2/welcome.cgi
 dana-na/auth/url_3/welcome.cgi
 data.sql
 data/dump.sql
 favicon
+favicon-32x32.png
 files/.env
 fpui/jsp/login.jsp
 iam/login
@@ -759,6 +761,7 @@ secure/Dashboard.jspa
 sellers.json
 serverless.yaml
 serverless.yml
+solr/
 sources/.env
 swagger-ui.html
 telescope
@@ -774,12 +777,12 @@ wp-admin/
 wp-config.php.gz
 www.cloudflare.com:443
 www.tar.gz
+zabbix/favicon.ico
 .c9/metadata/environment/.env
 .dockercfg
 .env.vault
 .pgpass
 Pipfile.lock
-Web/Auth
 actuator
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
@@ -796,7 +799,6 @@ database.zip
 db.tar.gz
 db.zip
 debug/vars
-favicon-32x32.png
 favicon.png
 forgot-password
 frontend/.git/config
@@ -805,6 +807,7 @@ go
 id_dsa
 install.php
 js/.env
+license.txt
 login.php
 new/.env.production
 out.php
@@ -818,7 +821,6 @@ redmine/.env
 setup.php
 site.sql
 sitemaps/.env
-solr/
 studioserver/.git/config
 swagger/v1/swagger.json
 tests/.env
@@ -834,7 +836,6 @@ wp-includes/version.php
 wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
-zabbix/favicon.ico
 .DS_Store
 .composer/auth.json
 .docker/laravel/app/.env
@@ -875,12 +876,13 @@ env.php
 exapi/.env
 goform/setUsbUnload
 horizon
+icons/sphere1.png
 include/config.php
 includes/db.php
+index.jsp
 infra/.env
 lab/.env
 lib/config.php
-license.txt
 logs/error.log
 master/.env
 modules/faxnew/lang/
@@ -900,6 +902,7 @@ scripts/.env
 var/www/html/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
+wp-json
 wp/wp-login.php
 .claude/settings.local.json
 .config/gcloud/credentials.db
@@ -907,6 +910,7 @@ wp/wp-login.php
 .mcp.json
 .my.cnf
 RDWeb/
+WebInterface/
 __tests__/test-become/.env
 _next/static/chunks/app.js
 _next/static/chunks/main.js
@@ -944,12 +948,11 @@ google-credentials.json
 graphiql
 helpdesk/WebObjects/Helpdesk.woa
 home/.aws/credentials
-icons/sphere1.png
+html/index.html
 id_ed25519
 id_rsa.pub
 images/
 images/transparentpix.gif
-index.jsp
 kylin/
 language/en-GB/en-GB.xml
 llms.txt
@@ -978,7 +981,6 @@ vendor/composer/installed.json
 vendor/laravel/.env
 vpnsvc/connect.cgi
 web/config.php
-wp-json
 wp-json/
 wp/.env
 xampp/.env
@@ -996,5 +998,3 @@ xampp/.env
 .git/
 .github/.env
 .github/workflows/build.yml
-.gitlab-ci/.env
-.hg/hgrc
