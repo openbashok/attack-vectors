@@ -1415,6 +1415,7 @@ install.exe
 interface
 internal
 internal_forms_authentication
+ip.ifconfig.dpdns.org:443
 iscent
 ise
 jasperserver
@@ -1598,7 +1599,6 @@ gitlab-ci.yml
 google
 handler
 home.action
-ip.ifconfig.dpdns.org:443
 joomla
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js

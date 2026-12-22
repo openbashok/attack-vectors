@@ -1123,6 +1123,7 @@ index.js
 index.plx
 info.asp
 internal_forms_authentication
+ip.ifconfig.dpdns.org:443
 ise/img/rm-logo_small.png
 jasperserver-pro/login.html
 jasperserver/login.html
@@ -1310,7 +1311,6 @@ gemini.env
 git/.env
 gitlab-ci.yml
 html/.git/config
-ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 js/config.json

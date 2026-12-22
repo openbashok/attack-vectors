@@ -798,6 +798,7 @@ info.cgi
 info.xml
 install.exe
 internal_forms_authentication
+ip.ifconfig.dpdns.org:443
 joomla.xml
 key.pem
 keycloak.json
@@ -904,7 +905,6 @@ gcloud-credentials.json
 gemini.env
 gitlab-ci.yml
 home.action
-ip.ifconfig.dpdns.org:443
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 launchSettings.json
