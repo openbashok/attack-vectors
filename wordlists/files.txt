@@ -376,6 +376,7 @@ exchange.asmx
 hetong.js
 i.php
 index.jsp
+liveliness
 wp-config.php.txt
 .env.save~
 .env.zip
@@ -413,7 +414,6 @@ env.env
 gcp-credentials.json
 index.cgi
 infophp.php
-liveliness
 showLogin.cc
 wp-config.txt
 .env.conf

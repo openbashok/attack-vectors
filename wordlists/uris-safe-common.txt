@@ -543,6 +543,7 @@ credentials.yml
 development/.env
 ews/exchange.asmx
 frontend/.env.local
+health/liveliness
 i.php
 mailer/.env
 manager/text/list
@@ -586,7 +587,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.js
 env.txt
-health/liveliness
 infophp.php
 livewire/update
 myapp/settings.py

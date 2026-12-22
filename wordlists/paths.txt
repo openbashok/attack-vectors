@@ -544,6 +544,7 @@ auth.json
 autodiscover/autodiscover.xml
 client/.env.local
 ews/exchange.asmx
+health/liveliness
 i.php
 id_rsa
 manager/text/list
@@ -591,7 +592,6 @@ docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.js
 env/.env
-health/liveliness
 infophp.php
 livewire/update
 mail/.env

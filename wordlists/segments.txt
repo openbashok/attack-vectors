@@ -267,10 +267,10 @@ ws
 wp-config.php.bak
 .vscode
 mail
+health
 .docker
 login.jsp
 .env.sample
-health
 remote
 database
 Pages
@@ -699,6 +699,7 @@ exchange.asmx
 hetong.js
 i.php
 index.jsp
+liveliness
 marketing
 redfish
 text
@@ -765,7 +766,6 @@ env.env
 gcp-credentials.json
 index.cgi
 infophp.php
-liveliness
 myadmin
 myapp
 reports
