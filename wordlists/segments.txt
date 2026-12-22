@@ -223,8 +223,8 @@ app.log
 config.dev.php
 configuration.json
 server.key
-kubernetes
 sse
+kubernetes
 ssssssssssssssssssssssssssssssssssssssss
 bedrock.env
 credentials.xml
@@ -234,12 +234,12 @@ crossdomain.xml
 saas
 .json
 config.ini
+developmentserver
+metadatauploader
 sandbox
 wp-config.php.backup
 .env.save.1
 Application
-developmentserver
-metadatauploader
 php_errors.log
 .bedrock
 Bin
@@ -331,10 +331,10 @@ etc
 .env.docker
 conf
 manager
+Dr0v
 config.py
 kyc
 root
-Dr0v
 login.htm
 tools
 .env.staging.local

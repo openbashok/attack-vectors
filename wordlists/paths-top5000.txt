@@ -77,10 +77,10 @@ api/.git/config
 db.sql
 package.json
 site.zip
+mcp
 sitemap.xml
 .env.json
 app/config/parameters.yml
-mcp
 v1/.env
 v2/.env
 package-lock.json
@@ -157,6 +157,7 @@ configuration.json
 library/.env
 sendgrid/.env.php
 server.key
+sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -164,15 +165,14 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
-sse
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
+mcp/
 temp/.env
 tmp/.env
-mcp/
 services/.env
 v3/.env
 *
@@ -186,6 +186,7 @@ app.log
 config.ini
 content/.env
 dev/
+developmentserver/metadatauploader
 images/.env
 login/.env
 wp-config.php.backup
@@ -193,7 +194,6 @@ wp-config.php.backup
 api/test
 cache/.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -264,8 +264,8 @@ index.html
 .env~
 api/
 .env.template
-manage/account/login
 Dr0v
+manage/account/login
 admin/index.html
 config/database.yml
 login.htm

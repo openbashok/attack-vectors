@@ -74,11 +74,11 @@ web.config
 .svn/entries
 crm/.env
 db.sql
+mcp
 package.json
 site.zip
 sitemap.xml
 .env.json
-mcp
 app/config/parameters.yml
 v2/.env
 package-lock.json
@@ -155,6 +155,7 @@ config/.env.php
 configuration.json
 library/.env
 sendgrid/.env.php
+sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -163,16 +164,15 @@ aws.env
 bot/.env
 data/.env
 server.key
-sse
 aws.yml
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
+mcp/
 requirements.txt
 temp/.env
-mcp/
 services/.env
 tmp/.env
 *
@@ -193,6 +193,7 @@ api/test
 cache/.env
 content/.env
 developer/.env
+developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -206,7 +207,6 @@ wp-config.php.backup
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 beta/
 claude.env
-developmentserver/metadatauploader
 frontend/web/debug/default/view
 log/
 log/.env
@@ -264,10 +264,10 @@ index.html
 .env~
 .ssh/id_rsa
 api/
+Dr0v
 manage/account/login
 remote/login
 .env.template
-Dr0v
 admin/index.html
 login.htm
 config/database.yml
