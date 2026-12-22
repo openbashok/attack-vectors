@@ -76,8 +76,8 @@ aws.yml
 entries
 sitemap.xml
 package.json
-.env.json
 web
+.env.json
 auth.json
 package-lock.json
 yarn.lock
@@ -101,10 +101,10 @@ sse
 .env.sample.php
 config.dev.php
 configuration.json
+login.html
 server.key
 bedrock.env
 credentials.xml
-login.html
 *
 dev
 client_secrets.json
@@ -161,10 +161,10 @@ wp-config.php.old
 .env.jpg
 .git-credentials
 database.php
+login.cgi
 .env.dev.local
 .htpasswd
 HNAP1
-login.cgi
 .env.config
 .env.preprod
 .env.template
@@ -173,8 +173,8 @@ login.cgi
 about
 config.py
 Dr0v
-.env.staging.local
 login.htm
+.env.staging.local
 logon.aspx
 openapi.json
 client
