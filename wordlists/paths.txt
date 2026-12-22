@@ -772,6 +772,7 @@ webui/
 wiki
 wp-admin/
 wp-config.php.gz
+www.cloudflare.com:443
 www.tar.gz
 .c9/metadata/environment/.env
 .dockercfg
@@ -900,7 +901,6 @@ var/www/html/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
 wp/wp-login.php
-www.cloudflare.com:443
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.defaults

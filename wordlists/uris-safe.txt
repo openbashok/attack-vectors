@@ -769,6 +769,7 @@ webconsole
 webui/
 wiki
 wp-admin/
+www.cloudflare.com:443
 .c9/metadata/environment/.env
 Pipfile.lock
 Web/Auth
@@ -906,7 +907,6 @@ website/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
 wp/wp-login.php
-www.cloudflare.com:443
 .DS_Store
 .env.defaults
 .vault-token

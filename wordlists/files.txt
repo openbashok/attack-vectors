@@ -570,6 +570,7 @@ versions
 webconsole
 wiki
 wp-config.php.gz
+www.cloudflare.com:443
 www.tar.gz
 .dockercfg
 .env.credentials
@@ -658,7 +659,6 @@ setUsbUnload
 settings.yml
 site-profile.json
 wp-atom
-www.cloudflare.com:443
 .env.defaults
 .env.override
 .env.token
