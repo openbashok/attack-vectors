@@ -9497,12 +9497,3 @@ mdm/serverurl
 media.tar.gz
 medical/api_keys.env
 membership-registration/
-menu.asp
-menu.cfm
-menu.cgi
-menu.html
-menu.jhtml
-menu.jsp
-menu.pl
-menu.shtml
-merchant/settings.env

@@ -2,8 +2,8 @@
 config
 favicon.ico
 eval-stdin.php
-index.php
 ..
+index.php
 login.asp
 .env.local
 phpinfo
