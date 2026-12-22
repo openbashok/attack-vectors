@@ -544,6 +544,7 @@ favicon
 fgt_lang
 ftp-sync.json
 gradle.properties
+index.htm
 index.js.map
 leafmailer2.8
 local.settings.json
@@ -592,7 +593,6 @@ docs
 favicon-32x32.png
 forgot-password
 go
-index.htm
 install.php
 out.php
 pods

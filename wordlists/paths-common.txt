@@ -735,6 +735,7 @@ files/.env
 fpui/jsp/login.jsp
 iam/login
 inc/config.php
+index.htm
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 login.action
@@ -801,7 +802,6 @@ frontend/.git/config
 functions/.env
 go
 id_dsa
-index.htm
 install.php
 js/.env
 login.php

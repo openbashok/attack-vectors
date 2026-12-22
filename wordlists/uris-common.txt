@@ -46,8 +46,8 @@ www/.env
 secrets.json
 database.sql
 site/.env
-appsettings.json
 .well-known/security.txt
+appsettings.json
 credentials.json
 test.php
 .env.testing
@@ -735,6 +735,7 @@ fpui/jsp/login.jsp
 human.aspx
 iam/login
 inc/config.php
+index.htm
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 kyc/.env
@@ -793,7 +794,6 @@ favicon.png
 forgot-password
 frontend/.git/config
 go?url=http://testdomain.com
-index.htm
 install.php
 login.php
 main.js

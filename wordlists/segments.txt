@@ -1010,6 +1010,7 @@ ftp-sync.json
 gradle.properties
 horizon
 identity
+index.htm
 index.js.map
 jira
 kcfinder
@@ -1085,7 +1086,6 @@ git
 go
 helpdesk
 i18n
-index.htm
 install.php
 integration
 language
