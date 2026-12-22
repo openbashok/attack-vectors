@@ -19,8 +19,8 @@ login
 robots.txt
 mcp
 secrets.yaml
-credentials
 test
+credentials
 .env.prod
 .env.save
 phpinfo.php
@@ -74,10 +74,10 @@ config.php.bak
 web.config
 aws.yml
 entries
-sitemap.xml
 package.json
-web
+sitemap.xml
 .env.json
+web
 auth.json
 package-lock.json
 yarn.lock
@@ -91,7 +91,6 @@ requirements.txt
 env-config.js
 .config.yaml
 app.log
-sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -101,8 +100,9 @@ sse
 .env.sample.php
 config.dev.php
 configuration.json
-login.html
 server.key
+sse
+login.html
 bedrock.env
 credentials.xml
 *
@@ -110,16 +110,16 @@ dev
 client_secrets.json
 crossdomain.xml
 logs
-metadatauploader
 .json
 config.ini
+metadatauploader
 wp-config.php.backup
 .env.save.1
+ScreenConnect.ClientSetup.msi
 beta
 log
 php_errors.log
 staging
-ScreenConnect.ClientSetup.msi
 claude.env
 configuration.xml
 configuration.yaml
@@ -136,8 +136,8 @@ tmp
 twilio.env
 .env.production.local
 aaa9
-version
 .env.stage
+version
 wp-config.php.bak
 login.jsp
 .env.sample
@@ -159,14 +159,14 @@ v1
 sftp.json
 wp-config.php.old
 .env.jpg
+.env.preprod
 .git-credentials
 database.php
 login.cgi
+.env.config
 .env.dev.local
 .htpasswd
 HNAP1
-.env.config
-.env.preprod
 .env.template
 %2eenv
 .env.docker
@@ -196,8 +196,8 @@ index
 sdk
 id_ed25519
 json
-.EnV
 ws
+.EnV
 .env.ci
 swagger.json
 wp-config.php~
@@ -212,10 +212,10 @@ wp-login.php
 .env.2
 aab9
 .env.prod.local
+.env.qa
 .s3cfg
 app.js
 files
-.env.qa
 server-status
 terraform.tfstate.backup
 %252eenv
@@ -263,6 +263,7 @@ formLogin
 login.esp
 rdweb
 .env-example
+.env.db
 Login
 db.php
 main.js
@@ -277,7 +278,6 @@ application.ini
 authLogin.cgi
 id_dsa
 secrets.py
-.env.db
 .environment
 composer.lock
 docker-compose.override.yml
@@ -402,6 +402,7 @@ wp-2019
 .env.key
 .env.prev
 .env.saved
+.env.smtp
 .env.toml
 .env_prod
 .yarnrc.yml
@@ -418,7 +419,6 @@ wp-config.txt
 .env.conf
 .env.gcp
 .env.log
-.env.smtp
 .git
 api_keys.env
 config.inc.php.bak
@@ -440,6 +440,7 @@ wso
 .env.crt
 .env.js
 .env.local.backup
+.env.secrets
 access.log
 master
 portal
@@ -452,7 +453,6 @@ wp-admin
 zld_product_spec.js
 .env.gz
 .env.production.backup
-.env.secrets
 .env_production
 WebServers.xml
 administrator
@@ -483,6 +483,7 @@ welcome
 wp-1ogin_bak
 wp-config.php.dist
 wpconfig_bak
+.env.azure
 .env.pem
 .gitmodules
 .npmrc._default
@@ -512,7 +513,6 @@ storage.yml
 telescope
 trace
 .dev.env
-.env.azure
 .env1
 .js.map
 .npmignore
@@ -584,6 +584,7 @@ build.gradle
 bundle.js
 contact
 credentials.db
+credentials.env
 database.zip
 db.tar.gz
 db.zip
@@ -601,6 +602,7 @@ redirect-to
 setup.php
 site.sql
 solr
+staging.env
 testdomain.com
 url
 vars
@@ -655,7 +657,6 @@ service-account-credentials.json
 setUsbUnload
 settings.yml
 site-profile.json
-staging.env
 wp-atom
 www.cloudflare.com:443
 .env.defaults
@@ -666,6 +667,7 @@ www.cloudflare.com:443
 FileZilla.xml
 Helpdesk.woa
 README.md
+api.env
 aws-exports.js
 aws-ses.json
 backups
@@ -679,7 +681,6 @@ confluenceservice-v2
 connect.cgi
 connection.php
 credentials.csv
-credentials.env
 cstecgi.cgi
 en-GB.xml
 export.sql
@@ -731,7 +732,6 @@ UI_String.js
 WebInterface
 accessTokens.json
 allversions
-api.env
 api.ipify.org:443
 api_key.txt
 app_dev.php
@@ -1218,6 +1218,7 @@ appveyor.yml
 authenticate
 aws-secret.yaml
 aws_credentials.env
+aws_ses.env
 azure-pipelines.yml
 azure.json
 backup.7z
@@ -1669,6 +1670,7 @@ wwwroot.zip
 .env.base-locale
 .env.bedrock
 .env.bkup
+.env.bootstrap
 .env.bz2
 .env.cargo
 .env.cfg
@@ -2085,7 +2087,6 @@ aws-ses.env
 aws-sns.env
 aws.sh
 aws_keys.env
-aws_ses.env
 awstats.conf
 awv
 azure-credentials.json
