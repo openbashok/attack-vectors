@@ -1106,6 +1106,7 @@ packages.config
 palka_m
 pandora_console
 parameters.php
+password.php
 pear.reg
 pear.reg.ber
 persistence.xml
@@ -1979,6 +1980,7 @@ wwwroot.zip
 .wp-env.json
 .zshrc
 0
+1.php
 1.sql
 127.0.0.1:80
 2.js
@@ -2279,6 +2281,7 @@ firefly-iii.env
 firewall.log
 fm1
 footer
+form.html
 format
 front.env
 ftp.ini
@@ -2289,6 +2292,7 @@ gateway.conf
 gel4y
 gemini.yml
 gena.cgi
+geoip
 getImageMP4.php
 getMasterchainInfo
 getSpiritsFromVideo.php
@@ -2457,7 +2461,6 @@ options.py
 pa
 pantheon.upstream.yml
 parameters.yaml
-password.php
 payment.env
 payment_processor.env
 pbxapi
@@ -2645,6 +2648,7 @@ system.cgi
 system:ping
 system_log.cgi
 system_mgr.cgi
+t4
 tasks.json
 telnyx.env
 temp.bak
@@ -2675,6 +2679,7 @@ ui_config.properties
 update.sh
 updater.log
 updater_partner.log
+upl.php
 upload.php
 upload.sh
 usbinteract.cgi

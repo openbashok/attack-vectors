@@ -3245,6 +3245,7 @@ $(pwd)/.env.staging
 .yarn-integrity
 .zshrc
 08-routing/begin/vue-heroes/.env
+1.php
 1.sql
 104.237/.env
 127.0.0.1:80
@@ -5191,6 +5192,7 @@ flask_test_uploads/.env
 fm/.env
 font-icons/.env
 fonts/.env
+form.html
 form/.env
 forms/doLogin
 forumrunner/include/album.php
@@ -5233,6 +5235,7 @@ gdm/blog/www/.env
 gdpr/.env
 gemini.yml
 gena.cgi
+geoip/
 geoserver/ows
 geoserver/rest/about/version.json
 geoserver/wfs
@@ -6026,6 +6029,7 @@ pantheon.upstream.yml
 parameters.yml.dist
 parity/.env
 passtastic/.env
+password.php
 patchwork/.env
 path/.env
 patronus.sfiec.org.br/.env
@@ -6795,7 +6799,9 @@ system/.env.save
 system/logs/error.log
 system/sendgrid.env
 system/storage/logs/error.log
+systembc/password.php
 systems/.env
+t4
 target/.env
 taxi/.env
 tbg/.env
@@ -7068,6 +7074,7 @@ unreal/.env
 unsplash-downloader/.env
 update.sh
 upfiles/.env
+upl.php
 upload.sh
 upload/.env~
 uploaded/.env
@@ -8085,7 +8092,6 @@ zmusic-frontend/.env
 0sdwrtn8i68ou4
 0tj46uxffzh6kq
 0zuxnen500zegx
-1.php
 127.0.0.1:80/.env
 12a03pvuphhfme
 132/.env
@@ -9175,7 +9181,6 @@ flutter/.env.ios
 fop2/
 fopnycmnxkj7qk
 forex/.env
-form.html
 form/
 forms/
 fortisandbox/
@@ -9202,7 +9207,6 @@ gb6mlorz6ohbq2
 gcp-service-account.json
 gcp/secrets.env
 gemini/.env
-geoip/
 ghost/
 ghost/api/admin/
 ghost/signin
@@ -9693,7 +9697,6 @@ parse
 partner/.env
 partner/config/config.js
 partners/.env
-password.php
 payment/vault/settings.env
 payments/%2eenv
 perplexity/.env
@@ -10091,9 +10094,7 @@ system/config.php
 system/config/.env
 system/gwinfo
 system/info.php
-systembc/password.php
 t.env
-t4
 tWY8
 task/.env
 task_api/.env
@@ -10158,7 +10159,6 @@ uh30sys4caicyz
 unreal/.env.blueprint
 unw6rjlir39n7o
 update/picture.cgi
-upl.php
 upload/
 upload/%252eenv
 upload/.env.1

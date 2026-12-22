@@ -3245,6 +3245,7 @@ $(pwd)/.env.staging
 .yarn-integrity
 .zshrc
 08-routing/begin/vue-heroes/.env
+1.php
 1.sql
 104.237/.env
 127.0.0.1:80
@@ -4996,4 +4997,3 @@ django.env
 django/.env.prod
 django/config/.env
 django_app/.env
-django_app/.env.prod

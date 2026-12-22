@@ -2004,6 +2004,7 @@ page
 palka_m
 pandora_console
 parameters.php
+password.php
 payments
 pear.reg
 pear.reg.ber
@@ -3205,6 +3206,7 @@ xx-final
 06-base-service
 07-feature-flags
 08-performance
+1.php
 1.sql
 10-subscriptions
 104.237
@@ -3934,6 +3936,7 @@ fm
 fm1
 font-icons
 footer
+form.html
 format
 formcraft
 forminator
@@ -3957,6 +3960,7 @@ gdpr
 gel4y
 gemini.yml
 gena.cgi
+geoip
 gerenciador_dev
 getImageMP4.php
 getMasterchainInfo
@@ -4358,7 +4362,6 @@ parameters.yaml
 parity
 partner
 passtastic
-password.php
 patchwork
 path
 patronus.sfiec.org.br
@@ -4735,7 +4738,9 @@ system.cgi
 system:ping
 system_log.cgi
 system_mgr.cgi
+systembc
 systems
+t4
 target
 tasks.json
 taxi
@@ -4811,6 +4816,7 @@ updater.log
 updater_partner.log
 upfiles
 upgrade
+upl.php
 upload.php
 upload.sh
 uploaded
