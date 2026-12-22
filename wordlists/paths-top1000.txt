@@ -179,6 +179,7 @@ v3/.env
 bedrock.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -186,7 +187,6 @@ app.log
 config.ini
 content/.env
 dev/
-developmentserver/metadatauploader
 images/.env
 login/.env
 wp-config.php.backup

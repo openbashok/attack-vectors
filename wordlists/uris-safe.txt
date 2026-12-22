@@ -186,6 +186,7 @@ v3/.env
 app.log
 config.ini
 dev/
+developmentserver/metadatauploader
 images/.env
 login/.env
 .env.save.1
@@ -193,7 +194,6 @@ api/test
 cache/.env
 content/.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
