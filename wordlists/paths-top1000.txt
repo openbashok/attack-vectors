@@ -173,9 +173,9 @@ docs/.env
 mcp/
 temp/.env
 tmp/.env
+*
 services/.env
 v3/.env
-*
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -269,9 +269,9 @@ config/database.yml
 .env.staging.local
 login.htm
 manage/account/login
+owa/auth/logon.aspx
 admin/index.html
 login.jsp
-owa/auth/logon.aspx
 actuator/env
 cgi-bin/login.cgi
 openapi.json
@@ -294,10 +294,10 @@ config/secrets.yml
 .git/logs/HEAD
 wp-config.php~
 .htaccess
+api.ipinfo.io:443
 ws
 .env.dev.local
 .env.sample
-api.ipinfo.io:443
 config/master.key
 icanhazip.com:443
 HNAP1

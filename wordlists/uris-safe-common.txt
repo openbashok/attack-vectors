@@ -173,9 +173,9 @@ docs/.env
 mcp/
 requirements.txt
 temp/.env
+_
 services/.env
 tmp/.env
-_
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -295,10 +295,10 @@ config/secrets.yml
 .git/index
 .git/logs/HEAD
 .htaccess
+api.ipinfo.io:443
 wp-config.php_
 ws
 .env.dev.local
-api.ipinfo.io:443
 icanhazip.com:443
 .env.sample
 HNAP1
