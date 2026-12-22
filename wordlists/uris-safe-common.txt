@@ -204,6 +204,7 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .json
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 beta/
 claude.env
 frontend/web/debug/default/view
@@ -237,7 +238,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 aaa9
 api/mcp
 geoserver/web/

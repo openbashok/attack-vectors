@@ -203,6 +203,7 @@ stage/.env
 .bedrock/.env
 .claude/.env
 .json
+Bin/ScreenConnect.ClientSetup.msi
 beta/
 claude.env
 frontend/web/debug/default/view
@@ -235,7 +236,6 @@ test/phpinfo/
 tests/
 tmp/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi
 aaa9
 api/mcp
 geoserver/web/

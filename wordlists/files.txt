@@ -119,6 +119,7 @@ beta
 log
 php_errors.log
 staging
+ScreenConnect.ClientSetup.msi
 claude.env
 configuration.xml
 configuration.yaml
@@ -133,7 +134,6 @@ temp
 tests
 tmp
 twilio.env
-ScreenConnect.ClientSetup.msi
 .env.production.local
 aaa9
 .env.stage

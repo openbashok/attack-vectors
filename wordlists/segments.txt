@@ -242,6 +242,8 @@ wp-config.php.backup
 Application
 php_errors.log
 .bedrock
+Bin
+ScreenConnect.ClientSetup.msi
 claude.env
 db
 configuration.xml
@@ -255,8 +257,6 @@ php_error.log
 pos
 readme.md
 twilio.env
-Bin
-ScreenConnect.ClientSetup.msi
 plugins
 .env.production.local
 aaa9
