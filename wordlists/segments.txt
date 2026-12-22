@@ -138,8 +138,8 @@ database.sql
 site
 main
 settings.json
-application.yml
 actuator
+application.yml
 services
 secrets.json
 administrator
@@ -268,9 +268,9 @@ wp-config.php.bak
 .vscode
 mail
 .docker
+health
 login.jsp
 database
-health
 remote
 .env.sample
 Pages

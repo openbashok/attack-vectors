@@ -279,10 +279,10 @@ wp-config.php.save
 .env_sample
 .env.default
 .svn/wc.db
+actuator/health
 config/database.php
 .docker/config.json
 Jenkinsfile
-actuator/health
 configuration.php
 sdk
 .vscode/sftp.json

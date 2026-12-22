@@ -280,9 +280,9 @@ openapi.json
 wp-config.php.save
 .env_sample
 .env.default
+actuator/health
 config/database.php
 .svn/wc.db
-actuator/health
 configuration.php
 sdk
 .docker/config.json
