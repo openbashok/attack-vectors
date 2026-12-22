@@ -504,6 +504,7 @@ auth
 compose/.env
 config.yml
 config/application.yml
+hudson
 laravel/.env.example
 php_info.php
 portal/redlion
@@ -525,7 +526,6 @@ development/.env
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 frontend/.env.local
-hudson
 logon/LogonPoint/index.html
 mailer/.env
 php.php

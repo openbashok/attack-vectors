@@ -501,6 +501,7 @@ api/session/properties
 backups/.env
 compose/.env
 config.php.old
+hudson
 index.php
 laravel/.env.example
 php_info.php
@@ -521,7 +522,6 @@ config/application.yml
 credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-hudson
 logon/LogonPoint/index.html
 sftp.json
 wp-config.old

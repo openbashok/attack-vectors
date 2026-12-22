@@ -345,6 +345,7 @@ adminer.php
 app.json
 application-prod.yml
 deploy.yml
+hudson
 php.php
 php_info.php
 redlion
@@ -357,7 +358,6 @@ abc7
 credentials.py
 errors.log
 favicon.png
-hudson
 leaf
 main.js.map
 redirect
