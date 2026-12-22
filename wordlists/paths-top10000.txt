@@ -237,8 +237,8 @@ tests/
 tmp/
 twilio.env
 api/mcp
-aaa9
 geoserver/web/
+aaa9
 wp-config.php.bak
 .aws/config
 .env.production.local

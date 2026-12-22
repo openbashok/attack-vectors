@@ -23,8 +23,8 @@ login.asp
 default.aspx
 .env.local
 adminformLogout
-phpinfo
 web
+phpinfo
 ssssssssssssssssssssssssssssssssssssssssss
 .env.php
 _profiler
@@ -192,8 +192,8 @@ store
 bak
 download
 workflows
-v3
 geoserver
+v3
 bot
 google-services.json
 open

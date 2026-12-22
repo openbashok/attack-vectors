@@ -76,8 +76,8 @@ aws.yml
 entries
 package.json
 sitemap.xml
-.env.json
 web
+.env.json
 auth.json
 package-lock.json
 yarn.lock
