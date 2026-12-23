@@ -112,9 +112,9 @@ settings.py
 config.js
 application
 ec2-user
+system
 *
 apps
-system
 cms
 %%32%65%%32%65
 portal
@@ -341,10 +341,10 @@ config.py
 kyc
 login.htm
 openapi.json
+solr
 secrets
 .env.staging.local
 production
-solr
 vpn
 cloud
 json
@@ -585,6 +585,7 @@ __vite-browser-external:NxTest
 _layouts
 bala
 colors
+cores
 inc
 login.php
 metadata
@@ -602,7 +603,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 15
 Auth
 auth.html
-cores
 envs
 img
 metrics

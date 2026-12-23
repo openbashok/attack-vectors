@@ -298,17 +298,18 @@ Gemfile.lock
 configprops
 console
 js
+system
 .boto
 .env.yml
 credentials.yml
 credentials.yml.enc
 env.js
 list
-system
 x.js
 .env_1
 __vite-browser-external:NxTest
 bala
+cores
 login.php
 shell20211028
 webui
@@ -318,7 +319,6 @@ wso112233
 .yarnrc
 _profiler
 auth.html
-cores
 nc_gina_ver.txt
 .env.new
 .env_old
