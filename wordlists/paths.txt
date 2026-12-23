@@ -162,10 +162,10 @@ sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+*
 aws.yml
 data/.env
 requirements.txt
-*
 back/.env
 bak/.env
 beta/.env
@@ -207,6 +207,7 @@ stage/.env
 staging/
 test/
 .json
+Bin/ScreenConnect.ClientSetup.msi
 beta/
 k8s/secrets.yaml
 log/
@@ -235,7 +236,6 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi
 aaa9
 api/mcp
 geoserver/web/
@@ -1996,6 +1996,7 @@ Helmetjs/.env
 INSTALL.md
 InstantCV/server/.env
 Kubernetes/.env
+LAPI/V1.0/PTZ/CustomProtocal/Configuration
 Main_Login.asp
 MyAdmin/index.php
 PMA/index.php
@@ -3363,7 +3364,6 @@ Inc/.env
 Info.plist
 Jakefile.js
 Khvorost/blog/.env
-LAPI/V1.0/PTZ/CustomProtocal/Configuration
 LARAVEL/.env
 LICENSE
 Lara/.env

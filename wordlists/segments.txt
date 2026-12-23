@@ -245,6 +245,8 @@ claude.env
 developmentserver
 metadatauploader
 php_errors.log
+Bin
+ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -256,8 +258,6 @@ php_error.log
 pos
 readme.md
 twilio.env
-Bin
-ScreenConnect.ClientSetup.msi
 db
 aaa9
 .env.production.local
@@ -2366,6 +2366,8 @@ Batch
 Be
 CHANGELOG.md
 CVS
+Configuration
+CustomProtocal
 Environment
 FE
 GoogleService-Info.plist
@@ -2373,11 +2375,13 @@ INSTALL.md
 Imagebord
 Integration
 JS
+LAPI
 Library
 Main_Login.asp
 ManageUserRoles
 Modix
 MyAdmin
+PTZ
 Ping
 Pipfile
 Properties
@@ -2390,6 +2394,7 @@ StartingFile
 System
 Tests
 User_info
+V1.0
 [slug]
 _%64%65%62%75%67
 _%70%72%6f%66%69%6c%65%72
@@ -3604,11 +3609,9 @@ Cloudflare-CPanel-7.0.1
 Code
 CodeGolf.Web
 Config
-Configuration
 Core
 Cp
 Crm
-CustomProtocal
 DATA
 DEMO
 DEV
@@ -3640,7 +3643,6 @@ Inc
 Info.plist
 Jakefile.js
 Khvorost
-LAPI
 LARAVEL
 Lara
 Laravel
@@ -3664,7 +3666,6 @@ NuGet.Config
 Nuke.App.Ui
 PHPMailer
 PORTAL
-PTZ
 Platform
 Procfile
 Prod
@@ -3696,7 +3697,6 @@ Trace.axd
 Travis
 Upload
 Uploads
-V1.0
 Vendor
 Videos
 ViewUserInfo.php

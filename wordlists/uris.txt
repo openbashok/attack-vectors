@@ -160,11 +160,11 @@ sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+*
 auth/.env
 bot/.env
 data/.env
 server.key
-*
 aws.yml
 back/.env
 bak/.env
@@ -207,6 +207,7 @@ staging/
 test/
 wp-config.php.backup
 .json
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 beta/
 developmentserver/metadatauploader
 log/
@@ -237,7 +238,6 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 aaa9
 api/mcp
 geoserver/web/
@@ -1988,6 +1988,7 @@ Helmetjs/.env
 INSTALL.md
 InstantCV/server/.env
 Kubernetes/.env
+LAPI/V1.0/PTZ/CustomProtocal/Configuration?TaskID=1
 Main_Login.asp
 MyAdmin/index.php?lang=en
 PMA/index.php?lang=en
@@ -3400,7 +3401,6 @@ Inc/.env
 Info.plist
 Jakefile.js
 Khvorost/blog/.env
-LAPI/V1.0/PTZ/CustomProtocal/Configuration?TaskID=1
 LARAVEL/.env
 LICENSE
 Lara/.env

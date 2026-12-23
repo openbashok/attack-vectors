@@ -121,6 +121,7 @@ claude.env
 log
 metadatauploader
 php_errors.log
+ScreenConnect.ClientSetup.msi
 tmp
 configuration.xml
 configuration.yaml
@@ -134,7 +135,6 @@ readme.md
 temp
 tests
 twilio.env
-ScreenConnect.ClientSetup.msi
 aaa9
 .env.production.local
 version
@@ -1263,6 +1263,7 @@ AndroidManifest.xml
 Auth1.html
 CHANGELOG.md
 CVS
+Configuration
 GoogleService-Info.plist
 INSTALL.md
 JS
@@ -2077,7 +2078,6 @@ Accounts
 CI.yml
 Cargo.lock
 Cargo.toml
-Configuration
 EnableMediaReplace.log
 FETCH_HEAD
 Gemfile
