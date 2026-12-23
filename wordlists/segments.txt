@@ -84,8 +84,8 @@ demo
 beta
 debug
 laravel.log
-log
 config.php
+log
 static
 backup
 .env.test
@@ -315,10 +315,10 @@ root
 modules
 .env.preprod
 api:80
+login.cgi
 sites
 about
 etc
-login.cgi
 .env.config
 .env.jpg
 .git-credentials
@@ -643,6 +643,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 Dockerfile
+ReportServer
 WebInterface
 _catalog
 abc6
@@ -674,7 +675,6 @@ wp-config.php.swp
 .pypirc
 .terraform
 Public
-ReportServer
 abc7
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15744.161_none_9c8db9a4a9f36602
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_9e7d724a3f25ca75

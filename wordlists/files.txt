@@ -342,6 +342,7 @@ wsman
 xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 Dockerfile
+ReportServer
 _catalog
 abc6
 abc8
@@ -357,7 +358,6 @@ wp-config.php.swp
 .env.smtp
 .env_example
 .pypirc
-ReportServer
 abc7
 credentials.py
 errors.log

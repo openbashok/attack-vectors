@@ -499,6 +499,7 @@ xmlrpc.php
 @vite/client
 Dockerfile
 HNAP1/
+ReportServer
 abc6
 abc8
 adminer.php
@@ -517,7 +518,6 @@ wp-config.php.swp
 .pypirc
 .ssh/config
 RDWeb/Pages
-ReportServer
 abc7
 config/settings.py
 credentials.py
@@ -2257,6 +2257,7 @@ librechat.yaml
 linux/.env
 litellm_config.yaml
 log.txt
+login.cgi
 login_up.php
 logs/app.log
 logs/debug.log

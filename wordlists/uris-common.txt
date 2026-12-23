@@ -498,6 +498,7 @@ wsman
 .env_old
 @vite/client
 HNAP1/
+ReportServer
 abc6
 abc8
 backups/.env
@@ -514,7 +515,6 @@ xmlrpc.php
 .github/workflows/deploy.yml
 Dockerfile
 RDWeb/Pages
-ReportServer
 abc7
 adminer.php
 app.js
