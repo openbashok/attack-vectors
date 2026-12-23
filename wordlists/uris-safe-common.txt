@@ -54,8 +54,8 @@ test.php
 backup.sql
 dump.sql
 storage/.env
-application.yml
 env
+application.yml
 html/.env
 storage/logs/laravel.log
 prod/.env
@@ -77,8 +77,8 @@ db.sql
 mcp
 package.json
 site.zip
-.env.json
 sitemap.xml
+.env.json
 app/config/parameters.yml
 v2/.env
 package-lock.json
@@ -101,10 +101,10 @@ shop/.env
 .env.local.php
 portal/.env
 app_dev.php/_profiler/phpinfo
+info
 test/.env
 blog/.env
 home/.env
-info
 main/.env
 new/.env
 settings.json
@@ -115,12 +115,12 @@ local/.env
 secrets.yaml
 google-services.json
 media/.env
+debug/default/view_panel=config
 mysql.sql
 secrets.env
-debug/default/view_panel=config
+test
 server.js
 system/.env
-test
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 demo/.env
 project/.env
@@ -138,6 +138,7 @@ base/.env
 env-config.js
 env.json
 info/
+login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -153,7 +154,6 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
-login
 sendgrid/.env.php
 sse
 test/.env.php
@@ -173,9 +173,9 @@ docs/.env
 mcp/
 requirements.txt
 temp/.env
+_
 services/.env
 tmp/.env
-_
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -188,16 +188,19 @@ config.ini
 dev/
 images/.env
 login/.env
+logs/
 .env.save.1
 api/test
 cache/.env
 content/.env
 developer/.env
 erp/.env
-logs/
+frontend/web/debug/default/view
 logs/.env
 php_errors.log
 stage/.env
+staging/
+test/
 wp-config.php.backup
 .aws/.env
 .bedrock/.env
@@ -206,13 +209,11 @@ wp-config.php.backup
 beta/
 claude.env
 developmentserver/metadatauploader
-frontend/web/debug/default/view
 log/
 log/.env
 node/.env
 sandbox/.env
-staging/
-test/
+tmp/
 user/.env
 .env/.env
 Application/.env
@@ -236,7 +237,6 @@ service/.env
 temp/
 test/phpinfo/
 tests/
-tmp/
 twilio.env
 aaa9
 api/mcp
@@ -328,6 +328,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.docker
 config/app.php
 database/.env
+server-status
 wp-config.php.orig
 www/.git/config
 .netrc
@@ -336,7 +337,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 pub/
-server-status
 .env.secret
 admin/.git/config
 app/.env.local
@@ -368,6 +368,7 @@ hello.world_%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php_-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
 local_settings.py
 manager/html
+phpmyadmin/
 test.hello_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
@@ -394,7 +395,6 @@ lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
 panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-phpmyadmin/
 phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
 public/index.php_s=/index/_think_app/invokefunction_function=call_user_func_array_vars_0_=md5_vars_1___=Hello
@@ -446,6 +446,7 @@ backend/.env.local
 global-protect/login.esp
 .env_1
 actuator/configprops
+admin/
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -464,7 +465,6 @@ vendor/.env
 .env.yaml
 .remote-sync.json
 .yarnrc
-admin/
 app/config/.env
 auth.html
 current/.env
@@ -488,6 +488,7 @@ ecosystem.config.js
 logon/LogonPoint/tmindex.html
 portal/redlion
 raw
+register
 socket.io/_EIO=4_transport=websocket
 sonicui/7/sslvpn-portal/
 vpn/index.html
@@ -506,12 +507,12 @@ hudson
 index.php
 laravel/.env.example
 php_info.php
-register
 src/.env.local
 v2/_catalog
 xmlrpc.php
 .env.new
 .github/workflows/deploy.yml
+Dockerfile
 RDWeb/Pages
 ReportServer
 abc7
@@ -533,7 +534,6 @@ wp-config.php.swp
 .env.www
 .pypirc
 .ssh/config
-Dockerfile
 app.json
 auth.json
 autodiscover/autodiscover.xml
@@ -545,6 +545,7 @@ ews/exchange.asmx
 frontend/.env.local
 health/liveliness
 i.php
+id_rsa
 mailer/.env
 manager/text/list
 php.php
@@ -564,7 +565,6 @@ cgi-bin/.env
 config/environment.rb
 django/settings.py
 health
-id_rsa
 production/.env
 remote/login_lang=en
 showLogin.cc
@@ -611,6 +611,7 @@ db.sql.gz
 dist/.env
 ext-js/app/common/zld_product_spec.js
 firebase-adminsdk.json
+graphql
 local.py
 mail/.env
 nginx/.env
@@ -635,7 +636,6 @@ database.php
 deployment.yaml
 env/.env
 gcp-credentials.json
-graphql
 portal/
 releases/.env
 .env.gz
@@ -649,6 +649,7 @@ releases/.env
 admin/login
 airflow.cfg
 ansible.cfg
+api
 backend/.git/config
 cgi-bin/welcome
 cgi-mod/index.cgi
@@ -664,7 +665,6 @@ webui
 127.0.0.1:801
 adminer.sql
 ads.txt
-api
 app-ads.txt
 application.properties.bak
 appsettings.Development.json
@@ -682,6 +682,7 @@ dana-cached/hc/HostCheckerInstaller.osx
 db.php
 index.do
 kubeconfig
+metrics
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -704,6 +705,7 @@ Web/Auth
 WebInterface/login.html
 admin/info.php
 admin_login.html
+administrator/
 api/.env.staging
 api/config.php
 api/metrics/run
@@ -745,7 +747,6 @@ laravel/core/.env
 lib/.env
 login.action
 logon/LogonPoint/custom.html
-metrics
 mftp
 mifs/login.jsp
 mifs/user/login.jsp
@@ -772,6 +773,7 @@ webconsole
 webui/
 wiki
 wp-admin/
+wp-json/wp/v2/users
 www.cloudflare.com:443
 zabbix/favicon.ico
 .c9/metadata/environment/.env
@@ -780,7 +782,6 @@ _redirect=http://testdomain.com
 _url=http://testdomain.com
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
-administrator/
 app/etc/local.xml
 application.yaml
 auth_url=http://testdomain.com
@@ -788,10 +789,12 @@ backup.bak
 backup.sql.gz
 backup.tgz
 build.gradle
+contact
 core/app/.env
 database.zip
 db.tar.gz
 db.zip
+debug
 debug/vars
 favicon.png
 forgot-password
@@ -831,7 +834,6 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
-wp-json/wp/v2/users
 wp-load.php
 wp-settings.php
 www.tar.gz
@@ -865,12 +867,10 @@ clients
 config.xml
 config/databases.yml
 config/db.php
-contact
 cronlab/.env
 dashboard/
 database.php.bak
 dbconfig.php
-debug
 ecommerce/.env
 en/.env
 engine/.env
@@ -973,6 +973,7 @@ shell_cd+/tmp_rm_DEFANGED+__wget+127.0.0.1/jaws_sh+/tmp/jaws
 two-factor-challenge
 user/.env.staging
 var/www/.aws/credentials
+vendor/
 vendor/composer/installed.json
 vendor/laravel/.env
 vpnsvc/connect.cgi
@@ -1003,6 +1004,7 @@ IPCamDesc.xml
 OA_HTML/AppsLocalLogin.jsp
 Telerik.Web.UI.WebResource.axd_type=rau
 WebApp/js/UI_String.js
+_debugbar/open
 _ignition/health-check
 access.log
 admin/.env.local
@@ -1193,7 +1195,6 @@ user
 userportal/webpages/myaccount/login.jsp
 v1/completions
 v1/embeddings
-vendor/
 versa/login
 versions
 web.config.bak
@@ -1231,7 +1232,6 @@ README.md
 Remote
 Thumbs.db
 __ENV.js
-_debugbar/open
 _netrc
 _profiler/phpinfo.php
 amplify/team-provider-info.json
@@ -1253,8 +1253,13 @@ app/phpinfo.php
 application-dev.yml
 apps/api/.env
 auth/config.json
+aws/bucket
+aws/buckets
 aws/config.json
 aws/credentials.json
+aws/metadata
+aws/s3/credentials
+aws_s3_bucket
 backend/phpinfo.php
 backup/
 backups/
@@ -1283,6 +1288,7 @@ dashboard/phpinfo.php
 db.sqlite3
 db_backup.sql
 debug.php
+debug/default/view
 diag.html_images/
 dist/config.json
 doc/.env
@@ -1308,6 +1314,8 @@ lambda/.env
 management/env
 middleware/.env
 next/.env
+node_modules/
+old/aws_config
 owa/auth/errorFE.aspx_httpCode=500
 p.php
 packages/.env
@@ -1325,6 +1333,7 @@ rails/info/properties
 react/config.json
 repo/.env
 s3/config.json
+s3/credentials
 sam-template.yaml
 secret/.env
 secret/config.json
@@ -1400,6 +1409,7 @@ www/.env.staging
 www/.env.swp
 www/.env.test
 www/.env.uat
+%c0
 .AWS_/credentials
 .amplifyrc
 .backup/.env
@@ -1548,6 +1558,7 @@ api/config/.env
 api/core/.env
 api/dev/.env
 api/docs
+api/login
 api/shared/.env
 api/shared/config.env
 api/test/.env
@@ -1582,12 +1593,7 @@ assets/favicon.png
 assets/index.js.map
 astro/.env
 aws.yaml
-aws/bucket
-aws/buckets
 aws/config/s3.json
-aws/metadata
-aws/s3/credentials
-aws_s3_bucket
 aws_s3_config.json
 azure/.env
 back-end/app/.env
@@ -1649,7 +1655,6 @@ customers/.env
 database.json
 database.sql.gz
 dbadmin/.env
-debug/default/view
 debug/phpinfo.php
 demo/.env.local
 demo/.env.production
@@ -1663,6 +1668,7 @@ django_project_path/.env
 dns-query
 docker-node-mongo-redis/.env
 docker/.env.local
+docs
 druid/indexer/v1/sampler
 elmah.axd
 email/.env
@@ -1696,6 +1702,7 @@ go.sum
 graphql/.env
 grems-frontend/.env
 hasura/.env
+healthz
 helm/.env
 hibernate.cfg.xml
 higlass-website/.env
@@ -1741,19 +1748,19 @@ market/.env.staging
 misc/.env
 models/.env
 modules/.env
+mysql/
 mysql/.env
 netlify.toml
 newsite/.env
 nginx-server/.env
 nginx.conf
 node/.env_example
-node_modules/
 node_modules/.package-lock.json
 nuxt.config.ts
+old/
 old/.env.local
 old/.env.production
 old/.env.staging
-old/aws_config
 one.one.one.one:443
 onvif/device_service
 openai.json
@@ -1791,6 +1798,12 @@ readme.txt
 redis.conf
 release/.env
 repos/.env
+rest/logout
+rest/oauth1-credential/auth
+rest/oauth2-credential/auth
+rest/settings
+rest/users
+rest/workflows
 robots/.env
 root/.boto
 routes/.env
@@ -1800,7 +1813,6 @@ s3.key
 s3.secret
 s3.yml
 s3/.aws/config
-s3/credentials
 sample.env
 samples/docker/deploymentscripts/.env
 scripts/fvt/.env
@@ -1896,7 +1908,6 @@ ztp/cgi-bin/handler
 %3Cscript%3Ealert%281%29%3C/script%3E.html
 %E2%80%9D%20%EF%BC%8C%EF%BC%91%EF%BC%89%E2%80%A8Shared%20Sub%20New%EF%BC%88%EF%BC%89%E2%80%A8HttpContext.Current.Response.Write%EF%BC%88%EF%BC%82PWN%EF%BC%82%EF%BC%8B%EF%BC%82ED-%EF%BC%82%EF%BC%8BCreateObject%EF%BC%88%EF%BC%82WScript.Shell%EF%BC%82%EF%BC%89.Exec%EF%BC%88%EF%BC%82whoami%EF%BC%82%EF%BC%89.StdOut.ReadAll%EF%BC%89%E2%80%A8End%20Sub%E2%80%A8%27/.../Default.aspx
 %E2%80%9D%20%EF%BC%8C%EF%BC%91%EF%BC%89%E2%80%A8Shared%20Sub%20New%EF%BC%88%EF%BC%89%E2%80%A8HttpContext.Current.Response.Write%EF%BC%88%EF%BC%82PWN%EF%BC%82%EF%BC%8B%EF%BC%82ED-%EF%BC%82%EF%BC%8BCreateObject%EF%BC%88%EF%BC%82WScript.Shell%EF%BC%82%EF%BC%89.Exec%EF%BC%88%EF%BC%82whoami%EF%BC%82%EF%BC%89.StdOut.ReadAll%EF%BC%89%E2%80%A8End%20Sub%E2%80%A8%27/Default.aspx
-%c0
 %u002f/.env
 ../../../../etc/passwd
 .amazonq/mcp.json
@@ -1990,6 +2001,7 @@ _rest_route=/batch%2Fv1
 _rest_route=/batch/v1
 _script_alert_1__/script_.html
 _src=connect
+about
 account/.env
 admin.jhtml
 admin/db/index.php_lang=en
@@ -2016,9 +2028,11 @@ amplifyconfiguration.json
 ansible/vault.yml
 api/.env.live
 api/actuator/env
+api/auth
+api/credentials
+api/docs/
 api/graphql
 api/hyper.Index/config
-api/login
 api/route
 api/sonicos/is-sslvpn-enabled
 api/swagger-ui.html
@@ -2153,7 +2167,6 @@ docker/db/.env
 docker/examples/compose/.env
 docker/webdav/.env
 docker_compose.yml
-docs
 docs/setup.md
 documentation/.env
 dotfiles/.env
@@ -2188,7 +2201,6 @@ global.asa
 google-ai.json
 google/service-account.json
 havoc/
-healthz
 help/.env
 home.asp
 home.php
@@ -2252,7 +2264,6 @@ my/.env
 myadmin/
 myadmin/index.php_lang=en
 mysql-admin/index.php_lang=en
-mysql/
 mysql/admin/index.php_lang=en
 mysql/db/index.php_lang=en
 mysql/dbadmin/index.php_lang=en
@@ -2272,7 +2283,6 @@ nmaplowercheck1792956465
 notification/.env
 notifications/.env
 oauth/.env
-old/
 old/phpinfo.php
 op/1_md/1/1/1/1/9
 openai.config
@@ -2356,12 +2366,9 @@ public/config.js
 public/js/
 reports/.env
 resources/docker/rabbitmq/.env
-rest/logout
-rest/oauth1-credential/auth
-rest/oauth2-credential/auth
-rest/settings
-rest/users
-rest/workflows
+rest/credentials-for-node
+rest/executions
+rest/login
 rpc/soap/jirasoapservice-v2_wsdl
 s-with-me-front/.env
 s3.cfg
@@ -2370,6 +2377,7 @@ scripts/
 search/.env
 secrets.toml
 secure/.env
+server-info
 server.crt
 serverless.env.yml
 serviceAccountCredentials.json
@@ -2418,6 +2426,7 @@ storage/app/.env
 stripe-credentials.json
 stylesheets/.env
 swagger
+swagger/
 system.php
 temp.php
 terraform.tfvars.json
@@ -2429,6 +2438,7 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 urlmem-app/.env
+user/login
 utils/.env
 v1/graphql
 var/task/.env
