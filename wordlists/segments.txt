@@ -63,8 +63,8 @@ secrets.yaml
 bin
 assets
 .env.prod
-.%2e
 cgi-bin
+.%2e
 .env.save
 server
 twilio
@@ -334,9 +334,9 @@ sql
 conf
 manager
 .env.docker
+Dr0v
 tools
 users
-Dr0v
 config.py
 kyc
 login.htm
@@ -388,6 +388,7 @@ id_ed25519
 master
 .EnV
 aab9
+api.ipinfo.io:443
 current
 mysql
 refs
@@ -396,8 +397,8 @@ workspace
 %2egit
 .env.ci
 .local
-api.ipinfo.io:443
 drupal
+icanhazip.com:443
 proc
 register
 resources
@@ -405,7 +406,6 @@ wp-config.php~
 .conda
 .htaccess
 config.inc.php
-icanhazip.com:443
 pub
 .env.2
 .idea
@@ -506,6 +506,7 @@ ___proxy_subdomain_whm
 __tests__
 all
 api-docs
+authLogin.cgi
 common
 formLogin
 javascript
@@ -515,7 +516,6 @@ main.js
 .env-example
 .env.aws
 .env.db
-authLogin.cgi
 db.php
 docker-compose
 home.tcl

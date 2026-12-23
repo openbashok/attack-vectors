@@ -199,13 +199,13 @@ json
 ws
 .EnV
 aab9
+api.ipinfo.io:443
 swagger.json
 .env.ci
-api.ipinfo.io:443
+icanhazip.com:443
 wp-config.php~
 .htaccess
 config.inc.php
-icanhazip.com:443
 .env.2
 .travis.yml
 aws.json
@@ -260,6 +260,7 @@ weblogin.cgi
 .env-sample
 .env.sandbox
 api-docs
+authLogin.cgi
 downloads
 formLogin
 login.esp
@@ -268,7 +269,6 @@ rdweb
 .env.aws
 .env.db
 Login
-authLogin.cgi
 db.php
 home.tcl
 main.js

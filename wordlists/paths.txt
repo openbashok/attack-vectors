@@ -263,9 +263,9 @@ favicon.ico/
 api/
 .ssh/id_rsa
 .env~
+Dr0v
 manage/account/login
 .env.template
-Dr0v
 admin/index.html
 login.htm
 config/database.yml
@@ -290,15 +290,15 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 RDWeb
 .env.swp
 aab9
+api.ipinfo.io:443
 config/secrets.yml
 .git/index
 .git/logs/HEAD
-api.ipinfo.io:443
+icanhazip.com:443
 wp-config.php~
 ws
 .htaccess
 HNAP1
-icanhazip.com:443
 .env.dev.local
 .env.sample
 config/master.key
@@ -380,6 +380,7 @@ app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+cgi-bin/authLogin.cgi
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.yaml
 configuration/.env
@@ -407,7 +408,6 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
 boaform/admin/formLogin
-cgi-bin/authLogin.cgi
 cgi-bin/home.tcl
 composer.json
 public/.git/config
