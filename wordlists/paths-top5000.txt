@@ -49,8 +49,8 @@ database.sql
 site/.env
 appsettings.json
 test.php
-.well-known/security.txt
 credentials.json
+.well-known/security.txt
 .env.testing
 backup.sql
 dump.sql
@@ -75,12 +75,12 @@ web.config
 .svn/entries
 api/.git/config
 db.sql
-mcp
 package.json
 site.zip
-sitemap.xml
+mcp
 .env.json
 app/config/parameters.yml
+sitemap.xml
 v1/.env
 v2/.env
 package-lock.json
@@ -117,11 +117,11 @@ local/.env
 google-services.json
 laravel.log
 media/.env
-login
 mysql.sql
 secrets.env
 server.js
 test
+login
 system/.env
 app_dev.php/_profiler/open
 demo/.env
@@ -157,7 +157,6 @@ configuration.json
 library/.env
 sendgrid/.env.php
 server.key
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -165,17 +164,18 @@ aws.env
 aws.yml
 data/.env
 requirements.txt
+sse
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 temp/.env
 tmp/.env
-*
+mcp/
 services/.env
 v3/.env
+*
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -194,7 +194,6 @@ wp-config.php.backup
 api/test
 cache/.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 frontend/web/debug/default/view
 logs/.env
@@ -208,6 +207,7 @@ test/
 .json
 beta/
 claude.env
+developmentserver/metadatauploader
 k8s/secrets.yaml
 log/
 log/.env
@@ -217,7 +217,6 @@ tmp/
 user/.env
 .env/.env
 Application/.env
-Bin/ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -236,6 +235,7 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
+Bin/ScreenConnect.ClientSetup.msi
 aaa9
 api/mcp
 geoserver/web/
@@ -900,6 +900,7 @@ root/.aws/config
 script/.env
 scripts/.env
 var/www/html/.env
+vpnsvc/connect.cgi
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
 wp-json
@@ -980,7 +981,6 @@ var/www/.aws/credentials
 vendor/
 vendor/composer/installed.json
 vendor/laravel/.env
-vpnsvc/connect.cgi
 web/config.php
 wp-json/
 wp/.env

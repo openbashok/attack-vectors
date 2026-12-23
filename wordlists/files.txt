@@ -19,8 +19,8 @@ login
 .env.example
 robots.txt
 mcp
-credentials
 secrets.yaml
+credentials
 test
 .env.prod
 .env.save
@@ -50,8 +50,8 @@ docker-compose.yml
 database.yml
 wp-config.php
 .gitlab-ci.yml
-*
 secrets.yml
+*
 credentials.json
 database.sql
 settings.json
@@ -77,8 +77,8 @@ entries
 web.config
 aws.yml
 package.json
-sitemap.xml
 .env.json
+sitemap.xml
 web
 package-lock.json
 yarn.lock
@@ -93,7 +93,6 @@ requirements.txt
 env-config.js
 .config.yaml
 app.log
-login.html
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -103,6 +102,7 @@ login.html
 .env.sample.php
 config.dev.php
 configuration.json
+login.html
 server.key
 sse
 bedrock.env
@@ -118,11 +118,10 @@ wp-config.php.backup
 .env.save.1
 beta
 log
-metadatauploader
 php_errors.log
 claude.env
+metadatauploader
 tmp
-ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -135,6 +134,7 @@ readme.md
 temp
 tests
 twilio.env
+ScreenConnect.ClientSetup.msi
 aaa9
 .env.production.local
 version
@@ -647,6 +647,7 @@ cacti.log
 chunks
 claude.json
 completions
+connect.cgi
 database.php.bak
 dbconfig.php
 dns-query
@@ -699,7 +700,6 @@ challenge
 compose.yaml
 config.bak
 confluenceservice-v2
-connect.cgi
 connection.php
 credentials.csv
 cstecgi.cgi

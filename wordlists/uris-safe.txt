@@ -77,8 +77,8 @@ db.sql
 mcp
 package.json
 site.zip
-sitemap.xml
 .env.json
+sitemap.xml
 app/config/parameters.yml
 v2/.env
 package-lock.json
@@ -138,7 +138,6 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -154,8 +153,8 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+login
 sendgrid/.env.php
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
@@ -164,18 +163,19 @@ aws.env
 bot/.env
 data/.env
 server.key
+sse
 aws.yml
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 requirements.txt
 temp/.env
-_
+mcp/
 services/.env
 tmp/.env
+_
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -208,7 +208,6 @@ wp-config.php.backup
 .json
 beta/
 claude.env
-developmentserver/metadatauploader
 log/
 log/.env
 node/.env
@@ -217,12 +216,12 @@ tmp/
 user/.env
 .env/.env
 Application/.env
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 configuration.xml
 configuration.yaml
 credentials.ini
 database.config
 demo/
+developmentserver/metadatauploader
 env.example
 facturacion/.env
 index.php_file=../../../../../../../../root/.aws/credentials
@@ -238,6 +237,7 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 aaa9
 api/mcp
 geoserver/web/
@@ -905,6 +905,7 @@ root/.aws/config
 script/.env
 swagger/v1/swagger.json
 var/www/html/.env
+vpnsvc/connect.cgi
 website/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
@@ -976,7 +977,6 @@ var/www/.aws/credentials
 vendor/
 vendor/composer/installed.json
 vendor/laravel/.env
-vpnsvc/connect.cgi
 web/config.php
 wp-json/
 wp/.env
@@ -12825,6 +12825,7 @@ trpc/_
 trufusionPortal/getCobrandingData_cobrandingImageName=../../../../../../Windows/System32/drivers/etc/hosts
 trufusionPortal/getProjectList_userId=1
 ts/prime/%2eenv
+twvmlmjiokec0f
 tx28om478qijox
 tz%2ephp
 u%2ephp
