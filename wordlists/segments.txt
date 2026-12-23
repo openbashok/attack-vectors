@@ -357,6 +357,7 @@ wp-json
 Citrix
 ClientWebServic
 StoreWeb
+autodiscover
 citrix
 config.yml
 microsoft-server-activesync
@@ -365,7 +366,6 @@ storeweb
 wsuscontent
 Login
 LogonPoint
-autodiscover
 chunks
 configuration.php
 dist
@@ -396,6 +396,7 @@ workspace
 %2egit
 .env.ci
 .local
+api.ipinfo.io:443
 drupal
 proc
 register
@@ -403,8 +404,8 @@ resources
 wp-config.php~
 .conda
 .htaccess
-api.ipinfo.io:443
 config.inc.php
+icanhazip.com:443
 pub
 .env.2
 .idea
@@ -414,7 +415,6 @@ aws.json
 bdd
 containers
 evox
-icanhazip.com:443
 master.key
 wp-login.php
 .env.qa
@@ -680,11 +680,14 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15744.161_none_9c8db9a4a9f3660
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_9e7d724a3f25ca75
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_d9ea727b938d4397
 anthropic
+autodiscover.xml
 cgi-mod
 composer
 credentials.py
 end
 errors.log
+ews
+exchange.asmx
 favicon.png
 index.jsp
 leaf
@@ -706,15 +709,12 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_d12d0a73a17fad
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_d589038f9a88fb49
 amp_conf
 amplify
-autodiscover.xml
 azure
 ci
 database.sqlite
 db.sql.gz
 deployment.yaml
 en
-ews
-exchange.asmx
 hetong.js
 i.php
 liveliness
