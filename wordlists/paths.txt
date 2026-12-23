@@ -435,6 +435,7 @@ Gemfile.lock
 assets../.git/config
 backup/.git/config
 media../.git/config
+owa/auth/x.js
 shared/.env
 .env.yml
 .vscode/settings.json
@@ -443,7 +444,6 @@ backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
-owa/auth/x.js
 vendor/.env
 admin/
 cms/.git/config
@@ -683,6 +683,7 @@ db.php
 docker/app/.env
 dump.sql.gz
 index.do
+index.htm
 kubeconfig
 kyc/.env
 laravel/core/.env
@@ -739,7 +740,6 @@ files/.env
 fpui/jsp/login.jsp
 iam/login
 inc/config.php
-index.htm
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 login.action

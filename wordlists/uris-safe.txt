@@ -76,8 +76,8 @@ crm/.env
 db.sql
 mcp
 site.zip
-package.json
 sitemap.xml
+package.json
 .env.json
 app/config/parameters.yml
 v2/.env
@@ -438,13 +438,13 @@ assets../.git/config
 backup/.git/config
 docker-compose.override.yml
 media../.git/config
+owa/auth/x.js
 shared/.env
 .env.yml
 .ssh/authorized_keys
 .vscode/settings.json
 backend/.env.local
 global-protect/login.esp
-owa/auth/x.js
 .env_1
 actuator/configprops
 admin/
@@ -681,6 +681,7 @@ console
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 index.do
+index.htm
 kubeconfig
 metrics
 sslvpn/Login/Login
@@ -739,7 +740,6 @@ fpui/jsp/login.jsp
 human.aspx
 iam/login
 inc/config.php
-index.htm
 jira/secure/Dashboard.jspa
 jsp/index.jsp
 kyc/.env

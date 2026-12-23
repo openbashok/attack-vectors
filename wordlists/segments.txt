@@ -34,8 +34,8 @@ login
 SDK
 webLanguage
 .aws
-logs
 config.json
+logs
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C7a970db6%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'7a970db6
 .env.bak
 public
@@ -103,9 +103,9 @@ info.php
 .well-known
 data
 tests
+owa
 prod
 .env.backup
-owa
 lib
 sendgrid.env
 settings.py
@@ -179,9 +179,9 @@ aws.yml
 cache
 service
 package.json
+sitemap.xml
 back
 download
-sitemap.xml
 .claude
 .env.json
 .github
@@ -562,6 +562,7 @@ list
 media..
 nginx
 webclient
+x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
 .boto
 .env.yml
@@ -576,7 +577,6 @@ node_modules
 openai
 product
 sonicos
-x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_ef6ed2fb18694515
 .env_1
@@ -981,6 +981,7 @@ firebase
 iam
 id_rsa.pub
 index.do
+index.htm
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 openai.json
 picture
@@ -1046,7 +1047,6 @@ front-end
 ftp-sync.json
 gradle.properties
 horizon
-index.htm
 index.js.map
 integration
 jira

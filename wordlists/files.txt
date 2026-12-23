@@ -299,13 +299,13 @@ configprops
 console
 js
 system
+x.js
 .boto
 .env.yml
 credentials.yml
 credentials.yml.enc
 env.js
 list
-x.js
 .env_1
 __vite-browser-external:NxTest
 bala
@@ -514,6 +514,7 @@ docs
 dump.sql.gz
 id_rsa.pub
 index.do
+index.htm
 metrics
 next
 openai.json
@@ -559,7 +560,6 @@ favicon-32x32.png
 fgt_lang
 ftp-sync.json
 gradle.properties
-index.htm
 index.js.map
 leafmailer2.8
 local.settings.json
