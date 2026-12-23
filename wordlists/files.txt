@@ -5,8 +5,8 @@ eval-stdin.php
 ..
 index.php
 login.asp
-.env.local
 %2eenv
+.env.local
 phpinfo
 .env.php
 .env.production
@@ -50,6 +50,7 @@ docker-compose.yml
 database.yml
 wp-config.php
 .gitlab-ci.yml
+*
 secrets.yml
 credentials.json
 database.sql
@@ -81,7 +82,6 @@ sitemap.xml
 web
 package-lock.json
 yarn.lock
-*
 auth.json
 open
 google-services.json
@@ -151,8 +151,8 @@ logon.html
 .env.uat
 health
 id_rsa
-.npmrc
 api
+.npmrc
 .env.swp
 sh
 update
@@ -169,12 +169,12 @@ login.cgi
 .env.dev.local
 .htpasswd
 .env.template
-.env.docker
 about
+.env.docker
 Dr0v
 config.py
-login.htm
 openapi.json
+login.htm
 .env.staging.local
 logon.aspx
 client
@@ -182,9 +182,9 @@ RDWeb
 backup.zip
 welcome.cgi
 .env_sample
+auth
 config.yml
 settings.php
-auth
 configuration.php
 wp-config.php.save
 wc.db
@@ -217,8 +217,8 @@ files
 .s3cfg
 app.js
 server-status
-.env.tmp
 phpmyadmin
+.env.tmp
 terraform.tfstate.backup
 %252eenv
 backup.tar.gz
@@ -231,10 +231,10 @@ wp-config.php.orig
 .netrc
 app.php
 config.yaml
+microsoft.exchange.ediscovery.exporttool.application
 .%65%6e%76
 cloud
 diag_Form
-microsoft.exchange.ediscovery.exporttool.application
 pub
 .eNv
 Pages
@@ -246,6 +246,7 @@ wp-config.bak
 autodiscover.json
 local_settings.py
 moon
+register
 routes.ini
 status
 www.zip
@@ -255,6 +256,7 @@ dqgqoeCXckuwPtxov
 hello.world
 html
 test.hello
+weblogin.cgi
 .env-sample
 .env.sandbox
 api-docs
@@ -262,21 +264,19 @@ downloads
 formLogin
 login.esp
 rdweb
-register
-weblogin.cgi
 .env-example
 .env.aws
 .env.db
 Login
 authLogin.cgi
 db.php
+home.tcl
 main.js
 redirect.php
 shell
 .env.docker.dev
 .ftpconfig
 application.ini
-home.tcl
 id_dsa
 main
 secrets.py
@@ -284,7 +284,9 @@ secrets.py
 composer.lock
 docker-compose.override.yml
 env.php
+graphql
 index.js
+phpinfo%2ephp
 properties
 service-account.json
 settings
@@ -295,7 +297,6 @@ settings
 Gemfile.lock
 configprops
 console
-graphql
 js
 .boto
 .env.yml
@@ -308,7 +309,6 @@ system
 __vite-browser-external:NxTest
 bala
 login.php
-phpinfo%2ephp
 shell20211028
 webui
 wso112233
@@ -348,6 +348,7 @@ abc8
 adminer.php
 app.json
 application-prod.yml
+constants%2ejs
 deploy.yml
 hudson
 php.php
@@ -392,6 +393,7 @@ application_default_credentials.json
 appsettings.Production.json
 check.js
 ci.yml
+config%2ejs
 database.db
 debug
 env.txt
@@ -450,6 +452,8 @@ zld_product_spec.js
 .env.local.backup
 access.log
 administrator
+common%2ejs
+config%2ejson
 config%2ephp
 portal
 prelogin.esp
@@ -503,9 +507,10 @@ app-ads.txt
 appsettings.production.json
 auth1.html
 bitbucket-pipelines.yml
-config%2ejson
 configuration.php.bak
+contact
 dashboard
+docs
 dump.sql.gz
 id_rsa.pub
 index.do
@@ -543,12 +548,12 @@ config.xml
 configurations
 configurations.do
 connect.php
+constant%2ejs
 custom.html
 data.sql
 database.json
 database.sqlite3
 databases.yml
-docs
 favicon
 favicon-32x32.png
 fgt_lang
@@ -595,7 +600,6 @@ backup.bak
 backup.tgz
 build.gradle
 bundle.js
-contact
 credentials.db
 credentials.env
 database.zip
@@ -610,6 +614,7 @@ out.php
 pods
 private.key
 r
+readme.txt
 redirect-to
 setup.php
 site.sql
@@ -645,6 +650,7 @@ completions
 database.php.bak
 dbconfig.php
 dns-query
+env%2ejs
 env.prod.js
 env.production.js
 graphiql
@@ -661,7 +667,6 @@ paypal.env
 pi.php
 pom.xml
 readme.html
-readme.txt
 reset
 s3.json
 sendmail.log
@@ -754,10 +759,12 @@ NewWindow_2_all.js
 PTZOptics_powerby.png
 Telerik.Web.UI.WebResource.axd
 UI_String.js
+_next
 accessTokens.json
 allversions
 api.ipify.org:443
 api_key.txt
+app%2ejs
 app_dev.php
 application-dev.yml
 aws.env.json
@@ -885,7 +892,6 @@ Thumbs.db
 __ENV.js
 __debug__
 _netrc
-_next
 admin.cgi
 adminer
 apiconfig.json
@@ -903,7 +909,6 @@ aws_s3_bucket
 backup.env
 bedrock.config
 conf.json
-config%2ejs
 config.ts
 connectionstrings.config
 credentials.bak
@@ -929,6 +934,7 @@ gcloud-credentials.json
 gemini.env
 gitlab-ci.yml
 home.action
+index%2ejs
 jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 launchSettings.json
@@ -954,6 +960,7 @@ server.php
 service_account.json
 settings.js
 statement
+stripe%2ejson
 swagger-ui
 team-provider-info.json
 template.yaml
@@ -1046,6 +1053,7 @@ application-production.properties
 application-production.yml
 application-staging.properties
 application-staging.yml
+apply
 appsettings.Staging.json
 assets
 auto_login
@@ -1140,6 +1148,7 @@ old
 one.one.one.one:443
 package%2ejson
 packages.config
+pages
 palka_m
 pandora_console
 parameters.php
@@ -1167,11 +1176,14 @@ scripts
 secret.yaml
 secrets%2ejson
 sendgrid_config
+server%2ejs
 server-info
 serverless%2eyaml
 serverless%2eyml
 service-worker.js
+session
 settings%2ephp
+settings%2epy
 settings.ini
 sms.py
 smtp.json
@@ -1256,6 +1268,8 @@ JS
 Main_Login.asp
 Ping
 Pipfile
+[slug]
+__nextjs_action
 _dev
 _phpinfo.php
 account_mgr.cgi
@@ -1265,7 +1279,6 @@ amplifyconfiguration.json
 apikey.txt
 app%2e[hash]%2ejs
 application-dev.properties
-apply
 appveyor.yml
 authenticate
 aws-secret.yaml
@@ -1307,6 +1320,7 @@ example.com:443
 exclude
 exist
 firebase-debug.log
+form
 fullchain.pem
 gaukingo
 gemini.config
@@ -1358,10 +1372,11 @@ openai.js
 openai.yml
 opencode.json
 ows
-pages
+parameters%2eyml
 phpinfo.php.bak
 pipeline.yaml
 printenv
+products
 project.json
 proxy
 public_html.zip
@@ -1382,8 +1397,8 @@ server.crt
 server_info.php
 serverless.env.yml
 serviceAccountCredentials.json
-session
 settings%2eini
+settings%2ejson
 settings.php.bak
 setup.env
 setup.md
@@ -1393,6 +1408,7 @@ source.zip
 sparkpost.env
 start.aspx
 start.jsa
+stripe%2eyaml
 stripe-credentials.json
 sunrise
 system.php
@@ -1403,6 +1419,7 @@ test.yml
 test_smtp.py
 tile.vf
 update%2ecgi
+upload
 vault.json
 vault.yml
 vendor.js
@@ -1455,6 +1472,7 @@ wwwroot.zip
 .EnV.TeStInG
 .EnV.TmP
 .EnV~
+.action
 .aider.model.settings.yml
 .angular-cli.json
 .angular.json
@@ -2089,16 +2107,19 @@ ViewUserInfo.php
 WS_FTP.LOG
 WriteFacMac
 [chunk-name]%2e[hash]%2ejs
+[id]
 \.\.env
 \\.env
 _.env
 __debugger__
 __l2s_debug_probe__
-__nextjs_action
+__rsc
 _admin
 _app.js
 _beta
 _config.yml
+_middleware
+_rsc
 _staging
 _test
 _wdt
@@ -2129,7 +2150,6 @@ api-key.txt
 api.js
 apidocs
 apiserver-etcd-client.key
-app%2ejs
 app%2ephp
 app.config.env
 app.config.js
@@ -2147,6 +2167,7 @@ auth_simple.php
 authentication
 authentication.env
 authentik.env
+authorize
 automerge.yml
 aws
 aws%2ejson
@@ -2191,6 +2212,7 @@ bin.arm6
 bin.sh4
 binance.env
 blazor.boot.json
+blog
 blog.env
 board.cgi
 boardDataWW.php
@@ -2202,6 +2224,7 @@ buildspec.yaml
 bun.lockb
 bundle
 cache%2ephp
+callback
 card_scan.php
 categories
 cfcache.map
@@ -2235,6 +2258,7 @@ composer.auth.json
 conf.env
 config%2ebak
 config%2eenv
+config%2einc%2ephp
 config%2eold
 config%2eyaml
 config.cgi
@@ -2257,6 +2281,9 @@ configuration%2ephp%2ebak
 configuration.php-dist
 configuration.php.old
 cong
+contact-us
+contactus
+controlpanel
 conversation.php
 convertCSVtoParquet.php
 copy.env
@@ -2265,14 +2292,17 @@ coverage.yml
 cpanel.config
 cpbackup-exclude.conf
 createpage-entervariables.action
+credentials%2ejson
 credentials.yml.bak
 creds.env
 cryptomus.env
+cve202615748
 cvmcfgupload
 data-sources.json
 data.bak
 data.db
 data.sqlite
+database%2ejs
 database%2eyml
 database%2ezip
 database.7z
@@ -2337,6 +2367,8 @@ dump.zip
 dwsync.xml
 edit-form
 entry.cgi
+env%2ejson
+env%2ephp
 env.example.env
 env.local.php
 env.php.bak
@@ -2345,6 +2377,7 @@ env.test.js
 env_file_example.env
 env_variables.env
 environ.env
+environment%2ejson
 environment.env
 error%2elog
 error.env
@@ -2355,6 +2388,7 @@ errors.txt
 exeCommand
 extra.env
 fast_setting_wifi_set
+feedback
 fetch
 file
 filesvr.dn
@@ -2367,9 +2401,10 @@ firefly-iii.env
 firewall.log
 fm1
 footer
-form
 form.html
 format
+forminator.php
+forms
 front.env
 ftp.ini
 ftps.ini
@@ -2423,8 +2458,8 @@ iam.env
 icecast.xml
 id_rsa%2epub
 id_rsa.bak
+image
 index%2ecgi
-index%2ejs
 index-[hash]%2ejs
 index.cfm
 index.md
@@ -2559,7 +2594,6 @@ openaikey
 options.py
 pa
 pantheon.upstream.yml
-parameters%2eyml
 parameters.yaml
 payment.env
 payment_processor.env
@@ -2614,7 +2648,6 @@ production.env.example
 production.ini
 production.py
 production.sphinx.conf
-products
 proftpd.conf
 project.env
 project.properties
@@ -2628,6 +2661,7 @@ public_html.tgz
 publish.yml
 push.yml
 query.cgi
+quote
 radio
 rc
 rclone.conf
@@ -2695,8 +2729,6 @@ setSysAdm
 set_prohibiting
 set_timezone
 sett
-settings%2ejson
-settings%2epy
 settings.gradle
 settings.local.php
 settings.local.yml
@@ -2747,9 +2779,13 @@ state.json
 storage.env
 storagesc-junk-7f3d9x
 string.js
+stripe%2econfig%2ejs
+stripe%2ejs
 stripe-test.env
 style-css
 styles.css
+submit
+support
 svnserve.conf
 svs-path-check-nonexistent
 swagger.yaml
@@ -2796,7 +2832,6 @@ update.sh
 updater.log
 updater_partner.log
 upl.php
-upload
 upload.php
 upload.sh
 usbinteract.cgi
@@ -2809,6 +2844,7 @@ userfiles
 users.bak
 users.sql
 utilities
+utils%2ejs
 uwsgi.ini
 variables
 variables.yml
