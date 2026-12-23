@@ -244,8 +244,8 @@ geoserver/web/
 wp-config.php.bak
 .env.production.local
 .env.dist
-.aws/config
 aab8
+.aws/config
 +CSCOE+/logon.html
 admin/config.php
 version
@@ -316,6 +316,7 @@ files/
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 doc/index.html
+sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .travis.yml
 app/.git/config
@@ -323,7 +324,6 @@ config/config.php
 containers/json
 settings.php
 sftp-config.json
-sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 terraform.tfstate.backup
 .env.docker
 config/app.php
