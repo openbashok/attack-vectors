@@ -113,13 +113,13 @@ client_secrets.json
 crossdomain.xml
 .json
 config.ini
+metadatauploader
 staging
 wp-config.php.backup
 .env.save.1
 beta
 claude.env
 log
-metadatauploader
 php_errors.log
 ScreenConnect.ClientSetup.msi
 tmp
@@ -160,8 +160,8 @@ v1
 sftp.json
 wp-config.php.old
 .env.preprod
-login.cgi
 HNAP1
+login.cgi
 .env.config
 .env.jpg
 .git-credentials

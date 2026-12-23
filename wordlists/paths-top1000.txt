@@ -186,6 +186,7 @@ app.log
 config.ini
 content/.env
 dev/
+developmentserver/metadatauploader
 images/.env
 login/.env
 logs/
@@ -198,7 +199,6 @@ api/test
 cache/.env
 claude.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 frontend/web/debug/default/view
 logs/.env
@@ -468,19 +468,20 @@ app/config/.env
 auth.html
 current/.env
 dana-na/nc/nc_gina_ver.txt
+druid/index.html
 includes/config.php
 proc/self/environ
 server/.env.local
 web/.env.local
 .env.tmp
 .env_1
+HNAP1/
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
 backups/.env
 config.php.old
 config.php~
-druid/index.html
 ecosystem.config.js
 logon/LogonPoint/tmindex.html
 portal/redlion
@@ -498,7 +499,6 @@ xmlrpc.php
 .github/workflows/deploy.yml
 @vite/client
 Dockerfile
-HNAP1/
 ReportServer
 abc6
 abc8
