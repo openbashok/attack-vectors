@@ -347,12 +347,12 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/.git/config
 admin/login.asp
+autodiscover/autodiscover.json
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config.inc.php
 server/.git/config
 wp-config.bak
 .env.txt
-autodiscover/autodiscover.json
 conf/.env
 dana-na/auth/url_default/welcome.cgi
 local_settings.py
@@ -443,6 +443,7 @@ backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
+owa/auth/x.js
 vendor/.env
 admin/
 cms/.git/config
@@ -455,7 +456,6 @@ docker-compose/.env
 files/.git/config
 instance/config.py
 media/.git/config
-owa/auth/x.js
 project/.git/config
 service-account.json
 wp-content/.env

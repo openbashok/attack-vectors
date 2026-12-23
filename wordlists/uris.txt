@@ -346,6 +346,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/.git/config
 admin/login.asp
 app/.env.local
+autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 backup.zip
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
@@ -353,7 +354,6 @@ config.inc.php
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 server/.git/config
 .env.txt
-autodiscover/autodiscover.json?@zdi/Powershell
 dana-na/auth/url_default/welcome.cgi
 phpmyadmin/
 public_html/.env
@@ -444,6 +444,7 @@ shared/.env
 .vscode/settings.json
 backend/.env.local
 global-protect/login.esp
+owa/auth/x.js
 actuator/configprops
 admin/
 cms/.git/config
@@ -458,7 +459,6 @@ files/.git/config
 index.php?option=com_sppagebuilder&task=asset.uploadCustomIcon
 instance/config.py
 media/.git/config
-owa/auth/x.js
 project/.git/config
 vendor/.env
 .env.yaml

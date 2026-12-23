@@ -77,9 +77,9 @@ entries
 web.config
 aws.yml
 package.json
+web
 .env.json
 sitemap.xml
-web
 package-lock.json
 yarn.lock
 auth.json
@@ -239,11 +239,11 @@ pub
 .eNv
 Pages
 authorized_keys
+autodiscover.json
 environ
 terraform.tfvars
 wp-config.bak
 .env.project
-autodiscover.json
 local_settings.py
 moon
 register
@@ -305,6 +305,7 @@ credentials.yml.enc
 env.js
 list
 system
+x.js
 .env_1
 __vite-browser-external:NxTest
 bala
@@ -312,7 +313,6 @@ login.php
 shell20211028
 webui
 wso112233
-x.js
 .env_backup
 .remote-sync.json
 .yarnrc

@@ -195,8 +195,8 @@ bak
 wp-admin
 v3
 open
-bot
 geoserver
+bot
 google-services.json
 k8s
 developer
@@ -365,13 +365,13 @@ storeweb
 wsuscontent
 Login
 LogonPoint
+autodiscover
 chunks
 configuration.php
 dist
 logon
 public_html
 wp-config.php.save
-autodiscover
 wc.db
 %00.env
 .env.default
@@ -477,6 +477,7 @@ webpages
 @fs
 LICENSE
 authorized_keys
+autodiscover.json
 environ
 framework
 libraries
@@ -484,7 +485,6 @@ mailer
 terraform.tfvars
 wp-config.bak
 .env.project
-autodiscover.json
 global-protect
 graphql
 local_settings.py
@@ -576,6 +576,7 @@ node_modules
 openai
 product
 sonicos
+x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_ef6ed2fb18694515
 .env_1
@@ -591,7 +592,6 @@ shell20211028
 sources
 swagger
 wso112233
-x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_f151494915932ca3
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
