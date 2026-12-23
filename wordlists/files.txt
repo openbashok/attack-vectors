@@ -161,15 +161,15 @@ sftp.json
 wp-config.php.old
 .env.preprod
 login.cgi
+HNAP1
 .env.config
 .env.jpg
 .git-credentials
-HNAP1
 database.php
 .env.dev.local
 .htpasswd
-.env.template
 about
+.env.template
 .env.docker
 Dr0v
 config.py
@@ -190,9 +190,9 @@ wp-config.php.save
 wc.db
 %00.env
 .env.default
+sdk
 .env.1
 index
-sdk
 Jenkinsfile
 id_ed25519
 json
@@ -241,6 +241,7 @@ Pages
 authorized_keys
 autodiscover.json
 environ
+status
 terraform.tfvars
 wp-config.bak
 .env.project
@@ -248,7 +249,6 @@ local_settings.py
 moon
 register
 routes.ini
-status
 www.zip
 composer.json
 docker-compose.prod.yml
