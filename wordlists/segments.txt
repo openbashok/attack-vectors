@@ -192,9 +192,9 @@ bak
 wp-admin
 *
 v3
+geoserver
 workflows
 bot
-geoserver
 google-services.json
 open
 k8s
@@ -308,8 +308,8 @@ css
 manage
 .env.preprod
 api:80
-account
 phpmyadmin
+account
 sites
 .env.config
 .env.jpg
@@ -336,9 +336,9 @@ config.py
 kyc
 root
 login.htm
+openapi.json
 tools
 .env.staging.local
-openapi.json
 solr
 users
 vpn
@@ -459,6 +459,7 @@ exporttool
 microsoft.exchange.ediscovery.exporttool.application
 models
 protected
+sitecore
 webui
 .eNv
 @fs
@@ -466,7 +467,6 @@ LICENSE
 authorized_keys
 environ
 include
-sitecore
 status
 terraform.tfvars
 webpages
@@ -503,6 +503,7 @@ graphql
 login.esp
 luci
 main.js
+weblogin.cgi
 $(pwd)
 .env-example
 .env.aws
@@ -514,12 +515,12 @@ javascript
 redirect
 redirect.php
 upload
-weblogin.cgi
 .env.docker.dev
 .ftpconfig
 @id
 application.ini
 goform
+home.tcl
 id_dsa
 lang
 live
@@ -532,7 +533,6 @@ composer.lock
 docker-compose
 docker-compose.override.yml
 env.php
-home.tcl
 index.js
 properties
 service-account.json

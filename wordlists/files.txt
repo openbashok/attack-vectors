@@ -106,10 +106,10 @@ sse
 bedrock.env
 credentials.xml
 dev
+*
 client_secrets.json
 crossdomain.xml
 logs
-*
 .json
 config.ini
 wp-config.php.backup
@@ -136,8 +136,8 @@ tmp
 twilio.env
 aaa9
 .env.production.local
-.env.stage
 version
+.env.stage
 wp-config.php.bak
 .env.sample
 login.jsp
@@ -174,9 +174,9 @@ about
 Dr0v
 config.py
 login.htm
+openapi.json
 .env.staging.local
 logon.aspx
-openapi.json
 client
 RDWeb
 backup.zip
@@ -221,6 +221,7 @@ server-status
 terraform.tfstate.backup
 %252eenv
 backup.tar.gz
+phpmyadmin
 sftp-config.json
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.php.orig
@@ -230,7 +231,6 @@ wp-config.php.orig
 .netrc
 app.php
 config.yaml
-phpmyadmin
 .%65%6e%76
 cloud
 diag_Form
@@ -262,6 +262,7 @@ downloads
 formLogin
 login.esp
 rdweb
+weblogin.cgi
 .env-example
 .env.aws
 .env.db
@@ -272,17 +273,16 @@ main.js
 redirect.php
 register
 shell
-weblogin.cgi
 .env.docker.dev
 .ftpconfig
 application.ini
+home.tcl
 id_dsa
 secrets.py
 .environment
 composer.lock
 docker-compose.override.yml
 env.php
-home.tcl
 index.js
 properties
 service-account.json
