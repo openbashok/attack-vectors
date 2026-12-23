@@ -505,9 +505,11 @@ abc8
 adminer.php
 app.js
 auth
+autodiscover/autodiscover.xml
 compose/.env
 config.yml
 config/application.yml
+ews/exchange.asmx
 hudson
 laravel/.env.example
 php_info.php
@@ -519,14 +521,12 @@ wp-config.php.swp
 .ssh/config
 RDWeb/Pages
 abc7
-autodiscover/autodiscover.xml
 config/settings.py
 credentials.py
 credentials.yml
 development/.env
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-ews/exchange.asmx
 frontend/.env.local
 id_rsa
 logon/LogonPoint/index.html

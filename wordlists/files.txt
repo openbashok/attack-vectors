@@ -349,8 +349,10 @@ abc8
 adminer.php
 app.json
 application-prod.yml
+autodiscover.xml
 constants%2ejs
 deploy.yml
+exchange.asmx
 hudson
 php.php
 php_info.php
@@ -359,10 +361,8 @@ wp-config.php.swp
 .env_example
 .pypirc
 abc7
-autodiscover.xml
 credentials.py
 errors.log
-exchange.asmx
 favicon.png
 index.jsp
 leaf
@@ -1255,6 +1255,7 @@ xml
 .well-known
 .wgetrc
 .wp-config.php.swp
+127.0.0.1:80
 9
 <invalid>hello.html
 Admin_Files
@@ -2064,7 +2065,6 @@ wwwroot.zip
 0
 1.php
 1.sql
-127.0.0.1:80
 2.js
 3.js
 4.js

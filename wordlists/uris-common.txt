@@ -501,9 +501,11 @@ HNAP1/
 ReportServer
 abc6
 abc8
+autodiscover/autodiscover.xml
 backups/.env
 compose/.env
 config.php.old
+ews/exchange.asmx
 hudson
 index.php
 laravel/.env.example
@@ -518,13 +520,11 @@ RDWeb/Pages
 abc7
 adminer.php
 app.js
-autodiscover/autodiscover.xml
 config.yml
 config/application.yml
 credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
-ews/exchange.asmx
 logon/LogonPoint/index.html
 sftp.json
 wp-config.old
@@ -1953,6 +1953,7 @@ $(pwd)/.env.production
 .zed/settings.json
 07-accessing-data/end/vue-heroes/.env
 08-routing/end/vue-heroes/.env
+127.0.0.1:80
 1board/.env
 1phpmyadmin/index.php?lang=en
 2phpmyadmin/index.php?lang=en
