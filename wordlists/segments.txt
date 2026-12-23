@@ -46,9 +46,9 @@ aws
 dev
 credentials
 v1
+robots.txt
 .env.dev
 .env.example
-robots.txt
 auth
 www
 home

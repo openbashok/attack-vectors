@@ -15,9 +15,9 @@ config.json
 .env.bak
 login
 .env.staging
+robots.txt
 .env.dev
 .env.example
-robots.txt
 mcp
 secrets.yaml
 test
