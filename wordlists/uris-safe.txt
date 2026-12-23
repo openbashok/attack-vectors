@@ -37,8 +37,8 @@ _profiler/phpinfo
 server/.env
 frontend/.env
 admin/.env
-.env.backup
 config.js
+.env.backup
 docker-compose.yaml
 security.txt
 core/.env
@@ -77,8 +77,8 @@ db.sql
 mcp
 package.json
 site.zip
-sitemap.xml
 .env.json
+sitemap.xml
 app/config/parameters.yml
 v2/.env
 package-lock.json
@@ -138,7 +138,6 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -154,6 +153,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+login
 sendgrid/.env.php
 sse
 test/.env.php
@@ -175,7 +175,6 @@ requirements.txt
 temp/.env
 services/.env
 tmp/.env
-_
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -183,6 +182,7 @@ download/.env
 saas/.env
 static/.env
 v3/.env
+_
 app.log
 config.ini
 dev/
@@ -193,7 +193,6 @@ api/test
 cache/.env
 content/.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -204,9 +203,9 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .json
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 beta/
 claude.env
+developmentserver/metadatauploader
 frontend/web/debug/default/view
 log/
 log/.env
@@ -217,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -282,9 +282,9 @@ wp-config.php.save
 .env.default
 actuator/health
 config/database.php
+sdk
 .svn/wc.db
 configuration.php
-sdk
 .docker/config.json
 .vscode/sftp.json
 Jenkinsfile
@@ -300,12 +300,12 @@ ws
 api.ipinfo.io:443
 wp-config.php_
 .env.dev.local
+HNAP1
 icanhazip.com:443
 .env.sample
-HNAP1
 config/master.key
-docker/.env
 evox/about
+docker/.env
 files/
 .env.uat
 .docker/.env
@@ -7894,6 +7894,7 @@ zmusic-frontend/.env
 .env-server-env
 .env-service-config
 .env-service.log
+.env-session.conf
 .env-session.log
 .env-shared
 .env-signed
@@ -8038,6 +8039,7 @@ zmusic-frontend/.env
 .env.live.local
 .env.live.rc1
 .env.live.sample
+.env.live.temp
 .env.live2
 .env.live5
 .env.live_staging
@@ -8121,11 +8123,13 @@ zmusic-frontend/.env
 .env.staging/info
 .env.staging5
 .env.staging_old
+.env.staging_staging
 .env.staging_temp
 .env.staging_v=18e621123785d96f
 .env.swp_v=18e62112068bf402
 .env.template_v=18e621120eca14b0
 .env.test-fix
+.env.test.properties
 .env.test.stage
 .env.test.test
 .env.test_new
@@ -8177,8 +8181,10 @@ zmusic-frontend/.env
 .env_v=OWefw_v=18e62113ccde31b0
 .env_xTripleC_Is_Here
 .envdemo
+.envproduction
 .envrc.dist
 .envs/.django
+.envs/.local/.django
 .firebase/config.json_v=18e62110bac22eef
 .firebaserc_v=18e6211ddbc0fcd4
 .gemini
@@ -8292,6 +8298,7 @@ zmusic-frontend/.env
 .roost/config.json
 .s3cfg_v=18e6211de0747583
 .sample.env
+.sendgrind.env
 .serverless/.env_v=18e62113bae011bc
 .serverless/cloudformation-template-update-stack.json
 .settings.env
@@ -9141,6 +9148,7 @@ bootstrap.yml_v=18e6211cd7b9c98c
 bot/.env_v=18e6211f1ae24995
 bqwkuv06bo9sin
 briefcritic/.env
+bty4ufl7zk5kq2
 build../.env
 build.env
 build.tar.gz
@@ -9362,6 +9370,8 @@ configurationtionuras/db.env
 configurationtionuras/staging.env
 confluence/rpc/soap-axis/confluenceservice-v2_wsdl
 connectionstrings.config_v=18e621136e130a0b
+console/.env.1
+console/.env.2
 console/.env.aws
 console/.env.azure
 console/.env.local
@@ -9389,6 +9399,7 @@ core/.env-example
 core/.env.admin
 core/.env.aws
 core/.env.backup
+core/.env.conf
 core/.env.config
 core/.env.crt
 core/.env.db
@@ -9464,6 +9475,7 @@ dashboard/frontend/.env
 dashboard/phpinfo.php_v=18e621123f1f8576
 data
 data.tar.gz
+data/.env.prod
 data/backup.zip
 data/config/.env
 data/config/.env.sample
@@ -10049,6 +10061,7 @@ mPlayer
 mage.zip
 magento.tar.gz
 magento.zip
+mail/.env.admin
 mail/.env.aws
 mail/.env.azure
 mail/.env.crt
@@ -10255,6 +10268,7 @@ odinhttpcall1796945809
 odinhttpcall1797235454
 odinhttpcall1797265200
 odinhttpcall1797698858
+odinhttpcall1797989346
 old/.env.prod
 old/.env.test
 old/.git/reconx-6284c93a732e
@@ -10746,6 +10760,7 @@ staging/.env.log
 staging/.env.old
 staging/.env.pem
 staging/.env.sample
+staging/.env.tmp
 staging/.env.uat
 staging/config/.env
 start.asp

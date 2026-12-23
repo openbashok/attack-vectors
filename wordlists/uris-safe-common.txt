@@ -37,8 +37,8 @@ _profiler/phpinfo
 server/.env
 frontend/.env
 admin/.env
-.env.backup
 config.js
+.env.backup
 docker-compose.yaml
 security.txt
 core/.env
@@ -77,8 +77,8 @@ db.sql
 mcp
 package.json
 site.zip
-sitemap.xml
 .env.json
+sitemap.xml
 app/config/parameters.yml
 v2/.env
 package-lock.json
@@ -138,7 +138,6 @@ base/.env
 env-config.js
 env.json
 info/
-login
 phpinfo/
 uploads/.env
 .env.example.php
@@ -154,6 +153,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+login
 sendgrid/.env.php
 sse
 test/.env.php
@@ -175,7 +175,6 @@ requirements.txt
 temp/.env
 services/.env
 tmp/.env
-_
 bedrock.env
 client_secrets.json
 crossdomain.xml
@@ -183,6 +182,7 @@ download/.env
 saas/.env
 static/.env
 v3/.env
+_
 app.log
 config.ini
 dev/
@@ -193,7 +193,6 @@ api/test
 cache/.env
 content/.env
 developer/.env
-developmentserver/metadatauploader
 erp/.env
 logs/
 logs/.env
@@ -204,9 +203,9 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .json
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 beta/
 claude.env
+developmentserver/metadatauploader
 frontend/web/debug/default/view
 log/
 log/.env
@@ -217,6 +216,7 @@ test/
 user/.env
 .env/.env
 Application/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -282,9 +282,9 @@ wp-config.php.save
 .env.default
 actuator/health
 config/database.php
+sdk
 .svn/wc.db
 configuration.php
-sdk
 .docker/config.json
 .vscode/sftp.json
 Jenkinsfile
@@ -300,12 +300,12 @@ ws
 api.ipinfo.io:443
 wp-config.php_
 .env.dev.local
+HNAP1
 icanhazip.com:443
 .env.sample
-HNAP1
 config/master.key
-docker/.env
 evox/about
+docker/.env
 files/
 .env.uat
 .docker/.env
