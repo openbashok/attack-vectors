@@ -75,9 +75,9 @@ web.config
 .svn/entries
 api/.git/config
 db.sql
+mcp
 package.json
 site.zip
-mcp
 sitemap.xml
 .env.json
 app/config/parameters.yml
