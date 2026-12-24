@@ -183,6 +183,7 @@ download/.env
 saas/.env
 static/.env
 v3/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 app.log
 config.ini
 dev/
@@ -208,7 +209,6 @@ staging/
 test/
 wp-config.php.backup
 .json
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 beta/
 log/
 log/.env

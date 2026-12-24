@@ -45,10 +45,10 @@ docker-compose.yaml
 secrets.json
 security.txt
 www/.env
+.well-known/security.txt
 appsettings.json
 database.sql
 site/.env
-.well-known/security.txt
 test.php
 credentials.json
 .env.testing
@@ -183,6 +183,7 @@ developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
+Bin/ScreenConnect.ClientSetup.msi
 app.log
 config.ini
 content/.env
@@ -207,7 +208,6 @@ stage/.env
 staging/
 test/
 .json
-Bin/ScreenConnect.ClientSetup.msi
 beta/
 k8s/secrets.yaml
 log/
@@ -9591,4 +9591,3 @@ cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/c
 cgi-bin/network_tools
-cgi-bin/pass%2etxt

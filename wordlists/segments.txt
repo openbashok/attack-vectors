@@ -99,8 +99,8 @@ html
 index.html
 .env.dist
 var
-info.php
 .well-known
+info.php
 data
 owa
 tests
@@ -237,6 +237,8 @@ developmentserver
 metadatauploader
 .json
 Application
+Bin
+ScreenConnect.ClientSetup.msi
 config.ini
 plugins
 sandbox
@@ -245,8 +247,6 @@ wp-config.php.backup
 .env.save.1
 claude.env
 php_errors.log
-Bin
-ScreenConnect.ClientSetup.msi
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -609,6 +609,7 @@ metrics
 nc
 nc_gina_ver.txt
 vue
+x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 .env.new
 .env_old
@@ -640,7 +641,6 @@ tmindex.html
 ui
 wsman
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_18da414ab5fbd672
-x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 Dockerfile

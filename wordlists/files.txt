@@ -113,6 +113,7 @@ client_secrets.json
 crossdomain.xml
 metadatauploader
 .json
+ScreenConnect.ClientSetup.msi
 config.ini
 staging
 wp-config.php.backup
@@ -121,7 +122,6 @@ beta
 claude.env
 log
 php_errors.log
-ScreenConnect.ClientSetup.msi
 tmp
 configuration.xml
 configuration.yaml
