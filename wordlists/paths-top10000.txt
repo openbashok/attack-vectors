@@ -132,6 +132,7 @@ phpinfo/
 project/.env
 sendgrid/.env
 store/.env
+*
 .config.yaml
 API/.env
 api/v2/.env
@@ -141,7 +142,6 @@ env-config.js
 env.json
 sse
 uploads/.env
-*
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -691,6 +691,7 @@ lib/.env
 metrics
 new/.env.local
 new/.env.staging
+sellers.json
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -760,7 +761,6 @@ remote/fgt_lang
 rest/applinks/1.0/manifest
 root/.env
 secure/Dashboard.jspa
-sellers.json
 serverless.yaml
 serverless.yml
 solr/

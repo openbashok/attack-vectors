@@ -135,6 +135,7 @@ sendgrid/.env
 store/.env
 .config.yaml
 API/.env
+_
 api/v2/.env
 apis/.env
 base/.env
@@ -149,7 +150,6 @@ uploads/.env
 .env.php.bak
 .env.production.php
 .env.sample.php
-_
 administrator/.env
 app_dev.php/_profiler/.env
 aws.env
@@ -684,6 +684,7 @@ index.do
 index.htm
 kubeconfig
 metrics
+sellers.json
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
@@ -762,7 +763,6 @@ remote/fgt_lang_lang=/../../../..//////////dev/cmdb/sslvpn_websession
 rest/applinks/1.0/manifest
 root/.env
 secure/Dashboard.jspa
-sellers.json
 solr/
 sources/.env
 telescope

@@ -260,8 +260,8 @@ readme.md
 twilio.env
 aaa9
 db
-.env.production.local
 version
+.env.production.local
 compose
 mail
 private
@@ -989,6 +989,7 @@ products
 react-app
 route
 search
+sellers.json
 sign_in
 sslvpnLogin.html
 stag
@@ -1067,7 +1068,6 @@ production.sqlite3
 samples
 sdesktop
 secrets.toml
-sellers.json
 serverless.yaml
 serverless.yml
 settings.xml

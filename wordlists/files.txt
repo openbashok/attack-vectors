@@ -520,6 +520,7 @@ next
 openai.json
 remote
 run
+sellers.json
 sign_in
 sslvpnLogin.html
 storage.yml
@@ -572,7 +573,6 @@ oem-customization
 pluginlist.xml
 production.sqlite3
 secrets.toml
-sellers.json
 serverless.yaml
 serverless.yml
 settings.xml
