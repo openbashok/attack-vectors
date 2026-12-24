@@ -258,8 +258,8 @@ wp-config.php.old
 .env.stage
 favicon.ico/
 index.html
-.env.live
 api/
+.env.live
 .git-credentials
 .htpasswd
 .env~
@@ -272,9 +272,9 @@ login.htm
 .env.template
 login.jsp
 config/database.yml
+owa/auth/logon.aspx
 .env.staging.local
 cgi-bin/login.cgi
-owa/auth/logon.aspx
 openapi.json
 actuator/env
 sdk
@@ -337,6 +337,7 @@ www/.git/config
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+phpmyadmin/
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 web/
@@ -352,7 +353,6 @@ backup.zip
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config.inc.php
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
-phpmyadmin/
 server/.git/config
 .env.txt
 dana-na/auth/url_default/welcome.cgi
@@ -362,6 +362,7 @@ wp-config.bak
 .env.test.local
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 GponForm/diag_Form?images/
+cgi-bin/home.tcl
 conf/.env
 config.py
 dqgqoeCXckuwPtxov
@@ -369,10 +370,12 @@ hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
 local_settings.py
 manager/html
+sitecore/login
 test.hello?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
+weblogin.cgi
 www.zip
 .env.sandbox
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -383,7 +386,6 @@ apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cgi-bin/authLogin.cgi
-cgi-bin/home.tcl
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 configuration/.env
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -401,13 +403,11 @@ phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
 public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-sitecore/login
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-weblogin.cgi
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -9282,6 +9282,7 @@ api/openai/config.js?v=18e6211123b7564b
 api/openapi.json
 api/opencode/config.js?v=18e62111a8ddaa38
 api/openrouter/config.js?v=18e6211188fe07bb
+api/orders/app-statistics
 api/org
 api/phpinfo%2ephp
 api/private/
