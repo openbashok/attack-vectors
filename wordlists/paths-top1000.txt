@@ -49,8 +49,8 @@ appsettings.json
 database.sql
 site/.env
 test.php
-credentials.json
 .well-known/security.txt
+credentials.json
 .env.testing
 backup.sql
 dump.sql
