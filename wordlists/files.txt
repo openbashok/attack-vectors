@@ -148,8 +148,8 @@ aab8
 logon.html
 admin
 .env~
-.env.uat
 health
+.env.uat
 id_rsa
 api
 .npmrc

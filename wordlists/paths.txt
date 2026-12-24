@@ -278,9 +278,9 @@ openapi.json
 wp-config.php.save
 .env_sample
 sdk
+actuator/health
 .env.default
 .svn/wc.db
-actuator/health
 config/database.php
 .docker/config.json
 Jenkinsfile
