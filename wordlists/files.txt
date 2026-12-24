@@ -24,10 +24,10 @@ test
 credentials
 .env.prod
 .env.save
-phpinfo.php
-security.txt
 get
 ip.cypher.rest:443
+phpinfo.php
+security.txt
 .env.old
 config.env
 laravel.log
@@ -92,9 +92,9 @@ env.json
 requirements.txt
 login.html
 env-config.js
+sse
 .config.yaml
 app.log
-sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -177,8 +177,8 @@ login.htm
 config.py
 logon.aspx
 .env.staging.local
-client
 RDWeb
+client
 backup.zip
 welcome.cgi
 .env_sample

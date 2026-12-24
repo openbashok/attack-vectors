@@ -68,10 +68,10 @@ sitemap.xml
 .env.orig
 application.properties
 config.php.bak
+mcp
 old/.env
 terraform.tfstate
 api/.git/config
-mcp
 web.config
 .svn/entries
 crm/.env
@@ -123,6 +123,7 @@ app_dev.php/_profiler/open?file=app/config/parameters.yml
 login
 server.js
 system/.env
+*
 ?phpinfo=-1
 ?url=.env
 assets/.env
@@ -132,8 +133,8 @@ info/
 phpinfo/
 project/.env
 sendgrid/.env
+sse
 store/.env
-*
 .config.yaml
 API/.env
 api/v2/.env
@@ -141,7 +142,6 @@ apis/.env
 base/.env
 env-config.js
 env.json
-sse
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -157,6 +157,7 @@ config.dev.php
 config/.env.php
 configuration.json
 library/.env
+mcp/
 sendgrid/.env.php
 test/.env.php
 twilio/.env.php
@@ -164,7 +165,6 @@ var/.env.local.php
 auth/.env
 bot/.env
 data/.env
-mcp/
 server.key
 aws.yml
 back/.env
@@ -282,6 +282,7 @@ wp-config.php.save
 .env_sample
 actuator/health
 .env.default
+RDWeb
 config/database.php
 .svn/wc.db
 configuration.php
@@ -289,7 +290,6 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .docker/config.json
 .vscode/sftp.json
 Jenkinsfile
-RDWeb
 aab9
 api.ipinfo.io:443
 ws
