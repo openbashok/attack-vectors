@@ -68,9 +68,9 @@ cgi-bin
 .env.save
 server
 twilio
-security.txt
 get
 ip.cypher.rest:443
+security.txt
 phpinfo.php
 .env.old
 info
@@ -101,8 +101,8 @@ index.html
 var
 .well-known
 info.php
-data
 owa
+data
 tests
 prod
 .env.backup
@@ -280,8 +280,8 @@ examples
 Pages
 files
 wp-includes
-.env.live
 logon.aspx
+.env.live
 aab8
 .config
 .env.development.local
@@ -331,12 +331,12 @@ s3
 php
 sql
 .env.template
+Dr0v
 conf
 manager
 openapi.json
 solr
 .env.docker
-Dr0v
 login.htm
 tools
 users
@@ -2123,6 +2123,7 @@ module
 moto
 mpbackoffice
 msks
+my.policy
 my.ppk
 mysql.bak
 name
@@ -4522,7 +4523,6 @@ mtosapp
 muh1
 my.cnf
 my.key
-my.policy
 myconf.env
 mydb.sqlite
 mysite

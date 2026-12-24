@@ -262,15 +262,15 @@ api/
 .git-credentials
 .htpasswd
 .ssh/id_rsa
+Dr0v
 manage/account/login
 .env~
-Dr0v
 admin/index.html
 login.htm
 .env.template
 login.jsp
-config/database.yml
 owa/auth/logon.aspx
+config/database.yml
 .env.staging.local
 cgi-bin/login.cgi
 openapi.json
@@ -1755,6 +1755,7 @@ market/.env.staging
 misc/.env
 models/.env
 modules/.env
+my.policy
 mysql/
 mysql/.env
 newsite/.env
@@ -5920,7 +5921,6 @@ munki_repo/.env
 music/.env
 my.cnf
 my.key
-my.policy
 my.ppk
 my/openaikey
 myadmin/.env

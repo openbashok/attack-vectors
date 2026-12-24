@@ -24,9 +24,9 @@ test
 credentials
 .env.prod
 .env.save
-security.txt
 get
 ip.cypher.rest:443
+security.txt
 phpinfo.php
 .env.old
 config.env
@@ -170,9 +170,9 @@ database.php
 .htpasswd
 about
 .env.template
+Dr0v
 openapi.json
 .env.docker
-Dr0v
 login.htm
 config.py
 logon.aspx
@@ -1133,6 +1133,7 @@ localstart.jsp
 logout
 manage.php
 mandrill.env
+my.policy
 my.ppk
 myadmin
 mysql
@@ -2565,7 +2566,6 @@ mongo.json
 mt-xmlrpc.cgi
 my.cnf
 my.key
-my.policy
 myconf.env
 mydb.sqlite
 mysql.initial.sql
