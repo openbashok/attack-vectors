@@ -323,6 +323,7 @@ nc_gina_ver.txt
 .env.new
 .env_old
 Dashboard.jspa
+_catalog
 admin-ajax.php
 config.php.old
 config.php~
@@ -343,7 +344,6 @@ xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 Dockerfile
 ReportServer
-_catalog
 abc6
 abc8
 adminer.php

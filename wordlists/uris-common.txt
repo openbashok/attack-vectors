@@ -492,6 +492,7 @@ raw
 register
 socket.io/?EIO=4&transport=websocket
 sonicui/7/sslvpn-portal/
+v2/_catalog
 vpn/index.html
 wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
@@ -511,7 +512,6 @@ index.php
 laravel/.env.example
 php_info.php
 src/.env.local
-v2/_catalog
 xmlrpc.php
 .env.new
 .github/workflows/deploy.yml
