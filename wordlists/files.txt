@@ -143,8 +143,8 @@ wp-config.php.bak
 login.jsp
 .env.sample
 .env.live
-.env.development.local
 aab8
+.env.development.local
 logon.html
 admin
 .env~
@@ -870,6 +870,7 @@ sugar_version.json
 token
 userInfos
 values.yaml
+version.json
 web.config.bak
 webfig
 www.baidu.com:443
@@ -967,7 +968,6 @@ template.yaml
 terraform%2etfstate
 token.env
 tokens
-version.json
 vpntunnel
 webpack.config.js
 wp-config.php-backup

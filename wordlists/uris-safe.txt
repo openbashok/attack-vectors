@@ -242,9 +242,9 @@ aaa9
 api/mcp
 geoserver/web/
 wp-config.php.bak
+aab8
 .env.production.local
 .env.dist
-aab8
 .aws/config
 +CSCOE+/logon.html
 admin/config.php
@@ -2443,6 +2443,7 @@ tests/default_settings/v11.0/.env
 tests/todo-react/.env
 themes/.env
 tiedostot/.env
+ucs/micollab/version.json
 urlmem-app/.env
 user/login
 utils/.env
@@ -7169,7 +7170,6 @@ u/gevorg.hakobyan/blog/.env
 uRTime-Support/.env
 uSeRs/.EnV
 uat/.env
-ucs/micollab/version.json
 ui/.env
 ui/@id/__vite-browser-external:NxTest_import
 ui/@vite/client

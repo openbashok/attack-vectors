@@ -242,8 +242,8 @@ geoserver/web/
 wp-config.php.bak
 .aws/config
 .env.production.local
-.env.dist
 aab8
+.env.dist
 +CSCOE+/logon.html
 admin/config.php
 version
@@ -2462,6 +2462,7 @@ tests/todo-react/.env
 themes/.env
 tiedostot/.env
 tile.vf
+ucs/micollab/version.json
 ui/.env
 update/.env
 urlmem-app/.env
