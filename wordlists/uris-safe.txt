@@ -554,6 +554,7 @@ php.php
 php/.env
 protected/.env
 status
+v1/models
 var/www/.env
 .env.save_
 .env.zip
@@ -569,7 +570,6 @@ health
 production/.env
 remote/login_lang=en
 showLogin.cc
-v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.txt
 .env.prev
@@ -974,6 +974,8 @@ server/.env.production
 shell_cd+/tmp_rm_DEFANGED+__wget+127.0.0.1/jaws_sh+/tmp/jaws
 two-factor-challenge
 user/.env.staging
+v1/completions
+v1/embeddings
 var/www/.aws/credentials
 vendor/
 vendor/composer/installed.json
@@ -1193,8 +1195,6 @@ upload/.env
 uploads/
 user
 userportal/webpages/myaccount/login.jsp
-v1/completions
-v1/embeddings
 versa/login
 versions
 web.config.bak

@@ -44,9 +44,9 @@ backend
 aws
 .env.staging
 dev
-credentials
 robots.txt
 v1
+credentials
 .env.dev
 .env.example
 auth
@@ -455,6 +455,7 @@ ecp
 exporttool
 heads
 microsoft.exchange.ediscovery.exporttool.application
+models
 protected
 shell
 sonicui
@@ -471,7 +472,6 @@ bootstrap
 diag_Form
 ec
 include
-models
 task
 .eNv
 @fs
@@ -1109,6 +1109,7 @@ backup.tgz
 build.gradle
 bundle.js
 c
+completions
 controller
 credentials.db
 credentials.env
@@ -1191,7 +1192,6 @@ checkout
 ckeditor
 claude.json
 coffee
-completions
 connect.cgi
 controllers
 database.php.bak
@@ -1285,6 +1285,7 @@ credentials.csv
 cstecgi.cgi
 django_project_path
 dzs-videogallery
+embeddings
 en-GB
 en-GB.xml
 export.sql
@@ -1441,7 +1442,6 @@ dompdf-master
 dotenv-editor
 e_detector
 ecc
-embeddings
 error_log
 eventmanager
 example.env

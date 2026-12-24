@@ -553,6 +553,7 @@ manager/text/list
 php/.env
 protected/.env
 status
+v1/models
 var/www/.env
 wp-config.php.txt
 .env.save~
@@ -570,7 +571,6 @@ health
 human.aspx
 production/.env
 showLogin.cc
-v1/models
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-content/debug.log
 .boto
@@ -978,6 +978,8 @@ ssl-vpn/prelogin.esp
 two-factor-challenge
 upload/.env
 user/.env.staging
+v1/completions
+v1/embeddings
 var/www/.aws/credentials
 vendor/
 vendor/composer/installed.json
@@ -1202,8 +1204,6 @@ uploads/
 user
 userportal/webpages/myaccount/login.jsp
 users/.env
-v1/completions
-v1/embeddings
 v3/api-docs
 versa/login
 versions

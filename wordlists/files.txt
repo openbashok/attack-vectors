@@ -319,6 +319,7 @@ wso112233
 .yarnrc
 _profiler
 auth.html
+models
 nc_gina_ver.txt
 .env.new
 .env_old
@@ -331,7 +332,6 @@ ecosystem.config.js
 environment.rb
 error.aspx
 mcp.json
-models
 raw
 redlion
 sendgrid_keys%2ejson
@@ -601,6 +601,7 @@ backup.bak
 backup.tgz
 build.gradle
 bundle.js
+completions
 credentials.db
 credentials.env
 database.zip
@@ -646,7 +647,6 @@ bucket
 cacti.log
 chunks
 claude.json
-completions
 connect.cgi
 database.php.bak
 dbconfig.php
@@ -704,6 +704,7 @@ connection.php
 credentials.csv
 cstecgi.cgi
 download
+embeddings
 en-GB.xml
 export.sql
 filesystems.php
@@ -796,7 +797,6 @@ dataSources.xml
 db
 db.py
 development.log
-embeddings
 error_log
 eventmanager
 example.env
