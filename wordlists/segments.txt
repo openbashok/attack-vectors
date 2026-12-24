@@ -73,8 +73,8 @@ security.txt
 get
 ip.cypher.rest:443
 .env.old
-sendgrid
 info
+sendgrid
 wp-content
 default
 staging
@@ -193,9 +193,9 @@ auth.json
 store
 bak
 wp-admin
+geoserver
 open
 v3
-geoserver
 bot
 google-services.json
 k8s
@@ -334,6 +334,7 @@ sql
 conf
 manager
 openapi.json
+solr
 .env.docker
 Dr0v
 tools
@@ -341,7 +342,6 @@ users
 config.py
 kyc
 login.htm
-solr
 secrets
 .env.staging.local
 production
@@ -567,6 +567,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
 .boto
 .env.yml
 babel-plugin-dotenv
+cores
 credentials.yml
 credentials.yml.enc
 env.js
@@ -585,7 +586,6 @@ __vite-browser-external:NxTest
 _layouts
 bala
 colors
-cores
 inc
 login.php
 metadata

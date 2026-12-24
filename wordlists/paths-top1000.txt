@@ -444,6 +444,8 @@ backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
+solr/admin/cores
+solr/admin/info/system
 vendor/.env
 admin/
 cms/.git/config
@@ -458,8 +460,6 @@ instance/config.py
 media/.git/config
 project/.git/config
 service-account.json
-solr/admin/cores
-solr/admin/info/system
 wp-content/.env
 .env.yaml
 .remote-sync.json

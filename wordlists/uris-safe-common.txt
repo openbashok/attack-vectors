@@ -445,6 +445,8 @@ shared/.env
 .vscode/settings.json
 backend/.env.local
 global-protect/login.esp
+solr/admin/cores_action=STATUS_wt=json
+solr/admin/info/system
 .env_1
 actuator/configprops
 admin/
@@ -461,8 +463,6 @@ index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 instance/config.py
 media/.git/config
 project/.git/config
-solr/admin/cores_action=STATUS_wt=json
-solr/admin/info/system
 vendor/.env
 .env.yaml
 .remote-sync.json

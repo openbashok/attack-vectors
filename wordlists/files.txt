@@ -76,9 +76,9 @@ config.php.bak
 entries
 web.config
 aws.yml
+web
 package.json
 sitemap.xml
-web
 .env.json
 package-lock.json
 yarn.lock
@@ -290,6 +290,7 @@ phpinfo%2ephp
 properties
 service-account.json
 settings
+system
 .env.copy
 .env.development.sample
 .env.travis
@@ -298,10 +299,10 @@ Gemfile.lock
 configprops
 console
 js
-system
 x.js
 .boto
 .env.yml
+cores
 credentials.yml
 credentials.yml.enc
 env.js
@@ -309,7 +310,6 @@ list
 .env_1
 __vite-browser-external:NxTest
 bala
-cores
 login.php
 shell20211028
 webui
