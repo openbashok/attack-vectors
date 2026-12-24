@@ -229,12 +229,12 @@ kubernetes
 server.key
 bedrock.env
 credentials.xml
+developmentserver
+metadatauploader
 saas
 ssssssssssssssssssssssssssssssssssssssss
 client_secrets.json
 crossdomain.xml
-developmentserver
-metadatauploader
 .json
 Application
 Bin

@@ -109,9 +109,9 @@ bedrock.env
 credentials.xml
 logs
 dev
+metadatauploader
 client_secrets.json
 crossdomain.xml
-metadatauploader
 .json
 ScreenConnect.ClientSetup.msi
 config.ini

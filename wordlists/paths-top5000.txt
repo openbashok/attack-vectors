@@ -175,11 +175,11 @@ docs/.env
 temp/.env
 tmp/.env
 bedrock.env
+developmentserver/metadatauploader
 services/.env
 v3/.env
 client_secrets.json
 crossdomain.xml
-developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env

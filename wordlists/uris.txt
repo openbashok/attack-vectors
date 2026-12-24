@@ -179,6 +179,7 @@ services/.env
 tmp/.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -187,7 +188,6 @@ Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 app.log
 config.ini
 dev/
-developmentserver/metadatauploader
 images/.env
 login/.env
 logs/
