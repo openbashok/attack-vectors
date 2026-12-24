@@ -71,13 +71,13 @@ config.php.bak
 terraform.tfstate
 crm/.env
 old/.env
+sitemap.xml
 web.config
 .svn/entries
 api/.git/config
 db.sql
 mcp
 site.zip
-sitemap.xml
 package.json
 .env.json
 app/config/parameters.yml

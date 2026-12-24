@@ -25,9 +25,9 @@ credentials
 .env.prod
 .env.save
 phpinfo.php
-security.txt
 get
 ip.cypher.rest:443
+security.txt
 .env.old
 config.env
 laravel.log
@@ -74,10 +74,10 @@ secrets.env
 db.sql
 config.php.bak
 entries
+sitemap.xml
 web
 web.config
 aws.yml
-sitemap.xml
 package.json
 .env.json
 package-lock.json

@@ -68,10 +68,10 @@ client/.env
 application.properties
 config.php.bak
 old/.env
+sitemap.xml
 terraform.tfstate
 api/.git/config
 mcp
-sitemap.xml
 web.config
 .svn/entries
 crm/.env
