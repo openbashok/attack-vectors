@@ -233,11 +233,11 @@ saas
 ssssssssssssssssssssssssssssssssssssssss
 client_secrets.json
 crossdomain.xml
+developmentserver
+metadatauploader
 .json
 Application
 config.ini
-developmentserver
-metadatauploader
 plugins
 sandbox
 wp-config.php.backup
@@ -261,8 +261,8 @@ twilio.env
 aaa9
 db
 .env.production.local
-compose
 version
+compose
 mail
 private
 .env.stage
@@ -278,8 +278,8 @@ login.jsp
 remote
 examples
 Pages
-wp-includes
 files
+wp-includes
 .env.live
 logon.aspx
 aab8
@@ -335,12 +335,12 @@ conf
 manager
 .env.docker
 Dr0v
+openapi.json
 tools
 users
 config.py
 kyc
 login.htm
-openapi.json
 solr
 secrets
 .env.staging.local
@@ -400,13 +400,13 @@ workspace
 drupal
 icanhazip.com:443
 proc
+pub
 register
 resources
 wp-config.php~
 .conda
 .htaccess
 config.inc.php
-pub
 .env.2
 .idea
 .travis.yml
@@ -443,6 +443,7 @@ backup.tar.gz
 configuration
 downloads
 sftp-config.json
+sitecore
 wp-config.php.orig
 .env.secret
 .env.test.local
@@ -456,7 +457,6 @@ heads
 microsoft.exchange.ediscovery.exporttool.application
 protected
 shell
-sitecore
 sonicui
 status
 vue-heroes
@@ -492,6 +492,7 @@ moon
 routes.ini
 upload
 url_default
+weblogin.cgi
 www.zip
 composer.json
 django
@@ -499,7 +500,6 @@ docker-compose.prod.yml
 dqgqoeCXckuwPtxov
 hello.world
 test.hello
-weblogin.cgi
 .env-sample
 .env.sandbox
 ___proxy_subdomain_whm
@@ -509,6 +509,7 @@ api-docs
 authLogin.cgi
 common
 formLogin
+home.tcl
 javascript
 login.esp
 luci
@@ -518,7 +519,6 @@ main.js
 .env.db
 db.php
 docker-compose
-home.tcl
 redirect
 redirect.php
 .env.docker.dev

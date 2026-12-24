@@ -179,6 +179,7 @@ services/.env
 v3/.env
 client_secrets.json
 crossdomain.xml
+developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -186,7 +187,6 @@ app.log
 config.ini
 content/.env
 dev/
-developmentserver/metadatauploader
 images/.env
 login/.env
 logs/
@@ -259,8 +259,8 @@ index.html
 favicon.ico/
 .env.live
 .git-credentials
-.htpasswd
 api/
+.htpasswd
 .ssh/id_rsa
 .env~
 Dr0v
@@ -273,8 +273,8 @@ login.jsp
 .env.staging.local
 owa/auth/logon.aspx
 cgi-bin/login.cgi
-actuator/env
 openapi.json
+actuator/env
 wp-config.php.save
 .env_sample
 sdk
@@ -304,8 +304,8 @@ HNAP1
 config/master.key
 evox/about
 docker/.env
-.env.uat
 files/
+.env.uat
 .ssh/id_ed25519
 server-status
 .docker/.env
@@ -330,6 +330,7 @@ wp-config.php.orig
 config/app.php
 database/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
+pub/
 www/.git/config
 .env.secret
 GponForm/diag_Form
@@ -341,7 +342,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
-pub/
 web/
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -350,13 +350,13 @@ admin/login.asp
 autodiscover/autodiscover.json
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config.inc.php
+phpmyadmin/
 server/.git/config
 wp-config.bak
 .env.txt
 conf/.env
 dana-na/auth/url_default/welcome.cgi
 local_settings.py
-phpmyadmin/
 public_html/.env
 www.zip
 .env.1
@@ -381,6 +381,7 @@ apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cgi-bin/authLogin.cgi
+cgi-bin/home.tcl
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.yaml
 configuration/.env
@@ -395,12 +396,14 @@ phpunit/Util/PHP/eval-stdin.php
 phpunit/phpunit/Util/PHP/eval-stdin.php
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+sitecore/login
 swagger.json
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 v1
 vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+weblogin.cgi
 workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -408,14 +411,11 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
 boaform/admin/formLogin
-cgi-bin/home.tcl
 composer.json
 public/.git/config
 rdweb
 redirect.php
-sitecore/login
 terraform.tfvars
-weblogin.cgi
 .ftpconfig
 secrets.py
 webpages/login.html
