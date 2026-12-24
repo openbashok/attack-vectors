@@ -69,9 +69,9 @@ cgi-bin
 server
 twilio
 phpinfo.php
+security.txt
 get
 ip.cypher.rest:443
-security.txt
 .env.old
 info
 sendgrid
@@ -173,8 +173,8 @@ API
 secrets.env
 db.sql
 config.php.bak
-entries
 sitemap.xml
+entries
 web.config
 aws.yml
 cache

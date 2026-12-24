@@ -44,10 +44,10 @@ core/.env
 security.txt
 www/.env
 secrets.json
+.well-known/security.txt
 appsettings.json
 database.sql
 site/.env
-.well-known/security.txt
 credentials.json
 test.php
 .env.testing
@@ -64,11 +64,11 @@ settings.py
 database.yml
 dev/.env
 client/.env
+sitemap.xml
 .env.orig
 application.properties
 config.php.bak
 old/.env
-sitemap.xml
 terraform.tfstate
 api/.git/config
 mcp

@@ -48,8 +48,8 @@ www/.env
 appsettings.json
 database.sql
 site/.env
-test.php
 .well-known/security.txt
+test.php
 credentials.json
 .env.testing
 backup.sql
@@ -68,10 +68,10 @@ database.yml
 .env.orig
 application.properties
 config.php.bak
+sitemap.xml
 terraform.tfstate
 crm/.env
 old/.env
-sitemap.xml
 web.config
 .svn/entries
 api/.git/config
