@@ -24,8 +24,8 @@ login.asp
 .env.local
 default.aspx
 adminformLogout
-phpinfo
 web
+phpinfo
 .env.php
 ssssssssssssssssssssssssssssssssssssssssss
 _profiler
@@ -70,9 +70,9 @@ server
 twilio
 phpinfo.php
 security.txt
-.env.old
 get
 ip.cypher.rest:443
+.env.old
 sendgrid
 info
 wp-content
@@ -111,8 +111,8 @@ sendgrid.env
 settings.py
 config.js
 application
-ec2-user
 *
+ec2-user
 system
 apps
 cms
@@ -214,6 +214,7 @@ env-config.js
 login.html
 .config.yaml
 app.log
+sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -226,7 +227,6 @@ configuration.json
 content
 kubernetes
 server.key
-sse
 bedrock.env
 credentials.xml
 saas
@@ -349,11 +349,11 @@ vpn
 cloud
 json
 testing
+wp-json
 autodiscover
 backup.zip
 secure
 welcome.cgi
-wp-json
 .env_sample
 Citrix
 ClientWebServic
@@ -1053,6 +1053,7 @@ jira
 kcfinder
 kylin
 leafmailer2.8
+license.txt
 local.settings.json
 locale
 localhost
@@ -1129,7 +1130,6 @@ jolokia
 lab
 language
 legacy
-license.txt
 magento
 model
 onboarding

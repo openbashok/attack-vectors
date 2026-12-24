@@ -75,8 +75,8 @@ web.config
 .svn/entries
 api/.git/config
 db.sql
-site.zip
 mcp
+site.zip
 package.json
 sitemap.xml
 .env.json
@@ -139,7 +139,9 @@ apis/.env
 base/.env
 env-config.js
 env.json
+sse
 uploads/.env
+*
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -158,20 +160,18 @@ configuration.json
 library/.env
 sendgrid/.env.php
 server.key
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-*
 aws.yml
 data/.env
+mcp/
 requirements.txt
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 temp/.env
 tmp/.env
 bedrock.env
@@ -742,6 +742,7 @@ iam/login
 inc/config.php
 jira/secure/Dashboard.jspa
 jsp/index.jsp
+license.txt
 login.action
 logon/LogonPoint/custom.html
 main.js
@@ -810,7 +811,6 @@ go
 id_dsa
 install.php
 js/.env
-license.txt
 login.php
 new/.env.production
 out.php
@@ -836,6 +836,7 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
+wp-json
 wp-load.php
 wp-settings.php
 .DS_Store
@@ -903,7 +904,6 @@ var/www/html/.env
 vpnsvc/connect.cgi
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
-wp-json
 wp/wp-login.php
 .claude/settings.local.json
 .config/gcloud/credentials.db

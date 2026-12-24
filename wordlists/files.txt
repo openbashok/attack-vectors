@@ -26,9 +26,9 @@ credentials
 .env.save
 phpinfo.php
 security.txt
-.env.old
 get
 ip.cypher.rest:443
+.env.old
 config.env
 laravel.log
 config.php
@@ -94,6 +94,7 @@ env-config.js
 login.html
 .config.yaml
 app.log
+sse
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -104,7 +105,6 @@ app.log
 config.dev.php
 configuration.json
 server.key
-sse
 bedrock.env
 credentials.xml
 logs
@@ -409,6 +409,7 @@ pentest_proof_6c9f30.php
 rdx_en.json.gz
 showLogin.cc
 wp-2019
+wp-json
 .env.crt
 .env.key
 .env.prev
@@ -426,7 +427,6 @@ infophp.php
 owa
 users
 wp-config.txt
-wp-json
 .env.gcp
 .env.log
 .env.secrets
@@ -562,6 +562,7 @@ ftp-sync.json
 gradle.properties
 index.js.map
 leafmailer2.8
+license.txt
 local.settings.json
 locale
 manifest.json
@@ -609,7 +610,6 @@ environment
 forgot-password
 go
 install.php
-license.txt
 out.php
 pods
 private.key

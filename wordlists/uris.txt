@@ -70,11 +70,11 @@ config.php.bak
 old/.env
 terraform.tfstate
 api/.git/config
+mcp
 web.config
 .svn/entries
 crm/.env
 db.sql
-mcp
 site.zip
 sitemap.xml
 package.json
@@ -140,7 +140,9 @@ apis/.env
 base/.env
 env-config.js
 env.json
+sse
 uploads/.env
+*
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -156,14 +158,13 @@ config/.env.php
 configuration.json
 library/.env
 sendgrid/.env.php
-sse
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-*
 auth/.env
 bot/.env
 data/.env
+mcp/
 server.key
 aws.yml
 back/.env
@@ -171,7 +172,6 @@ bak/.env
 beta/.env
 credentials.xml
 docs/.env
-mcp/
 requirements.txt
 temp/.env
 bedrock.env
@@ -745,6 +745,7 @@ jsp/index.jsp
 kyc/.env
 laravel/core/.env
 lib/.env
+license.txt
 login.action
 logon/LogonPoint/custom.html
 mftp
@@ -801,7 +802,6 @@ forgot-password
 frontend/.git/config
 go?url=http://testdomain.com
 install.php
-license.txt
 login.php
 main.js
 next.config.js
@@ -834,6 +834,7 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
+wp-json
 wp-load.php
 wp-settings.php
 www.tar.gz
@@ -909,7 +910,6 @@ vpnsvc/connect.cgi
 website/.env
 wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
-wp-json
 wp/wp-login.php
 .DS_Store
 .env.defaults
