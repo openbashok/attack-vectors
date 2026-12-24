@@ -186,8 +186,8 @@ auth
 config.yml
 settings.php
 configuration.php
-wp-config.php.save
 sdk
+wp-config.php.save
 wc.db
 %00.env
 .env.default

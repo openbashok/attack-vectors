@@ -9593,5 +9593,3 @@ cgi-bin/c
 cgi-bin/network_tools
 cgi-bin/pass%2etxt
 cgi-bin/userLogin
-cgi-bin/webapi
-ch2-mytodo/%2eenv

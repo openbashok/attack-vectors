@@ -11600,6 +11600,7 @@ scripts/main.js
 scripts/nodemailer.js
 scripts/phpinfo%2ephp
 scripts/phpinfo.php
+sdk/
 sdk/vimServiceVersions.xml
 search.php
 secret%2eenv

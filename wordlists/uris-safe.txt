@@ -12137,6 +12137,7 @@ scripts/main.js
 scripts/nodemailer.js_v=18e621112c7e9dba
 scripts/phpinfo%2ephp
 scripts/phpinfo.php
+sdk/
 sdk/vimServiceVersions.xml
 search.php_q=%22%22%3E%3Ch1%3EWBM-XSS-PROBE%3C/h1%3Etest
 secret%2eenv
