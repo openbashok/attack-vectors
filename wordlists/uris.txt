@@ -277,9 +277,9 @@ cgi-bin/login.cgi
 owa/auth/logon.aspx
 actuator/env
 openapi.json
+sdk
 wp-config.php.save
 .env_sample
-sdk
 .env.default
 actuator/health
 config/database.php

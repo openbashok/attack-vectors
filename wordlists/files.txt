@@ -187,10 +187,10 @@ config.yml
 settings.php
 configuration.php
 wp-config.php.save
+sdk
 wc.db
 %00.env
 .env.default
-sdk
 .env.1
 index
 Jenkinsfile

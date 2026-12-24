@@ -71,10 +71,10 @@ twilio
 phpinfo.php
 security.txt
 .env.old
-sendgrid
-info
 get
 ip.cypher.rest:443
+sendgrid
+info
 wp-content
 default
 staging
@@ -371,8 +371,8 @@ configuration.php
 dist
 logon
 public_html
-wp-config.php.save
 sdk
+wp-config.php.save
 wc.db
 %00.env
 .env.default
