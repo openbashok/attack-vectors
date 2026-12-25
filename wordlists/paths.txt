@@ -466,9 +466,11 @@ wp-content/.env
 .yarnrc
 app/config/.env
 auth.html
+autodiscover/autodiscover.xml
 current/.env
 dana-na/nc/nc_gina_ver.txt
 druid/index.html
+ews/exchange.asmx
 includes/config.php
 proc/self/environ
 server/.env.local
@@ -506,11 +508,9 @@ abc8
 adminer.php
 app.js
 auth
-autodiscover/autodiscover.xml
 compose/.env
 config.yml
 config/application.yml
-ews/exchange.asmx
 hudson
 laravel/.env.example
 php_info.php

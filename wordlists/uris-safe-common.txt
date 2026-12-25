@@ -469,10 +469,12 @@ vendor/.env
 .yarnrc
 app/config/.env
 auth.html
+autodiscover/autodiscover.xml
 current/.env
 dana-na/nc/nc_gina_ver.txt
 deploy/.env
 druid/index.html
+ews/exchange.asmx
 includes/config.php
 proc/self/environ
 server/.env.local
@@ -502,11 +504,9 @@ wsman
 ReportServer
 abc6
 abc8
-autodiscover/autodiscover.xml
 backups/.env
 compose/.env
 config.php.old
-ews/exchange.asmx
 hudson
 index.php
 laravel/.env.example

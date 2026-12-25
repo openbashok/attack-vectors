@@ -320,6 +320,8 @@ wso112233
 _catalog
 _profiler
 auth.html
+autodiscover.xml
+exchange.asmx
 models
 nc_gina_ver.txt
 .env.new
@@ -349,10 +351,8 @@ abc8
 adminer.php
 app.json
 application-prod.yml
-autodiscover.xml
 constants%2ejs
 deploy.yml
-exchange.asmx
 hudson
 php.php
 php_info.php
