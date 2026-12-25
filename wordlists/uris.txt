@@ -9398,6 +9398,7 @@ api/v2/app/version
 api/v2/phpinfo.php
 api/v2/weather/en-US/48.208/16.373?timezone=Europe/Vienna&dataSets=currentWeather
 api/v3/.env
+api/v3/assets/get-assets
 api/v4/ci/variables
 api/w/admins/jobs_u/get_log_file/../../../../proc/self/environ
 api/w/starter/jobs_u/get_log_file/../../../../proc/self/environ

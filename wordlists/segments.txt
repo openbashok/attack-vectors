@@ -61,8 +61,8 @@ frontend
 core
 bin
 cgi-bin
-secrets.yaml
 assets
+secrets.yaml
 .%2e
 .env.prod
 .env.save
@@ -194,8 +194,8 @@ store
 bak
 geoserver
 wp-admin
-open
 v3
+open
 bot
 google-services.json
 k8s
