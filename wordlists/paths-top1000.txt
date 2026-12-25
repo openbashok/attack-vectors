@@ -279,6 +279,7 @@ sdk
 wp-config.php.save
 .env_sample
 actuator/health
+vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
 .svn/wc.db
 RDWeb
@@ -286,7 +287,6 @@ config/database.php
 .docker/config.json
 Jenkinsfile
 configuration.php
-vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .vscode/sftp.json
 .env.swp
 aab9
@@ -322,12 +322,14 @@ terraform.tfstate.backup
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 app/.git/config
 config/config.php
+lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpmyadmin/
 settings.php
 sftp-config.json
 wp-config.php.orig
 .env.docker
 .netrc
+GponForm/diag_Form
 config/app.php
 database/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
@@ -335,13 +337,11 @@ pub/
 web/
 www/.git/config
 .env.secret
-GponForm/diag_Form
 admin/login.asp
 app/.env.local
 backup.tar.gz
 backup.zip
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
@@ -447,6 +447,7 @@ config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
 vendor/.env
+HNAP1/
 admin/
 cms/.git/config
 config/.git/config
@@ -478,7 +479,6 @@ v2/_catalog
 web/.env.local
 .env.tmp
 .env_1
-HNAP1/
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
@@ -603,6 +603,7 @@ owa/
 private/.env
 redfish/v1/
 root/.aws/credentials
+setup.cgi
 wp-admin/.env
 wp-config.txt
 wp-login.php
@@ -616,7 +617,6 @@ ext-js/app/common/zld_product_spec.js
 firebase-adminsdk.json
 gcp-credentials.json
 local.py
-setup.cgi
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml
@@ -631,6 +631,7 @@ RDWeb/Pages/
 _static/.env
 api
 api/v1/version
+cgi-bin/luci/;stok=/locale
 config
 database.php
 deployment.yaml
@@ -727,7 +728,6 @@ auth/admin/master/console/
 authorization.do
 backup.sql.gz
 blogs/.env
-cgi-bin/luci/;stok=/locale
 client
 configurations
 configurations.do
@@ -736,6 +736,7 @@ dana-na/auth/url_2/welcome.cgi
 dana-na/auth/url_3/welcome.cgi
 data.sql
 data/dump.sql
+dns-query
 favicon
 favicon-32x32.png
 files/.env
@@ -869,7 +870,6 @@ cronlab/.env
 dashboard/
 database.php.bak
 dbconfig.php
-dns-query
 ecommerce/.env
 en/.env
 engine/.env
@@ -918,6 +918,7 @@ _next/static/chunks/main.js
 admin/login/livewire/update
 api/shared/config/.env
 api/shared/config/config.env
+api/v1/validate/code
 app
 auth/register
 authorized_keys
@@ -927,6 +928,8 @@ aws/.env
 bootstrap.properties
 bootstrap.yml
 cgi-bin/cstecgi.cgi
+cgi-bin/mainfunction.cgi
+cgi-bin/nas_sharing.cgi
 challenge
 cloud/.env
 compose.yaml
@@ -995,6 +998,3 @@ xampp/.env
 .env.local.bak
 .env.production.bak
 .env.sendgrid
-.env.smtp
-.env.travis
-.env1
