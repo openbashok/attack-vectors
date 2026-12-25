@@ -176,11 +176,11 @@ requirements.txt
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 bedrock.env
+developmentserver/metadatauploader
 services/.env
 tmp/.env
 client_secrets.json
 crossdomain.xml
-developmentserver/metadatauploader
 download/.env
 saas/.env
 static/.env
@@ -257,8 +257,8 @@ login.html
 index.html
 wp-config.php.old
 .env.stage
-favicon.ico/
 api/
+favicon.ico/
 .env.live
 .git-credentials
 .htpasswd
@@ -271,11 +271,11 @@ admin/index.html
 login.htm
 login.jsp
 .env.template
+openapi.json
 owa/auth/logon.aspx
 cgi-bin/login.cgi
 config/database.yml
 .env.staging.local
-openapi.json
 actuator/env
 sdk
 wp-config.php.save
@@ -322,6 +322,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 app/.git/config
 config/config.php
 containers/json
+phpmyadmin/
 settings.php
 sftp-config.json
 terraform.tfstate.backup
@@ -339,7 +340,6 @@ admin/login.asp
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-phpmyadmin/
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -351,9 +351,12 @@ autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 backup.zip
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
+cgi-bin/home.tcl
 config.inc.php
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 server/.git/config
+sitecore/login
+weblogin.cgi
 .env.txt
 dana-na/auth/url_default/welcome.cgi
 public_html/.env
@@ -363,7 +366,6 @@ wp-config.bak
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 GponForm/diag_Form?images/
 cgi-bin/authLogin.cgi
-cgi-bin/home.tcl
 conf/.env
 config.py
 dqgqoeCXckuwPtxov
@@ -371,12 +373,10 @@ hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
 local_settings.py
 manager/html
-sitecore/login
 test.hello?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
-weblogin.cgi
 www.zip
 .env.sandbox
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
