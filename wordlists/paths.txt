@@ -339,6 +339,7 @@ web/
 www/.git/config
 admin/login.asp
 app/.env.local
+autodiscover/autodiscover.json
 backup.tar.gz
 backup.zip
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -349,7 +350,6 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.txt
 admin/.git/config
-autodiscover/autodiscover.json
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/home.tcl
 config.inc.php

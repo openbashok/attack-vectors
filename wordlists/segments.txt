@@ -343,8 +343,8 @@ users
 config.py
 kyc
 .env.staging.local
-secrets
 autodiscover
+secrets
 production
 vpn
 wp-json
@@ -472,6 +472,7 @@ wordpress
 .%65%6e%76
 .circleci
 7
+autodiscover.json
 bootstrap
 ec
 include
@@ -480,7 +481,6 @@ task
 @fs
 LICENSE
 authorized_keys
-autodiscover.json
 environ
 framework
 home.tcl

@@ -339,6 +339,7 @@ www/.git/config
 .env.secret
 .netrc
 admin/login.asp
+autodiscover/autodiscover.json?@zdi/Powershell
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -348,7 +349,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.txt
 admin/.git/config
 app/.env.local
-autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 backup.zip
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh

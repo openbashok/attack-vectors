@@ -236,12 +236,12 @@ microsoft.exchange.ediscovery.exporttool.application
 pub
 weblogin.cgi
 .%65%6e%76
+autodiscover.json
 cloud
 register
 .eNv
 Pages
 authorized_keys
-autodiscover.json
 environ
 home.tcl
 status
