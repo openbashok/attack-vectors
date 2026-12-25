@@ -488,6 +488,7 @@ backups/.env
 config.php.old
 config.php~
 ecosystem.config.js
+hudson
 logon/LogonPoint/tmindex.html
 portal/redlion
 raw
@@ -511,7 +512,6 @@ auth
 compose/.env
 config.yml
 config/application.yml
-hudson
 laravel/.env.example
 php_info.php
 src/.env.local

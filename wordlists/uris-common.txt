@@ -491,6 +491,7 @@ api/session/properties
 api/v1/.env
 config.php~
 ecosystem.config.js
+hudson
 logon/LogonPoint/tmindex.html
 portal/redlion
 raw
@@ -507,7 +508,6 @@ abc8
 backups/.env
 compose/.env
 config.php.old
-hudson
 index.php
 laravel/.env.example
 php_info.php

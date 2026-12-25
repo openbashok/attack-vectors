@@ -334,6 +334,7 @@ config.php~
 ecosystem.config.js
 environment.rb
 error.aspx
+hudson
 mcp.json
 raw
 redlion
@@ -357,7 +358,6 @@ app.json
 application-prod.yml
 constants%2ejs
 deploy.yml
-hudson
 php.php
 php_info.php
 wp-config.php.swp
