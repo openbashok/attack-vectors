@@ -122,10 +122,10 @@ test
 mysql.sql
 secrets.env
 server.js
+*
 app_dev.php/_profiler/open
 sse
 system/.env
-*
 assets/.env
 assets/config.json
 demo/.env

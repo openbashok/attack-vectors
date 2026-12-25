@@ -14,8 +14,8 @@ webLanguage
 config.json
 .env.bak
 login
-.env.staging
 robots.txt
+.env.staging
 .env.dev
 .env.example
 mcp
@@ -70,12 +70,12 @@ application.properties
 parameters.yml
 .env.orig
 site.zip
-secrets.env
 sitemap.xml
+secrets.env
 db.sql
+web
 config.php.bak
 entries
-web
 web.config
 aws.yml
 package.json

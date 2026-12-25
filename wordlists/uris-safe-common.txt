@@ -119,12 +119,12 @@ test
 debug/default/view_panel=config
 mysql.sql
 secrets.env
+_
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 login
 server.js
 sse
 system/.env
-_
 _phpinfo=-1
 _url=.env
 assets/.env

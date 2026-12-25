@@ -110,8 +110,8 @@ lib
 sendgrid.env
 settings.py
 config.js
-application
 *
+application
 ec2-user
 system
 apps
@@ -169,9 +169,9 @@ shared
 .kube
 .env.orig
 site.zip
+sitemap.xml
 API
 secrets.env
-sitemap.xml
 db.sql
 config.php.bak
 entries
@@ -192,8 +192,8 @@ auth.json
 workflows
 store
 bak
-wp-admin
 geoserver
+wp-admin
 open
 v3
 bot
