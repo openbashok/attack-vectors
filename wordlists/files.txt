@@ -438,6 +438,7 @@ config.php.save
 firebase-adminsdk.json
 fw
 local.py
+locale
 logfile
 main.yml
 production.db
@@ -456,7 +457,6 @@ administrator
 common%2ejs
 config%2ejson
 config%2ephp
-locale
 portal
 prelogin.esp
 swagger-ui.html
@@ -1041,6 +1041,7 @@ www.google.com:443
 .terraformrc
 .yarn-integrity
 7f13c0a9d8644f3ca0a563b6b56e49d7
+9
 Dockerrun.aws.json
 HappyAxis.jsp
 LocalSettings.php
@@ -1279,7 +1280,6 @@ xml
 .wgetrc
 .wp-config.php.swp
 127.0.0.1:80
-9
 <invalid>hello.html
 Admin_Files
 AndroidManifest.xml

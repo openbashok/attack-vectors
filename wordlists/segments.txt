@@ -66,8 +66,8 @@ secrets.yaml
 .%2e
 .env.prod
 .env.save
-server
 get
+server
 ip.cypher.rest:443
 twilio
 security.txt
@@ -433,11 +433,11 @@ zend
 .env.tmp
 .env.txt
 cron
+luci
 yii
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
 environments
 goform
-luci
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 terraform.tfstate.backup
 %252eenv
@@ -511,6 +511,7 @@ test.hello
 .env.aws
 .env.db
 .env.sandbox
+1
 ___proxy_subdomain_whm
 __tests__
 all
@@ -555,7 +556,6 @@ service-account.json
 .env.yaml
 .env.yml
 .hg
-1
 assets..
 configprops
 cores
@@ -620,6 +620,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 .env.new
 .miniconda
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.AppendHeader(%E2%80%9CX-Marker%E2%80%9D,%E2%80%9CCORUyQNJEwLX%E2%80%9D)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'
+;stok=
 Dashboard.jspa
 admin-ajax.php
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_a7c19c2403ed1c0f
@@ -650,7 +651,6 @@ xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.smtp
 .env_example
-;stok=
 Dockerfile
 Public
 ReportServer
@@ -827,6 +827,7 @@ firebase-adminsdk.json
 fw
 jobs
 local.py
+locale
 logfile
 main.yml
 oauth
@@ -870,7 +871,6 @@ icons
 jenkins
 keys
 latest
-locale
 mainfunction.cgi
 nodeapi
 package-updates
@@ -1623,6 +1623,7 @@ zxtm
 .gemini
 .package-lock.json
 31_structure_tests
+9
 ADMIN
 Archipel
 Assignment4
@@ -1749,6 +1750,7 @@ nest
 netlify.toml
 newsite
 nginx-server
+op
 orders
 output
 owncloud
@@ -1885,13 +1887,13 @@ $%28uname$%7BIFS%7D-n%29%7C%7Cwget$%7BIFS%7D-qO-$%7BIFS%7D-T$%7BIFS%7D4$%7BIFS%7
 03_Installing_Flask-Uploads
 09-production
 127.0.0.1:80
+1_md
 2020
 2021
 2022
 2023
 2024
 7f13c0a9d8644f3ca0a563b6b56e49d7
-9
 ALFA_DATA
 Backend
 Chai
@@ -2152,7 +2154,6 @@ oauth2-credential
 ocpp
 one.one.one.one:443
 onvif
-op
 openapi-demo
 openrouter
 org
@@ -2368,7 +2369,6 @@ ztp
 10-subscriptions
 11-transactions
 127.0.0.1:23413
-1_md
 1board
 1phpmyadmin
 2

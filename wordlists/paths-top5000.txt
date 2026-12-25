@@ -612,6 +612,7 @@ wp-login.php
 actuator/logfile
 api/v1/version
 auth/login
+cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 config.php.save
 dist/.env
@@ -632,7 +633,6 @@ wp-content/uploads/
 RDWeb/Pages/
 _static/.env
 api
-cgi-bin/luci/;stok=/locale
 config
 database.php
 deployment.yaml
@@ -1780,6 +1780,7 @@ old/.env.production
 old/.env.staging
 one.one.one.one:443
 onvif/device_service
+op/1_md/1/1/1/1/9
 openai.json
 openai/.env
 opencart/.env
@@ -2342,7 +2343,6 @@ old/.git/
 old/.git/HEAD
 old/.git/config
 old/phpinfo.php
-op/1_md/1/1/1/1/9
 openai.config
 opencode.json
 opt/app/.env

@@ -612,6 +612,7 @@ wp-login.php
 actuator/logfile
 api/v1/version
 auth/login
+cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 config.php.save
 dist/.env
@@ -632,7 +633,6 @@ wp-content/uploads/
 RDWeb/Pages/
 _static/.env
 api
-cgi-bin/luci/;stok=/locale
 config
 database.php
 deployment.yaml
