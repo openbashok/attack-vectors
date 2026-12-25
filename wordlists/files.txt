@@ -334,6 +334,7 @@ exchange.asmx
 main.js.map
 models
 nc_gina_ver.txt
+redlion
 %2eenv%2elocal
 .env.new
 Dashboard.jspa
@@ -348,7 +349,6 @@ error.aspx
 hudson
 mcp.json
 raw
-redlion
 socket.io
 sslvpn-portal
 tmindex.html
@@ -412,6 +412,7 @@ heapdump
 human.aspx
 id_ecdsa
 leafmailer
+locale
 login.aspx
 mail.php
 manifest
@@ -436,7 +437,6 @@ env.env
 gcp-credentials.json
 index.cgi
 infophp.php
-locale
 owa
 setup.cgi
 wp-config.txt

@@ -478,6 +478,7 @@ deploy/.env
 druid/index.html
 ews/exchange.asmx
 includes/config.php
+portal/redlion
 proc/self/environ
 register
 server/.env.local
@@ -494,7 +495,6 @@ config.php_
 ecosystem.config.js
 hudson
 logon/LogonPoint/tmindex.html
-portal/redlion
 raw
 socket.io/_EIO=4_transport=websocket
 sonicui/7/sslvpn-portal/
@@ -1083,6 +1083,7 @@ c/login
 cart/.env
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
 cgi-bin/info.cgi
+cgi-bin/luci/_stok=/locale
 cgi-bin/luci/_stok=/locale_form=country
 cgi-bin/luci/rpc/auth
 cgi-bin/param.cgi_get_device_conf
@@ -1303,7 +1304,6 @@ boaform/admin/formLogin_username=user_psd=user
 build/static/js/main.js.map
 bun.lock
 cert.pem
-cgi-bin/luci/_stok=/locale
 cgi-bin/nas_sharing.cgi_user=messagebus_passwd=_cmd=15_system=ZWNobyBETElOS09LO3dnZXQgLXFPLSBodHRwOi8vMTgxLjE1LjI0NC4xODYvY3NzL2ZvbnRzL2kuc2h8c2h8fC9iaW4vYnVzeWJveCB3Z2V0IC1xTy0gaHR0cDovLzE4MS4xNS4yNDQuMTg2L2Nzcy9mb250cy9pLnNofHNoO2VjaG8gRExJTktPSw%3D%3D
 checkout/.env
 ci/.env

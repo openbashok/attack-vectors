@@ -475,6 +475,7 @@ dana-na/nc/nc_gina_ver.txt
 druid/index.html
 ews/exchange.asmx
 includes/config.php
+portal/redlion
 proc/self/environ
 register
 server/.env.local
@@ -492,7 +493,6 @@ config.php~
 ecosystem.config.js
 hudson
 logon/LogonPoint/tmindex.html
-portal/redlion
 raw
 socket.io/
 sonicui/7/sslvpn-portal/
@@ -566,6 +566,7 @@ _profiler
 actuator/heapdump
 appsettings.Production.json
 cgi-bin/.env
+cgi-bin/luci/;stok=/locale
 config/environment.rb
 django/settings.py
 env.txt
@@ -588,7 +589,6 @@ api/settings
 app/etc/env.php
 application-prod.properties
 audio/.env
-cgi-bin/luci/;stok=/locale
 cron/.env
 db.sql.gz
 docker/compose/.env
