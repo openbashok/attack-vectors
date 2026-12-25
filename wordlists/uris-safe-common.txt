@@ -172,11 +172,11 @@ back/.env
 bak/.env
 beta/.env
 credentials.xml
+developmentserver/metadatauploader
 docs/.env
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 bedrock.env
-developmentserver/metadatauploader
 services/.env
 tmp/.env
 client_secrets.json
@@ -290,13 +290,13 @@ configuration.php
 .docker/config.json
 .vscode/sftp.json
 Jenkinsfile
+api.ipinfo.io:443
 .env.swp
 aab9
-api.ipinfo.io:443
+icanhazip.com:443
 ws
 HNAP1
 config/secrets.yml
-icanhazip.com:443
 .env.dev.local
 .git/index
 .git/logs/HEAD
@@ -600,6 +600,7 @@ wp-admin/.env
 wp-content/debug.log
 .boto
 .environment
+RDWeb/Pages/
 ___proxy_subdomain_whm/login/
 ___proxy_subdomain_whm/login/_login_only=1
 _profiler
@@ -630,7 +631,6 @@ wp-login.php
 .git/refs/heads/main
 .github/workflows/main.yml
 .gitignore
-RDWeb/Pages/
 _static/.env
 api/config
 config
@@ -850,6 +850,7 @@ www.tar.gz
 .env.project
 .gitconfig
 .pgpass
+RDWeb/
 RDWeb/Pages/en-US/login.aspx
 actuator
 admin-app/.env
@@ -918,7 +919,6 @@ wp/wp-login.php
 .env.dusk.local
 .hg/hgrc
 .vault-token
-RDWeb/
 WebInterface/
 __tests__/test-become/.env
 _debugbar/open

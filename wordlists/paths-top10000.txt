@@ -167,11 +167,11 @@ twilio/.env.php
 var/.env.local.php
 aws.yml
 data/.env
+developmentserver/metadatauploader
 back/.env
 bak/.env
 beta/.env
 credentials.xml
-developmentserver/metadatauploader
 docs/.env
 temp/.env
 tmp/.env
@@ -289,14 +289,14 @@ Jenkinsfile
 configuration.php
 .env.swp
 .vscode/sftp.json
-aab9
 api.ipinfo.io:443
+aab9
 config/secrets.yml
+icanhazip.com:443
 ws
 .git/index
 .git/logs/HEAD
 HNAP1
-icanhazip.com:443
 wp-config.php~
 .env.dev.local
 .env.sample
@@ -611,6 +611,7 @@ wp-config.txt
 wp-login.php
 .environment
 .git/refs/heads/main
+RDWeb/Pages/
 actuator/logfile
 api/v1/version
 auth/login
@@ -631,7 +632,6 @@ wp-content/uploads/
 .git/refs/heads/master
 .github/workflows/main.yml
 .gitignore
-RDWeb/Pages/
 _static/.env
 config
 database.php
@@ -851,6 +851,7 @@ wp-settings.php
 .env.project
 .gitconfig
 .vault-token
+RDWeb/
 RDWeb/Pages/en-US/login.aspx
 admin-app/.env
 admin.php
@@ -916,7 +917,6 @@ wp/wp-login.php
 .hg/hgrc
 .mcp.json
 .my.cnf
-RDWeb/
 WebInterface/
 __tests__/test-become/.env
 _debugbar/open
@@ -5241,6 +5241,7 @@ casadosvidros/.env
 casca/.git/config
 cashier/.env
 cassandra/.env.cql
+catdv/api/info
 cdw-backend/%2eenv
 ceo/.env
 cert%2epem
@@ -9787,4 +9788,3 @@ zmusic-frontend/.env
 .env-cert.pem
 .env-certificate
 .env-check
-.env-checks.log
