@@ -312,11 +312,11 @@ css
 sftp.json
 wp-config.php.old
 root
+HNAP1
+about
 login.cgi
 modules
 .env.preprod
-HNAP1
-about
 api:80
 sites
 etc
@@ -326,6 +326,7 @@ etc
 database.php
 panel
 s3
+solr
 .env.dev.local
 .htpasswd
 php
@@ -335,7 +336,6 @@ Dr0v
 conf
 manager
 openapi.json
-solr
 .env.docker
 login.htm
 tools
@@ -352,6 +352,7 @@ json
 testing
 autodiscover
 backup.zip
+sdk
 secure
 welcome.cgi
 .env_sample
@@ -361,7 +362,6 @@ StoreWeb
 citrix
 config.yml
 microsoft-server-activesync
-sdk
 settings.php
 storeweb
 wsuscontent
@@ -407,6 +407,7 @@ wp-config.php~
 .conda
 .htaccess
 config.inc.php
+evox
 .env.2
 .idea
 .travis.yml
@@ -414,7 +415,6 @@ config.inc.php
 aws.json
 bdd
 containers
-evox
 master.key
 wp-login.php
 .env.qa
@@ -494,6 +494,7 @@ routes.ini
 upload
 url_default
 www.zip
+authLogin.cgi
 composer.json
 django
 docker-compose.prod.yml
@@ -508,7 +509,6 @@ ___proxy_subdomain_whm
 __tests__
 all
 api-docs
-authLogin.cgi
 common
 formLogin
 login.esp
@@ -555,6 +555,7 @@ service-account.json
 Gemfile.lock
 assets..
 configprops
+cores
 default_settings
 enviroments
 instance
@@ -567,7 +568,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
 .boto
 .env.yml
 babel-plugin-dotenv
-cores
 credentials.yml
 credentials.yml.enc
 env.js
@@ -602,6 +602,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 .yarnrc
 15
 Auth
+_catalog
 auth.html
 envs
 img
@@ -616,7 +617,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 .miniconda
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.AppendHeader(%E2%80%9CX-Marker%E2%80%9D,%E2%80%9CCORUyQNJEwLX%E2%80%9D)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'
 Dashboard.jspa
-_catalog
 admin-ajax.php
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_a7c19c2403ed1c0f
 cmdb

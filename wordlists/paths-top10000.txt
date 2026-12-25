@@ -275,9 +275,9 @@ config/database.yml
 cgi-bin/login.cgi
 openapi.json
 actuator/env
+sdk
 wp-config.php.save
 .env_sample
-sdk
 actuator/health
 .env.default
 .svn/wc.db
@@ -295,14 +295,14 @@ config/secrets.yml
 ws
 .git/index
 .git/logs/HEAD
+HNAP1
 icanhazip.com:443
 wp-config.php~
 .htaccess
-HNAP1
+evox/about
 .env.dev.local
 .env.sample
 config/master.key
-evox/about
 docker/.env
 files/
 .env.uat
@@ -361,6 +361,7 @@ public_html/.env
 www.zip
 .env.1
 .env.test.local
+cgi-bin/authLogin.cgi
 cgi-bin/home.tcl
 config.py
 docker-compose.prod.yml
@@ -383,7 +384,6 @@ app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-cgi-bin/authLogin.cgi
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.yaml
 configuration/.env
@@ -437,6 +437,8 @@ backup/.git/config
 media../.git/config
 owa/auth/x.js
 shared/.env
+solr/admin/cores
+solr/admin/info/system
 .env.yml
 .vscode/settings.json
 actuator/configprops
@@ -444,8 +446,6 @@ backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
 global-protect/login.esp
-solr/admin/cores
-solr/admin/info/system
 vendor/.env
 admin/
 cms/.git/config
@@ -472,6 +472,7 @@ druid/index.html
 includes/config.php
 proc/self/environ
 server/.env.local
+v2/_catalog
 web/.env.local
 .env.tmp
 .env_1
@@ -489,7 +490,6 @@ raw
 register
 socket.io/
 sonicui/7/sslvpn-portal/
-v2/_catalog
 vpn/index.html
 wp-admin/admin-ajax.php
 wsman
