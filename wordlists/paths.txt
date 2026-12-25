@@ -12097,6 +12097,7 @@ resources.json
 resources/.env.settings
 rest/about/version.json
 rest/config
+rest/system/resource
 rest/v1/
 rest/wikis/xwiki/query
 retail/branch_terminal_config.env

@@ -12652,6 +12652,7 @@ resources/.env.settings
 rest/%2eenv_v=pGsVs
 rest/about/version.json_v=18e6211cc82234bd
 rest/config
+rest/system/resource
 rest/v1/
 rest/wikis/xwiki/query_q=where%20doc.name=length_%27a%27__org.apache.logging.log4j.util.Chars.SPACE%20or%201%3C%3E%271%5C%27%27%20union%20select%201,2,3,sleep_7_%20%23%27_type=hql_distinct=0
 retail/branch_terminal_config.env

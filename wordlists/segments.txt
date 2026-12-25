@@ -5374,6 +5374,7 @@ required-server-files.json
 requirements
 res.php
 resetpassword
+resource
 rest%2ephp
 restricted
 revision
