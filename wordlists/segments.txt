@@ -437,10 +437,10 @@ cron
 environments
 heads
 livewire
+luci
 sitecore
 .env.tmp
 .env.txt
-luci
 wordpress
 yii
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
@@ -501,6 +501,7 @@ wp-config.bak
 .env.project
 babel-plugin-dotenv
 django
+dqgqoeCXckuwPtxov
 global-protect
 javascript
 local_settings.py
@@ -513,7 +514,6 @@ authLogin.cgi
 composer.json
 docker-compose
 docker-compose.prod.yml
-dqgqoeCXckuwPtxov
 formLogin
 hello.world
 test.hello
@@ -619,6 +619,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 .env_old
 .remote-sync.json
 .yarnrc
+;stok=
 Auth
 _catalog
 auth.html
@@ -637,7 +638,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 .env.new
 .miniconda
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.AppendHeader(%E2%80%9CX-Marker%E2%80%9D,%E2%80%9CCORUyQNJEwLX%E2%80%9D)%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'
-;stok=
 Dashboard.jspa
 Dockerfile
 acme-challenge
@@ -816,6 +816,7 @@ gcp-credentials.json
 index.cgi
 infophp.php
 keys
+locale
 myadmin
 myapp
 objects
@@ -858,7 +859,6 @@ jenkins
 jobs
 latest
 local.py
-locale
 logfile
 main.yml
 nodeapi
@@ -923,6 +923,7 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14928.17072_none_0d13972d879bc
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15552.17062_none_145a37d52c8d6cc5
 ansible.cfg
 app%2ejs
+app-ads.txt
 app.env
 application.properties.bak
 appsettings.Development.json
@@ -999,7 +1000,6 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9280.16462_none_b92f3d69185fdf
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9296.16561_none_ba3d967f176c89f6
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9632.17020_none_d01e399fa2734fbd
 ansible
-app-ads.txt
 appsettings.production.json
 arm64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_a7bb9ee803f27e02
 arm64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_a9a411d0011704e1

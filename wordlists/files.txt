@@ -252,6 +252,7 @@ home.tcl
 terraform.tfvars
 wp-config.bak
 .env.project
+dqgqoeCXckuwPtxov
 local_settings.py
 moon
 routes.ini
@@ -260,7 +261,6 @@ www.zip
 authLogin.cgi
 composer.json
 docker-compose.prod.yml
-dqgqoeCXckuwPtxov
 formLogin
 hello.world
 html
@@ -436,6 +436,7 @@ env.env
 gcp-credentials.json
 index.cgi
 infophp.php
+locale
 owa
 setup.cgi
 wp-config.txt
@@ -449,7 +450,6 @@ firebase-adminsdk.json
 fw
 index%2ephp
 local.py
-locale
 logfile
 main.yml
 production.db
@@ -482,6 +482,7 @@ airflow.cfg
 ansible.cfg
 app
 app%2ejs
+app-ads.txt
 app.env
 application.properties.bak
 appsettings.Development.json
@@ -518,7 +519,6 @@ Default.aspx
 HostCheckerInstaller.osx
 adminer.sql
 ads.txt
-app-ads.txt
 appsettings.production.json
 auth1.html
 bitbucket-pipelines.yml

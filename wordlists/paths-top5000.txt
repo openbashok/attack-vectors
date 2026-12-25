@@ -118,8 +118,8 @@ local/.env
 google-services.json
 laravel.log
 test
-media/.env
 *
+media/.env
 mysql.sql
 secrets.env
 server.js
@@ -361,13 +361,13 @@ wp-config.bak
 .env.test.local
 conf/.env
 dana-na/auth/url_default/welcome.cgi
+dqgqoeCXckuwPtxov
 local_settings.py
 public_html/.env
 www.zip
 cgi-bin/authLogin.cgi
 config.py
 docker-compose.prod.yml
-dqgqoeCXckuwPtxov
 hello.world
 manager/html
 test.hello
@@ -588,6 +588,7 @@ api/settings
 app/etc/env.php
 application-prod.properties
 audio/.env
+cgi-bin/luci/;stok=/locale
 cron/.env
 db.sql.gz
 docker/compose/.env
@@ -613,7 +614,6 @@ wp-login.php
 actuator/logfile
 api/v1/version
 auth/login
-cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 config.php.save
 dist/.env
@@ -648,6 +648,7 @@ releases/.env
 admin/login
 airflow.cfg
 ansible.cfg
+app-ads.txt
 application.properties.bak
 appsettings.Development.json
 backend/.git/config
@@ -669,7 +670,6 @@ wp-config.php.dist
 adminer.sql
 administrator/
 ads.txt
-app-ads.txt
 appsettings.production.json
 auth1.html
 aws.json
