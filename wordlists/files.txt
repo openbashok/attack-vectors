@@ -108,12 +108,12 @@ server.key
 bedrock.env
 credentials.xml
 logs
+ScreenConnect.ClientSetup.msi
 dev
 metadatauploader
 client_secrets.json
 crossdomain.xml
 .json
-ScreenConnect.ClientSetup.msi
 config.ini
 staging
 wp-config.php.backup

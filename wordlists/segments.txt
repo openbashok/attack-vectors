@@ -67,9 +67,9 @@ cgi-bin
 .%2e
 .env.save
 server
-twilio
 get
 ip.cypher.rest:443
+twilio
 security.txt
 phpinfo.php
 .env.old
@@ -229,6 +229,8 @@ kubernetes
 server.key
 bedrock.env
 credentials.xml
+Bin
+ScreenConnect.ClientSetup.msi
 developmentserver
 metadatauploader
 saas
@@ -237,8 +239,6 @@ client_secrets.json
 crossdomain.xml
 .json
 Application
-Bin
-ScreenConnect.ClientSetup.msi
 config.ini
 plugins
 sandbox

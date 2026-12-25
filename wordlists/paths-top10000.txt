@@ -4,9 +4,9 @@ boaform/adminformLogout//boaform/admin/login.asp
 SDK/webLanguage
 .git/config
 robots.txt
-index.php
 get
 ip.cypher.rest:443
+index.php
 .env.production
 .env.bak
 .env.local
@@ -174,6 +174,7 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
+Bin/ScreenConnect.ClientSetup.msi
 bedrock.env
 developmentserver/metadatauploader
 services/.env
@@ -183,7 +184,6 @@ crossdomain.xml
 download/.env
 saas/.env
 static/.env
-Bin/ScreenConnect.ClientSetup.msi
 app.log
 config.ini
 content/.env
