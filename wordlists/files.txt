@@ -118,12 +118,12 @@ staging
 config.ini
 wp-config.php.backup
 .env.save.1
+aaa9
 beta
 claude.env
 log
 php_errors.log
 tmp
-aaa9
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -145,8 +145,8 @@ login.jsp
 .env.live
 aab8
 .env.development.local
-admin
 logon.html
+admin
 .env~
 health
 .env.uat
@@ -230,13 +230,13 @@ terraform.tfstate.backup
 .env.test.local
 .env.txt
 backup.tar.gz
+diag_Form
 microsoft.exchange.ediscovery.exporttool.application
 sftp-config.json
 wp-config.php.orig
 .netrc
 app.php
 config.yaml
-diag_Form
 pub
 weblogin.cgi
 .%65%6e%76
@@ -394,6 +394,7 @@ db.sql.gz
 deployment.yaml
 i.php
 liveliness
+locale
 users
 wp-config.php.txt
 wp-json
@@ -412,7 +413,6 @@ heapdump
 human.aspx
 id_ecdsa
 leafmailer
-locale
 login.aspx
 mail.php
 manifest
