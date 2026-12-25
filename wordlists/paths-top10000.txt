@@ -688,6 +688,7 @@ kubeconfig
 kyc/.env
 laravel/core/.env
 lib/.env
+license.txt
 metrics
 new/.env.local
 new/.env.staging
@@ -743,7 +744,6 @@ iam/login
 inc/config.php
 jira/secure/Dashboard.jspa
 jsp/index.jsp
-license.txt
 login.action
 logon/LogonPoint/custom.html
 main.js
@@ -777,6 +777,7 @@ webui/
 wiki
 wp-admin/
 wp-config.php.gz
+wp-json
 wp-json/wp/v2/users
 www.cloudflare.com:443
 www.tar.gz
@@ -836,7 +837,6 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
-wp-json
 wp-load.php
 wp-settings.php
 .DS_Store
@@ -7758,6 +7758,7 @@ $(pwd)/vercel%2ejson
 %2f%2eenv
 %2fbackend%2f%2eenv
 %31.%70%68%70
+%3f
 %5C.env
 %61%64%6d%69%6e/%64%65%62%75%67
 %61%70%70%6c%69%63%61%74%69%6f%6e.%79%6d%6c
@@ -9590,4 +9591,3 @@ cgi-bin/%2eenv
 cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/c
-cgi-bin/network_tools

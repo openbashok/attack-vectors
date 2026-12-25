@@ -346,10 +346,10 @@ secrets
 .env.staging.local
 production
 vpn
+wp-json
 cloud
 json
 testing
-wp-json
 autodiscover
 backup.zip
 secure
@@ -982,6 +982,7 @@ iam
 id_rsa.pub
 index.do
 index.htm
+license.txt
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 openai.json
 picture
@@ -1054,7 +1055,6 @@ jira
 kcfinder
 kylin
 leafmailer2.8
-license.txt
 local.settings.json
 locale
 localhost

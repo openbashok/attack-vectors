@@ -384,6 +384,7 @@ deployment.yaml
 i.php
 liveliness
 wp-config.php.txt
+wp-json
 .env.conf
 .env.save~
 .env.zip
@@ -409,7 +410,6 @@ pentest_proof_6c9f30.php
 rdx_en.json.gz
 showLogin.cc
 wp-2019
-wp-json
 .env.crt
 .env.key
 .env.prev
@@ -515,6 +515,7 @@ dump.sql.gz
 id_rsa.pub
 index.do
 index.htm
+license.txt
 metrics
 next
 openai.json
@@ -563,7 +564,6 @@ ftp-sync.json
 gradle.properties
 index.js.map
 leafmailer2.8
-license.txt
 local.settings.json
 locale
 manifest.json

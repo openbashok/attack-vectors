@@ -688,6 +688,7 @@ kubeconfig
 kyc/.env
 laravel/core/.env
 lib/.env
+license.txt
 metrics
 new/.env.local
 new/.env.staging
@@ -743,7 +744,6 @@ iam/login
 inc/config.php
 jira/secure/Dashboard.jspa
 jsp/index.jsp
-license.txt
 login.action
 logon/LogonPoint/custom.html
 main.js
@@ -777,6 +777,7 @@ webui/
 wiki
 wp-admin/
 wp-config.php.gz
+wp-json
 wp-json/wp/v2/users
 www.cloudflare.com:443
 www.tar.gz
@@ -836,7 +837,6 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
-wp-json
 wp-load.php
 wp-settings.php
 .DS_Store

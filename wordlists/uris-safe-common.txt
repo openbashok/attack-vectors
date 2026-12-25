@@ -683,6 +683,7 @@ db.php
 index.do
 index.htm
 kubeconfig
+license.txt
 metrics
 sellers.json
 sslvpn/Login/Login
@@ -746,7 +747,6 @@ jsp/index.jsp
 kyc/.env
 laravel/core/.env
 lib/.env
-license.txt
 login.action
 logon/LogonPoint/custom.html
 mftp
@@ -774,6 +774,7 @@ webconsole
 webui/
 wiki
 wp-admin/
+wp-json
 wp-json/wp/v2/users
 www.cloudflare.com:443
 zabbix/favicon.ico
@@ -834,7 +835,6 @@ wp-config.php.zip
 wp-content/
 wp-includes/
 wp-includes/version.php
-wp-json
 wp-load.php
 wp-settings.php
 www.tar.gz
