@@ -62,8 +62,8 @@ html/.env
 prod/.env
 .kube/config
 settings.py
-dev/.env
 sitemap.xml
+dev/.env
 .env.orig
 client/.env
 database.yml
@@ -384,6 +384,7 @@ app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+boaform/admin/formLogin
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 config.yaml
 configuration/.env
@@ -411,7 +412,6 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
-boaform/admin/formLogin
 composer.json
 rdweb
 redirect.php
@@ -2490,6 +2490,7 @@ swagger
 swagger/
 swagger/index.html
 system.php
+t4
 temp.php
 terraform.tfvars.json
 test-network/.env

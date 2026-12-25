@@ -42,9 +42,9 @@ public
 laravel
 backend
 aws
+robots.txt
 v1
 .env.staging
-robots.txt
 dev
 credentials
 .env.dev
@@ -167,9 +167,9 @@ shop
 htdocs
 shared
 .kube
+sitemap.xml
 .env.orig
 site.zip
-sitemap.xml
 API
 secrets.env
 db.sql
@@ -503,6 +503,7 @@ composer.json
 django
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
+formLogin
 hello.world
 javascript
 test.hello
@@ -515,7 +516,6 @@ __tests__
 all
 api-docs
 common
-formLogin
 login.esp
 main.js
 .env.docker.dev
@@ -2844,6 +2844,7 @@ subosito
 sunrise
 system-config
 system.php
+t4
 target
 temanr10
 temanr9
@@ -4979,7 +4980,6 @@ system_log.cgi
 system_mgr.cgi
 systembc
 systems
-t4
 tags
 tasks.json
 taxi

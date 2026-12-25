@@ -68,9 +68,9 @@ backup.sql
 test.php
 application.properties
 parameters.yml
+sitemap.xml
 .env.orig
 site.zip
-sitemap.xml
 secrets.env
 db.sql
 web
@@ -257,6 +257,7 @@ authLogin.cgi
 composer.json
 docker-compose.prod.yml
 dqgqoeCXckuwPtxov
+formLogin
 hello.world
 html
 test.hello
@@ -266,7 +267,6 @@ test.hello
 .env.sandbox
 api-docs
 downloads
-formLogin
 login.esp
 rdweb
 .env.docker.dev
@@ -1440,6 +1440,7 @@ stripe%2eyaml
 stripe-credentials.json
 sunrise
 system.php
+t4
 temp.php
 template.env
 test.yaml
@@ -2817,7 +2818,6 @@ system.cgi
 system:ping
 system_log.cgi
 system_mgr.cgi
-t4
 tags
 tasks.json
 telnyx.env

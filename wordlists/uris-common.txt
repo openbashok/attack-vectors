@@ -42,8 +42,8 @@ config.js
 docker-compose.yaml
 core/.env
 security.txt
-www/.env
 .well-known/security.txt
+www/.env
 secrets.json
 appsettings.json
 database.sql
@@ -59,9 +59,9 @@ storage/logs/laravel.log
 application.yml
 html/.env
 prod/.env
+sitemap.xml
 .kube/config
 settings.py
-sitemap.xml
 database.yml
 dev/.env
 .env.orig
@@ -1291,6 +1291,7 @@ aws_s3_bucket
 backend/phpinfo.php
 backup/
 backups/
+boaform/admin/formLogin
 boaform/admin/formLogin?username=user&psd=user
 build/static/js/main.js.map
 bun.lock
@@ -1620,7 +1621,6 @@ bgoldd/.env
 blankon/.env
 blob/.env
 blue/.env
-boaform/admin/formLogin
 boxes/oracle-vagrant-boxes/ContainerRegistry/.env
 braintree.env
 bucoffea/.env
@@ -2473,6 +2473,7 @@ stylesheets/.env
 swagger
 swagger/
 system.php
+t4
 temp.php
 terraform.tfvars.json
 test-network/.env
