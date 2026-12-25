@@ -117,8 +117,8 @@ test
 *
 debug/default/view?panel=config
 google-services.json
-media/.env
 login
+media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open?file=app/config/parameters.yml
@@ -218,6 +218,7 @@ sandbox/.env
 user/.env
 .env/.env
 Application/.env
+aaa9
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -238,12 +239,11 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
-aaa9
 api/mcp
 geoserver/web/
 wp-config.php.bak
-.env.production.local
 aab8
+.env.production.local
 .env.dist
 +CSCOE+/logon.html
 .aws/config
@@ -261,13 +261,13 @@ api/
 favicon.ico/
 .env.live
 .git-credentials
+manage/account/login
 .env~
 .htpasswd
 Dr0v
-manage/account/login
+admin/index.html
 remote/login
 .ssh/id_rsa
-admin/index.html
 login.htm
 .env.template
 login.jsp

@@ -39,8 +39,8 @@ view
 .env.development
 *
 .env.local.php
-.env.dist
 index.html
+.env.dist
 info.php
 .env.backup
 env
@@ -123,6 +123,7 @@ claude.env
 log
 php_errors.log
 tmp
+aaa9
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -135,7 +136,6 @@ readme.md
 temp
 tests
 twilio.env
-aaa9
 .env.production.local
 version
 .env.stage
@@ -143,8 +143,8 @@ wp-config.php.bak
 login.jsp
 .env.sample
 .env.live
-.env.development.local
 aab8
+.env.development.local
 admin
 logon.html
 .env~

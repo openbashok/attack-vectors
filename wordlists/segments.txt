@@ -67,10 +67,10 @@ wp-content
 server
 .%2e
 .env.prod
-.env.save
 get
-info
+.env.save
 ip.cypher.rest:443
+info
 twilio
 security.txt
 phpinfo.php
@@ -99,8 +99,8 @@ var
 temp
 html
 tests
-.env.dist
 index.html
+.env.dist
 data
 .well-known
 info.php
@@ -248,6 +248,7 @@ wp-config.php.backup
 .env.save.1
 claude.env
 php_errors.log
+aaa9
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -260,7 +261,6 @@ php_error.log
 pos
 readme.md
 twilio.env
-aaa9
 db
 private
 version
@@ -283,8 +283,8 @@ files
 wp-includes
 .env.live
 logon.aspx
-.env.development.local
 aab8
+.env.development.local
 .config
 _next
 build
