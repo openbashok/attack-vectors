@@ -66,8 +66,8 @@ secrets.yaml
 wp-content
 server
 .env.prod
-.%2e
 get
+.%2e
 ip.cypher.rest:443
 .env.save
 info
@@ -332,12 +332,12 @@ panel
 .env.config
 .env.dev.local
 .env.jpg
+Dr0v
 database.php
 solr
 users
 .env.template
 .htpasswd
-Dr0v
 conf
 php
 sql

@@ -261,9 +261,9 @@ wp-config.php.old
 favicon.ico/
 .env.live
 .env~
+Dr0v
 manage/account/login
 .htpasswd
-Dr0v
 admin/index.html
 .ssh/id_rsa
 login.htm

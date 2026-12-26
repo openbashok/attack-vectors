@@ -38,11 +38,11 @@ server/.env
 frontend/.env
 admin/.env
 config.js
+.well-known/security.txt
 docker-compose.yaml
 .env.backup
-.well-known/security.txt
-secrets.json
 security.txt
+secrets.json
 core/.env
 www/.env
 appsettings.json
@@ -262,9 +262,9 @@ wp-config.php.old
 favicon.ico/
 .env.live
 .env~
+Dr0v
 manage/account/login
 remote/login
-Dr0v
 admin/index.html
 .htpasswd
 login.htm
