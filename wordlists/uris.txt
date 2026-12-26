@@ -363,6 +363,7 @@ weblogin.cgi
 .env.test.local
 dana-na/auth/url_default/welcome.cgi
 dqgqoeCXckuwPtxov
+manager/html
 public_html/.env
 wp-config.bak
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
@@ -372,7 +373,6 @@ config.py
 hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 index.php?-d+allow_url_include%3don+-d+auto_prepend_file%3dphp%3a//input
 local_settings.py
-manager/html
 test.hello?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 v1
 vendor/phpunit/Util/PHP/eval-stdin.php

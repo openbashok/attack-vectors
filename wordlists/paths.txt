@@ -363,13 +363,13 @@ conf/.env
 dana-na/auth/url_default/welcome.cgi
 dqgqoeCXckuwPtxov
 local_settings.py
+manager/html
 public_html/.env
 www.zip
 cgi-bin/authLogin.cgi
 config.py
 docker-compose.prod.yml
 hello.world
-manager/html
 test.hello
 v1
 vendor/phpunit/Util/PHP/eval-stdin.php

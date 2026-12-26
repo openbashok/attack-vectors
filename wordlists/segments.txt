@@ -96,8 +96,8 @@ HEAD
 var
 .env.development
 .env.local.php
-temp
 html
+temp
 tests
 index.html
 .env.dist
@@ -331,6 +331,7 @@ panel
 .env.dev.local
 .env.jpg
 database.php
+manager
 openapi.json
 solr
 users
@@ -338,7 +339,6 @@ users
 .htpasswd
 Dr0v
 conf
-manager
 php
 sql
 tools

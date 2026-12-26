@@ -253,6 +253,7 @@ terraform.tfvars
 wp-config.bak
 .env.project
 dqgqoeCXckuwPtxov
+html
 local_settings.py
 moon
 routes.ini
@@ -263,7 +264,6 @@ composer.json
 docker-compose.prod.yml
 formLogin
 hello.world
-html
 main
 test.hello
 .env-example
