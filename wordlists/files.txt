@@ -23,9 +23,9 @@ credentials
 test
 secrets.yaml
 .env.prod
-.env.save
 get
 ip.cypher.rest:443
+.env.save
 security.txt
 phpinfo.php
 .env.old

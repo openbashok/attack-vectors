@@ -68,8 +68,8 @@ server
 .env.prod
 .%2e
 get
-.env.save
 ip.cypher.rest:443
+.env.save
 info
 security.txt
 phpinfo.php
