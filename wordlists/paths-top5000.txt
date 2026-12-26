@@ -115,10 +115,10 @@ apps/.env
 blog/.env
 home/.env
 local/.env
+*
 google-services.json
 laravel.log
 test
-*
 media/.env
 mysql.sql
 secrets.env
@@ -226,6 +226,7 @@ database.config
 demo/
 env.example
 facturacion/.env
+geoserver/web/
 infos/
 kubernetes/secrets.yaml
 php_error.log
@@ -238,7 +239,6 @@ test/phpinfo/
 tests/
 twilio.env
 api/mcp
-geoserver/web/
 wp-config.php.bak
 aab8
 .env.production.local
@@ -254,9 +254,9 @@ config.php
 login.html
 .env.development.local
 .env.stage
+api/
 index.html
 wp-config.php.old
-api/
 favicon.ico/
 .env.live
 .git-credentials
@@ -266,11 +266,11 @@ manage/account/login
 .env~
 .ssh/id_rsa
 admin/index.html
+openapi.json
 .env.template
 login.htm
-login.jsp
-openapi.json
 owa/auth/logon.aspx
+login.jsp
 .env.staging.local
 config/database.yml
 cgi-bin/login.cgi
@@ -306,6 +306,7 @@ config/master.key
 .env.uat
 docker/.env
 files/
+phpmyadmin/
 server-status
 .env.ci
 .ssh/id_ed25519
@@ -317,7 +318,6 @@ doc/index.html
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 containers/json
-phpmyadmin/
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 terraform.tfstate.backup
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -332,10 +332,13 @@ sftp-config.json
 wp-config.php.orig
 .env.secret
 .netrc
+cgi-bin/home.tcl
 config/app.php
 database/.env
 pub/
+sitecore/login
 web/
+weblogin.cgi
 www/.git/config
 admin/login.asp
 app/.env.local
@@ -351,11 +354,8 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.txt
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
-cgi-bin/home.tcl
 config.inc.php
 server/.git/config
-sitecore/login
-weblogin.cgi
 wp-config.bak
 .env.1
 .env.test.local
@@ -365,13 +365,13 @@ dqgqoeCXckuwPtxov
 local_settings.py
 manager/html
 public_html/.env
+v1
 www.zip
 cgi-bin/authLogin.cgi
 config.py
 docker-compose.prod.yml
 hello.world
 test.hello
-v1
 vendor/phpunit/Util/PHP/eval-stdin.php
 vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
@@ -420,6 +420,7 @@ webpages/login.html
 .ftpconfig
 composer.lock
 secrets.py
+shell
 .env.2
 .env.copy
 Gemfile.lock
@@ -428,7 +429,6 @@ api/.env.local
 backup/.git/config
 config/aws.json
 docker-compose.override.yml
-shell
 src/.git/config
 static../.git/config
 .env.yml
@@ -449,6 +449,7 @@ config/credentials.yml.enc
 global-protect/login.esp
 vendor/.env
 HNAP1/
+autodiscover/autodiscover.xml
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -456,6 +457,7 @@ data/.git/config
 deploy/.env
 dev/.git/config
 docker-compose/.env
+ews/exchange.asmx
 files/.git/config
 instance/config.py
 media/.git/config
@@ -471,11 +473,9 @@ wp-content/.env
 .yarnrc
 app/config/.env
 auth.html
-autodiscover/autodiscover.xml
 current/.env
 dana-na/nc/nc_gina_ver.txt
 druid/index.html
-ews/exchange.asmx
 includes/config.php
 portal/redlion
 proc/self/environ
