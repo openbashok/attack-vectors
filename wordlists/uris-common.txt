@@ -64,9 +64,9 @@ sitemap.xml
 settings.py
 database.yml
 dev/.env
+mcp
 .env.orig
 client/.env
-mcp
 application.properties
 config.php.bak
 old/.env

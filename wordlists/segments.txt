@@ -68,8 +68,8 @@ server
 .%2e
 .env.prod
 get
-.env.save
 ip.cypher.rest:443
+.env.save
 info
 twilio
 security.txt
