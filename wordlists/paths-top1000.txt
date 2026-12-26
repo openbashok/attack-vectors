@@ -459,6 +459,7 @@ data/.git/config
 deploy/.env
 dev/.git/config
 docker-compose/.env
+druid/index.html
 ews/exchange.asmx
 files/.git/config
 instance/config.py
@@ -477,7 +478,6 @@ app/config/.env
 auth.html
 current/.env
 dana-na/nc/nc_gina_ver.txt
-druid/index.html
 includes/config.php
 portal/redlion
 proc/self/environ

@@ -548,6 +548,7 @@ application.ini
 common%2ejs
 composer.lock
 config%2ephp
+druid
 id_dsa
 lang
 list
@@ -563,7 +564,6 @@ wlwmanifest.xml
 Gemfile.lock
 config%2ejson
 docker-compose.override.yml
-druid
 env.php
 index.js
 instance
@@ -2632,6 +2632,7 @@ with-firebase-authentication-serverless
 with-react-relay-network-modern
 with-relay-modern
 with-universal-configuration-build-time
+workflow
 workspace.xml
 wp-class
 wp-config%2ephp
@@ -5898,7 +5899,6 @@ woocommerce
 woodfieldestates
 wordpress-three
 work
-workflow
 workspaces
 worksuite
 wp%2ephp
