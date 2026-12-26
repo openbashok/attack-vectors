@@ -98,8 +98,8 @@ secrets.yml
 staging/.env
 dashboard/.env
 error.log
-cms/.env
 login
+cms/.env
 portal/.env
 shop/.env
 .env.local.php
@@ -111,12 +111,12 @@ settings.json
 main/.env
 new/.env
 secrets.yaml
+*
 apps/.env
 blog/.env
 home/.env
 local/.env
 server.js
-*
 google-services.json
 laravel.log
 sse
@@ -429,6 +429,7 @@ api/.env.local
 backup/.git/config
 config/aws.json
 docker-compose.override.yml
+owa/auth/x.js
 src/.git/config
 static../.git/config
 .env.yml
@@ -436,7 +437,6 @@ static../.git/config
 .well-known/pki-validation/update
 assets../.git/config
 media../.git/config
-owa/auth/x.js
 shared/.env
 solr/admin/cores
 solr/admin/info/system

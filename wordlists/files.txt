@@ -300,6 +300,7 @@ index.js
 list
 properties
 service-account.json
+x.js
 .env.development.sample
 .env.travis
 .env.yaml
@@ -309,7 +310,6 @@ console
 cores
 info%2ephp
 js
-x.js
 .boto
 .env_1
 credentials.yml

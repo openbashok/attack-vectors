@@ -103,14 +103,14 @@ portal/.env
 app_dev.php/_profiler/phpinfo
 info
 test/.env
+login
 settings.json
+*
 ../.env
 blog/.env
 home/.env
-login
 main/.env
 new/.env
-*
 apps/.env
 laravel.log
 local/.env
@@ -431,6 +431,7 @@ Gemfile.lock
 admin
 backup/.git/config
 config/aws.json
+owa/auth/x.js
 src/.git/config
 static../.git/config
 .env.yml
@@ -439,7 +440,6 @@ api/.env.local
 assets../.git/config
 docker-compose.override.yml
 media../.git/config
-owa/auth/x.js
 shared/.env
 solr/admin/cores?action=STATUS&wt=json
 solr/admin/info/system

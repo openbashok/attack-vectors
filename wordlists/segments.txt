@@ -570,6 +570,7 @@ nginx
 product
 properties
 service-account.json
+x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_f151494915932ca3
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 %2egithub
@@ -590,7 +591,6 @@ metadata
 sources
 vue
 webclient
-x.js
 .boto
 .env_1
 ;stok=
