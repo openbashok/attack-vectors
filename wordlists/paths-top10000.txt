@@ -485,6 +485,7 @@ register
 server/.env.local
 v2/_catalog
 web/.env.local
+xmlrpc.php
 .env_backup
 .env_old
 Dockerfile
@@ -502,7 +503,6 @@ sonicui/7/sslvpn-portal/
 vpn/index.html
 wp-admin/admin-ajax.php
 wsman
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 .github/workflows/deploy.yml
@@ -5160,6 +5160,7 @@ blog/wp-config.php
 blog/wp-content/plugins/cloudflare/.env
 blog/wp-content/themes/%2egit/config
 blog/wp-content/themes/.env
+blog/wp-includes/wlwmanifest.xml
 blog/wp/readme.html
 blog/www/.env
 blog1/.env
@@ -5367,6 +5368,7 @@ cms/.env/
 cms/application/configs/application.ini
 cms/config.env
 cms/routes/configs/routes.ini
+cms/wp-includes/wlwmanifest.xml
 cmsmessages/information%2easpx
 cmsmessages/information%2easpx%2ecs
 code/api/%2eenv
@@ -7307,6 +7309,7 @@ newinfo%2ephp
 newprod/.env
 news-app/%2eenv
 news-app/.env
+news/wp-includes/wlwmanifest.xml
 newsop/.env
 nexmo.env
 next/%2eenv
@@ -8308,6 +8311,7 @@ site/.env.local
 site/.env.save
 site/auth.json
 site/sendgrid.env
+site/wp-includes/wlwmanifest.xml
 site_cg/application/configs/application.ini
 site_cg/routes/configs/routes.ini
 siteinfo%2ephp
@@ -8321,6 +8325,7 @@ sites/default/settings.local.php
 sitestatic/%2eenv
 sitestatic/.env
 sitio/.env
+sito/wp-includes/wlwmanifest.xml
 skck_sidoarjo_code/.env
 skin/.env
 skinning-api/.env
@@ -8742,6 +8747,7 @@ test/med-decision/.env
 test/phpinfo%2ephp
 test/phpinfo.php
 test/wp-content/plugins/cloudflare/.env
+test/wp-includes/wlwmanifest.xml
 test0%2ephp
 test1
 test1%2ephp
@@ -9232,6 +9238,7 @@ web/env%2ejs
 web/phpinfo.php
 web/sendgrid.env
 web/settings/settings.py
+web/wp-includes/wlwmanifest.xml
 webapi/auth.cgi
 webapi/entry.cgi
 webapi/query.cgi
@@ -9270,6 +9277,7 @@ website/.env.local
 website/.env.production
 website/.env.staging
 website/config.env
+website/wp-includes/wlwmanifest.xml
 websocket/%2eenv
 websocket/.env
 webstatic/%2eenv
@@ -9303,6 +9311,7 @@ wordpress/wp-config%2ephp
 wordpress/wp-config-sample%2ephp
 wordpress/wp-config.php
 wordpress/wp-content/plugins/cloudflare/.env
+wordpress/wp-includes/wlwmanifest.xml
 wordpress/wp-json/batch/v1
 work/.env
 worker/.env
@@ -9410,6 +9419,7 @@ wp-content/wp-plugins/wp-heyloyalty/.env
 wp-cron.php
 wp-includes/rss-functions.php
 wp-includes/sendgrid_keys%2ejson
+wp-includes/wlwmanifest.xml
 wp-json/pm/v2/projects/1/update
 wp-json/wc/store/products
 wp-links-opml.php
@@ -9420,6 +9430,9 @@ wp-setup.sh
 wp/%2eenv
 wp/readme.html
 wp/wp-content/plugins/cloudflare/.env
+wp/wp-includes/wlwmanifest.xml
+wp1/wp-includes/wlwmanifest.xml
+wp2/wp-includes/wlwmanifest.xml
 wp_mail_smtp%2eini
 wpad.dat
 wpp-config%2ephp~
@@ -9691,16 +9704,3 @@ zmusic-frontend/.env
 .EXAMPLE.env
 ._backup.zip
 .aider
-.aider.chat.history.md
-.amazonq
-.anthropic/.env
-.anthropic/api_key.txt
-.anthropic/auth.json
-.anthropic/config.json
-.anthropic/credentials.json
-.anthropic/key.json
-.archive.zip
-.augment
-.aws%2Fcredentials
-.aws/.env.save-update
-.aws/bedrock.json

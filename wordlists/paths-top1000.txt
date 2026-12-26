@@ -485,6 +485,7 @@ register
 server/.env.local
 v2/_catalog
 web/.env.local
+xmlrpc.php
 .env_backup
 .env_old
 Dockerfile
@@ -502,7 +503,6 @@ sonicui/7/sslvpn-portal/
 vpn/index.html
 wp-admin/admin-ajax.php
 wsman
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 .github/workflows/deploy.yml

@@ -485,6 +485,7 @@ register
 server/.env.local
 v2/_catalog
 web/.env.local
+xmlrpc.php
 .env_backup
 .env_old
 Dockerfile
@@ -502,7 +503,6 @@ sonicui/7/sslvpn-portal/
 vpn/index.html
 wp-admin/admin-ajax.php
 wsman
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 .github/workflows/deploy.yml
@@ -5160,6 +5160,7 @@ blog/wp-config.php
 blog/wp-content/plugins/cloudflare/.env
 blog/wp-content/themes/%2egit/config
 blog/wp-content/themes/.env
+blog/wp-includes/wlwmanifest.xml
 blog/wp/readme.html
 blog/www/.env
 blog1/.env
@@ -5367,6 +5368,7 @@ cms/.env/
 cms/application/configs/application.ini
 cms/config.env
 cms/routes/configs/routes.ini
+cms/wp-includes/wlwmanifest.xml
 cmsmessages/information%2easpx
 cmsmessages/information%2easpx%2ecs
 code/api/%2eenv
@@ -7307,6 +7309,7 @@ newinfo%2ephp
 newprod/.env
 news-app/%2eenv
 news-app/.env
+news/wp-includes/wlwmanifest.xml
 newsop/.env
 nexmo.env
 next/%2eenv
@@ -8308,6 +8311,7 @@ site/.env.local
 site/.env.save
 site/auth.json
 site/sendgrid.env
+site/wp-includes/wlwmanifest.xml
 site_cg/application/configs/application.ini
 site_cg/routes/configs/routes.ini
 siteinfo%2ephp
@@ -8321,6 +8325,7 @@ sites/default/settings.local.php
 sitestatic/%2eenv
 sitestatic/.env
 sitio/.env
+sito/wp-includes/wlwmanifest.xml
 skck_sidoarjo_code/.env
 skin/.env
 skinning-api/.env
@@ -8742,6 +8747,7 @@ test/med-decision/.env
 test/phpinfo%2ephp
 test/phpinfo.php
 test/wp-content/plugins/cloudflare/.env
+test/wp-includes/wlwmanifest.xml
 test0%2ephp
 test1
 test1%2ephp
@@ -9232,6 +9238,7 @@ web/env%2ejs
 web/phpinfo.php
 web/sendgrid.env
 web/settings/settings.py
+web/wp-includes/wlwmanifest.xml
 webapi/auth.cgi
 webapi/entry.cgi
 webapi/query.cgi
@@ -9270,6 +9277,7 @@ website/.env.local
 website/.env.production
 website/.env.staging
 website/config.env
+website/wp-includes/wlwmanifest.xml
 websocket/%2eenv
 websocket/.env
 webstatic/%2eenv
@@ -9303,6 +9311,7 @@ wordpress/wp-config%2ephp
 wordpress/wp-config-sample%2ephp
 wordpress/wp-config.php
 wordpress/wp-content/plugins/cloudflare/.env
+wordpress/wp-includes/wlwmanifest.xml
 wordpress/wp-json/batch/v1
 work/.env
 worker/.env
@@ -9410,6 +9419,7 @@ wp-content/wp-plugins/wp-heyloyalty/.env
 wp-cron.php
 wp-includes/rss-functions.php
 wp-includes/sendgrid_keys%2ejson
+wp-includes/wlwmanifest.xml
 wp-json/pm/v2/projects/1/update
 wp-json/wc/store/products
 wp-links-opml.php
@@ -9420,6 +9430,9 @@ wp-setup.sh
 wp/%2eenv
 wp/readme.html
 wp/wp-content/plugins/cloudflare/.env
+wp/wp-includes/wlwmanifest.xml
+wp1/wp-includes/wlwmanifest.xml
+wp2/wp-includes/wlwmanifest.xml
 wp_mail_smtp%2eini
 wpad.dat
 wpp-config%2ephp~
@@ -10960,7 +10973,6 @@ blank-jtganc
 blog/
 blog/wp-content/plugins/dzs-videogallery/class_parts/.env
 blog/wp-content/plugins/mm-plugin/inc/vendors/.env
-blog/wp-includes/wlwmanifest.xml
 boafrm/formSysCmd
 bqwkuv06bo9sin
 briefcritic/.env
@@ -11027,7 +11039,6 @@ cloud/.env.yaml
 cloud/Scraper.js
 cloudflare/.env.wrangler
 cloudformation.json
-cms/wp-includes/wlwmanifest.xml
 cmtq77l9idy06m
 codefresh.yml
 codeigniter.zip
@@ -11820,7 +11831,6 @@ nessus/.env.scan
 nestjs/.env.microservice
 netmri/config/userAdmin/login.tdf
 neuro/api_keys.env
-news/wp-includes/wlwmanifest.xml
 newsletter/.env
 next/
 nextjs.zip
@@ -12227,13 +12237,11 @@ site/configuration/.env
 site/data/.env
 site/env
 site/secrets/.env
-site/wp-includes/wlwmanifest.xml
 site_2025.zip
 site_2026.zip
 sites/%252eenv
 sites/default/%2eenv
 sites/default/config.php
-sito/wp-includes/wlwmanifest.xml
 smtp-relay-provider/credentials.env
 smtp/azure/sendmail.env
 snap/.env
@@ -12417,7 +12425,6 @@ test/config/.env
 test/integration/.env
 test/wp-content/plugins/dzs-videogallery/class_parts/.env
 test/wp-content/plugins/mm-plugin/inc/vendors/.env
-test/wp-includes/wlwmanifest.xml
 testsuite/.env
 themes/default/.env
 themes/default/css.php
@@ -12557,13 +12564,11 @@ web.tar.gz
 web/api/config.js
 web/config.js
 web/html/.env
-web/wp-includes/wlwmanifest.xml
 web_2024.zip
 webclient/
 webpack-stats.json
 webserver/.env
 website/.env.sample
-website/wp-includes/wlwmanifest.xml
 webvpn/
 wfs
 wg07c87q705po6
@@ -12576,7 +12581,6 @@ woocommerce.zip
 wordpress/%252eenv
 wordpress/wp-content/plugins/dzs-videogallery/class_parts/.env
 wordpress/wp-content/plugins/mm-plugin/inc/vendors/.env
-wordpress/wp-includes/wlwmanifest.xml
 worker%252ejs
 worker.js
 worker/%2eenv
@@ -12617,14 +12621,10 @@ wp-content/wp-plugins/turtle-ad-network/base58php/.env
 wp-content/wp-plugins/user-export-with-their-meta-data/.env
 wp-content/wp-plugins/waves-ad-network/base58php/.env
 wp-includes/js/wp-emoji-release.min.js
-wp-includes/wlwmanifest.xml
 wp-json/bricks/v1/render_element
 wp.tar.gz
 wp/wp-content/plugins/dzs-videogallery/class_parts/.env
 wp/wp-content/plugins/mm-plugin/inc/vendors/.env
-wp/wp-includes/wlwmanifest.xml
-wp1/wp-includes/wlwmanifest.xml
-wp2/wp-includes/wlwmanifest.xml
 wrua1grxfpg53v
 www%252etar%252egz
 www.git/reconx-42f5ca313c21

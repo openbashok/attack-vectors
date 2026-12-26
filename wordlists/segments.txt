@@ -116,8 +116,8 @@ application
 system
 ec2-user
 apps
-js
 cms
+js
 old
 portal
 %%32%65%%32%65
@@ -271,6 +271,7 @@ mail
 ws
 .env.stage
 wp-config.php.bak
+wp-includes
 rest
 health
 .docker
@@ -281,7 +282,6 @@ remote
 .env.sample
 Pages
 files
-wp-includes
 aab8
 .env.live
 +CSCOE+
@@ -410,6 +410,7 @@ pub
 swagger.json
 .local
 themes
+wp
 wp-config.php~
 .conda
 .env.2
@@ -419,7 +420,6 @@ config.inc.php
 evox
 sendgrid_keys%2ejson
 vue-heroes
-wp
 .idea
 .travis.yml
 aws.json
@@ -440,10 +440,10 @@ cron
 environments
 heads
 livewire
+wordpress
 .env.tmp
 .env.txt
 config.yaml
-wordpress
 yii
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
 bootstrap
@@ -532,6 +532,7 @@ common
 environment
 login.esp
 main.js
+website
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 .env.docker.dev
 db.php
@@ -539,7 +540,6 @@ node_modules
 redirect
 redirect.php
 session
-website
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 .environment
 .ftpconfig
@@ -558,6 +558,7 @@ qa
 redmine
 secrets.py
 static..
+wlwmanifest.xml
 .env.copy
 Gemfile.lock
 config%2ejson
@@ -637,6 +638,7 @@ nc_gina_ver.txt
 redlion
 ui
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
+xmlrpc.php
 %2eenv%2elocal
 %2ewell-known
 .env.new
@@ -673,7 +675,6 @@ withMongo
 withPostgres
 wsman
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_18da414ab5fbd672
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.smtp
 .env.zip
@@ -909,7 +910,6 @@ trace
 ubuntu
 usr
 wiki
-wlwmanifest.xml
 ....
 ..;
 .env.pem
@@ -5090,6 +5090,7 @@ new.env
 newapi
 newinfo%2ephp
 newprod
+news
 newsop
 nexmo%2ephp
 nexmo.env
@@ -5541,6 +5542,7 @@ site.bak
 site.tgz
 siteinfo%2ephp
 sitemanager.xml
+sito
 skck_sidoarjo_code
 skin
 skinning-api
@@ -5929,6 +5931,8 @@ wp-login%2ephp
 wp-migration-duplicator
 wp-setup.sh
 wp-statistics
+wp1
+wp2
 wp_filemanager.php
 wp_mail_smtp%2eini
 wpad.dat

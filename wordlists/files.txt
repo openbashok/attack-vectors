@@ -291,6 +291,7 @@ composer.lock
 config%2ephp
 id_dsa
 secrets.py
+wlwmanifest.xml
 .env.copy
 Gemfile.lock
 config%2ejson
@@ -337,6 +338,7 @@ debug
 main.js.map
 nc_gina_ver.txt
 redlion
+xmlrpc.php
 %2eenv%2elocal
 .env.new
 Dashboard.jspa
@@ -355,7 +357,6 @@ sslvpn-portal
 tmindex.html
 uploads
 wsman
-xmlrpc.php
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.smtp
 .env.zip
@@ -471,7 +472,6 @@ docs
 portal
 prelogin.esp
 swagger-ui.html
-wlwmanifest.xml
 wp-admin
 .env.pem
 .env.production.backup
