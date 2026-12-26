@@ -99,11 +99,11 @@ staging/.env
 dashboard/.env
 error.log
 cms/.env
+login
 portal/.env
 shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
-login
 test/.env
 ../.env
 info

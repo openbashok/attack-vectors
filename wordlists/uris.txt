@@ -107,13 +107,13 @@ settings.json
 ../.env
 blog/.env
 home/.env
+login
 main/.env
 new/.env
 *
 apps/.env
 laravel.log
 local/.env
-login
 secrets.yaml
 server.js
 test
@@ -263,9 +263,9 @@ favicon.ico/
 .env.live
 .env~
 manage/account/login
+remote/login
 Dr0v
 admin/index.html
-remote/login
 .htpasswd
 login.htm
 .ssh/id_rsa
