@@ -308,13 +308,13 @@ console
 cores
 info%2ephp
 js
+list
 x.js
 .boto
 .env_1
 credentials.yml
 credentials.yml.enc
 env.js
-list
 .env_backup
 __vite-browser-external:NxTest
 bala
@@ -749,6 +749,7 @@ credentials.csv
 cstecgi.cgi
 embeddings
 en-GB.xml
+eventmanager
 export.sql
 filesystems.php
 formWsc
@@ -855,7 +856,6 @@ development.log
 device.rsp
 doh
 error_log
-eventmanager
 example.env
 executions
 extender.html

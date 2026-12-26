@@ -528,6 +528,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 id_rsa
 logon/LogonPoint/index.html
+manager/text/list
 sftp.json
 static/admin/javascript/hetong.js
 wp-config.old
@@ -550,7 +551,6 @@ health
 health/liveliness
 i.php
 mailer/.env
-manager/text/list
 php.php
 php/.env
 protected/.env
@@ -950,6 +950,7 @@ env.prod.js
 env.production.js
 enviroments/.env
 enviroments/.env.production
+eventmanager
 export.sql
 gcp-key.json
 goform/formWsc
@@ -1119,7 +1120,6 @@ dniapi/userInfos
 docker/config.json
 drupal/.env
 error_log
-eventmanager
 extender.html
 fedex/.env
 fog/management/index.php?node=client&sub=logininfo

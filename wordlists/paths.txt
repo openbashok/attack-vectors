@@ -532,6 +532,7 @@ docker/compose/withPostgres/.env
 frontend/.env.local
 logon/LogonPoint/index.html
 mailer/.env
+manager/text/list
 php.php
 sftp.json
 static/admin/javascript/hetong.js
@@ -551,7 +552,6 @@ client/.env.local
 health
 health/liveliness
 i.php
-manager/text/list
 php/.env
 protected/.env
 status
@@ -954,6 +954,7 @@ env.prod.js
 env.production.js
 enviroments/.env
 enviroments/.env.production
+eventmanager
 export.sql
 gcp-key.json
 goform/formWsc
@@ -1129,7 +1130,6 @@ docker/config.json
 doh
 drupal/.env
 error_log
-eventmanager
 extender.html
 fedex/.env
 fog/management/index.php
