@@ -42,10 +42,10 @@ admin/.env
 config.js
 core/.env
 docker-compose.yaml
+.well-known/security.txt
 secrets.json
 security.txt
 www/.env
-.well-known/security.txt
 appsettings.json
 database.sql
 site/.env
@@ -60,9 +60,9 @@ storage/logs/laravel.log
 application.yml
 html/.env
 prod/.env
+sitemap.xml
 .kube/config
 settings.py
-sitemap.xml
 dev/.env
 .env.orig
 client/.env
@@ -158,6 +158,7 @@ bot/.env
 config.dev.php
 config/.env.php
 configuration.json
+developmentserver/metadatauploader
 library/.env
 requirements.txt
 sendgrid/.env.php
@@ -167,7 +168,6 @@ twilio/.env.php
 var/.env.local.php
 aws.yml
 data/.env
-developmentserver/metadatauploader
 back/.env
 bak/.env
 beta/.env

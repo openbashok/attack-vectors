@@ -40,9 +40,9 @@ admin/.env
 .env.backup
 config.js
 docker-compose.yaml
+.well-known/security.txt
 core/.env
 security.txt
-.well-known/security.txt
 www/.env
 secrets.json
 appsettings.json
@@ -58,8 +58,8 @@ storage/.env
 storage/logs/laravel.log
 application.yml
 html/.env
-prod/.env
 sitemap.xml
+prod/.env
 .kube/config
 settings.py
 database.yml
@@ -165,6 +165,7 @@ var/.env.local.php
 auth/.env
 bot/.env
 data/.env
+developmentserver/metadatauploader
 requirements.txt
 server.key
 aws.yml
@@ -172,7 +173,6 @@ back/.env
 bak/.env
 beta/.env
 credentials.xml
-developmentserver/metadatauploader
 docs/.env
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest

@@ -44,8 +44,8 @@ backend
 v1
 aws
 dev
-credentials
 robots.txt
+credentials
 .env.staging
 auth
 .env.dev
@@ -71,8 +71,8 @@ get
 ip.cypher.rest:443
 .env.save
 info
-twilio
 security.txt
+twilio
 phpinfo.php
 default
 .env.old
@@ -101,8 +101,8 @@ temp
 tests
 index.html
 .env.dist
-data
 .well-known
+data
 info.php
 owa
 prod
@@ -167,8 +167,8 @@ application.properties
 parameters.yml
 htdocs
 shared
-.kube
 sitemap.xml
+.kube
 .env.orig
 site.zip
 secrets.env
@@ -227,10 +227,10 @@ kubernetes
 .env.production.php
 config.dev.php
 configuration.json
-server.key
-bedrock.env
 developmentserver
 metadatauploader
+server.key
+bedrock.env
 credentials.xml
 saas
 Bin

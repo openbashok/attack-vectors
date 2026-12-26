@@ -105,9 +105,9 @@ app.log
 config.dev.php
 configuration.json
 logs
+metadatauploader
 server.key
 bedrock.env
-metadatauploader
 credentials.xml
 ScreenConnect.ClientSetup.msi
 dev
