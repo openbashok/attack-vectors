@@ -62,9 +62,9 @@ html/.env
 prod/.env
 sitemap.xml
 .kube/config
+mcp
 settings.py
 dev/.env
-mcp
 .env.orig
 client/.env
 database.yml
@@ -119,18 +119,18 @@ server.js
 *
 google-services.json
 laravel.log
+sse
 test
 media/.env
-sse
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
+mcp/
 system/.env
 assets/.env
 assets/config.json
 demo/.env
 info/
-mcp/
 phpinfo/
 project/.env
 sendgrid/.env
@@ -210,6 +210,7 @@ php_errors.log
 stage/.env
 tmp/
 .json
+api/mcp
 beta/
 geoserver/web/
 k8s/secrets.yaml
@@ -220,7 +221,6 @@ sandbox/.env
 user/.env
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini

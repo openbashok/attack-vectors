@@ -90,8 +90,8 @@ aws.env
 mysql.sql
 login.html
 requirements.txt
-env.json
 sse
+env.json
 env-config.js
 .config.yaml
 .env.php.bak

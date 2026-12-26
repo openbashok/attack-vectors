@@ -59,9 +59,9 @@ storage/.env
 storage/logs/laravel.log
 html/.env
 sitemap.xml
+mcp
 prod/.env
 .kube/config
-mcp
 settings.py
 database.yml
 dev/.env
@@ -116,14 +116,15 @@ laravel.log
 local/.env
 secrets.yaml
 server.js
+sse
 test
 debug/default/view_panel=config
 google-services.json
 media/.env
-sse
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open_file=app/config/parameters.yml
+mcp/
 system/.env
 _phpinfo=-1
 _url=.env
@@ -131,7 +132,6 @@ assets/.env
 assets/config.json
 demo/.env
 info/
-mcp/
 phpinfo/
 project/.env
 sendgrid/.env
@@ -211,6 +211,7 @@ stage/.env
 tmp/
 wp-config.php.backup
 .json
+api/mcp
 beta/
 geoserver/web/
 log/
@@ -220,7 +221,6 @@ sandbox/.env
 user/.env
 .env/.env
 Application/.env
-api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini

@@ -53,8 +53,8 @@ auth
 home
 storage
 www
-app_dev.php
 mcp
+app_dev.php
 v2
 env
 core
@@ -209,9 +209,9 @@ stage
 base
 login.html
 requirements.txt
+sse
 env.json
 library
-sse
 content
 env-config.js
 plugins
