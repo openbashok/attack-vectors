@@ -325,9 +325,9 @@ login.cgi
 sites
 .env.preprod
 api:80
+manager
 openapi.json
 .git-credentials
-manager
 panel
 .env.config
 .env.dev.local
@@ -549,6 +549,7 @@ composer.lock
 config%2ephp
 id_dsa
 lang
+list
 live
 package-updates
 pki-validation
@@ -565,7 +566,6 @@ druid
 env.php
 index.js
 instance
-list
 nginx
 product
 properties
@@ -698,6 +698,7 @@ php.php
 php_info.php
 pma
 stripe
+text
 wp-config.php.swp
 .env.www
 .pypirc
@@ -732,7 +733,6 @@ phpMyAdmin
 run
 stg
 symfony
-text
 wp-config.old
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14320.17035_none_b49003d23d027f4f
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14928.17072_none_54c0ce049c17eb90

@@ -514,6 +514,7 @@ config.yml
 config/application.yml
 id_rsa
 laravel/.env.example
+manager/text/list
 php_info.php
 src/.env.local
 wp-config.php.swp
@@ -532,7 +533,6 @@ docker/compose/withPostgres/.env
 frontend/.env.local
 logon/LogonPoint/index.html
 mailer/.env
-manager/text/list
 php.php
 sftp.json
 static/admin/javascript/hetong.js

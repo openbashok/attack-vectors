@@ -297,6 +297,7 @@ config%2ejson
 docker-compose.override.yml
 env.php
 index.js
+list
 properties
 service-account.json
 .env.development.sample
@@ -308,7 +309,6 @@ console
 cores
 info%2ephp
 js
-list
 x.js
 .boto
 .env_1

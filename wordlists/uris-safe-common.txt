@@ -511,6 +511,7 @@ compose/.env
 config.php.old
 index.php
 laravel/.env.example
+manager/text/list
 php_info.php
 src/.env.local
 xmlrpc.php
@@ -528,7 +529,6 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 id_rsa
 logon/LogonPoint/index.html
-manager/text/list
 sftp.json
 static/admin/javascript/hetong.js
 wp-config.old
