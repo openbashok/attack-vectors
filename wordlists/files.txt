@@ -4,8 +4,8 @@ favicon.ico
 %2eenv
 eval-stdin.php
 ..
-index.php
 login.asp
+index.php
 .env.local
 phpinfo
 .env.php
@@ -70,8 +70,8 @@ application.properties
 parameters.yml
 site.zip
 sitemap.xml
-.env.orig
 web
+.env.orig
 secrets.env
 db.sql
 entries
@@ -88,10 +88,10 @@ google-services.json
 server.js
 aws.env
 mysql.sql
+login.html
 requirements.txt
 env.json
 sse
-login.html
 env-config.js
 .config.yaml
 .env.php.bak
@@ -321,6 +321,7 @@ __vite-browser-external:NxTest
 autodiscover.xml
 bala
 exchange.asmx
+models
 raw
 shell20211028
 socket.io
@@ -334,7 +335,6 @@ _profiler
 auth.html
 debug
 main.js.map
-models
 nc_gina_ver.txt
 redlion
 %2eenv%2elocal
@@ -566,6 +566,7 @@ backup
 browse.php
 bucket
 clients
+completions
 config.xml
 configurations
 configurations.do
@@ -620,7 +621,6 @@ backup.tgz
 buckets
 build.gradle
 bundle.js
-completions
 credentials.db
 credentials.env
 database.zip
@@ -680,6 +680,7 @@ db_backup%2esql
 dbconfig.php
 dbdump%2esql
 download
+embeddings
 env.prod.js
 env.production.js
 horizon
@@ -747,7 +748,6 @@ confluenceservice-v2
 connection.php
 credentials.csv
 cstecgi.cgi
-embeddings
 en-GB.xml
 eventmanager
 export.sql
