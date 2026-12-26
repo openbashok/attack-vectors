@@ -41,9 +41,9 @@ admin/.env
 config.js
 docker-compose.yaml
 .env.backup
+.well-known/security.txt
 secrets.json
 core/.env
-.well-known/security.txt
 security.txt
 www/.env
 appsettings.json

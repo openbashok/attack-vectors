@@ -41,9 +41,9 @@ admin/.env
 config.js
 docker-compose.yaml
 .env.backup
+.well-known/security.txt
 secrets.json
 core/.env
-.well-known/security.txt
 security.txt
 www/.env
 appsettings.json
@@ -11473,6 +11473,7 @@ gb6mlorz6ohbq2
 gcp-service-account.json
 gcp/secrets.env
 gemini/.env
+get_rdf
 ghost/
 ghost/api/admin/
 ghost/signin

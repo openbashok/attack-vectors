@@ -26,8 +26,8 @@ secrets.yaml
 get
 ip.cypher.rest:443
 .env.save
-phpinfo.php
 security.txt
+phpinfo.php
 .env.old
 config.env
 laravel.log

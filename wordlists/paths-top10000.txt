@@ -41,9 +41,9 @@ admin/.env
 config.js
 docker-compose.yaml
 .env.backup
+.well-known/security.txt
 secrets.json
 core/.env
-.well-known/security.txt
 security.txt
 www/.env
 appsettings.json
@@ -9699,8 +9699,3 @@ zmusic-frontend/.env
 ..;/env.dev.js
 ..;/env.development.js
 ..;/env.js
-..;/env.prod.js
-..;/env.production.js
-..env
-.;/.env
-.DS_Store.env

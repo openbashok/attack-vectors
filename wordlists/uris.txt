@@ -42,8 +42,8 @@ docker-compose.yaml
 .env.backup
 .well-known/security.txt
 secrets.json
-core/.env
 security.txt
+core/.env
 www/.env
 appsettings.json
 database.sql
@@ -11927,6 +11927,7 @@ geoserver/ows?service=WFS&request=GetCapabilities
 geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities
 geoserver/rest/about/version.json
 geoserver/rest/about/version.json?v=18e6211cd4369a4b
+get_rdf?comp=sdcust&locale_code=en-us
 ghost/
 ghost/api/admin/
 ghost/signin
