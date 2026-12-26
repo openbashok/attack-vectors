@@ -43,8 +43,8 @@ laravel
 backend
 v1
 aws
-credentials
 robots.txt
+credentials
 dev
 .env.staging
 auth

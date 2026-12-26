@@ -1,6 +1,6 @@
 .env
-config
 favicon.ico
+config
 %2eenv
 eval-stdin.php
 ..
