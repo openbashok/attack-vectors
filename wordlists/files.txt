@@ -142,8 +142,8 @@ version
 wp-config.php.bak
 login.jsp
 .env.sample
-.env.live
 aab8
+.env.live
 .env.development.local
 logon.html
 admin
@@ -196,13 +196,13 @@ wp-config.php.save
 index
 ws
 Jenkinsfile
+aab9
 api.ipinfo.io:443
 id_ed25519
 json
 phpmyadmin
 .EnV
 .env.ci
-aab9
 icanhazip.com:443
 swagger.json
 wp-config.php~
@@ -880,6 +880,8 @@ info.xml
 install.exe
 internal_forms_authentication
 joomla.xml
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 key.pem
 keycloak.json
 list.query
@@ -1005,8 +1007,6 @@ gitlab-ci.yml
 go.sum
 healthz
 home.action
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 keys
 launchSettings.json
 lib

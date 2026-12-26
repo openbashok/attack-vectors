@@ -282,8 +282,8 @@ remote
 Pages
 files
 wp-includes
-.env.live
 aab8
+.env.live
 .env.development.local
 +CSCOE+
 .config
@@ -396,13 +396,13 @@ mysql
 Jenkinsfile
 containers
 routes
+aab9
 api.ipinfo.io:443
 current
 id_ed25519
 workspace
 .EnV
 .env.ci
-aab9
 icanhazip.com:443
 proc
 pub
@@ -1614,6 +1614,8 @@ jasperserver
 jasperserver-pro
 jasperserverTest
 joomla.xml
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 jsLibs
 key.pem
 keycloak.json
@@ -1876,8 +1878,6 @@ healthz
 home.action
 instanceWithDependentSteps
 items
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 js-plugin
 jupyter
 kubepi

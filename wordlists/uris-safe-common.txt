@@ -291,9 +291,9 @@ ws
 .docker/config.json
 .vscode/sftp.json
 Jenkinsfile
+aab9
 api.ipinfo.io:443
 .env.swp
-aab9
 icanhazip.com:443
 HNAP1
 config/secrets.yml
@@ -1146,6 +1146,8 @@ ise/img/rm-logo_small.png
 jasperserver-pro/login.html
 jasperserver/login.html
 jasperserverTest/login.html
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 js/NewWindow_2_all.js
 k8s/.env
 laravel/.env.local
@@ -1344,8 +1346,6 @@ gitlab-ci.yml
 go.sum
 healthz
 index.js
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 js/config.json
 key.pem
 keys.json

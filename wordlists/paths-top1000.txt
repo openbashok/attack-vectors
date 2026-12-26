@@ -290,8 +290,8 @@ configuration.php
 ws
 .env.swp
 .vscode/sftp.json
-api.ipinfo.io:443
 aab9
+api.ipinfo.io:443
 config/secrets.yml
 icanhazip.com:443
 .git/index
