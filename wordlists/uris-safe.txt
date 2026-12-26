@@ -7120,6 +7120,7 @@ login/sendgrid.env
 loginok.html
 logistics/.env
 logon.env
+logos-desktop/.git/config
 logs%2esh
 logs.txt
 logs/%252eenv
