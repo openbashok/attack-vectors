@@ -64,10 +64,10 @@ sitemap.xml
 .kube/config
 settings.py
 dev/.env
+mcp
 .env.orig
 client/.env
 database.yml
-mcp
 application.properties
 config.php.bak
 terraform.tfstate
@@ -123,13 +123,14 @@ media/.env
 mysql.sql
 secrets.env
 server.js
-app_dev.php/_profiler/open
 sse
+app_dev.php/_profiler/open
 system/.env
 assets/.env
 assets/config.json
 demo/.env
 info/
+mcp/
 phpinfo/
 project/.env
 sendgrid/.env
@@ -143,7 +144,6 @@ apis/.env
 base/.env
 env-config.js
 env.json
-mcp/
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -219,6 +219,7 @@ sandbox/.env
 user/.env
 .env/.env
 Application/.env
+api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -238,7 +239,6 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
-api/mcp
 wp-config.php.bak
 aab8
 .env.production.local
@@ -10498,6 +10498,7 @@ admin/configuration/.env
 admin/controllers/merchant.js
 admin/controllers/partner.js
 admin/debug
+admin/login.php
 admin/login/
 admin/logs/.env
 admin/nova

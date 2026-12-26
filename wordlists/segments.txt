@@ -54,8 +54,8 @@ home
 storage
 www
 app_dev.php
-v2
 mcp
+v2
 core
 env
 frontend
@@ -211,10 +211,10 @@ server.js
 env.json
 library
 login.html
+sse
 content
 env-config.js
 plugins
-sse
 .config.yaml
 .env.php.bak
 .env.sample.php
@@ -599,6 +599,7 @@ credentials.yml
 credentials.yml.enc
 env.js
 gcloud
+login.php
 mailchimp
 openai
 sonicos
@@ -616,7 +617,6 @@ ews
 exchange.asmx
 img
 inc
-login.php
 metrics
 pages
 raw

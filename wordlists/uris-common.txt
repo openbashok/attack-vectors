@@ -62,9 +62,9 @@ sitemap.xml
 prod/.env
 .kube/config
 settings.py
+mcp
 database.yml
 dev/.env
-mcp
 .env.orig
 client/.env
 application.properties
@@ -121,9 +121,9 @@ login
 media/.env
 mysql.sql
 secrets.env
+sse
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 server.js
-sse
 system/.env
 ?phpinfo=-1
 ?url=.env
@@ -131,6 +131,7 @@ assets/.env
 assets/config.json
 demo/.env
 info/
+mcp/
 phpinfo/
 project/.env
 sendgrid/.env
@@ -144,7 +145,6 @@ apis/.env
 base/.env
 env-config.js
 env.json
-mcp/
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -219,6 +219,7 @@ sandbox/.env
 user/.env
 .env/.env
 Application/.env
+api/mcp
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -240,7 +241,6 @@ temp/
 test/phpinfo/
 tests/
 twilio.env
-api/mcp
 wp-config.php.bak
 aab8
 .env.production.local
