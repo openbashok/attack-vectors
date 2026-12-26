@@ -15,8 +15,8 @@ phpinfo.php
 app/.env
 .env.old
 .env.prod
-config.json
 api/.env
+config.json
 info.php
 config/.env
 .env.dev
@@ -32,8 +32,8 @@ wp-config.php
 .gitlab-ci.yml
 src/.env
 public/.env
-web/.env
 _profiler/phpinfo
+web/.env
 server/.env
 frontend/.env
 admin/.env
@@ -49,8 +49,8 @@ appsettings.json
 database.sql
 site/.env
 credentials.json
-.env.testing
 test.php
+.env.testing
 application.yml
 backup.sql
 dump.sql
@@ -93,15 +93,15 @@ backup/.env
 config.env
 debug.log
 staging/.env
+dashboard/.env
 secrets.yml
 cms/.env
-dashboard/.env
 error.log
 shop/.env
 .env.local.php
+info
 portal/.env
 app_dev.php/_profiler/phpinfo
-info
 test/.env
 login
 settings.json
@@ -499,6 +499,7 @@ config.php_
 ecosystem.config.js
 hudson
 logon/LogonPoint/tmindex.html
+php_info.php
 sonicui/7/sslvpn-portal/
 vpn/index.html
 wsman
@@ -514,7 +515,6 @@ config.php.old
 index.php
 laravel/.env.example
 manager/text/list
-php_info.php
 src/.env.local
 xmlrpc.php
 .env.new
@@ -528,6 +528,7 @@ config/application.yml
 credentials.py
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
+i.php
 id_rsa
 logon/LogonPoint/index.html
 sftp.json
@@ -551,7 +552,6 @@ development/.env
 frontend/.env.local
 health
 health/liveliness
-i.php
 mailer/.env
 php.php
 php/.env
@@ -1651,6 +1651,7 @@ boxes/oracle-vagrant-boxes/ContainerRegistry/.env
 braintree.env
 bucoffea/.env
 bundle.js.map
+catdv/api/info
 cbs/
 cdw-backend/.env
 centreon/api/latest/platform/versions
@@ -5276,7 +5277,6 @@ casadosvidros/.env
 casca/.git/config
 cashier/.env
 cassandra/.env.cql
-catdv/api/info
 cdw-backend/%2eenv
 ceo/.env
 cert%2epem

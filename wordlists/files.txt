@@ -16,8 +16,8 @@ config.json
 login
 robots.txt
 .env.staging
-.env.dev
 .env.example
+.env.dev
 mcp
 credentials
 test
@@ -26,13 +26,13 @@ secrets.yaml
 get
 ip.cypher.rest:443
 .env.save
-security.txt
 phpinfo.php
+security.txt
 .env.old
 config.env
 laravel.log
-config.php
 info
+config.php
 HEAD
 .env.test
 view
@@ -63,9 +63,9 @@ terraform.tfstate
 error.log
 appsettings.json
 debug.log
+test.php
 .env.testing
 backup.sql
-test.php
 application.properties
 parameters.yml
 site.zip
@@ -350,6 +350,7 @@ environment.rb
 error.aspx
 hudson
 mcp.json
+php_info.php
 sslvpn-portal
 tmindex.html
 uploads
@@ -369,7 +370,6 @@ application-prod.yml
 deploy.yml
 master
 php.php
-php_info.php
 wp-config.php.swp
 .env.www
 .pypirc
@@ -378,6 +378,7 @@ credentials.py
 errors.log
 favicon.png
 hetong.js
+i.php
 index.jsp
 leaf
 redirect
@@ -393,7 +394,6 @@ check.js
 database.sqlite
 db.sql.gz
 deployment.yaml
-i.php
 liveliness
 locale
 users
