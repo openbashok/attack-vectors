@@ -95,10 +95,10 @@ debug.log
 sendgrid.env
 dashboard/.env
 debug/default/view
+login
 secrets.yml
 staging/.env
 error.log
-login
 cms/.env
 portal/.env
 shop/.env
@@ -142,6 +142,7 @@ API/.env
 api/v2/.env
 apis/.env
 base/.env
+developmentserver/metadatauploader
 env-config.js
 env.json
 uploads/.env
@@ -158,7 +159,6 @@ bot/.env
 config.dev.php
 config/.env.php
 configuration.json
-developmentserver/metadatauploader
 library/.env
 requirements.txt
 sendgrid/.env.php
@@ -7300,6 +7300,7 @@ netlify%2etoml
 netlify/.env
 new%2ephp
 new-js/%2eenv
+new-version/.git/config
 new.env
 new/%2eenv
 new/%2eenv%2elocal

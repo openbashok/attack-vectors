@@ -219,7 +219,9 @@ plugins
 .env.php.bak
 .env.sample.php
 app.log
+developmentserver
 kubernetes
+metadatauploader
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -227,8 +229,6 @@ kubernetes
 .env.production.php
 config.dev.php
 configuration.json
-developmentserver
-metadatauploader
 server.key
 bedrock.env
 credentials.xml
@@ -5087,6 +5087,7 @@ netdisk
 netlify
 networkDiag.cgi
 new%2ephp
+new-version
 new.env
 newapi
 newinfo%2ephp

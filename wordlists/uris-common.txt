@@ -102,8 +102,8 @@ shop/.env
 info
 portal/.env
 app_dev.php/_profiler/phpinfo
-test/.env
 login
+test/.env
 settings.json
 *
 ../.env
@@ -157,6 +157,7 @@ aws.env
 config.dev.php
 config/.env.php
 configuration.json
+developmentserver/metadatauploader
 library/.env
 sendgrid/.env.php
 test/.env.php
@@ -165,7 +166,6 @@ var/.env.local.php
 auth/.env
 bot/.env
 data/.env
-developmentserver/metadatauploader
 requirements.txt
 server.key
 aws.yml

@@ -97,6 +97,7 @@ env-config.js
 .env.php.bak
 .env.sample.php
 app.log
+metadatauploader
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -105,7 +106,6 @@ app.log
 config.dev.php
 configuration.json
 logs
-metadatauploader
 server.key
 bedrock.env
 credentials.xml
