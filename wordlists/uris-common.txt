@@ -938,6 +938,7 @@ aws-ses.json
 backup.tar
 cgi-bin/cstecgi.cgi
 cgi-bin/luci/;stok=/locale
+cgi-bin/luci/;stok=/locale?form=country
 cgi-bin/mainfunction.cgi
 cloud/.env
 config/.env.local
@@ -1087,7 +1088,6 @@ c/login
 cart/.env
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
 cgi-bin/info.cgi
-cgi-bin/luci/;stok=/locale?form=country
 cgi-bin/luci/rpc/auth
 cgi-bin/param.cgi?get_device_conf
 cgi-bin/prog.cgi

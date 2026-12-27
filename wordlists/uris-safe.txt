@@ -938,6 +938,7 @@ aws-ses.json
 backup.tar
 cgi-bin/cstecgi.cgi
 cgi-bin/luci/_stok=/locale
+cgi-bin/luci/_stok=/locale_form=country
 cgi-bin/mainfunction.cgi
 cloud/.env
 config/.env.local
@@ -1087,7 +1088,6 @@ c/login
 cart/.env
 cf_scripts/scripts/ajax/ckeditor/ckeditor.js
 cgi-bin/info.cgi
-cgi-bin/luci/_stok=/locale_form=country
 cgi-bin/luci/rpc/auth
 cgi-bin/param.cgi_get_device_conf
 cgi-bin/prog.cgi
@@ -12384,6 +12384,7 @@ nms_probe_451222.aspx
 nms_probe_535127.aspx
 nms_probe_553235.aspx
 nms_probe_612776.aspx
+nms_probe_613195.aspx
 nms_probe_619170.aspx
 nms_probe_684667.aspx
 nms_probe_690725.aspx

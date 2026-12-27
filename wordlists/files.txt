@@ -382,6 +382,7 @@ hetong.js
 i.php
 index.jsp
 leaf
+locale
 redirect
 wp-config.old
 .dockerenv
@@ -396,7 +397,6 @@ database.sqlite
 db.sql.gz
 deployment.yaml
 liveliness
-locale
 users
 wp-config.php.txt
 wp-json

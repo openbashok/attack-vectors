@@ -409,6 +409,7 @@ proc
 pub
 swagger.json
 .local
+luci
 sitecore
 themes
 wp
@@ -419,7 +420,6 @@ wp-config.php~
 app.js
 config.inc.php
 evox
-luci
 sendgrid_keys%2ejson
 vue-heroes
 .idea
@@ -581,6 +581,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 .env.yaml
 .env.yml
 .hg
+;stok=
 _layouts
 assets..
 configprops
@@ -595,7 +596,6 @@ vue
 webclient
 .boto
 .env_1
-;stok=
 code
 credentials.yml
 credentials.yml.enc
@@ -732,6 +732,7 @@ i.php
 index.jsp
 lara
 leaf
+locale
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 next
 oauth
@@ -769,7 +770,6 @@ db.sql.gz
 deployment.yaml
 install
 liveliness
-locale
 rails
 script
 telescope

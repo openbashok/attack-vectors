@@ -525,6 +525,7 @@ wp-config.php.swp
 .ssh/config
 RDWeb/Pages
 abc7
+cgi-bin/luci/;stok=/locale
 config/settings.py
 credentials.py
 credentials.yml
@@ -550,7 +551,6 @@ app.json
 app/settings.py
 application-prod.yml
 auth.json
-cgi-bin/luci/;stok=/locale
 client/.env.local
 health
 health/liveliness

@@ -525,6 +525,7 @@ wp-config.php.swp
 .ssh/config
 RDWeb/Pages
 abc7
+cgi-bin/luci/;stok=/locale
 config/settings.py
 credentials.py
 credentials.yml
@@ -550,7 +551,6 @@ app.json
 app/settings.py
 application-prod.yml
 auth.json
-cgi-bin/luci/;stok=/locale
 client/.env.local
 health
 health/liveliness
@@ -11876,6 +11876,7 @@ nms_probe_451222.aspx
 nms_probe_535127.aspx
 nms_probe_553235.aspx
 nms_probe_612776.aspx
+nms_probe_613195.aspx
 nms_probe_619170.aspx
 nms_probe_684667.aspx
 nms_probe_690725.aspx
