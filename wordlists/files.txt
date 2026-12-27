@@ -36,8 +36,8 @@ config.php
 HEAD
 .env.test
 view
-.env.development
 *
+.env.development
 .env.local.php
 index.html
 .env.dist
@@ -226,6 +226,7 @@ config.yaml
 weblogin.cgi
 .env.tmp
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
+diag_Form
 home.tcl
 register
 terraform.tfstate.backup
@@ -233,7 +234,6 @@ terraform.tfstate.backup
 .env.secret
 .env.test.local
 .env.txt
-diag_Form
 microsoft.exchange.ediscovery.exporttool.application
 sftp-config.json
 terraform.tfvars

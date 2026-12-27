@@ -106,9 +106,9 @@ shop/.env
 app_dev.php/_profiler/phpinfo
 info
 test/.env
+*
 ../.env
 settings.json
-*
 main/.env
 new/.env
 secrets.yaml
@@ -318,6 +318,7 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.config
 .env.preprod
 .travis.yml
+GponForm/diag_Form
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 cgi-bin/home.tcl
@@ -328,7 +329,6 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 web/
 weblogin.cgi
 .env.docker
-GponForm/diag_Form
 admin/login.asp
 app/.git/config
 config/config.php
