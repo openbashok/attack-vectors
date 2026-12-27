@@ -286,14 +286,14 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 RDWeb
 config/database.php
 Jenkinsfile
+api.ipinfo.io:443
 configuration.php
 ws
 .env.swp
 .vscode/sftp.json
 aab9
-api.ipinfo.io:443
-config/secrets.yml
 icanhazip.com:443
+config/secrets.yml
 .git/index
 .git/logs/HEAD
 HNAP1
@@ -661,6 +661,7 @@ panel/.env
 sonicui/7/login/
 webui
 wp-config.php.dist
+www.cloudflare.com:443
 .config/gcloud/application_default_credentials.json
 .env.vault
 .gitmodules
@@ -784,7 +785,6 @@ webui/
 wp-admin/
 wp-config.php.gz
 wp-json
-www.cloudflare.com:443
 www.tar.gz
 zabbix/favicon.ico
 .c9/metadata/environment/.env

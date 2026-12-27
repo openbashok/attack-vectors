@@ -196,14 +196,14 @@ wp-config.php.save
 index
 ws
 Jenkinsfile
-aab9
 api.ipinfo.io:443
+aab9
+icanhazip.com:443
 id_ed25519
 json
 phpmyadmin
 .EnV
 .env.ci
-icanhazip.com:443
 swagger.json
 wp-config.php~
 .env.2
@@ -511,6 +511,7 @@ welcome
 wp-1ogin_bak
 wp-config.php.dist
 wpconfig_bak
+www.cloudflare.com:443
 .env.vault
 .gitmodules
 .npmrc._default
@@ -610,7 +611,6 @@ updates
 versions
 webconsole
 wp-config.php.gz
-www.cloudflare.com:443
 www.tar.gz
 .dockercfg
 .env.token
