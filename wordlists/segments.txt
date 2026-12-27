@@ -135,9 +135,9 @@ dashboard
 project
 main
 images
+actuator
 RDWeb
 .gitlab-ci.yml
-actuator
 credentials.json
 secrets.yml
 site
@@ -879,6 +879,7 @@ sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
 terraform
+wiki
 wso
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9232.17020_none_f7103b643bc2143f
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9248.17035_none_f81f0c383ace71ee
@@ -910,7 +911,6 @@ swagger-ui.html
 trace
 ubuntu
 usr
-wiki
 ....
 ..;
 .env.pem
@@ -5660,6 +5660,7 @@ system.cgi
 system:ping
 system_log.cgi
 system_mgr.cgi
+systeminfo
 systems
 tasks.json
 taxi
@@ -5806,6 +5807,7 @@ v12%2e0
 v12.0
 v13%2e0
 v1beta1
+v2.0
 v5
 v6
 v7

@@ -95,11 +95,11 @@ debug.log
 staging/.env
 dashboard/.env
 secrets.yml
+*
 cms/.env
 error.log
 login
 shop/.env
-*
 .env.local.php
 info
 portal/.env
@@ -662,6 +662,7 @@ metrics
 panel/.env
 sonicui/7/login/
 webui
+wiki
 www.cloudflare.com:443
 .env.aws
 .gitmodules
@@ -692,7 +693,6 @@ sellers.json
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
-wiki
 wp-config.php.dist
 wp-json/wp/v2/users
 +CSCOT+/oem-customization?app=AnyConnect&type=oem&platform=..&resource-type=..&name=%2BCSCOE%2B/portal_inc.lua
@@ -712,6 +712,7 @@ Pipfile.lock
 RASHTML5Gateway/
 Web/Auth
 WebInterface/login.html
+actuator
 admin/info.php
 admin_login.html
 api/.env.staging
@@ -852,7 +853,6 @@ www.tar.gz
 .pgpass
 RDWeb/
 RDWeb/Pages/en-US/login.aspx
-actuator
 admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php

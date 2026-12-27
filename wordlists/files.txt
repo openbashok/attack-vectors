@@ -432,6 +432,7 @@ wp-2019
 .env.toml
 .env_prod
 .yarnrc.yml
+actuator
 application-prod.properties
 db.sqlite
 db.sqlite3
@@ -466,7 +467,6 @@ zld_product_spec.js
 .env.js
 .env.local.backup
 access.log
-actuator
 app-ads.txt
 contact
 docs
@@ -508,6 +508,7 @@ schema.prisma
 sendgrid%2ejson
 stripe.env
 welcome
+wiki
 wp-1ogin_bak
 wp-config.php.dist
 wpconfig_bak
@@ -541,7 +542,6 @@ storage.yml
 telescope
 trace
 user
-wiki
 workflows
 .dev.env
 .env.credentials
@@ -3457,6 +3457,7 @@ system.cgi
 system:ping
 system_log.cgi
 system_mgr.cgi
+systeminfo
 tasks.json
 team-provider-info%2ejson
 telnyx.env

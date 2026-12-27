@@ -99,10 +99,10 @@ debug/default/view
 secrets.yml
 staging/.env
 error.log
+*
 cms/.env
 portal/.env
 shop/.env
-*
 .env.local.php
 app_dev.php/_profiler/phpinfo
 info
@@ -660,6 +660,7 @@ metrics
 panel/.env
 sonicui/7/login/
 webui
+wiki
 wp-config.php.dist
 www.cloudflare.com:443
 .config/gcloud/application_default_credentials.json
@@ -668,6 +669,7 @@ www.cloudflare.com:443
 .npmrc._default
 .vscode/.env
 127.0.0.1:801
+actuator
 adminer.sql
 administrator/
 ads.txt
@@ -701,7 +703,6 @@ sellers.json
 sslvpn/Login/Login
 sslvpnLogin.html
 users/sign_in
-wiki
 wp-json/wp/v2/users
 +CSCOT+/oem-customization
 .vscode/ftp-sync.json
@@ -794,7 +795,6 @@ zabbix/favicon.ico
 .env-sample
 .env.docker.dev
 .pgpass
-actuator
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 api-docs
