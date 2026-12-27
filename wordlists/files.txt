@@ -25,8 +25,8 @@ secrets.yaml
 get
 ip.cypher.rest:443
 .env.prod
-.env.save
 security.txt
+.env.save
 phpinfo.php
 .env.old
 config.env
@@ -66,8 +66,8 @@ debug.log
 test.php
 .env.testing
 backup.sql
-application.properties
 sitemap.xml
+application.properties
 parameters.yml
 web
 site.zip

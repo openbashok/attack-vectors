@@ -42,8 +42,8 @@ public
 laravel
 backend
 v1
-aws
 robots.txt
+aws
 credentials
 dev
 .env.staging
@@ -69,8 +69,8 @@ ip.cypher.rest:443
 server
 .env.prod
 .%2e
-.env.save
 security.txt
+.env.save
 info
 phpinfo.php
 twilio
@@ -163,8 +163,8 @@ test.php
 backup.sql
 API
 shop
-application.properties
 sitemap.xml
+application.properties
 parameters.yml
 htdocs
 shared

@@ -53,9 +53,9 @@ test.php
 .env.testing
 application.yml
 env
+sitemap.xml
 backup.sql
 dump.sql
-sitemap.xml
 storage/.env
 storage/logs/laravel.log
 html/.env
