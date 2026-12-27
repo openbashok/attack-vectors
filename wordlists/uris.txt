@@ -277,9 +277,9 @@ cgi-bin/login.cgi
 .env.staging.local
 actuator/env
 config/database.yml
+actuator/health
 sdk
 .env_sample
-actuator/health
 wp-config.php.save
 .docker/config.json
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -2539,6 +2539,7 @@ vue_CRM/.env
 web-dist/.env
 web/debug/default/view
 webapp/.env
+workplace/
 workspace/.env
 wp-admin
 wp-admin/admin-ajax.php
@@ -9411,7 +9412,6 @@ wordpress/wp-json/batch/v1
 work/.env
 workers/.env
 workflow/.git/config
-workplace/
 workspace/%2eenv
 workspace/drupal/.env
 workspaces/*
@@ -11962,6 +11962,7 @@ hall/api/hyper.Index/config
 haloocom_connect4/astguiclient.php
 handler/.env
 hcpq6s8pogbpwp
+health/
 helm.zip
 helm/values.yaml?v=18e6211c66ba8592
 helper.js

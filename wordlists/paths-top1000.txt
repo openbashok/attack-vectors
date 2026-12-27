@@ -276,10 +276,10 @@ actuator/env
 cgi-bin/login.cgi
 config/database.yml
 .env_sample
+actuator/health
 sdk
 wp-config.php.save
 .docker/config.json
-actuator/health
 .svn/wc.db
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default

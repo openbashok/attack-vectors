@@ -148,8 +148,8 @@ aab8
 logon.html
 admin
 .env~
-api
 health
+api
 .env.uat
 id_rsa
 .npmrc
@@ -1553,6 +1553,7 @@ vite.config.js
 webclient
 webs_model_cfg.js
 wfs
+workplace
 wp-config
 wp-config.php.original
 wp-config.save
@@ -3593,7 +3594,6 @@ webpack.mix.js
 webservers.xml
 welcome%2eblade%2ephp
 winscp.ini
-workplace
 wp%2ephp
 wp-app.log
 wp-cli.yml

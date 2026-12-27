@@ -276,10 +276,10 @@ actuator/env
 cgi-bin/login.cgi
 config/database.yml
 .env_sample
+actuator/health
 sdk
 wp-config.php.save
 .docker/config.json
-actuator/health
 .svn/wc.db
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
@@ -2597,6 +2597,7 @@ web/debug/default/view
 webapp/.env
 wordpress/%2eenv
 workers/.env
+workplace/
 workspace/.env
 wp-admin
 wp-admin/css/colors/modern/
@@ -4996,4 +4997,3 @@ backend/.env.docker
 backend/.env.docker.dev
 backend/.env.jpg
 backend/.env.live
-backend/.env.mo

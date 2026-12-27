@@ -277,9 +277,9 @@ cgi-bin/login.cgi
 .env.staging.local
 actuator/env
 config/database.yml
+actuator/health
 sdk
 .env_sample
-actuator/health
 wp-config.php.save
 .docker/config.json
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -2539,6 +2539,7 @@ vue_CRM/.env
 web-dist/.env
 web/debug/default/view
 webapp/.env
+workplace/
 workspace/.env
 wp-admin
 wp-admin/admin-ajax.php
