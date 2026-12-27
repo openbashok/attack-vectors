@@ -444,14 +444,15 @@ solr/admin/info/system
 HNAP1/
 actuator/configprops
 admin/
+autodiscover/autodiscover.xml
 backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
+ews/exchange.asmx
 global-protect/login.esp
 vendor/.env
 @vite/client
 app.js
-autodiscover/autodiscover.xml
 cms/.git/config
 config/.git/config
 core/.git/config
@@ -460,7 +461,6 @@ deploy/.env
 dev/.git/config
 docker-compose/.env
 druid/index.html
-ews/exchange.asmx
 files/.git/config
 instance/config.py
 media/.git/config

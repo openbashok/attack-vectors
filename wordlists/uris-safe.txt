@@ -448,11 +448,12 @@ solr/admin/info/system
 .vscode/settings.json
 HNAP1/
 admin/
+autodiscover/autodiscover.xml
 backend/.env.local
+ews/exchange.asmx
 global-protect/login.esp
 @vite/client
 actuator/configprops
-autodiscover/autodiscover.xml
 cms/.git/config
 config/.git/config
 config/aws.yml
@@ -462,7 +463,6 @@ data/.git/config
 dev/.git/config
 docker-compose/.env
 druid/index.html
-ews/exchange.asmx
 files/.git/config
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 instance/config.py

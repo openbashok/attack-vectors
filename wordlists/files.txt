@@ -313,15 +313,15 @@ info%2ephp
 js
 .boto
 .env_1
+autodiscover.xml
 credentials.yml
 credentials.yml.enc
 env.js
+exchange.asmx
 login.php
 .env_backup
 __vite-browser-external:NxTest
-autodiscover.xml
 bala
-exchange.asmx
 models
 raw
 shell20211028
