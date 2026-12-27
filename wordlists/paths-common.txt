@@ -38,8 +38,8 @@ web/.env
 server/.env
 frontend/.env
 admin/.env
-config.js
 .well-known/security.txt
+config.js
 docker-compose.yaml
 .env.backup
 secrets.json
@@ -58,8 +58,8 @@ dump.sql
 env
 storage/.env
 storage/logs/laravel.log
-html/.env
 sitemap.xml
+html/.env
 prod/.env
 .kube/config
 mcp
@@ -185,11 +185,13 @@ download/.env
 logs/
 saas/.env
 static/.env
+aaa9
 app.log
 config.ini
 content/.env
 dev/
 frontend/web/debug/default/view
+geoserver/web/
 images/.env
 login/.env
 staging/
@@ -199,13 +201,11 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .env.save.1
-aaa9
 api/test
 cache/.env
 claude.env
 developer/.env
 erp/.env
-geoserver/web/
 logs/.env
 php_errors.log
 stage/.env

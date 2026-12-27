@@ -68,9 +68,9 @@ test.php
 backup.sql
 application.properties
 parameters.yml
-site.zip
 sitemap.xml
 web
+site.zip
 .env.orig
 secrets.env
 db.sql
@@ -115,10 +115,10 @@ client_secrets.json
 crossdomain.xml
 staging
 .json
+aaa9
 config.ini
 wp-config.php.backup
 .env.save.1
-aaa9
 beta
 claude.env
 log
