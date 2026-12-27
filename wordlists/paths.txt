@@ -102,11 +102,11 @@ error.log
 cms/.env
 portal/.env
 shop/.env
+*
 .env.local.php
 app_dev.php/_profiler/phpinfo
 info
 test/.env
-*
 ../.env
 settings.json
 main/.env
@@ -205,6 +205,7 @@ cache/.env
 claude.env
 developer/.env
 erp/.env
+geoserver/web/
 logs/.env
 php_errors.log
 stage/.env
@@ -212,7 +213,6 @@ tmp/
 .json
 api/mcp
 beta/
-geoserver/web/
 k8s/secrets.yaml
 log/
 log/.env
@@ -284,15 +284,15 @@ wp-config.php.save
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
 RDWeb
+api.ipinfo.io:443
 config/database.php
+ws
 Jenkinsfile
 aab9
-api.ipinfo.io:443
 configuration.php
-ws
+icanhazip.com:443
 .env.swp
 .vscode/sftp.json
-icanhazip.com:443
 config/secrets.yml
 .git/index
 .git/logs/HEAD
@@ -1319,6 +1319,7 @@ backups/
 bedrock/.env
 build/static/js/main.js.map
 bun.lock
+cbs/
 checkout/.env
 clients/.env
 cloud/config.json
@@ -1364,6 +1365,7 @@ lib/
 login/
 management/env
 middleware/.env
+my.policy
 mysql/
 netlify.toml
 next/.env
@@ -1659,7 +1661,6 @@ braintree.env
 bucoffea/.env
 bundle.js.map
 catdv/api/info
-cbs/
 cdw-backend/.env
 centreon/api/latest/platform/versions
 cgi-bin/admin.cgi
@@ -1784,7 +1785,6 @@ market/.env.staging
 misc/.env
 models/.env
 modules/.env
-my.policy
 mysql/.env
 newsite/.env
 nginx-server/.env

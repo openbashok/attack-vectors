@@ -188,9 +188,9 @@ apis
 .claude
 .github
 package-lock.json
+geoserver
 yarn.lock
 auth.json
-geoserver
 store
 wp-admin
 bak
@@ -267,8 +267,8 @@ logon.aspx
 private
 .env.production.local
 compose
-mail
 ws
+mail
 .env.stage
 wp-config.php.bak
 wp-includes
@@ -391,15 +391,15 @@ drupal
 index
 register
 .cache
+api.ipinfo.io:443
 development
 mysql
 Jenkinsfile
 aab9
-api.ipinfo.io:443
 containers
+icanhazip.com:443
 routes
 current
-icanhazip.com:443
 id_ed25519
 workspace
 .EnV
@@ -1532,6 +1532,7 @@ bookmarkable
 bucoffea
 build.properties
 build.yml
+cbs
 cdw-backend
 cert.pem
 cf_scripts
@@ -1825,7 +1826,6 @@ bitcoind
 blocks
 bun.lock
 cardea
-cbs
 ch2-mytodo
 ch8-mytodo
 ch8a-mytodo
@@ -1902,6 +1902,7 @@ module
 monitor
 msks
 my
+my.policy
 name
 nbproject
 netlify.toml
@@ -2412,7 +2413,6 @@ mpbackoffice
 munki_repo
 music
 mutual-fund-app
-my.policy
 my.ppk
 myproject
 mysql.bak

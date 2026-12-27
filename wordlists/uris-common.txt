@@ -99,10 +99,10 @@ cms/.env
 error.log
 login
 shop/.env
+*
 .env.local.php
 info
 portal/.env
-*
 app_dev.php/_profiler/phpinfo
 test/.env
 settings.json
@@ -205,6 +205,7 @@ claude.env
 content/.env
 developer/.env
 erp/.env
+geoserver/web/
 logs/.env
 php_errors.log
 stage/.env
@@ -213,7 +214,6 @@ wp-config.php.backup
 .json
 api/mcp
 beta/
-geoserver/web/
 log/
 log/.env
 node/.env
@@ -286,14 +286,14 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
 .svn/wc.db
 RDWeb
-config/database.php
-aab9
 api.ipinfo.io:443
-configuration.php
+config/database.php
 ws
+aab9
+configuration.php
+icanhazip.com:443
 .vscode/sftp.json
 Jenkinsfile
-icanhazip.com:443
 .env.swp
 HNAP1
 config/secrets.yml
@@ -1305,6 +1305,7 @@ boaform/admin/formLogin
 boaform/admin/formLogin?username=user&psd=user
 build/static/js/main.js.map
 bun.lock
+cbs/
 cert.pem
 cgi-bin/nas_sharing.cgi?user=messagebus&passwd=&cmd=15&system=ZWNobyBETElOS09LO3dnZXQgLXFPLSBodHRwOi8vMTgxLjE1LjI0NC4xODYvY3NzL2ZvbnRzL2kuc2h8c2h8fC9iaW4vYnVzeWJveCB3Z2V0IC1xTy0gaHR0cDovLzE4MS4xNS4yNDQuMTg2L2Nzcy9mb250cy9pLnNofHNoO2VjaG8gRExJTktPSw%3D%3D
 checkout/.env
@@ -1355,6 +1356,7 @@ lambda/.env
 lib/
 management/env
 middleware/.env
+my.policy
 mysql/
 next/.env
 node_modules/.package-lock.json
@@ -1645,7 +1647,6 @@ braintree.env
 bucoffea/.env
 bundle.js.map
 catdv/api/info
-cbs/
 cdw-backend/.env
 centreon/api/latest/platform/versions
 cgi-bin/luci
@@ -1771,7 +1772,6 @@ market/.env.staging
 misc/.env
 models/.env
 modules/.env
-my.policy
 mysql/.env
 netlify.toml
 newsite/.env
