@@ -60,9 +60,9 @@ storage/.env
 storage/logs/laravel.log
 sitemap.xml
 html/.env
+mcp
 prod/.env
 .kube/config
-mcp
 settings.py
 dev/.env
 .env.orig
@@ -117,15 +117,15 @@ blog/.env
 home/.env
 local/.env
 server.js
+sse
 google-services.json
 laravel.log
-sse
 test
 media/.env
+mcp/
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
-mcp/
 system/.env
 assets/.env
 assets/config.json
@@ -201,6 +201,7 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .env.save.1
+api/mcp
 api/test
 cache/.env
 claude.env
@@ -211,7 +212,6 @@ php_errors.log
 stage/.env
 tmp/
 .json
-api/mcp
 beta/
 k8s/secrets.yaml
 log/
@@ -269,8 +269,8 @@ openapi.json
 login.htm
 .ssh/id_rsa
 login.jsp
-.env.template
 owa/auth/logon.aspx
+.env.template
 cgi-bin/login.cgi
 .env.staging.local
 actuator/env

@@ -89,8 +89,8 @@ server.js
 aws.env
 login.html
 mysql.sql
-requirements.txt
 sse
+requirements.txt
 env.json
 env-config.js
 metadatauploader
@@ -174,8 +174,8 @@ database.php
 .htpasswd
 login.htm
 .env.docker
-backup.zip
 logon.aspx
+backup.zip
 auth
 client
 config.py
