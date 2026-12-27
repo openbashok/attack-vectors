@@ -885,6 +885,7 @@ goform/setUsbUnload
 horizon
 icons/sphere1.png
 id_dsa
+images/transparentpix.gif
 include/config.php
 includes/db.php
 index.jsp
@@ -962,7 +963,6 @@ helpdesk/WebObjects/Helpdesk.woa
 home/.aws/credentials
 html/index.html
 images/
-images/transparentpix.gif
 infra/.env
 ip.ifconfig.dpdns.org:443
 kylin/

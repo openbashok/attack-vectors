@@ -881,6 +881,7 @@ exapi/.env
 goform/setUsbUnload
 horizon
 icons/sphere1.png
+images/transparentpix.gif
 include/config.php
 includes/db.php
 index.jsp
@@ -968,7 +969,6 @@ html/index.html
 id_ed25519
 id_rsa.pub
 images/
-images/transparentpix.gif
 ip.ifconfig.dpdns.org:443
 kylin/
 language/en-GB/en-GB.xml

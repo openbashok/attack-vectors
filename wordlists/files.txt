@@ -717,6 +717,7 @@ site-profile.json
 sphere1.png
 swagger
 token
+transparentpix.gif
 vercel%2ejson
 wp-atom
 %c0
@@ -779,7 +780,6 @@ services.php
 settings.local.json
 signin
 terraform.tfvars.json
-transparentpix.gif
 two-factor-challenge
 v2
 vertex.json
