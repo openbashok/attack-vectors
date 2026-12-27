@@ -28,8 +28,8 @@ adminformLogout
 web
 phpinfo
 .env.php
-_profiler
 login
+_profiler
 .env.production
 .aws
 SDK
@@ -215,13 +215,13 @@ library
 content
 env-config.js
 plugins
+developmentserver
+metadatauploader
 .config.yaml
 .env.php.bak
 .env.sample.php
 app.log
-developmentserver
 kubernetes
-metadatauploader
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -249,6 +249,7 @@ wp-config.php.backup
 aaa9
 claude.env
 php_errors.log
+version
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -261,7 +262,6 @@ php_error.log
 pos
 readme.md
 twilio.env
-version
 db
 logon.aspx
 private
@@ -297,11 +297,11 @@ dana-na
 configs
 includes
 id_rsa
+phpmyadmin
 rdweb
 scripts
 update
 .env:80
-phpmyadmin
 console
 .npmrc
 sh
@@ -322,12 +322,12 @@ about
 chunks
 etc
 login.cgi
+openapi.json
 secrets
 sites
 .env.preprod
 api:80
 manager
-openapi.json
 panel
 .env.config
 .env.dev.local
@@ -394,10 +394,10 @@ register
 development
 mysql
 Jenkinsfile
+aab9
 api.ipinfo.io:443
 containers
 routes
-aab9
 current
 icanhazip.com:443
 id_ed25519
@@ -409,6 +409,7 @@ proc
 pub
 swagger.json
 .local
+sitecore
 themes
 wp
 wp-config.php~
@@ -426,7 +427,6 @@ vue-heroes
 aws.json
 master.key
 server-status
-sitecore
 wp-login.php
 .env.prod.local
 .env.qa
@@ -440,6 +440,7 @@ cron
 environments
 heads
 livewire
+weblogin.cgi
 wordpress
 .env.tmp
 .env.txt
@@ -450,8 +451,8 @@ yii
 bootstrap
 downloads
 goform
+home.tcl
 terraform.tfstate.backup
-weblogin.cgi
 %252eenv
 .env.secret
 .env.test.local
@@ -476,7 +477,6 @@ wp-config.php.orig
 __tests__
 app.php
 framework
-home.tcl
 include
 sonicui
 upload
@@ -896,6 +896,7 @@ access.log
 admins
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.10608.17020_none_1eac954140ba2ec0
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_a7bb9f8a03f27cbe
+app-ads.txt
 bins
 blogs
 challenge
@@ -930,7 +931,6 @@ amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14928.17072_none_0d13972d879bc
 amd64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15552.17062_none_145a37d52c8d6cc5
 ansible.cfg
 app%2ejs
-app-ads.txt
 app.env
 application.properties.bak
 appsettings.Development.json
@@ -1394,6 +1394,8 @@ google-credentials.json
 health-check
 ip.ifconfig.dpdns.org:443
 joomla
+jquery-3.3.1.slim.min.js
+jquery-3.3.2.slim.min.js
 kitchensink
 login.js
 manual
@@ -1618,8 +1620,6 @@ jasperserver
 jasperserver-pro
 jasperserverTest
 joomla.xml
-jquery-3.3.1.slim.min.js
-jquery-3.3.2.slim.min.js
 jsLibs
 key.pem
 keycloak.json
