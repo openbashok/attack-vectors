@@ -339,13 +339,13 @@ wp-config.php.orig
 .env.secret
 .netrc
 admin/login.asp
+autodiscover/autodiscover.json
 config/app.php
 database/.env
 pub/
 www.zip
 www/.git/config
 app/.env.local
-autodiscover/autodiscover.json
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -573,6 +573,7 @@ env.txt
 graphql
 human.aspx
 production/.env
+redfish/v1/
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-content/debug.log
@@ -604,7 +605,6 @@ myapp/settings.py
 nginx/.env
 owa/
 private/.env
-redfish/v1/
 root/.aws/credentials
 setup.cgi
 wp-admin/.env

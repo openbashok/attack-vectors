@@ -152,9 +152,9 @@ api
 health
 .env.uat
 id_rsa
+v1
 .npmrc
 sh
-v1
 .env.swp
 update
 HNAP1
@@ -240,11 +240,11 @@ terraform.tfvars
 wp-config.php.orig
 .netrc
 app.php
+autodiscover.json
 pub
 www.zip
 .%65%6e%76
 Pages
-autodiscover.json
 cloud
 config%2ejs
 status

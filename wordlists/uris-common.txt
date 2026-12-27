@@ -337,6 +337,7 @@ sftp-config.json
 terraform.tfstate.backup
 web/
 admin/login.asp
+autodiscover/autodiscover.json?@zdi/Powershell
 config/app.php
 database/.env
 pub/
@@ -344,7 +345,6 @@ wp-config.php.orig
 www/.git/config
 .env.secret
 .netrc
-autodiscover/autodiscover.json?@zdi/Powershell
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -569,6 +569,7 @@ cgi-bin/.env
 config/environment.rb
 django/settings.py
 production/.env
+redfish/v1/
 remote/login?lang=en
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz
@@ -595,7 +596,6 @@ infophp.php
 livewire/update
 myapp/settings.py
 owa/
-redfish/v1/
 root/.aws/credentials
 wp-admin/.env
 wp-content/debug.log

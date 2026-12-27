@@ -243,13 +243,13 @@ crossdomain.xml
 .json
 config.ini
 sandbox
+version
 wp-config.php.backup
 .bedrock
 .env.save.1
 aaa9
 claude.env
 php_errors.log
-version
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -344,8 +344,8 @@ sql
 tools
 .env.docker
 login.htm
-wp-json
 autodiscover
+wp-json
 backup.zip
 config.py
 kyc
@@ -476,6 +476,7 @@ wp-config.php.orig
 .netrc
 __tests__
 app.php
+autodiscover.json
 framework
 include
 sonicui
@@ -485,7 +486,6 @@ www.zip
 .%65%6e%76
 .circleci
 7
-autodiscover.json
 config%2ejs
 ec
 graphql
@@ -736,6 +736,7 @@ msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-u
 next
 oauth
 phpMyAdmin
+redfish
 run
 stg
 symfony
@@ -770,7 +771,6 @@ install
 liveliness
 locale
 rails
-redfish
 script
 telescope
 templates
