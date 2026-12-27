@@ -311,6 +311,7 @@ doc/index.html
 docker/.env
 phpmyadmin/
 .env.ci
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .docker/.env
 .env.config
 .env.preprod
@@ -319,7 +320,6 @@ backup.tar.gz
 backup.zip
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.docker
 .travis.yml
