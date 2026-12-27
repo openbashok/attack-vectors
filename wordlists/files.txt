@@ -87,8 +87,8 @@ open
 google-services.json
 server.js
 aws.env
-mysql.sql
 login.html
+mysql.sql
 requirements.txt
 sse
 env.json
@@ -144,8 +144,8 @@ login.jsp
 .env.sample
 aab8
 .env.live
-.env.development.local
 logon.html
+.env.development.local
 admin
 .env~
 api
@@ -158,10 +158,10 @@ sh
 .env.swp
 update
 HNAP1
+login.cgi
 sftp.json
 wp-config.php.old
 .git-credentials
-login.cgi
 openapi.json
 .env.preprod
 about
@@ -172,8 +172,8 @@ Dr0v
 database.php
 .env.template
 .htpasswd
-.env.docker
 login.htm
+.env.docker
 logon.aspx
 auth
 backup.zip
@@ -902,6 +902,7 @@ nginx_status
 org.geoserver.web.AboutGeoServerPage
 param.cgi
 parameters.yml.dist
+password.php
 php-info.php
 pinfo.php
 pma
@@ -1242,7 +1243,6 @@ packages.config
 palka_m
 pandora_console
 parameters.php
-password.php
 pear.reg
 pear.reg.ber
 persistence.xml
@@ -1289,6 +1289,7 @@ superset_config.py
 sw.js
 system.log
 systemCommand
+t4
 terraform%2etfvars
 test%2ephp
 test.env
@@ -1363,6 +1364,7 @@ xml
 .well-known
 .wgetrc
 .wp-config.php.swp
+1.php
 127.0.0.1:80
 <invalid>hello.html
 Admin_Files
@@ -1438,12 +1440,14 @@ example.com:443
 exist
 feedback
 firebase-debug.log
+form.html
 format
 forminator.php
 forms
 fullchain.pem
 gaukingo
 gemini.config
+geoip
 global.asa
 google-ai.json
 havoc
@@ -1532,7 +1536,6 @@ submit
 sunrise
 support
 system.php
-t4
 tags
 temp.php
 template.env
@@ -1540,6 +1543,7 @@ test.yaml
 test.yml
 test_smtp.py
 tile.vf
+upl.php
 variables
 vault.json
 vault.yml
@@ -2286,7 +2290,6 @@ wwwroot.zip
 .wp-env.json
 .zshrc
 0
-1.php
 1.sql
 123%2ephp
 2.js
@@ -2818,7 +2821,6 @@ firefly-iii.env
 firewall.log
 fm1
 footer
-form.html
 forwarder
 framework-[hash]%2ejs
 front.env
@@ -2835,7 +2837,6 @@ gcloud%2ejson
 gel4y
 gemini.yml
 gena.cgi
-geoip
 getImageMP4.php
 getMasterchainInfo
 getSpiritsFromVideo.php
@@ -3537,7 +3538,6 @@ updater.log
 updater_partner.log
 upgrade%2ephp
 upgrader%2ephp
-upl.php
 upload.php
 upload.sh
 usbinteract.cgi
