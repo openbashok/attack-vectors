@@ -65,8 +65,8 @@ bin
 secrets.yaml
 wp-content
 get
-server
 ip.cypher.rest:443
+server
 .env.prod
 .%2e
 .env.save
