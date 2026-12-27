@@ -39,9 +39,9 @@ server/.env
 frontend/.env
 admin/.env
 config.js
+.well-known/security.txt
 docker-compose.yaml
 .env.backup
-.well-known/security.txt
 secrets.json
 core/.env
 security.txt
