@@ -16,8 +16,8 @@ phpinfo.php
 app/.env
 .env.old
 .env.prod
-api/.env
 config.json
+api/.env
 info.php
 config/.env
 .env.dev
@@ -56,9 +56,9 @@ application.yml
 backup.sql
 dump.sql
 env
+sitemap.xml
 storage/.env
 storage/logs/laravel.log
-sitemap.xml
 html/.env
 mcp
 prod/.env
@@ -126,11 +126,11 @@ mcp/
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
+developmentserver/metadatauploader
 system/.env
 assets/.env
 assets/config.json
 demo/.env
-developmentserver/metadatauploader
 info/
 phpinfo/
 project/.env

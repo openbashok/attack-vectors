@@ -164,8 +164,8 @@ backup.sql
 API
 shop
 application.properties
-parameters.yml
 sitemap.xml
+parameters.yml
 htdocs
 shared
 site.zip
@@ -213,10 +213,10 @@ requirements.txt
 env.json
 library
 content
-env-config.js
-plugins
 developmentserver
+env-config.js
 metadatauploader
+plugins
 .config.yaml
 .env.php.bak
 .env.sample.php

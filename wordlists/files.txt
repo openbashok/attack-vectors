@@ -67,8 +67,8 @@ test.php
 .env.testing
 backup.sql
 application.properties
-parameters.yml
 sitemap.xml
+parameters.yml
 web
 site.zip
 .env.orig
