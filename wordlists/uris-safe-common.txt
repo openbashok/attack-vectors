@@ -35,8 +35,8 @@ public/.env
 _profiler/phpinfo
 web/.env
 server/.env
-frontend/.env
 .well-known/security.txt
+frontend/.env
 admin/.env
 config.js
 docker-compose.yaml
@@ -49,10 +49,10 @@ appsettings.json
 database.sql
 site/.env
 credentials.json
+sitemap.xml
 test.php
 .env.testing
 application.yml
-sitemap.xml
 env
 backup.sql
 dump.sql

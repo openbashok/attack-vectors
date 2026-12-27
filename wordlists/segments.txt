@@ -97,9 +97,9 @@ var
 .env.development
 .env.local.php
 index.html
+.well-known
 html
 temp
-.well-known
 tests
 .env.dist
 info.php
@@ -161,9 +161,9 @@ debug.log
 test.php
 .env.testing
 backup.sql
+sitemap.xml
 API
 shop
-sitemap.xml
 application.properties
 parameters.yml
 htdocs

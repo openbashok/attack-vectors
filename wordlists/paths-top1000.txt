@@ -37,8 +37,8 @@ _profiler/phpinfo
 web/.env
 server/.env
 frontend/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 config.js
 docker-compose.yaml
 .env.backup
@@ -51,9 +51,9 @@ database.sql
 site/.env
 test.php
 credentials.json
+sitemap.xml
 application.yml
 .env.testing
-sitemap.xml
 backup.sql
 dump.sql
 env
