@@ -53,10 +53,10 @@ test.php
 credentials.json
 application.yml
 .env.testing
+sitemap.xml
 backup.sql
 dump.sql
 env
-sitemap.xml
 storage/.env
 storage/logs/laravel.log
 html/.env
@@ -112,17 +112,17 @@ settings.json
 main/.env
 new/.env
 secrets.yaml
+sse
 apps/.env
 blog/.env
 home/.env
 local/.env
 server.js
-sse
 google-services.json
 laravel.log
 test
-media/.env
 mcp/
+media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
@@ -186,6 +186,7 @@ download/.env
 logs/
 saas/.env
 static/.env
+api/mcp
 app.log
 config.ini
 content/.env
@@ -201,7 +202,6 @@ wp-config.php.backup
 .bedrock/.env
 .claude/.env
 .env.save.1
-api/mcp
 api/test
 cache/.env
 claude.env
@@ -262,8 +262,8 @@ favicon.ico/
 manage/account/login
 .env.live
 .env~
-admin/index.html
 Dr0v
+admin/index.html
 login.htm
 openapi.json
 .htpasswd

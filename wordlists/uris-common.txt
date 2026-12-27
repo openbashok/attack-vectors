@@ -36,8 +36,8 @@ _profiler/phpinfo
 web/.env
 server/.env
 frontend/.env
-admin/.env
 .well-known/security.txt
+admin/.env
 config.js
 docker-compose.yaml
 .env.backup
@@ -52,8 +52,8 @@ credentials.json
 test.php
 .env.testing
 application.yml
-env
 sitemap.xml
+env
 backup.sql
 dump.sql
 storage/.env
@@ -106,12 +106,12 @@ portal/.env
 app_dev.php/_profiler/phpinfo
 test/.env
 settings.json
+sse
 ../.env
 blog/.env
 home/.env
 main/.env
 new/.env
-sse
 apps/.env
 laravel.log
 local/.env
@@ -120,8 +120,8 @@ server.js
 test
 debug/default/view?panel=config
 google-services.json
-media/.env
 mcp/
+media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open?file=app/config/parameters.yml
@@ -187,6 +187,7 @@ logs/
 saas/.env
 static/.env
 v3/.env
+api/mcp
 app.log
 config.ini
 dev/
@@ -200,7 +201,6 @@ test/
 .bedrock/.env
 .claude/.env
 .env.save.1
-api/mcp
 api/test
 cache/.env
 claude.env
@@ -264,8 +264,8 @@ remote/login
 manage/account/login
 .env.live
 .env~
-admin/index.html
 Dr0v
+admin/index.html
 login.htm
 login.jsp
 openapi.json

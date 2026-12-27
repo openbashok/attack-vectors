@@ -51,9 +51,9 @@ auth
 .env.example
 .env.dev
 home
+mcp
 storage
 www
-mcp
 app_dev.php
 v2
 env
@@ -328,11 +328,11 @@ sites
 .env.preprod
 api:80
 manager
+Dr0v
 panel
 .env.config
 .env.dev.local
 .env.jpg
-Dr0v
 database.php
 login.htm
 solr
