@@ -343,6 +343,7 @@ xmlrpc.php
 .env.new
 Dashboard.jspa
 Dockerfile
+ReportServer
 admin-ajax.php
 config.php.old
 config.php~
@@ -362,7 +363,6 @@ wsman
 .env.zip
 .env_example
 .git
-ReportServer
 abc6
 abc8
 adminer.php

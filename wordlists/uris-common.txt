@@ -492,6 +492,7 @@ web/.env.local
 wp-content/.env
 .env_backup
 .env_old
+ReportServer
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
@@ -506,7 +507,6 @@ wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 Dockerfile
-ReportServer
 abc6
 abc8
 backups/.env

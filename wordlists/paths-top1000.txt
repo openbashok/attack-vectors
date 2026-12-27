@@ -489,6 +489,7 @@ xmlrpc.php
 .env_backup
 .env_old
 Dockerfile
+ReportServer
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
@@ -507,7 +508,6 @@ wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 .github/workflows/deploy.yml
-ReportServer
 abc6
 abc8
 adminer.php

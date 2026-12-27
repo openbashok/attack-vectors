@@ -489,6 +489,7 @@ xmlrpc.php
 .env_backup
 .env_old
 Dockerfile
+ReportServer
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
@@ -507,7 +508,6 @@ wsman
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.zip
 .github/workflows/deploy.yml
-ReportServer
 abc6
 abc8
 adminer.php
@@ -1775,6 +1775,7 @@ locally/.env
 localsettings.php.bak
 localstart.jsp
 logging/.env
+login.cgi
 mailgun.env
 main.js.map
 manage.php
@@ -2339,7 +2340,6 @@ librechat.yaml
 linux/.env
 litellm_config.yaml
 log.txt
-login.cgi
 login_up.php
 logs/app.log
 logs/debug.log
