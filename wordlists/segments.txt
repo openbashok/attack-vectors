@@ -418,12 +418,12 @@ wp-config.php~
 app.js
 config.inc.php
 evox
+luci
 sendgrid_keys%2ejson
 vue-heroes
 .idea
 .travis.yml
 aws.json
-luci
 master.key
 server-status
 sitecore
@@ -1428,6 +1428,7 @@ ucs
 vertex.json
 wallet.dat
 widgets
+workplace
 %252f
 %2eboto
 %2eenv%2eback
@@ -1752,7 +1753,6 @@ webmail
 websql
 wicket
 wordpress%2esql
-workplace
 wp-login
 wp-mail-smtp
 www.baidu.com:443

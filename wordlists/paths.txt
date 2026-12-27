@@ -9318,6 +9318,7 @@ wordpress/wp-json/batch/v1
 work/.env
 worker/.env
 workflow/.git/config
+workplace/
 workspace/%2eenv
 workspace/drupal/.env
 workspaces/*
@@ -11011,6 +11012,7 @@ cgi-bin/ExportSettings.sh
 cgi-bin/ViewLog.asp
 cgi-bin/c
 cgi-bin/luci/;stok=/expert/maintenance/diagnostic/nslookup
+cgi-bin/luci/api/env
 cgi-bin/network_tools
 cgi-bin/userLogin
 cgi-bin/webapi
@@ -12590,7 +12592,6 @@ worker.js
 worker/%2eenv
 workflow/%2eenv
 workflow/.env
-workplace/
 wp-admin.zip
 wp-config.php.1
 wp-content.tar.gz

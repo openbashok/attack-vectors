@@ -9318,6 +9318,7 @@ wordpress/wp-json/batch/v1
 work/.env
 worker/.env
 workflow/.git/config
+workplace/
 workspace/%2eenv
 workspace/drupal/.env
 workspaces/*
@@ -9698,4 +9699,3 @@ zmusic-frontend/.env
 ..;/..;/.env
 ..;/env.dev.js
 ..;/env.development.js
-..;/env.js

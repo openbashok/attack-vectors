@@ -3593,6 +3593,7 @@ webpack.mix.js
 webservers.xml
 welcome%2eblade%2ephp
 winscp.ini
+workplace
 wp%2ephp
 wp-app.log
 wp-cli.yml
