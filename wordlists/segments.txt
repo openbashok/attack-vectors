@@ -64,8 +64,8 @@ assets
 bin
 secrets.yaml
 get
-wp-content
 ip.cypher.rest:443
+wp-content
 .%2e
 server
 .env.prod
