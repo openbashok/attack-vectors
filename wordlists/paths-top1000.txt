@@ -929,6 +929,7 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
+api/client/update
 api/shared/config/.env
 api/shared/config/config.env
 api/v1/validate/code
@@ -997,4 +998,3 @@ ssl-vpn/prelogin.esp
 static/js/main.js.map
 two-factor-challenge
 upload/.env
-user/.env.staging

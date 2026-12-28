@@ -929,6 +929,7 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
+api/client/update
 api/shared/config/.env
 api/shared/config/config.env
 api/v1/validate/code
@@ -1048,7 +1049,6 @@ api/.env.backup
 api/.env.example
 api/.environment
 api/auth
-api/client/update
 api/config.json
 api/phpinfo.php
 api/v1.0/environment

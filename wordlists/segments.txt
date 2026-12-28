@@ -299,8 +299,8 @@ includes
 id_rsa
 phpmyadmin
 rdweb
-scripts
 update
+scripts
 .env:80
 console
 .npmrc
@@ -625,6 +625,7 @@ react
 shell20211028
 socket.io
 wso112233
+x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 .env_old
 .remote-sync.json
 .yarnrc
@@ -637,7 +638,6 @@ nc
 nc_gina_ver.txt
 redlion
 ui
-x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 xmlrpc.php
 %2eenv%2elocal
 %2ewell-known

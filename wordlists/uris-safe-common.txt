@@ -930,6 +930,7 @@ _ignition/health-check
 _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
+api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/v1/validate/code
 auth/register
 authorized_keys
@@ -1040,7 +1041,6 @@ api/.env.backup
 api/.env.example
 api/.environment
 api/auth
-api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/config.json
 api/phpinfo.php
 api/shared/config/.env
