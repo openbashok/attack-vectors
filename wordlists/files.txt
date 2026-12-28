@@ -190,14 +190,14 @@ settings.php
 configuration.php
 wc.db
 wp-config.php.save
+api.ipinfo.io:443
 phpmyadmin
 ws
 %00.env
 .env.1
 .env.default
-api.ipinfo.io:443
-index
 icanhazip.com:443
+index
 Jenkinsfile
 aab9
 id_ed25519
