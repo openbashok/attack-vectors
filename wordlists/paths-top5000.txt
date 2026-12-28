@@ -414,6 +414,7 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
+admin
 composer.json
 rdweb
 redirect.php
@@ -424,7 +425,6 @@ shell
 .env.2
 .env.copy
 Gemfile.lock
-admin
 api/.env.local
 backup/.git/config
 config/aws.json

@@ -416,6 +416,7 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+admin
 app/.env.production
 composer.json
 rdweb
@@ -428,7 +429,6 @@ secrets.py
 .env.2
 .env.copy
 Gemfile.lock
-admin
 backup/.git/config
 config/aws.json
 owa/auth/x.js

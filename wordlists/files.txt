@@ -144,9 +144,9 @@ login.jsp
 .env.sample
 aab8
 .env.live
+admin
 logon.html
 .env.development.local
-admin
 .env~
 api
 health
@@ -2654,6 +2654,7 @@ credentials.yml.bak
 creds.env
 cron%2esh
 cryptomus.env
+customer
 cvmcfgupload
 data%2etar%2egz
 data-sources.json

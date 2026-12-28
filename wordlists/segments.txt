@@ -63,8 +63,8 @@ cgi-bin
 assets
 bin
 secrets.yaml
-wp-content
 get
+wp-content
 ip.cypher.rest:443
 server
 .env.prod
@@ -1255,6 +1255,7 @@ config%2eyml
 connect.cgi
 contrib
 controllers
+customer
 data%2esql
 database.php.bak
 db_backup%2esql
@@ -1557,7 +1558,6 @@ configuras
 configuration.yml
 credentials.tfrc.json
 cslu
-customer
 dataSources.xml
 database%2esql
 db.py
@@ -4936,6 +4936,7 @@ link%2ecgi
 lint.yml
 linusadmin-phpinfo%2ephp
 linusadmin-phpinfo.php
+lists
 litellm-config.yaml
 live.env
 loaders
@@ -5409,6 +5410,7 @@ runapi
 runner
 runtime.js
 runtime~main.js
+s
 s%7C%7Ccurl$%7BIFS%7D-fsSL$%7BIFS%7D-m$%7BIFS%7D8$%7BIFS%7D-o.y$%7BIFS%7Dhttp:
 s%7C%7Cwget$%7BIFS%7D-qO.y$%7BIFS%7Dhttp:
 s3%2ejson

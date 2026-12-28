@@ -414,6 +414,7 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
 .s3cfg
+admin
 composer.json
 rdweb
 redirect.php
@@ -424,7 +425,6 @@ shell
 .env.2
 .env.copy
 Gemfile.lock
-admin
 api/.env.local
 backup/.git/config
 config/aws.json
@@ -5776,6 +5776,7 @@ current/.env.staging
 current/config.env
 curso-styde/.env
 custom/%2eenv
+customer/
 d/%2eenv
 d/.env
 dEv/.EnV
@@ -7013,6 +7014,7 @@ link/.env
 linusadmin-phpinfo%2ephp
 linusadmin-phpinfo.php
 linux/%2eenv
+lists/admin/
 litellm-config.yaml
 live.env
 live/.env.bak
@@ -7998,6 +8000,7 @@ rust-backend/.env
 rust-backend/dao/%2eenv
 rust-backend/dao/.env
 s-with-me-front/%2eenv
+s/login
 s3%2ejs
 s3%2ekey
 s3%2eproperties

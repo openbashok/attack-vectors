@@ -416,6 +416,7 @@ workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+admin
 app/.env.production
 composer.json
 rdweb
@@ -428,7 +429,6 @@ secrets.py
 .env.2
 .env.copy
 Gemfile.lock
-admin
 backup/.git/config
 config/aws.json
 owa/auth/x.js
@@ -5819,6 +5819,7 @@ current/.env.staging
 current/config.env
 curso-styde/.env
 custom/%2eenv
+customer/
 d/%2eenv
 d/.env
 dEv/.EnV
@@ -7061,6 +7062,7 @@ link/.env
 linusadmin-phpinfo%2ephp
 linusadmin-phpinfo.php
 linux/%2eenv
+lists/admin/
 litellm-config.yaml
 live.env
 live/.env.bak
@@ -8065,6 +8067,7 @@ rust-backend/.env
 rust-backend/dao/%2eenv
 rust-backend/dao/.env
 s-with-me-front/%2eenv
+s/login
 s3%2ejs
 s3%2ekey
 s3%2eproperties
