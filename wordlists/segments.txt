@@ -48,8 +48,8 @@ credentials
 dev
 auth
 .env.staging
-.env.example
 mcp
+.env.example
 .env.dev
 home
 storage
@@ -201,8 +201,8 @@ login.html
 bot
 developer
 google-services.json
-server.js
 sse
+server.js
 aws.env
 erp
 mysql.sql
@@ -210,11 +210,11 @@ platform
 stage
 base
 requirements.txt
+developmentserver
 env.json
 library
-plugins
-developmentserver
 metadatauploader
+plugins
 content
 env-config.js
 .config.yaml
