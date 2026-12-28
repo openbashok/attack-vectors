@@ -46,8 +46,8 @@ robots.txt
 aws
 credentials
 dev
-.env.staging
 auth
+.env.staging
 .env.example
 .env.dev
 home
@@ -55,20 +55,20 @@ mcp
 storage
 www
 app_dev.php
+cgi-bin
 v2
 env
 core
 frontend
-cgi-bin
 assets
 bin
 secrets.yaml
 wp-content
 get
 ip.cypher.rest:443
+.%2e
 server
 .env.prod
-.%2e
 security.txt
 .env.save
 info
@@ -78,9 +78,9 @@ twilio
 default
 sendgrid
 staging
+debug
 tmp
 config.env
-debug
 static
 *
 demo
@@ -112,14 +112,14 @@ config.js
 docker
 sendgrid.env
 settings.py
-application
 system
+application
+portal
 ec2-user
 apps
 cms
 js
 old
-portal
 %%32%65%%32%65
 docker-compose.yml
 uploads
@@ -128,14 +128,14 @@ settings
 wp-config.php
 .svn
 blog
-crm
 services
+crm
 database.yml
 dashboard
 project
-main
-images
 actuator
+images
+main
 RDWeb
 .gitlab-ci.yml
 credentials.json
@@ -182,12 +182,12 @@ workflows
 aws.yml
 download
 back
+geoserver
 package.json
 .env.json
 apis
 .claude
 .github
-geoserver
 package-lock.json
 yarn.lock
 auth.json
@@ -242,10 +242,10 @@ Application
 client_secrets.json
 crossdomain.xml
 logon.aspx
+version
 .json
 config.ini
 sandbox
-version
 wp-config.php.backup
 .bedrock
 .env.save.1
@@ -288,23 +288,23 @@ files
 logon.html
 .env.development.local
 .config
+scripts
 _next
 build
 .env~
 %2egit
+phpmyadmin
 dana-na
 .env.uat
 configs
 includes
 id_rsa
-phpmyadmin
 rdweb
 update
-scripts
 .env:80
 console
-.npmrc
 sh
+.npmrc
 .env.swp
 root
 account
@@ -316,13 +316,13 @@ modules
 HNAP1
 css
 $(pwd)
+openapi.json
 sftp.json
 wp-config.php.old
 .git-credentials
 about
 chunks
 etc
-openapi.json
 secrets
 sites
 .env.preprod
@@ -345,6 +345,7 @@ sql
 tools
 .env.docker
 autodiscover
+vpn
 backup.zip
 wp-json
 config.py
@@ -354,7 +355,6 @@ testing
 .env.staging.local
 resources
 cloud
-vpn
 bdd
 dist
 json
@@ -380,6 +380,8 @@ LogonPoint
 configuration.php
 logon
 packages
+register
+routes
 task
 wc.db
 wp-config.php.save
@@ -390,27 +392,25 @@ master
 api.ipinfo.io:443
 drupal
 index
-register
 .cache
 development
 icanhazip.com:443
 mysql
+@vite
 Jenkinsfile
 aab9
 containers
-routes
 current
 id_ed25519
 workspace
 .EnV
 .env.ci
-@vite
 proc
 pub
+sitecore
 swagger.json
 .local
 luci
-sitecore
 themes
 wp
 wp-config.php~
@@ -434,27 +434,29 @@ backup.tar.gz
 constants%2ejs
 deploy
 self
+weblogin.cgi
 zend
 .s3cfg
+GponForm
 config.yaml
 cron
+diag_Form
 environments
 heads
 livewire
-weblogin.cgi
 wordpress
 .env.tmp
 .env.txt
+home.tcl
+models
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 webpages
 yii
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
-GponForm
 bootstrap
-diag_Form
 downloads
 goform
-home.tcl
+shell
 terraform.tfstate.backup
 %252eenv
 .env.secret
@@ -465,10 +467,8 @@ configuration
 ecp
 exporttool
 microsoft.exchange.ediscovery.exporttool.application
-models
 protected
 sftp-config.json
-shell
 status
 terraform.tfvars
 webui
@@ -489,6 +489,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14305.0_none_fcbb17e70d035e22
 7
 config%2ejs
 ec
+global-protect
 graphql
 libraries
 mailer
@@ -507,7 +508,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 babel-plugin-dotenv
 django
 dqgqoeCXckuwPtxov
-global-protect
 javascript
 local_settings.py
 moon
@@ -560,6 +560,7 @@ redmine
 secrets.py
 static..
 wlwmanifest.xml
+x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .env.copy
 Gemfile.lock
@@ -568,11 +569,11 @@ docker-compose.override.yml
 env.php
 index.js
 instance
+login.php
 nginx
 product
 properties
 service-account.json
-x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_f151494915932ca3
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 %2egithub
@@ -604,7 +605,6 @@ env.js
 ews
 exchange.asmx
 gcloud
-login.php
 mailchimp
 openai
 sonicos
@@ -624,6 +624,7 @@ raw
 react
 shell20211028
 socket.io
+ui
 wso112233
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 .env_old
@@ -637,8 +638,8 @@ main.js.map
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.17763.1_en-us_2af6e2a5d0b64d6c
 nc
 nc_gina_ver.txt
+pma
 redlion
-ui
 xmlrpc.php
 %2eenv%2elocal
 %2ewell-known
@@ -669,6 +670,7 @@ mcp.json
 mifs
 miniconda
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.20348.1_en-us_c39ff644419377e9
+phpMyAdmin
 php_info.php
 releases
 smtp
@@ -701,7 +703,6 @@ management
 marketing
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 php.php
-pma
 stripe
 text
 wp-config.php.swp
@@ -727,6 +728,7 @@ ci
 credentials.py
 errors.log
 favicon.png
+gateway
 gists
 hetong.js
 i.php
@@ -736,11 +738,11 @@ leaf
 locale
 next
 oauth
-phpMyAdmin
 redfish
 run
 stg
 symfony
+template
 wp-config.old
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14320.17035_none_b49003d23d027f4f
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.14928.17072_none_54c0ce049c17eb90
@@ -765,6 +767,7 @@ awstats
 begin
 check.js
 contact
+control
 database.sqlite
 db.sql.gz
 deployment.yaml
@@ -772,6 +775,7 @@ install
 liveliness
 rails
 script
+setup.php
 telescope
 templates
 wp-config.php.txt
@@ -801,8 +805,8 @@ payment
 pentest_proof_6c9f30.php
 rdx
 rdx_en.json.gz
+setup.cgi
 showLogin.cc
-template
 versions
 wp-2019
 wp-plugins
@@ -821,7 +825,6 @@ application-prod.properties
 bedrock
 boxes
 clients
-control
 db.sqlite
 db.sqlite3
 develop
@@ -831,6 +834,7 @@ gcp-credentials.json
 index.cgi
 infophp.php
 keys
+mainfunction.cgi
 myadmin
 myapp
 objects
@@ -840,7 +844,6 @@ projbackend
 reports
 rpc
 secret
-setup.cgi
 sslvpn
 views
 withMySQL
@@ -905,7 +908,6 @@ cloudflare
 feature
 hc
 helper
-mainfunction.cgi
 prelogin.esp
 swagger-ui.html
 trace
@@ -951,7 +953,6 @@ engine
 errors
 fedex
 front-end
-gateway
 identity
 index.js.map
 infra
@@ -1037,6 +1038,7 @@ setup
 sign_in
 sitemaps
 source
+ssl-vpn
 sslvpnLogin.html
 storage.yml
 verify
@@ -1130,6 +1132,7 @@ sphinx.conf
 start.htm
 stats
 stripe%2ejson
+support
 terraform%2etfstate
 tfa
 updates
@@ -1148,7 +1151,9 @@ ztp_gate.php
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C64eb181d7e775b4b%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'
 Kubernetes
 admin.php
+agents
 ai
+ajax
 angular
 api-gateway
 backup.bak
@@ -1200,15 +1205,14 @@ pods
 postgres
 private.key
 redirect-to
-setup.php
 site.sql
-ssl-vpn
 staging.env
 studioserver
 swagger-ui
 test-network
 testdomain.com
 token
+ucs
 url
 vars
 vendors
@@ -1258,6 +1262,7 @@ config%2eyml
 connect.cgi
 contrib
 controllers
+cstecgi.cgi
 data%2esql
 database.php.bak
 db_backup%2esql
@@ -1288,6 +1293,7 @@ locally
 login_psw.csp
 mailer.env
 namespaces
+nas_sharing.cgi
 netlify%2etoml
 nuxt
 openapi.yaml
@@ -1332,6 +1338,7 @@ transparentpix.gif
 utils
 validate
 vercel%2ejson
+version.json
 vite
 vod_installer
 vpnsvc
@@ -1357,8 +1364,6 @@ WebObjects
 __debug__
 __nextjs_action
 admin.cgi
-agents
-ajax
 api.env
 archive
 authenticate
@@ -1379,7 +1384,6 @@ confluenceservice-v2
 connection.php
 contents
 credentials.csv
-cstecgi.cgi
 custom
 dzs-videogallery
 en-GB
@@ -1405,7 +1409,6 @@ mapi.a1net.online:443
 meta
 mm-plugin
 mysql.php
-nas_sharing.cgi
 nextjs
 notifications
 nuxt.config.js
@@ -1430,7 +1433,6 @@ sysadmin
 terraform.tfvars.json
 tool
 two-factor-challenge
-ucs
 vertex.json
 wallet.dat
 widgets
@@ -1548,6 +1550,7 @@ class.api
 client-app
 clientes
 cluster
+cmd
 collibra.properties
 componentutils
 config.dev.json
@@ -1566,6 +1569,7 @@ deploymentscripts
 developerslv
 development.log
 device.rsp
+devops
 directories
 dniapi
 docker-node-mongo-redis
@@ -1643,6 +1647,7 @@ manifests
 miin
 minio
 misc
+mt
 myaccount
 mysql%2esql
 mysqlmanager
@@ -1726,7 +1731,6 @@ stripe%2eyaml
 stub_status
 style
 sugar_version.json
-support
 test1
 testfiles
 theme
@@ -1746,8 +1750,8 @@ v4
 vRNIUI
 values.yaml
 versa
-version.json
 vip
+vpns
 vue-dashboard
 web.config.bak
 webdb
@@ -1831,7 +1835,6 @@ ch2-mytodo
 ch8-mytodo
 ch8a-mytodo
 clld_dir
-cmd
 collab-connect-web-application
 conf.json
 config.ts
@@ -1897,6 +1900,7 @@ mailman
 main.pl
 main_user
 messages
+micollab
 micro-app-react
 middleware
 module
@@ -1953,8 +1957,11 @@ testdata
 tiedostot
 todo-react
 token.env
+totp
 typeScriptVisualizeProject
 urlmem-app
+user-backup-code
+util
 videos
 vpntunnel
 vue-end
@@ -1963,6 +1970,7 @@ vue_CRM
 web-dist
 webapp
 webpack.config.js
+wfs
 with-cookie-auth-fauna
 wp-config.php-backup
 www.google.com:443
@@ -2118,6 +2126,7 @@ access_tokens.db
 accounts
 acme.json
 acme_challenges
+acp
 action
 actions-server
 active-coins
@@ -2163,6 +2172,7 @@ assembly
 asset_img
 astro
 atoms
+aui
 auto_login
 autoupgrade
 avastar
@@ -2251,7 +2261,6 @@ deportes
 dev.secret.exs
 dev_env
 device_service
-devops
 did-method-rest
 did-rest
 django-blog
@@ -2412,6 +2421,7 @@ monerod
 moodledata
 moto
 mpbackoffice
+mt-static
 munki_repo
 music
 mutual-fund-app
@@ -2499,6 +2509,7 @@ react_todo
 redis-commander
 redis.conf
 rediscommander
+refresh
 renderer
 repository
 resourcesync
@@ -2584,11 +2595,11 @@ terraform%2etfvars
 test%2ephp
 test.env
 testwork_json
+text-inline.vm
 theme_static
 tmui
 token.json
 token_info.json
-totp
 tplus
 train
 ts
@@ -2603,9 +2614,7 @@ unixtime
 unsplash-downloader
 upfiles
 upgrade
-user-backup-code
 user.cgi
-util
 utils%2ejs
 v13.0
 vagrant
@@ -2740,6 +2749,7 @@ Pipfile
 Procfile
 Properties
 R
+Search.cgi
 System
 V1.0
 _%64%65%62%75%67
@@ -2775,6 +2785,7 @@ backup.7z
 bank
 banking
 base58php
+board.cgi
 buildspec.yml
 callback
 cdn
@@ -2824,6 +2835,7 @@ extension
 f
 feedback
 firebase-debug.log
+flow
 form.html
 format
 forminator.php
@@ -2878,6 +2890,7 @@ mail.json
 mailjet
 main.html
 main.yaml
+maintenance
 manager_dev_ping_t
 manifest.webmanifest
 mcp.yaml
@@ -2885,7 +2898,6 @@ mcp.yml
 mcp_config.json
 me
 members
-micollab
 microservice
 migrations
 mock-data
@@ -2898,6 +2910,7 @@ n
 newsletter
 nmaplowercheck1792956439
 nmaplowercheck1792956465
+nobody
 nova
 nsepa_setup.exe
 openai.config
@@ -3025,7 +3038,6 @@ view.html
 vite.config.js
 vue-app
 webs_model_cfg.js
-wfs
 worker
 workers
 wp-config
@@ -3959,6 +3971,7 @@ PULL_REQUEST_TEMPLATE%2emd
 Platform
 Prod
 Production
+ProgramExport
 README%2emd
 RPC2_Login
 ReAcT
@@ -3969,7 +3982,6 @@ SAE
 SENDGRID.ENV
 SSI
 Script.ashx
-Search.cgi
 SetIPTVCfg
 SetRemoteAccessCfg
 SetupConfig.xml
@@ -3988,6 +4000,7 @@ Theme
 Trace.axd
 Travis
 Upload
+UploadFile
 Uploads
 Vendor
 Videos
@@ -4051,7 +4064,6 @@ academy2019
 access.env
 acelle
 acellemail
-acp
 actix-web
 ad
 addModifyZTDProxy
@@ -4173,7 +4185,6 @@ asset
 atasem
 atlinkweb
 attacker
-aui
 auth%2ephp
 auth.cgi
 auth_simple.php
@@ -4274,7 +4285,6 @@ blog.env
 blog1
 blueimp-jquery-file-upload
 bmwstory
-board.cgi
 boardDataWW.php
 booking
 bookkeeping
@@ -4295,6 +4305,7 @@ build%2elog
 build%2ephp
 build%2esh
 build.sh
+build_public_tmp
 builds
 buildspec.yaml
 bun.lockb
@@ -4493,6 +4504,7 @@ data-sources.json
 data.bak
 data.db
 data.sqlite
+dataBases
 database%2ejson
 database%2ephp
 database%2etar%2egz
@@ -4554,6 +4566,7 @@ deploy.prod.ini
 deploy.production.ini
 deploy.sh
 deployment-config%2ejson
+deployment-rpc
 deployment.ini
 deployment.prod.ini
 deployment.production.ini
@@ -4602,11 +4615,13 @@ downloadFlile.cgi
 downloader.log
 driver
 ds-college-management
+dubboApi
 dump%2esh
 dump%2etar%2egz
 dump.7z
 dump.tgz
 dump.zip
+dws
 dwsync.xml
 eLaStIcEmAiL
 eRp
@@ -4619,6 +4634,7 @@ elso1000nap-foto
 emediamarket-be
 empresasbrasil
 emr
+enableStrongSwanTunnel
 entry
 entry%2eclient-[hash]%2ejs
 entry.cgi
@@ -4658,6 +4674,7 @@ error_log.txt
 error_reporting_enabled
 errors%2elog
 errors.txt
+esearch
 esurat
 eth
 ets
@@ -4706,6 +4723,7 @@ flutter
 fm1
 footer
 form-test
+formPing
 formcraft
 forumrunner
 fr
@@ -4758,6 +4776,7 @@ greensignal
 guacamole
 gui_config.js
 hammad
+handleMessage
 handlers
 haproxy.cfg
 hash
@@ -4768,6 +4787,7 @@ hellopress
 hf_token.env
 hidden.env
 hidden_backup.env
+hipreport.esp
 hm.js
 horuxshell2
 host
@@ -4944,6 +4964,14 @@ linusadmin-phpinfo%2ephp
 linusadmin-phpinfo.php
 litellm-config.yaml
 live.env
+ln5676f17523e8863c.jsp
+ln6952be3381ee7fa1
+lna0e92ecba4f8d63c
+lna3088b47eebf8688.xml
+lnad2a6b9d4aac1d8a.jsp
+lnce650c37a50d7211.xml
+lntag10add18de5ee524480d232f1.txt
+lntag87da3080814db31e58fa034b.txt
 loaders
 lobby
 local%2esettings%2ejson
@@ -5026,7 +5054,6 @@ main.aspx
 main.cfm
 main.env
 main.shtml
-maintenance
 maintenance%2ehtml
 maintenance%2ephp
 makecvs.php
@@ -5049,9 +5076,13 @@ message-business
 meta-data
 metadaten
 metano-api
+method
+mgmt
 micampo.perlo
 microsoft
 microsoft-graph
+mics
+mics-config
 mig
 migrate%2ephp
 migration
@@ -5070,7 +5101,7 @@ moodalmahdi
 move
 movies-main
 mps
-mt
+mt-wizard.cgi
 mt-xmlrpc.cgi
 mtosapp
 muh1
@@ -5089,6 +5120,7 @@ myvpn
 nagios
 nagios3
 nagios4
+nagiosxi
 nbdsye
 ncufresh15
 near
@@ -5101,6 +5133,7 @@ new%2ephp
 new-version
 new.env
 newapi
+newbm.pl
 newinfo%2ephp
 newprod
 news
@@ -5116,7 +5149,6 @@ nidp
 nimble
 nmaplowercheck1795228276
 nms
-nobody
 node-types
 node_info
 nodejs
@@ -5187,8 +5219,10 @@ packs
 page-63e952e68a371605%2ejs
 pagebuilder
 pageinfo%2ephp
+pagenav
 painel
 pantheon.upstream.yml
+papi
 parameters%2eyml%2edist
 parameters.yaml
 partner
@@ -5377,7 +5411,6 @@ readycloud_control.cgi
 recentservers.xml
 redemaisbrasil
 redoc
-refresh
 refresh%2ecgi
 registration
 rekognition
@@ -5388,6 +5421,7 @@ remix
 remote_agent.php
 remove%2esh
 rename
+render
 reporting
 repositories
 requireLogin
@@ -5492,6 +5526,7 @@ sendgrid_mail%2eservices%2eyml
 sendgrid_mail%2esettings%2ephp
 sendinblue.env
 sensitive_backup.env
+sentry
 server%2ekey
 server%2elog
 server%2esh
@@ -5728,7 +5763,6 @@ testphp.php
 tests.yaml
 tests.yml
 testxx.php
-text-inline.vm
 texting
 thinkphp
 threaddump
@@ -5783,6 +5817,7 @@ update.sh
 updater.log
 updater_partner.log
 upgrade%2ephp
+upgrademysqlstatus
 upgrader%2ephp
 upload.php
 upload.sh
@@ -5890,6 +5925,7 @@ webservers.xml
 webservice_lebong_201901
 webservices
 webstats
+webtools
 webvarejo-api
 wechatplat
 welcome%2eblade%2ephp
