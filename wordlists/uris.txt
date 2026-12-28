@@ -860,6 +860,7 @@ ai/site-profile.json
 api-docs
 api/config.env
 api/health
+app
 app.env
 app/.env.example
 awstats/.env
@@ -930,7 +931,6 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
 api/v1/validate/code
-app
 auth/register
 authorized_keys
 aws-exports.js
@@ -13308,6 +13308,7 @@ wp-content/plugins/blueimp-jquery-file-upload/server/php/files/pentest_proof_6c9
 wp-content/plugins/blueimp-jquery-file-upload/server/php/index.php
 wp-content/plugins/contact-form-7-db/img/pentest_proof_6c9f30.php
 wp-content/plugins/contact-form-7-db/img/upload.php
+wp-content/plugins/cryptopayment-gateway/vendor/cryptd/ajax1.php
 wp-content/plugins/export-wp-page-to-static-html/README.txt
 wp-content/plugins/formcraft/file-upload/server/content/files/pentest_proof_6c9f30.php
 wp-content/plugins/formcraft/file-upload/server/content/upload.php

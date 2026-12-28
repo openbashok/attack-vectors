@@ -467,6 +467,7 @@ zld_product_spec.js
 .env.js
 .env.local.backup
 access.log
+app
 app-ads.txt
 contact
 docs
@@ -481,7 +482,6 @@ Auth
 WebServers.xml
 airflow.cfg
 ansible.cfg
-app
 app%2ejs
 app.env
 application.properties.bak

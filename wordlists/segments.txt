@@ -212,11 +212,11 @@ base
 requirements.txt
 env.json
 library
+plugins
 content
 developmentserver
 env-config.js
 metadatauploader
-plugins
 .config.yaml
 .env.php.bak
 .env.sample.php

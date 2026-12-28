@@ -858,6 +858,7 @@ admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 ai/site-profile.json
 api/health
+app
 app.env
 app/.env.example
 backup.tar
@@ -931,7 +932,6 @@ admin/login/livewire/update
 api/shared/config/.env
 api/shared/config/config.env
 api/v1/validate/code
-app
 auth/register
 authorized_keys
 aws-exports.js
