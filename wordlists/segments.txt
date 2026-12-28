@@ -40,8 +40,8 @@ config.json
 .env.bak
 public
 laravel
-backend
 v1
+backend
 robots.txt
 aws
 credentials
@@ -213,10 +213,10 @@ requirements.txt
 env.json
 library
 plugins
-content
 developmentserver
-env-config.js
 metadatauploader
+content
+env-config.js
 .config.yaml
 .env.php.bak
 .env.sample.php
@@ -3984,6 +3984,7 @@ SSI
 Script.ashx
 SetIPTVCfg
 SetRemoteAccessCfg
+Settings
 SetupConfig.xml
 ShArEd
 Shared

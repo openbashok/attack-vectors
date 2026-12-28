@@ -92,8 +92,8 @@ mysql.sql
 sse
 requirements.txt
 env.json
-env-config.js
 metadatauploader
+env-config.js
 .config.yaml
 .env.php.bak
 .env.sample.php
@@ -2355,6 +2355,7 @@ SENDGRID.ENV
 Script.ashx
 SetIPTVCfg
 SetRemoteAccessCfg
+Settings
 SetupConfig.xml
 SolrSearch
 SyncServer.asmx

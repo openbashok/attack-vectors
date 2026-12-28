@@ -125,13 +125,13 @@ media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open_file=app/config/parameters.yml
+developmentserver/metadatauploader
 system/.env
 _phpinfo=-1
 _url=.env
 assets/.env
 assets/config.json
 demo/.env
-developmentserver/metadatauploader
 info/
 phpinfo/
 project/.env
