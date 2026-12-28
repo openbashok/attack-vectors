@@ -34,8 +34,8 @@ src/.env
 public/.env
 _profiler/phpinfo
 web/.env
-server/.env
 .well-known/security.txt
+server/.env
 frontend/.env
 admin/.env
 config.js
@@ -48,8 +48,8 @@ www/.env
 appsettings.json
 database.sql
 site/.env
-credentials.json
 sitemap.xml
+credentials.json
 test.php
 .env.testing
 application.yml
