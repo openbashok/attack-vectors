@@ -258,6 +258,7 @@ html
 local_settings.py
 moon
 routes.ini
+shell
 .env-sample
 authLogin.cgi
 composer.json
@@ -265,7 +266,6 @@ docker-compose.prod.yml
 formLogin
 hello.world
 main
-shell
 test.hello
 .env-example
 .env.aws

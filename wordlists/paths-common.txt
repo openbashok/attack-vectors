@@ -403,6 +403,7 @@ phpunit/phpunit/Util/PHP/eval-stdin.php
 public/.git/config
 public/index.php
 public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+shell
 swagger.json
 test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -418,7 +419,6 @@ admin
 composer.json
 rdweb
 redirect.php
-shell
 .ftpconfig
 composer.lock
 owa/auth/x.js

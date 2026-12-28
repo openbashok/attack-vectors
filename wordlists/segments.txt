@@ -63,8 +63,8 @@ frontend
 assets
 bin
 secrets.yaml
-wp-content
 get
+wp-content
 ip.cypher.rest:443
 .%2e
 server
@@ -449,6 +449,7 @@ wordpress
 .env.txt
 home.tcl
 models
+shell
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 webpages
 yii
@@ -456,7 +457,6 @@ yii
 bootstrap
 downloads
 goform
-shell
 terraform.tfstate.backup
 %252eenv
 .env.secret
