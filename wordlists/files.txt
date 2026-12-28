@@ -164,8 +164,8 @@ sftp.json
 wp-config.php.old
 .git-credentials
 .env.preprod
-Dr0v
 about
+Dr0v
 login.htm
 .env.config
 .env.dev.local
@@ -184,8 +184,8 @@ RDWeb
 .env_sample
 config.yml
 phpinfo%2ephp
-welcome.cgi
 sdk
+welcome.cgi
 settings.php
 configuration.php
 wc.db
@@ -275,6 +275,7 @@ test.hello
 api-docs
 login.esp
 rdweb
+system
 .env.docker.dev
 Login
 db.php
@@ -282,7 +283,6 @@ graphql
 main.js
 redirect.php
 settings
-system
 .environment
 .ftpconfig
 application.ini
@@ -296,6 +296,7 @@ x.js
 .env.copy
 Gemfile.lock
 config%2ejson
+cores
 docker-compose.override.yml
 env.php
 index.js
@@ -309,7 +310,6 @@ service-account.json
 .env.yml
 configprops
 console
-cores
 info%2ephp
 js
 models
@@ -3300,6 +3300,7 @@ required-server-files.json
 res.php
 resetpassword
 rest%2ephp
+rest.php
 restricted
 revision
 robots%2etxt

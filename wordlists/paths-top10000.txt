@@ -276,8 +276,8 @@ owa/auth/logon.aspx
 actuator/env
 config/database.yml
 actuator/health
-.env_sample
 sdk
+.env_sample
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .docker/config.json
@@ -293,17 +293,17 @@ aab9
 configuration.php
 .env.swp
 .vscode/sftp.json
+HNAP1
 config/secrets.yml
 .git/index
 .git/logs/HEAD
-HNAP1
+evox/about
 phpmyadmin/
 wp-config.php~
 .env.dev.local
 .env.sample
 .htaccess
 doc/index.html
-evox/about
 config/master.key
 files/
 .env.uat
@@ -430,6 +430,8 @@ api/.env.local
 backup/.git/config
 config/aws.json
 docker-compose.override.yml
+solr/admin/cores
+solr/admin/info/system
 src/.git/config
 static../.git/config
 .env.yml
@@ -439,8 +441,6 @@ static../.git/config
 assets../.git/config
 media../.git/config
 shared/.env
-solr/admin/cores
-solr/admin/info/system
 .vscode/settings.json
 HNAP1/
 actuator/configprops

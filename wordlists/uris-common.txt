@@ -297,13 +297,13 @@ Jenkinsfile
 .env.swp
 HNAP1
 config/secrets.yml
+evox/about
 phpmyadmin/
 .env.dev.local
 .git/index
 .git/logs/HEAD
 .htaccess
 doc/index.html
-evox/about
 wp-config.php~
 .env.sample
 files/
@@ -432,6 +432,8 @@ secrets.py
 Gemfile.lock
 backup/.git/config
 config/aws.json
+solr/admin/cores?action=STATUS&wt=json
+solr/admin/info/system
 src/.git/config
 static../.git/config
 .env.yml
@@ -442,8 +444,6 @@ assets../.git/config
 docker-compose.override.yml
 media../.git/config
 shared/.env
-solr/admin/cores?action=STATUS&wt=json
-solr/admin/info/system
 .ssh/authorized_keys
 .vscode/settings.json
 HNAP1/
