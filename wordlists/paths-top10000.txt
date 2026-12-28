@@ -260,11 +260,11 @@ wp-config.php.old
 .git-credentials
 favicon.ico/
 manage/account/login
+Dr0v
 admin/index.html
 openapi.json
 .env.live
 .env~
-Dr0v
 login.htm
 login.jsp
 .htpasswd
@@ -464,6 +464,7 @@ druid/index.html
 files/.git/config
 instance/config.py
 media/.git/config
+portal/redlion
 project/.git/config
 raw
 service-account.json
@@ -480,7 +481,6 @@ current/.env
 dana-na/nc/nc_gina_ver.txt
 hudson
 includes/config.php
-portal/redlion
 proc/self/environ
 register
 server/.env.local

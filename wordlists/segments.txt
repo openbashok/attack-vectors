@@ -326,10 +326,10 @@ etc
 secrets
 sites
 .env.preprod
+Dr0v
 api:80
 manager
 solr
-Dr0v
 login.htm
 panel
 .env.config
@@ -622,6 +622,7 @@ metrics
 pages
 raw
 react
+redlion
 shell20211028
 socket.io
 ui
@@ -640,7 +641,6 @@ msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.17763.1_en-u
 nc
 nc_gina_ver.txt
 pma
-redlion
 xmlrpc.php
 %2eenv%2elocal
 %2ewell-known

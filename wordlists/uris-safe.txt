@@ -263,9 +263,9 @@ wp-config.php.old
 .git-credentials
 favicon.ico/
 manage/account/login
+Dr0v
 admin/index.html
 .env.live
-Dr0v
 login.htm
 openapi.json
 login.jsp
@@ -467,6 +467,7 @@ files/.git/config
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 instance/config.py
 media/.git/config
+portal/redlion
 project/.git/config
 raw
 socket.io/_EIO=4_transport=websocket
@@ -483,7 +484,6 @@ dana-na/nc/nc_gina_ver.txt
 deploy/.env
 hudson
 includes/config.php
-portal/redlion
 proc/self/environ
 register
 server/.env.local
