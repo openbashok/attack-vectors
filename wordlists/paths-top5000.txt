@@ -59,8 +59,8 @@ dump.sql
 env
 storage/.env
 storage/logs/laravel.log
-html/.env
 mcp
+html/.env
 prod/.env
 .kube/config
 settings.py
@@ -109,10 +109,10 @@ info
 test/.env
 ../.env
 settings.json
+sse
 main/.env
 new/.env
 secrets.yaml
-sse
 apps/.env
 blog/.env
 home/.env
@@ -120,8 +120,8 @@ local/.env
 server.js
 google-services.json
 laravel.log
-test
 mcp/
+test
 media/.env
 developmentserver/metadatauploader
 mysql.sql
@@ -180,6 +180,7 @@ aaa9
 bedrock.env
 services/.env
 v3/.env
+api/mcp
 client_secrets.json
 crossdomain.xml
 download/.env
@@ -187,7 +188,6 @@ geoserver/web/
 logs/
 saas/.env
 static/.env
-api/mcp
 app.log
 config.ini
 content/.env

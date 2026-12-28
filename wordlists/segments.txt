@@ -49,9 +49,9 @@ dev
 auth
 .env.staging
 .env.example
+mcp
 .env.dev
 home
-mcp
 storage
 www
 cgi-bin
@@ -202,11 +202,11 @@ developer
 google-services.json
 login.html
 server.js
+sse
 aws.env
 erp
 mysql.sql
 platform
-sse
 stage
 base
 requirements.txt

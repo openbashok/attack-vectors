@@ -17,8 +17,8 @@ login
 robots.txt
 .env.staging
 .env.example
-.env.dev
 mcp
+.env.dev
 credentials
 test
 secrets.yaml
@@ -87,9 +87,9 @@ open
 google-services.json
 login.html
 server.js
+sse
 aws.env
 mysql.sql
-sse
 requirements.txt
 env.json
 metadatauploader

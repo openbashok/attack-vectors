@@ -57,9 +57,9 @@ env
 backup.sql
 dump.sql
 storage/.env
+mcp
 storage/logs/laravel.log
 html/.env
-mcp
 prod/.env
 .kube/config
 settings.py
@@ -104,9 +104,9 @@ shop/.env
 info
 portal/.env
 app_dev.php/_profiler/phpinfo
+sse
 test/.env
 settings.json
-sse
 ../.env
 blog/.env
 home/.env
@@ -115,12 +115,12 @@ new/.env
 apps/.env
 laravel.log
 local/.env
+mcp/
 secrets.yaml
 server.js
 test
 debug/default/view_panel=config
 google-services.json
-mcp/
 media/.env
 mysql.sql
 secrets.env
@@ -180,6 +180,7 @@ aaa9
 bedrock.env
 services/.env
 tmp/.env
+api/mcp
 client_secrets.json
 crossdomain.xml
 download/.env
@@ -188,7 +189,6 @@ logs/
 saas/.env
 static/.env
 v3/.env
-api/mcp
 app.log
 config.ini
 dev/
