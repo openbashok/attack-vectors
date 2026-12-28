@@ -67,8 +67,8 @@ test.php
 .env.testing
 backup.sql
 sitemap.xml
-application.properties
 web
+application.properties
 parameters.yml
 site.zip
 .env.orig
@@ -194,12 +194,12 @@ ws
 %00.env
 .env.1
 .env.default
-index
 api.ipinfo.io:443
+index
+icanhazip.com:443
 phpmyadmin
 Jenkinsfile
 aab9
-icanhazip.com:443
 id_ed25519
 json
 .EnV
@@ -1418,6 +1418,7 @@ contact-us
 contactus
 controlpanel
 credentials.txt
+customer
 cve202615748
 database.js
 database.tar.gz
@@ -2403,6 +2404,7 @@ adminphp%2ephp'
 agent-card.json
 agent.json
 ajax.php
+ajax1.php
 ajax_shortcode_pattern.php
 album.php
 all.yml
@@ -2654,7 +2656,6 @@ credentials.yml.bak
 creds.env
 cron%2esh
 cryptomus.env
-customer
 cvmcfgupload
 data%2etar%2egz
 data-sources.json

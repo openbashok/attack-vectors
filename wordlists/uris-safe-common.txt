@@ -92,10 +92,10 @@ sendgrid.env
 backup/.env
 config.env
 debug.log
+login
 staging/.env
 _
 dashboard/.env
-login
 secrets.yml
 cms/.env
 error.log
@@ -183,6 +183,7 @@ tmp/.env
 client_secrets.json
 crossdomain.xml
 download/.env
+geoserver/web/
 logs/
 saas/.env
 static/.env
@@ -192,7 +193,6 @@ app.log
 config.ini
 dev/
 frontend/web/debug/default/view
-geoserver/web/
 images/.env
 login/.env
 staging/
@@ -282,16 +282,16 @@ sdk
 .env_sample
 wp-config.php.save
 .docker/config.json
+api.ipinfo.io:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
 .svn/wc.db
 RDWeb
-api.ipinfo.io:443
 config/database.php
+icanhazip.com:443
 ws
 aab9
 configuration.php
-icanhazip.com:443
 .vscode/sftp.json
 Jenkinsfile
 .env.swp
@@ -633,6 +633,7 @@ wp-login.php
 .github/workflows/main.yml
 .gitignore
 _static/.env
+admin/login
 api/config
 app-ads.txt
 config
@@ -649,7 +650,6 @@ releases/.env
 .git/refs/heads/master
 .idea/WebServers.xml
 .ssh/id_ecdsa
-admin/login
 airflow.cfg
 ansible.cfg
 backend/.git/config
@@ -2192,6 +2192,7 @@ counterwallet/.env
 cpanel/.env
 cryo_project/.env
 css/eonweb.css
+customer/
 cve202615748/
 database.sqlite
 database.tar.gz
@@ -2316,6 +2317,7 @@ lcomernbootcamp/projbackend/.env
 leafer-app/.env
 librechat.yaml
 linux/.env
+lists/admin/
 litellm_config.yaml
 live/.env
 log.txt
@@ -2457,6 +2459,7 @@ resolve
 resources/docker/rabbitmq/.env
 rpc/soap/jirasoapservice-v2_wsdl
 s-with-me-front/.env
+s/login
 s3.cfg
 s3/backup
 s3/bucket

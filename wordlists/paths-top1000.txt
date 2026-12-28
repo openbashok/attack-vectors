@@ -87,10 +87,10 @@ v2/.env
 settings/.env
 yarn.lock
 htdocs/.env
+login
 .env.php
 application/.env
 backup/.env
-login
 config.env
 debug.log
 sendgrid.env
@@ -183,6 +183,7 @@ v3/.env
 client_secrets.json
 crossdomain.xml
 download/.env
+geoserver/web/
 logs/
 saas/.env
 static/.env
@@ -192,7 +193,6 @@ config.ini
 content/.env
 dev/
 frontend/web/debug/default/view
-geoserver/web/
 images/.env
 login/.env
 staging/
@@ -281,16 +281,16 @@ sdk
 wp-config.php.save
 .docker/config.json
 .svn/wc.db
+api.ipinfo.io:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.default
 RDWeb
-api.ipinfo.io:443
 config/database.php
+icanhazip.com:443
 ws
 Jenkinsfile
 aab9
 configuration.php
-icanhazip.com:443
 .env.swp
 .vscode/sftp.json
 config/secrets.yml
@@ -634,6 +634,7 @@ wp-content/uploads/
 .github/workflows/main.yml
 .gitignore
 _static/.env
+admin/login
 app-ads.txt
 config
 database.php
@@ -646,7 +647,6 @@ releases/.env
 .envrc
 .idea/WebServers.xml
 .ssh/id_ecdsa
-admin/login
 airflow.cfg
 ansible.cfg
 application.properties.bak
