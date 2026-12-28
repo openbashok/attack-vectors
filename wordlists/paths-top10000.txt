@@ -98,8 +98,8 @@ dashboard/.env
 debug/default/view
 secrets.yml
 staging/.env
-error.log
 *
+error.log
 cms/.env
 portal/.env
 shop/.env

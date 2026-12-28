@@ -93,10 +93,10 @@ backup/.env
 config.env
 debug.log
 staging/.env
+*
 dashboard/.env
 login
 secrets.yml
-*
 cms/.env
 error.log
 shop/.env
