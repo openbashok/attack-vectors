@@ -335,6 +335,7 @@ _catalog
 _profiler
 auth.html
 debug
+hudson
 main.js.map
 nc_gina_ver.txt
 redlion
@@ -351,7 +352,6 @@ constant%2ejs
 ecosystem.config.js
 environment.rb
 error.aspx
-hudson
 mcp.json
 php_info.php
 sslvpn-portal

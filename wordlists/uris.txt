@@ -481,6 +481,7 @@ auth.html
 current/.env
 dana-na/nc/nc_gina_ver.txt
 deploy/.env
+hudson
 includes/config.php
 portal/redlion
 proc/self/environ
@@ -498,7 +499,6 @@ api/session/properties
 api/v1/.env
 config.php~
 ecosystem.config.js
-hudson
 logon/LogonPoint/tmindex.html
 php_info.php
 sonicui/7/sslvpn-portal/
