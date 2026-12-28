@@ -38,8 +38,8 @@ HEAD
 *
 view
 .env.development
-.env.local.php
 index.html
+.env.local.php
 .env.dist
 info.php
 env
@@ -84,8 +84,8 @@ package-lock.json
 yarn.lock
 auth.json
 open
-google-services.json
 login.html
+google-services.json
 server.js
 sse
 aws.env
@@ -166,11 +166,11 @@ wp-config.php.old
 .env.preprod
 Dr0v
 about
+login.htm
 .env.config
 .env.dev.local
 .env.jpg
 database.php
-login.htm
 .env.template
 .htpasswd
 .env.docker

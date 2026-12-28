@@ -95,8 +95,8 @@ HEAD
 .env.test
 var
 .env.development
-.env.local.php
 index.html
+.env.local.php
 .well-known
 html
 temp
@@ -197,10 +197,10 @@ bak
 open
 v3
 k8s
+login.html
 bot
 developer
 google-services.json
-login.html
 server.js
 sse
 aws.env
@@ -283,8 +283,8 @@ database
 aab8
 files
 Pages
-.env.live
 +CSCOE+
+.env.live
 logon.html
 .env.development.local
 .config
@@ -306,9 +306,9 @@ console
 sh
 .npmrc
 .env.swp
-root
 account
 manage
+root
 backups
 s3
 login.cgi
@@ -329,12 +329,12 @@ sites
 api:80
 manager
 Dr0v
+login.htm
 panel
 .env.config
 .env.dev.local
 .env.jpg
 database.php
-login.htm
 solr
 users
 .env.template
@@ -360,6 +360,7 @@ dist
 json
 .env_sample
 config.yml
+doc
 phpinfo%2ephp
 refs
 sdk
@@ -369,7 +370,6 @@ Citrix
 ClientWebServic
 StoreWeb
 citrix
-doc
 microsoft-server-activesync
 public_html
 settings.php
