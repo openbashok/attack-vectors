@@ -62,8 +62,8 @@ core
 frontend
 assets
 bin
-secrets.yaml
 get
+secrets.yaml
 ip.cypher.rest:443
 wp-content
 .%2e
