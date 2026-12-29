@@ -152,6 +152,7 @@ uploads/.env
 .env.php-bak
 .env.php.backup
 .env.production.php
+aaa9
 administrator/.env
 app_dev.php/_profiler/.env
 aws.env
@@ -164,7 +165,6 @@ test/.env.php
 twilio/.env.php
 var/.env.local.php
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
-aaa9
 auth/.env
 bot/.env
 data/.env

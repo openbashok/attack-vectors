@@ -103,12 +103,12 @@ app.log
 .env.php-bak
 .env.php.backup
 .env.production.php
+aaa9
 config.dev.php
 configuration.json
 logs
 server.key
 ScreenConnect.ClientSetup.msi
-aaa9
 bedrock.env
 credentials.xml
 dev
