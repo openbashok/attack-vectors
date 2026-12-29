@@ -115,11 +115,11 @@ new/.env
 secrets.yaml
 apps/.env
 blog/.env
+developmentserver/metadatauploader
 home/.env
 local/.env
 mcp/
 server.js
-developmentserver/metadatauploader
 google-services.json
 laravel.log
 test
@@ -166,6 +166,7 @@ server.key
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+aaa9
 aws.yml
 data/.env
 back/.env
@@ -177,7 +178,6 @@ geoserver/web/
 temp/.env
 tmp/.env
 Bin/ScreenConnect.ClientSetup.msi
-aaa9
 api/mcp
 bedrock.env
 services/.env
@@ -284,12 +284,12 @@ wp-config.php.save
 .docker/config.json
 icanhazip.com:443
 .svn/wc.db
+aab9
+ws
 .env.default
 RDWeb
 config/database.php
-ws
 Jenkinsfile
-aab9
 configuration.php
 .env.swp
 .vscode/sftp.json
@@ -304,6 +304,7 @@ wp-config.php~
 .env.dev.local
 .env.sample
 .htaccess
+server-status
 cgi-bin/home.tcl
 config/master.key
 files/
@@ -311,7 +312,6 @@ sitecore/login
 weblogin.cgi
 .env.uat
 docker/.env
-server-status
 GponForm/diag_Form
 backup.zip
 web/
