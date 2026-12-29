@@ -276,13 +276,13 @@ owa/auth/logon.aspx
 actuator/env
 config/database.yml
 actuator/health
+api.ipinfo.io:443
 sdk
 .env_sample
-api.ipinfo.io:443
+icanhazip.com:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .docker/config.json
-icanhazip.com:443
 .svn/wc.db
 aab9
 ws

@@ -369,6 +369,7 @@ welcome.cgi
 Citrix
 ClientWebServic
 StoreWeb
+api.ipinfo.io:443
 citrix
 microsoft-server-activesync
 public_html
@@ -377,8 +378,8 @@ storeweb
 wsuscontent
 Login
 LogonPoint
-api.ipinfo.io:443
 configuration.php
+icanhazip.com:443
 logon
 packages
 register
@@ -386,7 +387,6 @@ routes
 task
 wc.db
 wp-config.php.save
-icanhazip.com:443
 master
 %00.env
 .env.1

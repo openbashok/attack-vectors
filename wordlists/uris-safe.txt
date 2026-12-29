@@ -278,11 +278,11 @@ owa/auth/logon.aspx
 actuator/env
 config/database.yml
 actuator/health
-sdk
 api.ipinfo.io:443
+sdk
+icanhazip.com:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env_sample
-icanhazip.com:443
 wp-config.php.save
 .docker/config.json
 aab9

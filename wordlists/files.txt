@@ -186,14 +186,14 @@ config.yml
 phpinfo%2ephp
 sdk
 welcome.cgi
+api.ipinfo.io:443
 phpmyadmin
 settings.php
-api.ipinfo.io:443
 configuration.php
+icanhazip.com:443
 wc.db
 wp-config.php.save
 ws
-icanhazip.com:443
 %00.env
 .env.1
 .env.default
