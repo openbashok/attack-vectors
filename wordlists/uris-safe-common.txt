@@ -265,9 +265,9 @@ favicon.ico/
 manage/account/login
 Dr0v
 admin/index.html
+openapi.json
 .env.live
 login.htm
-openapi.json
 login.jsp
 .htpasswd
 cgi-bin/login.cgi
@@ -296,9 +296,9 @@ configuration.php
 Jenkinsfile
 .env.swp
 HNAP1
+phpmyadmin/
 config/secrets.yml
 evox/about
-phpmyadmin/
 .env.dev.local
 .git/index
 .git/logs/HEAD
@@ -307,12 +307,12 @@ doc/index.html
 wp-config.php_
 .env.sample
 files/
-config/master.key
-.env.uat
 cgi-bin/home.tcl
-docker/.env
+config/master.key
 sitecore/login
 weblogin.cgi
+.env.uat
+docker/.env
 .env.ci
 backup.zip
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
@@ -424,7 +424,9 @@ swagger.json
 .circleci/config.yml
 .ftpconfig
 .s3cfg
+autodiscover/autodiscover.xml
 composer.lock
+ews/exchange.asmx
 owa/auth/x.js
 secrets.py
 .env.2
@@ -449,9 +451,7 @@ shared/.env
 .vscode/settings.json
 HNAP1/
 admin/
-autodiscover/autodiscover.xml
 backend/.env.local
-ews/exchange.asmx
 global-protect/login.esp
 actuator/configprops
 cms/.git/config
