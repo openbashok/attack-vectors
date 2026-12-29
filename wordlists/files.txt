@@ -275,6 +275,7 @@ test.hello
 api-docs
 login.esp
 rdweb
+settings
 system
 .env.docker.dev
 Login
@@ -282,7 +283,6 @@ db.php
 graphql
 main.js
 redirect.php
-settings
 .environment
 .ftpconfig
 application.ini

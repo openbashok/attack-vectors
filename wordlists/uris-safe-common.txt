@@ -1191,6 +1191,7 @@ public/.env.stage
 public/.env.test
 r-seenet/index.php
 react/.env
+rest/settings
 root/.s3cfg
 routes
 runtime-config.js
@@ -1380,7 +1381,6 @@ repo/.env
 rest/logout
 rest/oauth1-credential/auth
 rest/oauth2-credential/auth
-rest/settings
 rest/users
 rest/workflows
 s3/config.json

@@ -122,9 +122,9 @@ cms
 old
 %%32%65%%32%65
 docker-compose.yml
+settings
 uploads
 .ssh
-settings
 wp-config.php
 .svn
 blog
@@ -271,8 +271,8 @@ ws
 mail
 .env.stage
 wp-config.php.bak
-wp-includes
 rest
+wp-includes
 health
 remote
 login.jsp
