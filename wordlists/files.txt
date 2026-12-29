@@ -20,9 +20,9 @@ mcp
 .env.example
 .env.dev
 credentials
-test
 get
 ip.cypher.rest:443
+test
 secrets.yaml
 .env.prod
 security.txt
@@ -257,6 +257,7 @@ wp-config.bak
 authLogin.cgi
 dqgqoeCXckuwPtxov
 local_settings.py
+main
 moon
 routes.ini
 shell
@@ -266,7 +267,6 @@ docker-compose.prod.yml
 downloads
 formLogin
 hello.world
-main
 test.hello
 .env-example
 .env.aws
