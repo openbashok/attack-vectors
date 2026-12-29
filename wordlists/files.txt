@@ -144,8 +144,8 @@ login.jsp
 .env.sample
 aab8
 admin
-.env.live
 logon.html
+.env.live
 .env.development.local
 api
 .env~
@@ -234,6 +234,7 @@ terraform.tfstate.backup
 .env.secret
 .env.test.local
 .env.txt
+autodiscover.json
 microsoft.exchange.ediscovery.exporttool.application
 pub
 sftp-config.json
@@ -242,7 +243,6 @@ wp-config.php.orig
 www.zip
 .netrc
 app.php
-autodiscover.json
 .%65%6e%76
 Pages
 cloud

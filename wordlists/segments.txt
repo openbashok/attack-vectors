@@ -196,8 +196,8 @@ wp-admin
 bak
 open
 v3
-k8s
 login.html
+k8s
 bot
 developer
 google-services.json
@@ -273,8 +273,8 @@ mail
 wp-config.php.bak
 rest
 wp-includes
-health
 remote
+health
 login.jsp
 .docker
 .vscode
@@ -284,8 +284,8 @@ aab8
 files
 Pages
 +CSCOE+
-.env.live
 logon.html
+.env.live
 .env.development.local
 .config
 scripts
@@ -305,9 +305,9 @@ update
 console
 sh
 .npmrc
-.env.swp
 account
 manage
+.env.swp
 root
 backups
 s3
@@ -329,9 +329,9 @@ sites
 .env.preprod
 Dr0v
 api:80
-solr
 autodiscover
 login.htm
+solr
 panel
 .env.config
 .env.dev.local
@@ -357,11 +357,11 @@ resources
 cloud
 bdd
 dist
+doc
 json
 sdk
 .env_sample
 config.yml
-doc
 phpinfo%2ephp
 refs
 secure
@@ -445,6 +445,7 @@ diag_Form
 environments
 heads
 livewire
+webpages
 wordpress
 .env.tmp
 .env.txt
@@ -452,7 +453,6 @@ downloads
 models
 shell
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
-webpages
 yii
 :%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Write(%E2%80%9CNEMESIIS-R%E2%80%9D)%E2%80%A8r.Write(%E2%80%9CCE:%E2%80%9D)%E2%80%A8r.Write(System.Environment.MachineName)%E2%80%A8r.Headers(%E2%80%9CX-NemesIIS%E2%80%9D)=%E2%80%9C41c8437c%E2%80%9D%E2%80%A8r.Flush%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'41c8437c
 bootstrap
@@ -463,6 +463,7 @@ terraform.tfstate.backup
 .env.test.local
 Current
 V2
+autodiscover.json
 configuration
 ecp
 exporttool
@@ -477,7 +478,6 @@ www.zip
 .netrc
 __tests__
 app.php
-autodiscover.json
 framework
 include
 sonicui
