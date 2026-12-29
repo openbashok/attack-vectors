@@ -85,8 +85,8 @@ yarn.lock
 auth.json
 open
 login.html
-google-services.json
 sse
+google-services.json
 server.js
 aws.env
 mysql.sql

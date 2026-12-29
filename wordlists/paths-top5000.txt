@@ -54,10 +54,10 @@ test.php
 credentials.json
 application.yml
 .env.testing
+mcp
 backup.sql
 dump.sql
 env
-mcp
 storage/.env
 storage/logs/laravel.log
 html/.env
@@ -103,14 +103,15 @@ error.log
 cms/.env
 portal/.env
 shop/.env
+sse
 .env.local.php
 app_dev.php/_profiler/phpinfo
 info
-sse
 test/.env
 ../.env
 settings.json
 main/.env
+mcp/
 new/.env
 secrets.yaml
 apps/.env
@@ -118,7 +119,6 @@ blog/.env
 developmentserver/metadatauploader
 home/.env
 local/.env
-mcp/
 server.js
 google-services.json
 laravel.log
@@ -170,6 +170,7 @@ aaa9
 aws.yml
 data/.env
 geoserver/web/
+api/mcp
 back/.env
 bak/.env
 beta/.env
@@ -178,7 +179,6 @@ docs/.env
 temp/.env
 tmp/.env
 Bin/ScreenConnect.ClientSetup.msi
-api/mcp
 bedrock.env
 services/.env
 v3/.env

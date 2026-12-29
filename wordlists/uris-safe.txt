@@ -53,8 +53,8 @@ credentials.json
 test.php
 .env.testing
 application.yml
-env
 mcp
+env
 backup.sql
 dump.sql
 storage/.env
@@ -100,18 +100,18 @@ secrets.yml
 cms/.env
 error.log
 shop/.env
+sse
 .env.local.php
 info
 portal/.env
-sse
 app_dev.php/_profiler/phpinfo
 test/.env
+mcp/
 settings.json
 ../.env
 blog/.env
 home/.env
 main/.env
-mcp/
 new/.env
 apps/.env
 developmentserver/metadatauploader
@@ -170,6 +170,7 @@ data/.env
 geoserver/web/
 requirements.txt
 server.key
+api/mcp
 aws.yml
 back/.env
 bak/.env
@@ -178,7 +179,6 @@ credentials.xml
 docs/.env
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
-api/mcp
 bedrock.env
 services/.env
 tmp/.env

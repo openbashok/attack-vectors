@@ -198,10 +198,10 @@ open
 v3
 login.html
 k8s
+sse
 bot
 developer
 google-services.json
-sse
 server.js
 aws.env
 erp
