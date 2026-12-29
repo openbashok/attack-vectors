@@ -428,6 +428,7 @@ www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin
 backend/.env.local
 config/credentials.yml.enc
+owa/auth/x.js
 rdweb
 redirect.php
 .ftpconfig
@@ -435,7 +436,6 @@ autodiscover/autodiscover.xml
 docker-compose/.env
 ews/exchange.asmx
 instance/config.py
-owa/auth/x.js
 .env.tmp
 .env.yaml
 .yarnrc

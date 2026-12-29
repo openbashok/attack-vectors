@@ -292,6 +292,7 @@ credentials.yml.enc
 db.php
 main.js
 redirect.php
+x.js
 .env_backup
 .environment
 .ftpconfig
@@ -301,7 +302,6 @@ common%2ejs
 config%2ephp
 exchange.asmx
 wlwmanifest.xml
-x.js
 .env_old
 .yarnrc
 config%2ejson
