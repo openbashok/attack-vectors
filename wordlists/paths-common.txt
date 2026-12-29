@@ -308,10 +308,10 @@ config/master.key
 files/
 .env.uat
 docker/.env
+server-status
 GponForm/diag_Form
 backup.zip
 cgi-bin/home.tcl
-server-status
 sitecore/login
 weblogin.cgi
 .env.ci
@@ -469,6 +469,7 @@ project/.git/config
 raw
 service-account.json
 socket.io/
+v2/_catalog
 wp-content/.env
 .env.tmp
 .env.yaml
@@ -484,7 +485,6 @@ includes/config.php
 proc/self/environ
 register
 server/.env.local
-v2/_catalog
 web/.env.local
 xmlrpc.php
 .env_backup

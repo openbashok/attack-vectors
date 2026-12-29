@@ -90,10 +90,10 @@ htdocs/.env
 application/.env
 login
 sendgrid.env
+*
 backup/.env
 config.env
 debug.log
-*
 staging/.env
 dashboard/.env
 secrets.yml
@@ -325,6 +325,7 @@ admin/login.asp
 backup.tar.gz
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
+server-status
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.docker
 .travis.yml
@@ -335,7 +336,6 @@ containers/json
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 pub/
-server-status
 settings.php
 sftp-config.json
 terraform.tfstate.backup
@@ -470,6 +470,7 @@ portal/redlion
 project/.git/config
 raw
 socket.io/?EIO=4&transport=websocket
+v2/_catalog
 vendor/.env
 .env.tmp
 .env.yaml
@@ -488,7 +489,6 @@ proc/self/environ
 register
 server/.env.local
 service-account.json
-v2/_catalog
 web/.env.local
 wp-content/.env
 .env_backup

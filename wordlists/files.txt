@@ -212,10 +212,10 @@ wp-config.php~
 app.js
 config.inc.php
 sendgrid_keys%2ejson
+server-status
 .travis.yml
 aws.json
 master.key
-server-status
 weblogin.cgi
 wp-login.php
 .env.prod.local
@@ -322,6 +322,7 @@ env.js
 exchange.asmx
 .env_backup
 __vite-browser-external:NxTest
+_catalog
 bala
 raw
 redlion
@@ -332,7 +333,6 @@ wso112233
 .env_old
 .remote-sync.json
 .yarnrc
-_catalog
 _profiler
 auth.html
 debug
