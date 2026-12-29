@@ -54,9 +54,9 @@ test.php
 .env.testing
 application.yml
 env
+mcp
 backup.sql
 dump.sql
-mcp
 storage/.env
 storage/logs/laravel.log
 html/.env
