@@ -452,6 +452,7 @@ shared/.env
 HNAP1/
 admin/
 backend/.env.local
+druid/index.html
 global-protect/login.esp
 actuator/configprops
 cms/.git/config
@@ -462,7 +463,6 @@ core/.git/config
 data/.git/config
 dev/.git/config
 docker-compose/.env
-druid/index.html
 files/.git/config
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 instance/config.py
@@ -12462,6 +12462,7 @@ nmaplowercheck1796685091
 nmaplowercheck1797740087
 nms_probe_10506.aspx
 nms_probe_189827.aspx
+nms_probe_200728.aspx
 nms_probe_217199.aspx
 nms_probe_239428.aspx
 nms_probe_301582.aspx

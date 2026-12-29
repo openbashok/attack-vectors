@@ -451,6 +451,7 @@ shared/.env
 HNAP1/
 admin/
 backend/.env.local
+druid/index.html
 global-protect/login.esp
 actuator/configprops
 cms/.git/config
@@ -461,7 +462,6 @@ core/.git/config
 data/.git/config
 dev/.git/config
 docker-compose/.env
-druid/index.html
 files/.git/config
 index.php?option=com_sppagebuilder&task=asset.uploadCustomIcon
 instance/config.py

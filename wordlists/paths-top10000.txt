@@ -450,6 +450,7 @@ admin/
 backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
+druid/index.html
 global-protect/login.esp
 vendor/.env
 app.js
@@ -460,7 +461,6 @@ data/.git/config
 deploy/.env
 dev/.git/config
 docker-compose/.env
-druid/index.html
 files/.git/config
 instance/config.py
 media/.git/config

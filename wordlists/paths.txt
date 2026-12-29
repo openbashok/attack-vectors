@@ -450,6 +450,7 @@ admin/
 backend/.env.local
 config/aws.yml
 config/credentials.yml.enc
+druid/index.html
 global-protect/login.esp
 vendor/.env
 app.js
@@ -460,7 +461,6 @@ data/.git/config
 deploy/.env
 dev/.git/config
 docker-compose/.env
-druid/index.html
 files/.git/config
 instance/config.py
 media/.git/config
@@ -11912,6 +11912,7 @@ nmaplowercheck1796685091
 nmaplowercheck1797740087
 nms_probe_10506.aspx
 nms_probe_189827.aspx
+nms_probe_200728.aspx
 nms_probe_217199.aspx
 nms_probe_239428.aspx
 nms_probe_301582.aspx

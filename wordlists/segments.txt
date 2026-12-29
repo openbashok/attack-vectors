@@ -94,8 +94,8 @@ view
 HEAD
 .env.test
 var
-.env.development
 index.html
+.env.development
 .env.local.php
 .well-known
 html
@@ -537,6 +537,7 @@ main.js
 website
 .env.docker.dev
 db.php
+druid
 node_modules
 redirect
 redirect.php
@@ -549,7 +550,6 @@ autodiscover.xml
 common%2ejs
 composer.lock
 config%2ephp
-druid
 ews
 exchange.asmx
 id_dsa

@@ -36,9 +36,9 @@ config.php
 HEAD
 .env.test
 *
+index.html
 view
 .env.development
-index.html
 .env.local.php
 .env.dist
 info.php
