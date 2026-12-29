@@ -263,10 +263,10 @@ manage/account/login
 admin/index.html
 openapi.json
 .htpasswd
+Dr0v
 favicon.ico/
 login.htm
 .ssh/id_rsa
-Dr0v
 .env.live
 .env.template
 login.jsp

@@ -328,13 +328,13 @@ etc
 secrets
 .env.template
 .htpasswd
+Dr0v
 conf
 login.htm
 manager
 php
 sites
 .env.preprod
-Dr0v
 api:80
 autodiscover
 solr
@@ -1429,6 +1429,7 @@ services.php
 settings.local.json
 signin
 soap
+status.php
 sysadmin
 terraform.tfvars.json
 tokens
@@ -1728,7 +1729,6 @@ ssi.cgi
 ssl.key
 start
 status.cgi
-status.php
 stripe%2eyaml
 stub_status
 style

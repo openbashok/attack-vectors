@@ -263,11 +263,11 @@ remote/login
 .env.stage
 admin/index.html
 .git-credentials
+Dr0v
 favicon.ico/
 login.htm
 openapi.json
 .htpasswd
-Dr0v
 .env.live
 .ssh/id_rsa
 login.jsp
@@ -523,6 +523,7 @@ app/settings.py
 config.php~
 config/environment.rb
 django/settings.py
+index.php
 logon/LogonPoint/tmindex.html
 php_info.php
 sonicui/7/sslvpn-portal/
@@ -544,7 +545,6 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
-index.php
 manager/text/list
 myapp/settings.py
 static/admin/javascript/hetong.js
@@ -2517,6 +2517,7 @@ static/js/
 static/js/config.js
 static/js/main.js
 staticfiles/.env
+status.php
 storage/.aws/credentials
 storage/app/.env
 stripe-credentials.json

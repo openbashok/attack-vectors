@@ -167,9 +167,9 @@ config.py
 database.php
 .env.template
 .htpasswd
+Dr0v
 login.htm
 .env.preprod
-Dr0v
 about
 .env.config
 .env.dev.local
@@ -782,6 +782,7 @@ secrets.js
 services.php
 settings.local.json
 signin
+status.php
 terraform.tfvars.json
 tokens
 two-factor-challenge
@@ -930,7 +931,6 @@ smtp.php
 ssl.key
 static
 status.cgi
-status.php
 stripe%2eyaml
 stub_status
 sugar_version.json

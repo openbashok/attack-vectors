@@ -263,10 +263,10 @@ manage/account/login
 admin/index.html
 openapi.json
 .htpasswd
+Dr0v
 favicon.ico/
 login.htm
 .ssh/id_rsa
-Dr0v
 .env.live
 .env.template
 login.jsp
@@ -2561,6 +2561,7 @@ static/js/
 static/js/config.js
 static/js/main.js
 staticfiles/.env
+status.php
 storage/.aws/credentials
 storage/app/.env
 stripe-credentials.json
@@ -4996,4 +4997,3 @@ back/.env.local
 back/.env.prod
 back/.env.production
 back/config.env
-back/sendgrid.env
