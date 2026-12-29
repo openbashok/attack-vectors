@@ -167,6 +167,7 @@ aaa9
 auth/.env
 bot/.env
 data/.env
+geoserver/web/
 requirements.txt
 server.key
 aws.yml
@@ -175,7 +176,6 @@ bak/.env
 beta/.env
 credentials.xml
 docs/.env
-geoserver/web/
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 api/mcp

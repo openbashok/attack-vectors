@@ -169,12 +169,12 @@ var/.env.local.php
 aaa9
 aws.yml
 data/.env
+geoserver/web/
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-geoserver/web/
 temp/.env
 tmp/.env
 Bin/ScreenConnect.ClientSetup.msi
@@ -9475,6 +9475,7 @@ ws/ec/.env
 ws/geral/.env
 ws_ftp.ini
 ws_ftp.log
+wsproxy
 wsviamatica/.env
 wsviamatica/wszool/.env
 wszool/.env
@@ -12696,7 +12697,6 @@ wp.tar.gz
 wp/wp-content/plugins/dzs-videogallery/class_parts/.env
 wp/wp-content/plugins/mm-plugin/inc/vendors/.env
 wrua1grxfpg53v
-wsproxy
 www%252etar%252egz
 www.git/reconx-42f5ca313c21
 www.git/reconx-bcdf21f45a72

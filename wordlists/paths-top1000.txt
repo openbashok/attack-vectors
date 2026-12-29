@@ -169,12 +169,12 @@ var/.env.local.php
 aaa9
 aws.yml
 data/.env
+geoserver/web/
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-geoserver/web/
 temp/.env
 tmp/.env
 Bin/ScreenConnect.ClientSetup.msi

@@ -169,12 +169,12 @@ var/.env.local.php
 aaa9
 aws.yml
 data/.env
+geoserver/web/
 back/.env
 bak/.env
 beta/.env
 credentials.xml
 docs/.env
-geoserver/web/
 temp/.env
 tmp/.env
 Bin/ScreenConnect.ClientSetup.msi
@@ -9475,6 +9475,7 @@ ws/ec/.env
 ws/geral/.env
 ws_ftp.ini
 ws_ftp.log
+wsproxy
 wsviamatica/.env
 wsviamatica/wszool/.env
 wszool/.env

@@ -167,6 +167,7 @@ aaa9
 auth/.env
 bot/.env
 data/.env
+geoserver/web/
 requirements.txt
 server.key
 aws.yml
@@ -175,7 +176,6 @@ bak/.env
 beta/.env
 credentials.xml
 docs/.env
-geoserver/web/
 temp/.env
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 api/mcp
@@ -13442,6 +13442,7 @@ wp/wp-content/plugins/dzs-videogallery/class_parts/.env
 wp/wp-content/plugins/mm-plugin/inc/vendors/.env
 wrua1grxfpg53v
 wsproxy?bmID=-338932f97d31&serviceType=SSH&host=0.0.0.0&port=1050
+wsproxy?bmID=-3389e92b324a&serviceType=SSH&host=0.0.0.0&port=1050
 www%252etar%252egz
 www.git/reconx-42f5ca313c21
 www.git/reconx-bcdf21f45a72

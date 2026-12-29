@@ -176,8 +176,8 @@ db.sql
 entries
 cache
 config.php.bak
-service
 geoserver
+service
 web.config
 workflows
 aws.yml
@@ -5994,6 +5994,7 @@ ws-config.json
 ws_ftp.ini
 ws_ftp.log
 wso-x569
+wsproxy
 www.7z
 www.bak
 www.key
