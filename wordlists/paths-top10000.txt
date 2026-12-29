@@ -357,6 +357,7 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 config.inc.php
+manager/html
 server/.git/config
 wp-config.bak
 .env.1
@@ -366,7 +367,6 @@ conf/.env
 dana-na/auth/url_default/welcome.cgi
 dqgqoeCXckuwPtxov
 local_settings.py
-manager/html
 public_html/.env
 terraform.tfvars
 v1

@@ -360,13 +360,13 @@ cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%
 config.inc.php
 config.yaml
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
+manager/html
 server/.git/config
 .env.1
 .env.test.local
 cgi-bin/authLogin.cgi
 dana-na/auth/url_default/welcome.cgi
 dqgqoeCXckuwPtxov
-manager/html
 public_html/.env
 v1
 webpages/login.html

@@ -324,11 +324,11 @@ wp-config.php.old
 chunks
 etc
 secrets
+manager
 sites
 .env.preprod
 Dr0v
 api:80
-manager
 solr
 autodiscover
 login.htm
