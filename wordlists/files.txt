@@ -31,8 +31,8 @@ phpinfo.php
 .env.old
 config.env
 laravel.log
-info
 config.php
+info
 HEAD
 .env.test
 *
@@ -107,10 +107,10 @@ config.dev.php
 configuration.json
 logs
 server.key
+ScreenConnect.ClientSetup.msi
 aaa9
 bedrock.env
 credentials.xml
-ScreenConnect.ClientSetup.msi
 dev
 client_secrets.json
 crossdomain.xml

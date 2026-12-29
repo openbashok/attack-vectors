@@ -163,6 +163,7 @@ sendgrid/.env.php
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 aaa9
 auth/.env
 bot/.env
@@ -178,7 +179,6 @@ beta/.env
 credentials.xml
 docs/.env
 temp/.env
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 bedrock.env
 services/.env
 tmp/.env

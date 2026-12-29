@@ -230,13 +230,13 @@ kubernetes
 config.dev.php
 configuration.json
 server.key
+Bin
+ScreenConnect.ClientSetup.msi
 aaa9
 bedrock.env
 version
 credentials.xml
 saas
-Bin
-ScreenConnect.ClientSetup.msi
 fixtures
 logon.aspx
 ssssssssssssssssssssssssssssssssssssssss

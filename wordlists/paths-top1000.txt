@@ -166,6 +166,7 @@ server.key
 test/.env.php
 twilio/.env.php
 var/.env.local.php
+Bin/ScreenConnect.ClientSetup.msi
 aaa9
 aws.yml
 data/.env
@@ -178,7 +179,6 @@ credentials.xml
 docs/.env
 temp/.env
 tmp/.env
-Bin/ScreenConnect.ClientSetup.msi
 bedrock.env
 services/.env
 v3/.env
