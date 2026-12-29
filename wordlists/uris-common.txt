@@ -932,6 +932,7 @@ _ignition/health-check
 _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
+api.ipify.org:443
 api/client/update?arch=amd64&commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17&os=windows
 api/v1/validate/code
 auth/register
@@ -1036,7 +1037,6 @@ admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
 allversions
-api.ipify.org:443
 api/.env.backup
 api/.env.example
 api/.environment

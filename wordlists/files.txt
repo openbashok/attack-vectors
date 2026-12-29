@@ -739,6 +739,7 @@ WebInterface
 _next
 admin.cgi
 api.env
+api.ipify.org:443
 aws-exports.js
 aws-ses.json
 backups
@@ -822,7 +823,6 @@ __debug__
 accessTokens.json
 account_mgr.cgi
 allversions
-api.ipify.org:443
 api_key.txt
 app%2e[hash]%2ejs
 app_dev.php

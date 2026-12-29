@@ -931,6 +931,7 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
+api.ipify.org:443
 api/client/update
 api/shared/config/.env
 api/shared/config/config.env
@@ -1044,7 +1045,6 @@ admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
 allversions
-api.ipify.org:443
 api/.env.backup
 api/.env.example
 api/.environment

@@ -931,6 +931,7 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
+api.ipify.org:443
 api/client/update
 api/shared/config/.env
 api/shared/config/config.env
@@ -997,4 +998,3 @@ server/.env.production
 ssl-vpn/prelogin.esp
 static/js/main.js.map
 two-factor-challenge
-upload/.env
