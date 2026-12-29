@@ -117,6 +117,7 @@ crossdomain.xml
 staging
 .json
 config.ini
+version
 wp-config.php.backup
 .env.save.1
 beta
@@ -124,7 +125,6 @@ claude.env
 log
 php_errors.log
 tmp
-version
 configuration.xml
 configuration.yaml
 credentials.ini
@@ -158,8 +158,8 @@ v1
 .env.swp
 update
 login.cgi
-HNAP1
 openapi.json
+HNAP1
 sftp.json
 wp-config.php.old
 .git-credentials
@@ -173,9 +173,9 @@ login.htm
 database.php
 .env.template
 .htpasswd
+logon.aspx
 .env.docker
 client
-logon.aspx
 backup.zip
 auth
 config.py
@@ -186,9 +186,9 @@ config.yml
 phpinfo%2ephp
 sdk
 welcome.cgi
+phpmyadmin
 settings.php
 configuration.php
-phpmyadmin
 wc.db
 wp-config.php.save
 api.ipinfo.io:443
@@ -206,6 +206,7 @@ json
 .env.ci
 swagger.json
 files
+weblogin.cgi
 wp-config.php~
 .env.2
 .htaccess
@@ -213,16 +214,15 @@ app.js
 config.inc.php
 sendgrid_keys%2ejson
 server-status
-weblogin.cgi
 .travis.yml
 aws.json
+home.tcl
 master.key
 wp-login.php
 .env.prod.local
 .env.qa
 backup.tar.gz
 constants%2ejs
-home.tcl
 .s3cfg
 config.yaml
 diag_Form
