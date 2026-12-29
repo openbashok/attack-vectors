@@ -88,10 +88,10 @@ v2/.env
 settings/.env
 yarn.lock
 htdocs/.env
+*
 .env.php
 application/.env
 backup/.env
-*
 config.env
 debug.log
 sendgrid.env
@@ -119,10 +119,10 @@ home/.env
 local/.env
 mcp/
 server.js
+developmentserver/metadatauploader
 google-services.json
 laravel.log
 test
-developmentserver/metadatauploader
 media/.env
 mysql.sql
 secrets.env
@@ -278,12 +278,12 @@ config/database.yml
 actuator/health
 sdk
 .env_sample
+api.ipinfo.io:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 wp-config.php.save
 .docker/config.json
-api.ipinfo.io:443
-.svn/wc.db
 icanhazip.com:443
+.svn/wc.db
 .env.default
 RDWeb
 config/database.php
@@ -552,6 +552,7 @@ app/settings.py
 application-prod.yml
 auth.json
 client/.env.local
+graphql
 health
 health/liveliness
 php/.env
@@ -570,7 +571,6 @@ cgi-bin/.env
 config/environment.rb
 django/settings.py
 env.txt
-graphql
 human.aspx
 production/.env
 redfish/v1/
@@ -647,6 +647,7 @@ releases/.env
 .envrc
 .idea/WebServers.xml
 .ssh/id_ecdsa
+ads.txt
 airflow.cfg
 ansible.cfg
 application.properties.bak
@@ -673,7 +674,6 @@ www.cloudflare.com:443
 actuator
 adminer.sql
 administrator/
-ads.txt
 application.yaml
 appsettings.production.json
 auth1.html
