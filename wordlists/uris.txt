@@ -793,6 +793,7 @@ zabbix/favicon.ico
 ?url=http://testdomain.com
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
+api/health
 app
 app/etc/local.xml
 auth?url=http://testdomain.com
@@ -861,7 +862,6 @@ admin/modules/framework/amp_conf/var/www/html/admin/config.php
 ai/site-profile.json
 api-docs
 api/config.env
-api/health
 app.env
 app/.env.example
 awstats/.env

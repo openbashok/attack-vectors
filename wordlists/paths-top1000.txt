@@ -799,6 +799,7 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 api-docs
 api/config.env
+api/health
 app
 app/etc/local.xml
 awstats/.env
@@ -859,7 +860,6 @@ admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 ai/site-profile.json
-api/health
 app.env
 app/.env.example
 backup.tar
