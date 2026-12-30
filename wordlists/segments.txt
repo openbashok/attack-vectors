@@ -322,6 +322,7 @@ $(pwd)
 manager
 sftp.json
 .git-credentials
+autodiscover
 chunks
 config.py
 database.php
@@ -337,7 +338,6 @@ php
 sites
 .env.preprod
 api:80
-autodiscover
 panel
 .env.config
 .env.dev.local
@@ -539,8 +539,11 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9680.16462_none_2197a952a8096c9d
 ___proxy_subdomain_whm
 all
 api-docs
+autodiscover.xml
 common
 environment
+ews
+exchange.asmx
 login.esp
 main.js
 website
@@ -558,12 +561,9 @@ x.js
 .ftpconfig
 @id
 application.ini
-autodiscover.xml
 common%2ejs
 config%2ephp
 cores
-ews
-exchange.asmx
 lang
 list
 live

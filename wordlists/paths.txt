@@ -398,6 +398,7 @@ admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+autodiscover/autodiscover.xml
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 boaform/admin/formLogin
@@ -405,6 +406,7 @@ cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 configuration/.env
 crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+ews/exchange.asmx
 lib/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/phpunit/Util/PHP/eval-stdin.php
 lib/phpunit/src/Util/PHP/eval-stdin.php
@@ -432,9 +434,7 @@ owa/auth/x.js
 rdweb
 redirect.php
 .ftpconfig
-autodiscover/autodiscover.xml
 docker-compose/.env
-ews/exchange.asmx
 instance/config.py
 solr/admin/cores
 solr/admin/info/system

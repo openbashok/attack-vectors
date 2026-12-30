@@ -399,6 +399,7 @@ api/.env.local
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+autodiscover/autodiscover.xml
 backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -407,6 +408,7 @@ crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 docker-compose.override.yml
 docker-compose.prod.yml
+ews/exchange.asmx
 index.php_lang=../../../../../../../../tmp/index1
 index.php_lang=../../../../../../../../usr/local/lib/php/pearcmd_+config-create+/_/__echo_md5__hi______+/tmp/index1.php
 index.php_s=/index/_think_app/invokefunction_function=call_user_func_array_vars_0_=md5_vars_1___=Hello
@@ -435,10 +437,8 @@ rdweb
 swagger.json
 .ftpconfig
 .s3cfg
-autodiscover/autodiscover.xml
 config/credentials.yml.enc
 docker-compose/.env
-ews/exchange.asmx
 instance/config.py
 solr/admin/cores_action=STATUS_wt=json
 solr/admin/info/system

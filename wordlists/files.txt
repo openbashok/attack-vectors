@@ -282,6 +282,8 @@ test.hello
 .env.yaml
 .env.yml
 api-docs
+autodiscover.xml
+exchange.asmx
 graphql
 login.esp
 rdweb
@@ -297,11 +299,9 @@ x.js
 .environment
 .ftpconfig
 application.ini
-autodiscover.xml
 common%2ejs
 config%2ephp
 cores
-exchange.asmx
 wlwmanifest.xml
 .env_old
 .yarnrc
