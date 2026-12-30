@@ -109,9 +109,9 @@ shop/.env
 app_dev.php/_profiler/phpinfo
 info
 test/.env
+developmentserver/metadatauploader
 mcp/
 settings.json
-developmentserver/metadatauploader
 main/.env
 new/.env
 secrets.yaml
@@ -468,6 +468,7 @@ laravel/.env.example
 src/.env.local
 v2/_catalog
 vendor/.env
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.new
 app.js
 cms/.git/config
@@ -510,7 +511,6 @@ php/.env
 proc/self/environ
 register
 xmlrpc.php
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 Dockerfile

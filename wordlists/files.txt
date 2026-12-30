@@ -87,9 +87,9 @@ login.html
 open
 sse
 google-services.json
+metadatauploader
 server.js
 aws.env
-metadatauploader
 mysql.sql
 requirements.txt
 env.json
@@ -327,6 +327,7 @@ _catalog
 credentials.yml
 ecosystem.config.js
 env.js
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 __vite-browser-external:NxTest
 app.json
 bala
@@ -352,7 +353,6 @@ main.js.map
 nc_gina_ver.txt
 xmlrpc.php
 %2eenv%2elocal
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 Dashboard.jspa

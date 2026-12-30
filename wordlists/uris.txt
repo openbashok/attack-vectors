@@ -108,9 +108,9 @@ portal/.env
 app_dev.php/_profiler/phpinfo
 mcp/
 test/.env
+developmentserver/metadatauploader
 settings.json
 blog/.env
-developmentserver/metadatauploader
 home/.env
 main/.env
 new/.env
@@ -468,6 +468,7 @@ global-protect/login.esp
 laravel/.env.example
 src/.env.local
 v2/_catalog
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.new
 actuator/configprops
 cms/.git/config
@@ -512,7 +513,6 @@ proc/self/environ
 register
 service-account.json
 wp-content/.env
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 .ssh/id_dsa
