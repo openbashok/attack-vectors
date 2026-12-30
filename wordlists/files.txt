@@ -197,8 +197,8 @@ welcome.cgi
 icanhazip.com:443
 Jenkinsfile
 wc.db
-ws
 wp-login.php
+ws
 %00.env
 aab9
 wp-config.php~

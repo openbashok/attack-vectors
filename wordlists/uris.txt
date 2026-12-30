@@ -45,8 +45,8 @@ secrets.json
 www/.env
 security.txt
 core/.env
-site/.env
 sitemap.xml
+site/.env
 test.php
 appsettings.json
 database.sql
@@ -321,10 +321,10 @@ web/
 admin/login.asp
 config/app.php
 server-status
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 wp-config.php.orig
 .env.ci
 backup.zip
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.config
 .env.preprod
 .env.txt
@@ -576,6 +576,7 @@ mailer/.env
 protected/.env
 status
 var/www/.env
+wp-login.php
 .env.prod.local
 .github/workflows/ci.yml
 application-prod.yml
@@ -586,7 +587,6 @@ remote/login?lang=en
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.txt
-wp-login.php
 .env.gz
 .yarnrc.yml
 actuator/heapdump

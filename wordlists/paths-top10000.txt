@@ -322,11 +322,11 @@ GponForm/diag_Form
 admin/login.asp
 backup.zip
 config/app.php
+sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.ci
 .ssh/id_ed25519
 app/.env.local
 backup.tar.gz
-sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.config
 .env.preprod
 .env.txt
@@ -568,6 +568,7 @@ local.py
 logon/LogonPoint/index.html
 mailer/.env
 sftp.json
+wp-login.php
 application-prod.yml
 auth.json
 health/liveliness
@@ -575,7 +576,6 @@ protected/.env
 status
 var/www/.env
 wp-config.php.txt
-wp-login.php
 .env.prod.local
 .github/workflows/ci.yml
 _profiler
