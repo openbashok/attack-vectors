@@ -52,8 +52,8 @@ mcp
 .env.example
 www
 .env.dev
-home
 cgi-bin
+home
 storage
 app_dev.php
 v2
@@ -205,11 +205,11 @@ developer
 google-services.json
 server.js
 aws.env
+developmentserver
 erp
+metadatauploader
 mysql.sql
 platform
-developmentserver
-metadatauploader
 stage
 base
 requirements.txt
@@ -223,6 +223,7 @@ env-config.js
 .env.sample.php
 app.log
 kubernetes
+version
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -232,7 +233,6 @@ aaa9
 config.dev.php
 configuration.json
 server.key
-version
 Bin
 ScreenConnect.ClientSetup.msi
 bedrock.env
@@ -311,8 +311,8 @@ manage
 root
 backups
 login.cgi
-s3
 openapi.json
+s3
 wp-config.php.old
 HNAP1
 modules
@@ -367,6 +367,7 @@ json
 .env.1
 .env.default
 .env_sample
+api.ipinfo.io:443
 index
 phpinfo%2ephp
 refs
@@ -375,8 +376,8 @@ welcome.cgi
 Citrix
 ClientWebServic
 StoreWeb
-api.ipinfo.io:443
 citrix
+icanhazip.com:443
 microsoft-server-activesync
 public_html
 storeweb
@@ -384,7 +385,6 @@ wsuscontent
 Jenkinsfile
 Login
 LogonPoint
-icanhazip.com:443
 logon
 packages
 register
@@ -392,10 +392,10 @@ routes
 task
 wc.db
 master
+sitecore
 %00.env
 aab9
 drupal
-sitecore
 .cache
 development
 mysql
@@ -410,6 +410,7 @@ current
 id_ed25519
 master.key
 pub
+weblogin.cgi
 workspace
 .EnV
 .env.ci
@@ -417,8 +418,8 @@ evox
 proc
 server-status
 swagger.json
-weblogin.cgi
 .local
+home.tcl
 luci
 themes
 wp
@@ -426,7 +427,6 @@ wp
 .env.tmp
 .env.txt
 app.js
-home.tcl
 sendgrid_keys%2ejson
 vue-heroes
 .idea
