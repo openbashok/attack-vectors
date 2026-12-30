@@ -872,6 +872,7 @@ boaform/admin/formLogin_username=admin_psd=admin
 boaform/admin/formLogin_username=adminisp_psd=adminisp
 bootstrap/.env
 cgi-bin/cstecgi.cgi
+cgi-bin/luci/_stok=/locale
 clients
 config.xml
 config/databases.yml
@@ -941,7 +942,6 @@ authorized_keys
 aws-exports.js
 aws-ses.json
 backup.tar
-cgi-bin/luci/_stok=/locale
 cgi-bin/luci/_stok=/locale_form=country
 cloud/.env
 config/.env.local

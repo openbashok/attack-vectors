@@ -385,6 +385,7 @@ application-prod.yml
 deploy.yml
 hetong.js
 i.php
+locale
 master
 wp-config.php.swp
 .env.www
@@ -397,7 +398,6 @@ favicon.png
 index.jsp
 leaf
 local.py
-locale
 redirect
 .env.admin
 .envrc

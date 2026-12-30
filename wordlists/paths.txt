@@ -543,6 +543,7 @@ abc6
 abc8
 adminer.php
 auth
+cgi-bin/luci/;stok=/locale
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
@@ -559,7 +560,6 @@ wp-config.php.swp
 Public/home/js/check.js
 RDWeb/Pages
 abc7
-cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 credentials.yml
 development/.env
@@ -11919,6 +11919,7 @@ nms_probe_217199.aspx
 nms_probe_239428.aspx
 nms_probe_301582.aspx
 nms_probe_302397.aspx
+nms_probe_311563.aspx
 nms_probe_354761.aspx
 nms_probe_35937.aspx
 nms_probe_360660.aspx

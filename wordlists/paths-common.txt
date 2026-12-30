@@ -543,6 +543,7 @@ abc6
 abc8
 adminer.php
 auth
+cgi-bin/luci/;stok=/locale
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
@@ -559,7 +560,6 @@ wp-config.php.swp
 Public/home/js/check.js
 RDWeb/Pages
 abc7
-cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 credentials.yml
 development/.env
