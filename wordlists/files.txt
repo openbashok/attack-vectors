@@ -60,8 +60,8 @@ secrets.json
 docker-compose.yaml
 dump.sql
 terraform.tfstate
-error.log
 test.php
+error.log
 appsettings.json
 debug.log
 sitemap.xml
@@ -161,11 +161,11 @@ update
 openapi.json
 wp-config.php.old
 HNAP1
+login.htm
 sftp.json
 .git-credentials
 config.py
 database.php
-login.htm
 .env.template
 .htpasswd
 Dr0v
@@ -252,6 +252,7 @@ html
 Pages
 cloud
 config%2ejs
+graphql
 status
 .eNv
 authLogin.cgi
@@ -284,7 +285,6 @@ test.hello
 api-docs
 autodiscover.xml
 exchange.asmx
-graphql
 login.esp
 rdweb
 settings
@@ -351,6 +351,7 @@ debug
 hudson
 main.js.map
 nc_gina_ver.txt
+php_info.php
 xmlrpc.php
 %2eenv%2elocal
 .env.save~
@@ -364,7 +365,7 @@ constant%2ejs
 env.txt
 error.aspx
 mcp.json
-php_info.php
+php.php
 sslvpn-portal
 tmindex.html
 uploads
@@ -383,8 +384,8 @@ adminer.php
 application-prod.yml
 deploy.yml
 hetong.js
+i.php
 master
-php.php
 wp-config.php.swp
 .env.www
 .pypirc
@@ -393,7 +394,6 @@ check.js
 config.inc.php.bak
 errors.log
 favicon.png
-i.php
 index.jsp
 leaf
 local.py
@@ -472,6 +472,7 @@ access.log
 app-ads.txt
 contact
 docs
+index.htm
 portal
 prelogin.esp
 swagger-ui.html
@@ -532,7 +533,6 @@ dashboard
 dump.sql.gz
 id_rsa.pub
 index.do
-index.htm
 license.txt
 next
 openai.json
@@ -1115,6 +1115,7 @@ _config
 _debug
 _debugbar
 _dev
+_phpinfo.php
 a.php
 access%2elog
 access_tokens.db
@@ -1391,7 +1392,6 @@ Search.cgi
 __l2s_debug_probe__
 __rsc
 _middleware
-_phpinfo.php
 _rsc
 admin.jhtml
 adminpanel

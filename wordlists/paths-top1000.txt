@@ -46,8 +46,8 @@ secrets.json
 www/.env
 core/.env
 security.txt
-site/.env
 test.php
+site/.env
 sitemap.xml
 appsettings.json
 database.sql
@@ -69,10 +69,10 @@ prod/.env
 .kube/config
 config.php.bak
 dev/.env
+login
 site.zip
 .env.json
 application.properties
-login
 terraform.tfstate
 .svn/entries
 crm/.env
@@ -128,13 +128,13 @@ mysql.sql
 secrets.env
 Bin/ScreenConnect.ClientSetup.msi
 app_dev.php/_profiler/open
+phpinfo/
 system/.env
 aaa9
 assets/.env
 assets/config.json
 demo/.env
 info/
-phpinfo/
 project/.env
 sendgrid/.env
 store/.env
@@ -256,13 +256,13 @@ api/
 index.html
 .env.development.local
 wp-config.php.old
+login.htm
 manage/account/login
 openapi.json
 .env.stage
 .env~
 admin/index.html
 .git-credentials
-login.htm
 .htpasswd
 Dr0v
 favicon.ico/
@@ -505,9 +505,11 @@ client/.env.local
 credentials.py
 current/.env
 dana-na/nc/nc_gina_ver.txt
+graphql
 hudson
 includes/config.php
 php/.env
+php_info.php
 proc/self/environ
 register
 xmlrpc.php
@@ -526,7 +528,6 @@ config/environment.rb
 django/settings.py
 env.txt
 logon/LogonPoint/tmindex.html
-php_info.php
 sonicui/7/sslvpn-portal/
 v1/models
 vpn/index.html
@@ -545,9 +546,11 @@ auth
 docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
+i.php
 id_rsa
 manager/text/list
 myapp/settings.py
+php.php
 static/admin/javascript/hetong.js
 wp-config.php.swp
 .env.www
@@ -560,15 +563,12 @@ cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 credentials.yml
 development/.env
-i.php
 local.py
 logon/LogonPoint/index.html
 mailer/.env
-php.php
 sftp.json
 application-prod.yml
 auth.json
-graphql
 health
 health/liveliness
 protected/.env
@@ -639,6 +639,7 @@ app-ads.txt
 config
 database.php
 deployment.yaml
+index.htm
 portal/
 releases/.env
 .env.aws
@@ -672,6 +673,7 @@ www.cloudflare.com:443
 .vscode/.env
 127.0.0.1:801
 actuator
+admin/info.php
 adminer.sql
 administrator/
 application.yaml
@@ -691,7 +693,6 @@ db.php
 docker/app/.env
 dump.sql.gz
 index.do
-index.htm
 kubeconfig
 kyc/.env
 laravel/core/.env
@@ -718,7 +719,6 @@ Pipfile.lock
 RASHTML5Gateway/
 Web/Auth
 WebInterface/login.html
-admin/info.php
 admin_login.html
 api/.env.staging
 api/config.php
@@ -931,6 +931,7 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
+admin/phpinfo.php
 api.ipify.org:443
 api/client/update
 api/shared/config/.env
@@ -987,6 +988,7 @@ node_modules/.env
 nuxt.config.js
 onboarding
 p/login/
+phpinfo/index.php
 phpversion.php
 pnpm-lock.yaml
 register/livewire/update
@@ -996,5 +998,3 @@ runtime-env.js
 s3/bucket.env
 server/.env.production
 ssl-vpn/prelogin.esp
-static/js/main.js.map
-two-factor-challenge

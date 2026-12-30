@@ -75,13 +75,13 @@ old/.env
 terraform.tfstate
 .svn/entries
 api/.git/config
+login
 package-lock.json
 web.config
 crm/.env
 db.sql
 yarn.lock
 htdocs/.env
-login
 package.json
 app/config/parameters.yml
 v2/.env
@@ -127,6 +127,7 @@ mysql.sql
 secrets.env
 Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 app_dev.php/_profiler/open?file=app/config/parameters.yml
+phpinfo/
 system/.env
 ?phpinfo=-1
 ?url=.env
@@ -135,7 +136,6 @@ assets/.env
 assets/config.json
 demo/.env
 info/
-phpinfo/
 project/.env
 sendgrid/.env
 store/.env
@@ -257,13 +257,13 @@ api/
 index.html
 .env.development.local
 wp-config.php.old
+login.htm
 manage/account/login
 remote/login
 .env~
 admin/index.html
 openapi.json
 .env.stage
-login.htm
 .git-credentials
 Dr0v
 favicon.ico/
@@ -509,6 +509,7 @@ frontend/.env.local
 hudson
 includes/config.php
 php/.env
+php_info.php
 proc/self/environ
 register
 service-account.json
@@ -524,9 +525,9 @@ app/settings.py
 config.php~
 config/environment.rb
 django/settings.py
+graphql
 index.php
 logon/LogonPoint/tmindex.html
-php_info.php
 sonicui/7/sslvpn-portal/
 vpn/index.html
 wsman
@@ -545,6 +546,7 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
+i.php
 manager/text/list
 myapp/settings.py
 static/admin/javascript/hetong.js
@@ -556,10 +558,10 @@ RDWeb/Pages
 abc7
 adminer.php
 config.inc.php.bak
-i.php
 id_rsa
 local.py
 logon/LogonPoint/index.html
+php.php
 sftp.json
 v1/models
 wp-config.php.swp
@@ -571,7 +573,6 @@ development/.env
 health
 health/liveliness
 mailer/.env
-php.php
 protected/.env
 status
 var/www/.env
@@ -579,7 +580,6 @@ var/www/.env
 .github/workflows/ci.yml
 application-prod.yml
 cgi-bin/.env
-graphql
 production/.env
 redfish/v1/
 remote/login?lang=en
@@ -641,6 +641,7 @@ database.php
 deployment.yaml
 env/.env
 gcp-credentials.json
+index.htm
 portal/
 releases/.env
 .env.production.backup
@@ -670,6 +671,7 @@ www.cloudflare.com:443
 .gitmodules
 .npmrc._default
 127.0.0.1:801
+admin/info.php
 adminer.sql
 administrator/
 application.properties.bak
@@ -686,7 +688,6 @@ console
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 index.do
-index.htm
 kubeconfig
 license.txt
 sellers.json
@@ -713,7 +714,6 @@ RASHTML5Gateway/
 Web/Auth
 WebInterface/login.html
 actuator
-admin/info.php
 admin_login.html
 api/.env.staging
 api/config.php
@@ -932,6 +932,7 @@ _ignition/health-check
 _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
+admin/phpinfo.php
 api.ipify.org:443
 api/client/update?arch=amd64&commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17&os=windows
 api/v1/validate/code
@@ -982,6 +983,7 @@ node_modules/
 onboarding
 openapi.yaml
 p/login/
+phpinfo/index.php
 phpversion.php
 pnpm-lock.yaml
 register/livewire/update
@@ -1032,7 +1034,6 @@ actuator/gateway/routes/pwn
 admin/.env.local
 admin/.env.staging
 admin/assets/js/views/login.js
-admin/phpinfo.php
 admin/reports/status
 admin/reports/updates
 administrator/manifests/files/joomla.xml
@@ -1171,7 +1172,6 @@ officescan/console/html/localization.js
 old/aws_config
 partymgr/control/main
 phoenix/favicon.ico
-phpinfo/index.php
 pinfo.php
 por/login_auth.csp
 previous/.env
@@ -1330,6 +1330,7 @@ dashboard/phpinfo.php
 db.sqlite3
 db_backup.sql
 debug.php
+debug/phpinfo.php
 diag.html?images/
 dist/assets/index.js.map
 dist/config.json
@@ -1687,7 +1688,6 @@ customers/.env
 database.json
 database.sql.gz
 dbadmin/.env
-debug/phpinfo.php
 demo/.env.local
 demo/.env.production
 demo/.env.staging
@@ -2064,6 +2064,7 @@ _next/image
 _next/server
 _next/static/
 _phpMyAdmin/index.php?lang=en
+_phpinfo.php
 _phpmyadmin/index.php?lang=en
 _phpmyadmin_/index.php?lang=en
 _rsc
@@ -2538,6 +2539,7 @@ tests/default_settings/v11.0/.env
 tests/todo-react/.env
 themes/.env
 tiedostot/.env
+tools/phpinfo.php
 upl.php
 upload/
 urlmem-app/.env

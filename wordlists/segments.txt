@@ -101,8 +101,8 @@ html
 .env.local.php
 temp
 .env.dist
-tests
 info.php
+tests
 docker
 data
 settings.py
@@ -152,11 +152,11 @@ new
 dump.sql
 node
 terraform.tfstate
+test.php
 local
 docs
 error.log
 media
-test.php
 appsettings.json
 debug.log
 sitemap.xml
@@ -318,6 +318,7 @@ HNAP1
 modules
 about
 css
+login.htm
 $(pwd)
 manager
 sftp.json
@@ -327,7 +328,6 @@ chunks
 config.py
 database.php
 etc
-login.htm
 secrets
 solr
 .env.template
@@ -342,10 +342,10 @@ panel
 .env.config
 .env.dev.local
 .env.jpg
+tools
 users
 .env.staging.local
 sql
-tools
 .env.docker
 vpn
 backup.zip
@@ -449,6 +449,7 @@ config.yaml
 cron
 diag_Form
 environments
+graphql
 heads
 livewire
 webpages
@@ -486,7 +487,6 @@ __tests__
 composer.json
 docker-compose
 framework
-graphql
 include
 sonicui
 upload
@@ -654,6 +654,7 @@ main.js.map
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.17763.1_en-us_2af6e2a5d0b64d6c
 nc
 nc_gina_ver.txt
+php_info.php
 pma
 xmlrpc.php
 %2eenv%2elocal
@@ -684,8 +685,8 @@ mcp.json
 mifs
 miniconda
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.20348.1_en-us_c39ff644419377e9
+php.php
 phpMyAdmin
-php_info.php
 releases
 smtp
 sslvpn-portal
@@ -713,11 +714,11 @@ deploy.yml
 en
 functions
 hetong.js
+i.php
 management
 marketing
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 myapp
-php.php
 stripe
 text
 withMySQL
@@ -749,7 +750,6 @@ errors.log
 favicon.png
 gateway
 gists
-i.php
 index.jsp
 lara
 leaf
@@ -909,6 +909,7 @@ cloudflare
 feature
 hc
 helper
+index.htm
 prelogin.esp
 swagger-ui.html
 ubuntu
@@ -1024,7 +1025,6 @@ fonts
 iam
 id_rsa.pub
 index.do
-index.htm
 integration
 legacy
 license.txt
@@ -2118,6 +2118,7 @@ _app
 _cat
 _config
 _files
+_phpinfo.php
 _react
 _staff
 _staging
@@ -2765,7 +2766,6 @@ _api
 _backup
 _middleware
 _phpMyAdmin
-_phpinfo.php
 _phpmyadmin
 _phpmyadmin_
 _rsc
