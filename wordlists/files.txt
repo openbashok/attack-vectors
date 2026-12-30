@@ -4,8 +4,8 @@ config
 %2eenv
 eval-stdin.php
 ..
-.env.local
 login.asp
+.env.local
 index.php
 phpinfo
 .env.php
@@ -36,8 +36,8 @@ info
 HEAD
 .env.test
 *
-.env.development
 index.html
+.env.development
 view
 .env.local.php
 .env.dist
@@ -83,8 +83,8 @@ package-lock.json
 package.json
 yarn.lock
 auth.json
-open
 login.html
+open
 sse
 google-services.json
 server.js
@@ -111,8 +111,8 @@ logs
 server.key
 bedrock.env
 credentials.xml
-dev
 version
+dev
 client_secrets.json
 crossdomain.xml
 staging
@@ -156,8 +156,8 @@ id_rsa
 .env.swp
 sh
 v1
-update
 login.cgi
+update
 openapi.json
 wp-config.php.old
 HNAP1
@@ -165,11 +165,11 @@ sftp.json
 .git-credentials
 config.py
 database.php
+login.htm
 .env.template
 .htpasswd
 Dr0v
 about
-login.htm
 .env.preprod
 .env.config
 .env.dev.local
