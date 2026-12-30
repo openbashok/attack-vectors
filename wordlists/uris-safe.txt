@@ -558,6 +558,7 @@ RDWeb/Pages
 abc7
 adminer.php
 config.inc.php.bak
+health
 id_rsa
 local.py
 logon/LogonPoint/index.html
@@ -570,7 +571,6 @@ wp-config.php.swp
 auth.json
 credentials.yml
 development/.env
-health
 health/liveliness
 mailer/.env
 protected/.env

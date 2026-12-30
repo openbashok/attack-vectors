@@ -34,9 +34,9 @@ wp-config.php
 public/.env
 src/.env
 web/.env
+.well-known/security.txt
 _profiler/phpinfo
 server/.env
-.well-known/security.txt
 frontend/.env
 admin/.env
 config.js
@@ -563,13 +563,13 @@ cgi-bin/luci/;stok=/locale
 config.inc.php.bak
 credentials.yml
 development/.env
+health
 local.py
 logon/LogonPoint/index.html
 mailer/.env
 sftp.json
 application-prod.yml
 auth.json
-health
 health/liveliness
 protected/.env
 status

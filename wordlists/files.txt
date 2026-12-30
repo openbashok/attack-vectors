@@ -62,9 +62,9 @@ dump.sql
 terraform.tfstate
 test.php
 error.log
+sitemap.xml
 appsettings.json
 debug.log
-sitemap.xml
 web
 .env.testing
 backup.sql

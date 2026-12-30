@@ -96,8 +96,8 @@ view
 index.html
 .env.development
 var
-html
 .well-known
+html
 .env.local.php
 temp
 .env.dist
@@ -157,9 +157,9 @@ local
 docs
 error.log
 media
+sitemap.xml
 appsettings.json
 debug.log
-sitemap.xml
 .env.testing
 backup.sql
 API
