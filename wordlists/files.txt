@@ -16,8 +16,8 @@ config.json
 login
 robots.txt
 .env.staging
-.env.example
 mcp
+.env.example
 .env.dev
 credentials
 get
@@ -65,9 +65,9 @@ test.php
 appsettings.json
 debug.log
 sitemap.xml
+web
 .env.testing
 backup.sql
-web
 application.properties
 .env.orig
 parameters.yml

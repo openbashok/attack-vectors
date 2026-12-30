@@ -48,8 +48,8 @@ credentials
 dev
 .env.staging
 auth
-.env.example
 mcp
+.env.example
 www
 .env.dev
 home
@@ -175,9 +175,9 @@ config.php.bak
 secrets.env
 db.sql
 entries
+geoserver
 .env.json
 cache
-geoserver
 service
 web.config
 workflows
@@ -197,9 +197,9 @@ bak
 open
 v3
 login.html
+sse
 compose
 k8s
-sse
 bot
 developer
 google-services.json
