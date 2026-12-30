@@ -430,6 +430,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .ssh/authorized_keys
+@vite/client
 admin
 backend/.env.local
 owa/auth/x.js
@@ -454,7 +455,6 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
-@vite/client
 assets../.git/config
 media../.git/config
 shared/.env
@@ -1266,6 +1266,7 @@ xmldata?item=all
 .env_bak
 .hg/
 .streamlit/secrets.toml
+@id/__vite-browser-external:NxTest?import
 FileZilla.xml
 MagicInfo/config.js
 README.md
@@ -2030,6 +2031,7 @@ $(pwd)/.env.production
 @fs/app/.env.production?raw??
 @fs/src/.env?raw??
 @fs/var/www/html/.env
+@id/__vite-optional-peer-dep:NxTest?import
 Admin_Files/
 AndroidManifest.xml
 Auth1.html
@@ -3665,7 +3667,6 @@ $(pwd)/vercel%2ejson
 @fs/.env.local
 @fs/app/.env?raw??
 @fs/root/.env?raw??
-@id/__vite-browser-external:NxTest?import
 ADMIN/%2eenv
 ADMIN/.env
 ADMIN/sendgrid.env

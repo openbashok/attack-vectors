@@ -427,6 +427,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .s3cfg
+@vite/client
 admin
 backend/.env.local
 config/credentials.yml.enc
@@ -450,7 +451,6 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
-@vite/client
 assets../.git/config
 media../.git/config
 shared/.env
@@ -1277,6 +1277,7 @@ xmldata
 .hg/
 @fs/.env
 @fs/app/.env
+@id/__vite-browser-external:NxTest
 FileZilla.xml
 MagicInfo/config.js
 README.md
@@ -2040,6 +2041,7 @@ $(pwd)/.env.production
 @fs/app/.env.production
 @fs/src/.env
 @fs/var/www/html/.env
+@id/__vite-optional-peer-dep:NxTest
 Admin_Files/
 AndroidManifest.xml
 Auth1.html

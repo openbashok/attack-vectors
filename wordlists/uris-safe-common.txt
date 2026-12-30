@@ -430,6 +430,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .ssh/authorized_keys
+@vite/client
 admin
 backend/.env.local
 owa/auth/x.js
@@ -454,7 +455,6 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
-@vite/client
 assets../.git/config
 media../.git/config
 shared/.env
@@ -1266,6 +1266,7 @@ xmldata_item=all
 .env_bak
 .hg/
 .streamlit/secrets.toml
+@id/__vite-browser-external:NxTest_import
 FileZilla.xml
 MagicInfo/config.js
 README.md
@@ -2021,6 +2022,7 @@ ztp/cgi-bin/handler
 @fs/app/.env.production_raw__
 @fs/src/.env_raw__
 @fs/var/www/html/.env
+@id/__vite-optional-peer-dep:NxTest_import
 Admin_Files/
 AndroidManifest.xml
 Auth1.html

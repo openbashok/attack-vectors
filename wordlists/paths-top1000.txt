@@ -427,6 +427,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .s3cfg
+@vite/client
 admin
 backend/.env.local
 config/credentials.yml.enc
@@ -450,7 +451,6 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
-@vite/client
 assets../.git/config
 media../.git/config
 shared/.env

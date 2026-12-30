@@ -171,13 +171,13 @@ database.php
 Dr0v
 about
 .env.preprod
+client
 .env.config
 .env.dev.local
 .env.jpg
 .env.staging.local
 logon.aspx
 .env.docker
-client
 backup.zip
 auth
 config.yml
@@ -305,6 +305,7 @@ cores
 wlwmanifest.xml
 .env_old
 .yarnrc
+__vite-browser-external:NxTest
 config%2ejson
 env.php
 index.js
@@ -328,7 +329,6 @@ credentials.yml
 ecosystem.config.js
 env.js
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
-__vite-browser-external:NxTest
 app.json
 bala
 raw
@@ -1391,6 +1391,7 @@ Procfile
 Search.cgi
 __l2s_debug_probe__
 __rsc
+__vite-optional-peer-dep:NxTest
 _middleware
 _rsc
 admin.jhtml
