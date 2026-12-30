@@ -621,6 +621,7 @@ db.sql.gz
 dist/.env
 ext-js/app/common/zld_product_spec.js
 firebase-adminsdk.json
+index.htm
 mail/.env
 nginx/.env
 private/.env
@@ -641,7 +642,6 @@ database.php
 deployment.yaml
 env/.env
 gcp-credentials.json
-index.htm
 portal/
 releases/.env
 .env.production.backup

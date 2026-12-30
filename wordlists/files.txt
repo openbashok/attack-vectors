@@ -457,6 +457,7 @@ contact
 firebase-adminsdk.json
 fw
 index%2ephp
+index.htm
 logfile
 main.yml
 production.db
@@ -472,7 +473,6 @@ zld_product_spec.js
 .env.local.backup
 access.log
 docs
-index.htm
 portal
 prelogin.esp
 swagger-ui.html

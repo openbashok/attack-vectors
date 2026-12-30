@@ -625,6 +625,7 @@ dist/.env
 ext-js/app/common/zld_product_spec.js
 firebase-adminsdk.json
 gcp-credentials.json
+index.htm
 sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml
@@ -639,7 +640,6 @@ _static/.env
 config
 database.php
 deployment.yaml
-index.htm
 portal/
 releases/.env
 .env.aws
@@ -11970,6 +11970,7 @@ nms_probe_711831.aspx
 nms_probe_719945.aspx
 nms_probe_728226.aspx
 nms_probe_731664.aspx
+nms_probe_750066.aspx
 nms_probe_750139.aspx
 nms_probe_8368.aspx
 nms_probe_886659.aspx

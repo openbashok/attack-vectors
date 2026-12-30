@@ -880,6 +880,7 @@ front
 fw
 icons
 index%2ephp
+index.htm
 jenkins
 jobs
 latest
@@ -921,7 +922,6 @@ cloudflare
 feature
 hc
 helper
-index.htm
 prelogin.esp
 r
 swagger-ui.html
