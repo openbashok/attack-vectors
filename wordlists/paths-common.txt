@@ -688,6 +688,7 @@ bootstrap/cache/config.php
 config/mail.php
 configuration.php.bak
 console
+contact
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 docker/app/.env
@@ -739,7 +740,6 @@ client
 configurations
 configurations.do
 connect.php
-contact
 dana-na/auth/url_2/welcome.cgi
 dana-na/auth/url_3/welcome.cgi
 data.sql
@@ -766,6 +766,7 @@ parameters.yml
 php/login.php
 php/ztp_gate.php/.js.map
 portal/webclient/index.html
+r
 remote
 remote/fgt_lang
 rest/applinks/1.0/manifest
@@ -827,7 +828,6 @@ login.php
 new/.env.production
 out.php
 private.key
-r
 redirect
 redirect-to
 redirect/
@@ -2111,6 +2111,7 @@ api/.env.live
 api/actuator/env
 api/admin
 api/auth/callback
+api/command
 api/debug
 api/env
 api/hyper.Index/config

@@ -452,6 +452,7 @@ administrator
 api_keys.env
 app
 config.php.save
+contact
 firebase-adminsdk.json
 fw
 index%2ephp
@@ -470,7 +471,6 @@ zld_product_spec.js
 .env.local.backup
 access.log
 app-ads.txt
-contact
 docs
 index.htm
 portal
@@ -596,6 +596,7 @@ next.config.js
 oem-customization
 pluginlist.xml
 production.sqlite3
+r
 readme.txt
 secrets.toml
 sendgrid_keys
@@ -637,7 +638,6 @@ mainfunction.cgi
 out.php
 pods
 private.key
-r
 redirect-to
 site.sql
 staging.env
@@ -1416,6 +1416,7 @@ callback
 clientaccesspolicy.xml
 cline_mcp_settings.json
 cmd.exe
+command
 config.exp
 config.local.json
 config.php.orig
@@ -1505,6 +1506,7 @@ openai.yml
 opencode.json
 ows
 phpinfo.php.bak
+ping
 pipeline.yaml
 project.json
 proxy
@@ -2297,6 +2299,7 @@ wwwroot.zip
 .wp-env.json
 .zshrc
 0
+1.bin
 1.sql
 123%2ephp
 2.js
@@ -2578,7 +2581,6 @@ code-reviewer.md
 codeception.yml
 coinbase.env
 collapsed.php
-command
 commons.app.js
 compile.sh
 components
@@ -2815,6 +2817,7 @@ exeCommand
 export%2esql
 extra.env
 fast_setting_wifi_set
+favicon191.ico
 fetch
 file
 files%2eremote%2eshare
@@ -3227,7 +3230,6 @@ phpversion%2ephp
 pi%2ephp
 pi%2ephp5
 pinfo%2ephp
-ping
 ping.php
 pip.conf
 pip.ini

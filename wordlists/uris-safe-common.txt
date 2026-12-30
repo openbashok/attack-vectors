@@ -508,6 +508,7 @@ deploy/.env
 frontend/.env.local
 hudson
 includes/config.php
+index.php
 php/.env
 php_info.php
 proc/self/environ
@@ -526,7 +527,6 @@ config.php_
 config/environment.rb
 django/settings.py
 graphql
-index.php
 logon/LogonPoint/tmindex.html
 sonicui/7/sslvpn-portal/
 vpn/index.html
@@ -685,6 +685,7 @@ bootstrap/cache/config.php
 config/mail.php
 configuration.php.bak
 console
+contact
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
 index.do
@@ -737,7 +738,6 @@ client
 configurations
 configurations.do
 connect.php
-contact
 dana-na/auth/url_2/welcome.cgi
 dana-na/auth/url_3/welcome.cgi
 data.sql
