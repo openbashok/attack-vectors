@@ -83,9 +83,9 @@ db.sql
 yarn.lock
 htdocs/.env
 package.json
+*
 app/config/parameters.yml
 v2/.env
-*
 settings/.env
 v1/.env
 .env.php

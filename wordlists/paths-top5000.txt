@@ -85,9 +85,9 @@ package.json
 yarn.lock
 htdocs/.env
 app/config/parameters.yml
+*
 v1/.env
 v2/.env
-*
 settings/.env
 .env.php
 application/.env

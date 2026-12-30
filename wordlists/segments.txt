@@ -80,9 +80,9 @@ sendgrid
 staging
 debug
 tmp
+*
 config.env
 static
-*
 demo
 beta
 config.php
