@@ -53,8 +53,8 @@ appsettings.json
 database.sql
 credentials.json
 env
-application.yml
 mcp
+application.yml
 .env.testing
 html/.env
 backup.sql
@@ -98,9 +98,9 @@ debug.log
 sendgrid.env
 debug/default/view
 dashboard/.env
+sse
 staging/.env
 error.log
-sse
 ../.env
 cms/.env
 portal/.env
@@ -108,9 +108,9 @@ shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
 info
+mcp/
 test/.env
 developmentserver/metadatauploader
-mcp/
 settings.json
 main/.env
 new/.env
@@ -155,6 +155,7 @@ uploads/.env
 .env.php.backup
 .env.production.php
 administrator/.env
+api/mcp
 app_dev.php/_profiler/.env
 auth/.env
 aws.env
@@ -169,7 +170,6 @@ server.key
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-api/mcp
 aws.yml
 data/.env
 back/.env
@@ -263,8 +263,8 @@ openapi.json
 .env~
 admin/index.html
 .git-credentials
-.htpasswd
 Dr0v
+.htpasswd
 favicon.ico/
 .ssh/id_rsa
 login.jsp
@@ -392,6 +392,7 @@ vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .env.yml
 .ssh/authorized_keys
+@vite/client
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ___proxy_subdomain_whm/login/
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -427,7 +428,6 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .s3cfg
-@vite/client
 admin
 backend/.env.local
 config/credentials.yml.enc
@@ -580,6 +580,7 @@ wp-config.php.txt
 .github/workflows/ci.yml
 _profiler
 actuator/heapdump
+api/v1/version
 appsettings.Production.json
 cgi-bin/.env
 human.aspx
@@ -617,7 +618,6 @@ wp-config.txt
 RDWeb/Pages/
 actuator/logfile
 admin/login
-api/v1/version
 app-ads.txt
 auth/login
 config.php.save
@@ -671,6 +671,7 @@ www.cloudflare.com:443
 .gitmodules
 .npmrc._default
 .vscode/.env
+.well-known/robots.txt
 127.0.0.1:801
 actuator
 admin/info.php
@@ -693,6 +694,7 @@ dana-cached/hc/HostCheckerInstaller.osx
 db.php
 docker/app/.env
 dump.sql.gz
+favicon
 index.do
 kubeconfig
 kyc/.env
@@ -708,7 +710,6 @@ users/sign_in
 wp-json/wp/v2/users
 +CSCOT+/oem-customization
 .vscode/ftp-sync.json
-.well-known/robots.txt
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
@@ -746,7 +747,6 @@ data.sql
 data/dump.sql
 debug
 dns-query
-favicon
 favicon-32x32.png
 files/.env
 fpui/jsp/login.jsp
@@ -10550,6 +10550,7 @@ admin/.env_old
 admin/.env_orig
 admin/.env_priv
 admin/api/v1/auth/init-password-hash
+admin/assets/images/support.png
 admin/auth/login
 admin/config/.env.prod
 admin/configuration/.env
@@ -11941,6 +11942,7 @@ nmaplowercheck1796685091
 nmaplowercheck1797740087
 nms_probe_10506.aspx
 nms_probe_111021.aspx
+nms_probe_114595.aspx
 nms_probe_189827.aspx
 nms_probe_200728.aspx
 nms_probe_217199.aspx

@@ -109,9 +109,9 @@ config.dev.php
 configuration.json
 logs
 server.key
+version
 bedrock.env
 credentials.xml
-version
 dev
 client_secrets.json
 crossdomain.xml
@@ -164,11 +164,11 @@ HNAP1
 login.htm
 sftp.json
 .git-credentials
+Dr0v
 config.py
 database.php
 .env.template
 .htpasswd
-Dr0v
 about
 .env.preprod
 client
@@ -531,6 +531,7 @@ bitbucket-pipelines.yml
 configuration.php.bak
 dashboard
 dump.sql.gz
+favicon
 id_rsa.pub
 index.do
 license.txt
@@ -583,7 +584,6 @@ debug%2elog
 dns-query
 docker-compose%2eyml
 environment
-favicon
 favicon-32x32.png
 fgt_lang
 ftp-sync.json

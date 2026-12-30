@@ -85,8 +85,8 @@ static
 *
 demo
 beta
-backup
 config.php
+backup
 client
 laravel.log
 log
@@ -217,12 +217,12 @@ requirements.txt
 env.json
 library
 plugins
+version
 Bin
 ScreenConnect.ClientSetup.msi
 aaa9
 content
 env-config.js
-version
 .config.yaml
 .env.php.bak
 .env.sample.php
@@ -324,6 +324,7 @@ $(pwd)
 manager
 sftp.json
 .git-credentials
+Dr0v
 autodiscover
 config.py
 database.php
@@ -332,7 +333,6 @@ secrets
 solr
 .env.template
 .htpasswd
-Dr0v
 conf
 php
 sites
@@ -382,6 +382,7 @@ microsoft-server-activesync
 public_html
 storeweb
 wsuscontent
+@vite
 Jenkinsfile
 Login
 LogonPoint
@@ -392,7 +393,6 @@ routes
 task
 wc.db
 wp-login.php
-@vite
 aab9
 master
 sitecore
@@ -1020,6 +1020,7 @@ dana-cached
 dump.sql.gz
 email
 en-US
+favicon
 firebase
 fonts
 iam
@@ -1099,7 +1100,6 @@ dns-query
 docker-compose%2eyml
 example27-how-to-load-env
 extlib
-favicon
 favicon-32x32.png
 fgt_lang
 finchat

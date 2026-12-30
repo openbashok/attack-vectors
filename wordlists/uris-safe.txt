@@ -32,8 +32,8 @@ wp-config.php
 .gitlab-ci.yml
 public/.env
 src/.env
-web/.env
 .well-known/security.txt
+web/.env
 _profiler/phpinfo
 server/.env
 frontend/.env
@@ -42,8 +42,8 @@ config.js
 .env.backup
 docker-compose.yaml
 secrets.json
-www/.env
 security.txt
+www/.env
 sitemap.xml
 core/.env
 site/.env
@@ -95,18 +95,18 @@ sendgrid.env
 backup/.env
 config.env
 debug.log
+sse
 staging/.env
 dashboard/.env
-sse
 cms/.env
 error.log
 shop/.env
 .env.local.php
 info
+mcp/
 portal/.env
 ../.env
 app_dev.php/_profiler/phpinfo
-mcp/
 test/.env
 developmentserver/metadatauploader
 settings.json
@@ -156,6 +156,7 @@ uploads/.env
 .env.php.backup
 .env.production.php
 administrator/.env
+api/mcp
 app_dev.php/_profiler/.env
 aws.env
 config.dev.php
@@ -166,7 +167,6 @@ sendgrid/.env.php
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-api/mcp
 auth/.env
 bot/.env
 data/.env
@@ -264,8 +264,8 @@ remote/login
 admin/index.html
 openapi.json
 .env.stage
-.git-credentials
 Dr0v
+.git-credentials
 favicon.ico/
 .htpasswd
 login.jsp
@@ -393,6 +393,7 @@ vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .env.yml
+@vite/client
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/.env.local
@@ -430,7 +431,6 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .ssh/authorized_keys
-@vite/client
 admin
 backend/.env.local
 owa/auth/x.js
@@ -579,6 +579,7 @@ var/www/.env
 wp-login.php
 .env.prod.local
 .github/workflows/ci.yml
+api/v1/version
 application-prod.yml
 cgi-bin/.env
 production/.env
@@ -611,7 +612,6 @@ _profiler
 actuator/logfile
 admin/login
 api/.env.production
-api/v1/version
 app-ads.txt
 application-prod.properties
 auth/login
@@ -670,6 +670,7 @@ www.cloudflare.com:443
 .env.aws
 .gitmodules
 .npmrc._default
+.well-known/robots.txt
 127.0.0.1:801
 admin/info.php
 adminer.sql
@@ -688,6 +689,7 @@ console
 contact
 dana-cached/hc/HostCheckerInstaller.osx
 db.php
+favicon
 index.do
 kubeconfig
 license.txt
@@ -702,7 +704,6 @@ wp-json/wp/v2/users
 .env.vault
 .vscode/.env
 .vscode/ftp-sync.json
-.well-known/robots.txt
 AHT/AHT_UI/public/js/app.min.js
 CACHE/sdesktop/install/start.htm
 EndUserPortal.jsp
@@ -745,7 +746,6 @@ data/dump.sql
 debug
 docker/app/.env
 dump.sql.gz
-favicon
 favicon-32x32.png
 files/.env
 fpui/jsp/login.jsp
@@ -10845,6 +10845,7 @@ admin/.env_orig
 admin/.env_priv
 admin/.env_v=18e62111a4e619d9
 admin/api/v1/auth/init-password-hash
+admin/assets/images/support.png
 admin/auth/login
 admin/config/.env.prod
 admin/config_v=18e62111261de63a
@@ -12493,6 +12494,7 @@ nmaplowercheck1796685091
 nmaplowercheck1797740087
 nms_probe_10506.aspx
 nms_probe_111021.aspx
+nms_probe_114595.aspx
 nms_probe_189827.aspx
 nms_probe_200728.aspx
 nms_probe_217199.aspx
