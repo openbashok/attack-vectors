@@ -496,6 +496,7 @@ wp-content/.env
 .env_1
 .remote-sync.json
 .ssh/id_dsa
+ReportServer
 app/config/.env
 app/settings.py
 auth.html
@@ -513,7 +514,6 @@ xmlrpc.php
 .env.save~
 .env_dev
 Dockerfile
-ReportServer
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env

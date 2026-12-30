@@ -342,6 +342,7 @@ wso112233
 .env.old~
 .env.temp
 .remote-sync.json
+ReportServer
 _profiler
 auth.html
 credentials.py
@@ -356,7 +357,6 @@ xmlrpc.php
 .env_dev
 Dashboard.jspa
 Dockerfile
-ReportServer
 admin-ajax.php
 config.php.old
 config.php~

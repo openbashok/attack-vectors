@@ -494,6 +494,7 @@ wp-config.old
 .env.old_
 .env.temp
 .remote-sync.json
+ReportServer
 app.js
 app/config/.env
 auth.html
@@ -515,7 +516,6 @@ wp-content/.env
 .env.save_
 .env_dev
 .ssh/id_dsa
-ReportServer
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
