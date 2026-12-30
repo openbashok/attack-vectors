@@ -75,12 +75,12 @@ application.properties
 terraform.tfstate
 .svn/entries
 crm/.env
+login
 old/.env
 web.config
 api/.git/config
 db.sql
 package-lock.json
-login
 package.json
 yarn.lock
 htdocs/.env
@@ -140,6 +140,7 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
+Bin/ScreenConnect.ClientSetup.msi
 api/v2/.env
 apis/.env
 base/.env
@@ -168,7 +169,6 @@ server.key
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-Bin/ScreenConnect.ClientSetup.msi
 api/mcp
 aws.yml
 data/.env
@@ -353,6 +353,7 @@ www.zip
 .netrc
 config.py
 database/.env
+manager/html
 www/.git/config
 app/.env.production
 config.yaml
@@ -367,7 +368,6 @@ admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/authLogin.cgi
 composer.json
-manager/html
 server/.git/config
 webpages/login.html
 composer.lock
@@ -509,6 +509,7 @@ php/.env
 proc/self/environ
 register
 xmlrpc.php
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 Dockerfile
@@ -531,7 +532,6 @@ v1/models
 vpn/index.html
 wp-admin/admin-ajax.php
 wsman
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.prev
 .env.saved
 .env.toml
@@ -575,6 +575,7 @@ protected/.env
 status
 var/www/.env
 wp-config.php.txt
+wp-login.php
 .env.prod.local
 .github/workflows/ci.yml
 _profiler
@@ -611,7 +612,6 @@ private/.env
 root/.aws/credentials
 wp-admin/.env
 wp-config.txt
-wp-login.php
 .environment
 .git/refs/heads/main
 RDWeb/Pages/
@@ -733,6 +733,7 @@ auth/admin
 auth/admin/master/console/
 authorization.do
 backup.sql.gz
+blog/wp-login.php
 blogs/.env
 client
 configurations
@@ -783,9 +784,11 @@ webapps/login
 webclient/Login.xhtml
 webconsole
 webui/
+wordpress/wp-login.php
 wp-admin/
 wp-config.php.gz
 wp-json
+wp/wp-login.php
 www.tar.gz
 zabbix/favicon.ico
 .c9/metadata/environment/.env
@@ -863,7 +866,6 @@ ai/site-profile.json
 app.env
 app/.env.example
 backup.tar
-blog/wp-login.php
 bootstrap/.env
 cgi-bin/cstecgi.cgi
 clients
@@ -912,9 +914,7 @@ v1/embeddings
 var/www/html/.env
 vendor/composer/installed.json
 vpnsvc/connect.cgi
-wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
-wp/wp-login.php
 .claude/settings.local.json
 .config/gcloud/credentials.db
 .env.dusk.local
@@ -2214,6 +2214,7 @@ config/settings.json
 config/settings.yml
 configs.json
 configuration%2ephp%2ebak
+console/login/LoginForm.jsp
 contact-us/
 contact/
 contactus/
@@ -11198,7 +11199,6 @@ console/.env.token
 console/.env~
 console/api/setup
 console/dashboard/executorCount
-console/login/LoginForm.jsp
 constants.php
 constants.py
 contacto/1a47ea
@@ -11926,6 +11926,7 @@ nms_probe_42323.aspx
 nms_probe_438288.aspx
 nms_probe_450625.aspx
 nms_probe_451222.aspx
+nms_probe_533412.aspx
 nms_probe_535127.aspx
 nms_probe_553235.aspx
 nms_probe_612776.aspx

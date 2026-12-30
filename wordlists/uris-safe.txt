@@ -82,9 +82,9 @@ db.sql
 yarn.lock
 htdocs/.env
 package.json
+login
 app/config/parameters.yml
 v2/.env
-login
 settings/.env
 v1/.env
 _
@@ -141,6 +141,7 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 api/v2/.env
 apis/.env
 base/.env
@@ -165,7 +166,6 @@ sendgrid/.env.php
 test/.env.php
 twilio/.env.php
 var/.env.local.php
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 api/mcp
 auth/.env
 bot/.env
@@ -352,6 +352,7 @@ conf/.env
 config.py
 database/.env
 local_settings.py
+manager/html
 www.zip
 www/.git/config
 .env.secret
@@ -369,7 +370,6 @@ cgi-bin/authLogin.cgi
 composer.json
 config.yaml
 index.php_%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
-manager/html
 server/.git/config
 webpages/login.html
 .circleci/config.yml
@@ -511,6 +511,7 @@ proc/self/environ
 register
 service-account.json
 wp-content/.env
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save_
 .env_dev
 .ssh/id_dsa
@@ -529,7 +530,6 @@ php_info.php
 sonicui/7/sslvpn-portal/
 vpn/index.html
 wsman
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.prev
 .env.saved
 .env.toml
@@ -586,6 +586,7 @@ remote/login_lang=en
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz
 wp-config.php.txt
+wp-login.php
 .env.gz
 .yarnrc.yml
 actuator/heapdump
@@ -627,7 +628,6 @@ sites/default/settings.php
 sslvpn_logon.shtml
 wp-config.txt
 wp-content/uploads/
-wp-login.php
 .env.local.backup
 .env_example
 .git/refs/heads/main
@@ -731,6 +731,7 @@ auth/admin/master/console/
 authorization.do
 aws/credentials
 bitbucket-pipelines.yml
+blog/wp-login.php
 blogs/.env
 client
 configurations
@@ -781,8 +782,10 @@ webapps/login
 webclient/Login.xhtml
 webconsole
 webui/
+wordpress/wp-login.php
 wp-admin/
 wp-json
+wp/wp-login.php
 zabbix/favicon.ico
 .c9/metadata/environment/.env
 .composer/auth.json
@@ -865,7 +868,6 @@ api/config.env
 app.env
 app/.env.example
 awstats/.env
-blog/wp-login.php
 boaform/admin/formLogin_username=admin_psd=admin
 boaform/admin/formLogin_username=adminisp_psd=adminisp
 bootstrap/.env
@@ -918,9 +920,7 @@ var/www/html/.env
 vendor/composer/installed.json
 vpnsvc/connect.cgi
 website/.env
-wordpress/wp-login.php
 wp-content/uploads/pentest_proof_6c9f30.php
-wp/wp-login.php
 .DS_Store
 .env.dusk.local
 .hg/hgrc
@@ -2192,6 +2192,7 @@ config/sendgrid.json
 config/settings.yml
 config/vertex.json
 configs.json
+console/login/LoginForm.jsp
 contact-us/
 contact/
 contactus/
@@ -11629,7 +11630,6 @@ console/.env.token
 console/.env_
 console/api/setup
 console/dashboard/executorCount_zkClusterKey=1%27-extractvalue_1,concat_0x0a,version____--%20-
-console/login/LoginForm.jsp
 constants.php
 constants.py_v=18e6211f8446c2b3
 contacto/1a47ea
@@ -12477,6 +12477,7 @@ nms_probe_42323.aspx
 nms_probe_438288.aspx
 nms_probe_450625.aspx
 nms_probe_451222.aspx
+nms_probe_533412.aspx
 nms_probe_535127.aspx
 nms_probe_553235.aspx
 nms_probe_612776.aspx

@@ -97,6 +97,7 @@ env-config.js
 .config.yaml
 .env.php.bak
 .env.sample.php
+ScreenConnect.ClientSetup.msi
 app.log
 .env.example.php
 .env.php-backup
@@ -108,7 +109,6 @@ config.dev.php
 configuration.json
 logs
 server.key
-ScreenConnect.ClientSetup.msi
 bedrock.env
 credentials.xml
 dev
@@ -198,6 +198,7 @@ icanhazip.com:443
 Jenkinsfile
 wc.db
 ws
+wp-login.php
 %00.env
 aab9
 wp-config.php~
@@ -219,7 +220,6 @@ home.tcl
 app.js
 sendgrid_keys%2ejson
 aws.json
-wp-login.php
 .env.prod.local
 .env.qa
 .env.test.local
@@ -247,6 +247,7 @@ terraform.tfvars
 www.zip
 .netrc
 composer.json
+html
 .%65%6e%76
 Pages
 cloud
@@ -255,7 +256,6 @@ status
 .eNv
 authLogin.cgi
 environ
-html
 .env.project
 composer.lock
 dqgqoeCXckuwPtxov
@@ -351,6 +351,7 @@ main.js.map
 nc_gina_ver.txt
 xmlrpc.php
 %2eenv%2elocal
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 Dashboard.jspa
@@ -368,7 +369,6 @@ sslvpn-portal
 tmindex.html
 uploads
 wsman
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.prev
 .env.saved
 .env.smtp
@@ -1382,6 +1382,7 @@ FETCH_HEAD
 GoogleService-Info.plist
 INSTALL.md
 JS
+LoginForm.jsp
 Main_Login.asp
 Ping
 Pipfile

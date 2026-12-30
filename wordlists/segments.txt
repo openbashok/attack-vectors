@@ -96,8 +96,8 @@ view
 .env.development
 index.html
 var
-.well-known
 html
+.well-known
 .env.local.php
 temp
 .env.dist
@@ -127,8 +127,8 @@ database.yml
 wp-config.php
 settings
 uploads
-.svn
 blog
+.svn
 services
 crm
 actuator
@@ -221,6 +221,8 @@ env-config.js
 .config.yaml
 .env.php.bak
 .env.sample.php
+Bin
+ScreenConnect.ClientSetup.msi
 app.log
 kubernetes
 version
@@ -233,8 +235,6 @@ aaa9
 config.dev.php
 configuration.json
 server.key
-Bin
-ScreenConnect.ClientSetup.msi
 bedrock.env
 credentials.xml
 saas
@@ -301,10 +301,10 @@ configs
 includes
 rdweb
 update
+console
 .env:80
 .npmrc
 .env.swp
-console
 sh
 account
 manage
@@ -319,6 +319,7 @@ modules
 about
 css
 $(pwd)
+manager
 sftp.json
 .git-credentials
 chunks
@@ -332,7 +333,6 @@ solr
 Dr0v
 conf
 login.htm
-manager
 php
 sites
 .env.preprod
@@ -393,6 +393,7 @@ task
 wc.db
 master
 sitecore
+wp-login.php
 %00.env
 aab9
 drupal
@@ -412,6 +413,7 @@ master.key
 pub
 weblogin.cgi
 workspace
+wp
 .EnV
 .env.ci
 evox
@@ -422,7 +424,6 @@ swagger.json
 home.tcl
 luci
 themes
-wp
 .conda
 .env.tmp
 .env.txt
@@ -431,7 +432,7 @@ sendgrid_keys%2ejson
 vue-heroes
 .idea
 aws.json
-wp-login.php
+wordpress
 .env.prod.local
 .env.qa
 .env.test.local
@@ -451,7 +452,6 @@ environments
 heads
 livewire
 webpages
-wordpress
 .circleci
 downloads
 models
@@ -656,6 +656,7 @@ pma
 xmlrpc.php
 %2eenv%2elocal
 %2ewell-known
+..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.save~
 .env_dev
 .miniconda
@@ -691,7 +692,6 @@ sslvpn-portal
 tmindex.html
 wsman
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9648.17035_none_18da414ab5fbd672
-..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.prev
 .env.saved
 .env.smtp
@@ -2743,6 +2743,7 @@ GoogleService-Info.plist
 INSTALL.md
 JS
 LAPI
+LoginForm.jsp
 Main_Login.asp
 MyAdmin
 PTZ
