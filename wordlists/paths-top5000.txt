@@ -126,8 +126,10 @@ test
 media/.env
 mysql.sql
 secrets.env
+Bin/ScreenConnect.ClientSetup.msi
 app_dev.php/_profiler/open
 system/.env
+aaa9
 assets/.env
 assets/config.json
 demo/.env
@@ -140,7 +142,6 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
-Bin/ScreenConnect.ClientSetup.msi
 api/v2/.env
 apis/.env
 base/.env
@@ -152,7 +153,6 @@ uploads/.env
 .env.php-bak
 .env.php.backup
 .env.production.php
-aaa9
 administrator/.env
 app_dev.php/_profiler/.env
 auth/.env

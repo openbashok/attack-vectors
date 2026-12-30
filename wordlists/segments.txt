@@ -216,13 +216,14 @@ requirements.txt
 env.json
 library
 plugins
+Bin
+ScreenConnect.ClientSetup.msi
 content
 env-config.js
+aaa9
 .config.yaml
 .env.php.bak
 .env.sample.php
-Bin
-ScreenConnect.ClientSetup.msi
 app.log
 kubernetes
 version
@@ -231,7 +232,6 @@ version
 .env.php-bak
 .env.php.backup
 .env.production.php
-aaa9
 config.dev.php
 configuration.json
 server.key

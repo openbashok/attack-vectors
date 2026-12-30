@@ -125,10 +125,12 @@ google-services.json
 media/.env
 mysql.sql
 secrets.env
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 app_dev.php/_profiler/open?file=app/config/parameters.yml
 system/.env
 ?phpinfo=-1
 ?url=.env
+aaa9
 assets/.env
 assets/config.json
 demo/.env
@@ -141,7 +143,6 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 api/v2/.env
 apis/.env
 base/.env
@@ -153,7 +154,6 @@ uploads/.env
 .env.php-bak
 .env.php.backup
 .env.production.php
-aaa9
 administrator/.env
 app_dev.php/_profiler/.env
 aws.env
