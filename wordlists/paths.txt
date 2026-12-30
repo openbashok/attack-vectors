@@ -26,13 +26,13 @@ config/.env
 .env.development
 .env.staging
 backend/.env
-docker-compose.yml
 laravel/.env
+docker-compose.yml
 .env.test
 wp-config.php
 .gitlab-ci.yml
-src/.env
 public/.env
+src/.env
 web/.env
 _profiler/phpinfo
 server/.env
@@ -40,8 +40,8 @@ server/.env
 frontend/.env
 admin/.env
 config.js
-docker-compose.yaml
 .env.backup
+docker-compose.yaml
 secrets.json
 www/.env
 core/.env
@@ -100,6 +100,7 @@ debug/default/view
 dashboard/.env
 staging/.env
 error.log
+../.env
 cms/.env
 portal/.env
 shop/.env
@@ -108,7 +109,6 @@ sse
 app_dev.php/_profiler/phpinfo
 info
 test/.env
-../.env
 settings.json
 main/.env
 mcp/
@@ -1480,6 +1480,7 @@ $(pwd)/terraform.tfstate
 $(pwd)/terraform.tfvars
 %2F.env
 %2eenv
+../../.env
 .amplifyrc
 .backup/.env
 .circleci/.env
@@ -2893,7 +2894,6 @@ $(pwd)/vercel%2ejson
 ../../../../../../../root/.env
 ../../../../../../home/ubuntu/.env
 ../../../.env
-../../.env
 ./.env
 ./.env.production
 .Dockerfile

@@ -4,8 +4,8 @@ config
 %2eenv
 eval-stdin.php
 ..
-login.asp
 .env.local
+login.asp
 index.php
 phpinfo
 .env.php
