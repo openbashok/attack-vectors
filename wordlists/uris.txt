@@ -44,8 +44,8 @@ docker-compose.yaml
 secrets.json
 www/.env
 security.txt
-core/.env
 sitemap.xml
+core/.env
 site/.env
 test.php
 appsettings.json
@@ -612,6 +612,7 @@ actuator/logfile
 admin/login
 api/.env.production
 api/v1/version
+app-ads.txt
 application-prod.properties
 auth/login
 config.php.save
@@ -635,7 +636,6 @@ wp-content/uploads/
 .gitignore
 _static/.env
 api/config
-app-ads.txt
 config
 database.php
 deployment.yaml

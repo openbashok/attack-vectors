@@ -46,9 +46,9 @@ secrets.json
 www/.env
 core/.env
 security.txt
+sitemap.xml
 test.php
 site/.env
-sitemap.xml
 appsettings.json
 database.sql
 credentials.json
@@ -618,6 +618,7 @@ RDWeb/Pages/
 actuator/logfile
 admin/login
 api/v1/version
+app-ads.txt
 auth/login
 config.php.save
 dist/.env
@@ -635,7 +636,6 @@ wp-content/uploads/
 .github/workflows/main.yml
 .gitignore
 _static/.env
-app-ads.txt
 config
 database.php
 deployment.yaml
