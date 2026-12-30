@@ -94,8 +94,8 @@ mysql.sql
 requirements.txt
 env.json
 ScreenConnect.ClientSetup.msi
-env-config.js
 aaa9
+env-config.js
 .config.yaml
 .env.php.bak
 .env.sample.php
@@ -199,8 +199,8 @@ Jenkinsfile
 wc.db
 wp-login.php
 ws
-%00.env
 aab9
+%00.env
 wp-config.php~
 .env.2
 .htaccess
@@ -209,10 +209,10 @@ config.inc.php
 id_ed25519
 json
 master.key
+server-status
 weblogin.cgi
 .EnV
 .env.ci
-server-status
 swagger.json
 files
 home.tcl

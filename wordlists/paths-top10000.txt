@@ -127,10 +127,10 @@ media/.env
 mysql.sql
 secrets.env
 Bin/ScreenConnect.ClientSetup.msi
+aaa9
 app_dev.php/_profiler/open
 phpinfo/
 system/.env
-aaa9
 assets/.env
 assets/config.json
 demo/.env
@@ -288,8 +288,8 @@ configuration.php
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .docker/config.json
 .env.swp
-.svn/wc.db
 aab9
+.svn/wc.db
 ws
 .git/index
 RDWeb
@@ -306,10 +306,10 @@ docker/.env
 evox/about
 .git/logs/HEAD
 cgi-bin/home.tcl
+server-status
 sitecore/login
 weblogin.cgi
 .env.dev.local
-server-status
 .docker/.env
 .travis.yml
 files/

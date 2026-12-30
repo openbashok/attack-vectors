@@ -218,9 +218,9 @@ library
 plugins
 Bin
 ScreenConnect.ClientSetup.msi
+aaa9
 content
 env-config.js
-aaa9
 version
 .config.yaml
 .env.php.bak
@@ -392,10 +392,10 @@ routes
 task
 wc.db
 wp-login.php
+aab9
 master
 sitecore
 %00.env
-aab9
 drupal
 .cache
 development
@@ -411,6 +411,7 @@ current
 id_ed25519
 master.key
 pub
+server-status
 weblogin.cgi
 workspace
 wp
@@ -419,7 +420,6 @@ wp
 evox
 luci
 proc
-server-status
 swagger.json
 .local
 home.tcl
