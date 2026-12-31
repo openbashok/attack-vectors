@@ -485,6 +485,7 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 files/.git/config
 frontend/.env.local
+hudson
 media/.git/config
 project/.git/config
 raw
@@ -507,7 +508,6 @@ credentials.py
 current/.env
 dana-na/nc/nc_gina_ver.txt
 graphql
-hudson
 includes/config.php
 php/.env
 php_info.php

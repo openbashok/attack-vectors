@@ -333,6 +333,7 @@ redlion
 .dockerenv
 app.json
 bala
+hudson
 raw
 shell20211028
 socket.io
@@ -348,7 +349,6 @@ _profiler
 auth.html
 credentials.py
 debug
-hudson
 main.js.map
 nc_gina_ver.txt
 php_info.php

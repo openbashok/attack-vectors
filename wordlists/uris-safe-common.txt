@@ -485,6 +485,7 @@ dev/.git/config
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 files/.git/config
+hudson
 index.php_option=com_sppagebuilder_task=asset.uploadCustomIcon
 media/.git/config
 project/.git/config
@@ -507,7 +508,6 @@ current/.env
 dana-na/nc/nc_gina_ver.txt
 deploy/.env
 frontend/.env.local
-hudson
 includes/config.php
 index.php
 php/.env
