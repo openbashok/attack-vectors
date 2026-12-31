@@ -84,8 +84,8 @@ package-lock.json
 package.json
 yarn.lock
 htdocs/.env
-app/config/parameters.yml
 *
+app/config/parameters.yml
 v1/.env
 v2/.env
 settings/.env
@@ -129,12 +129,12 @@ secrets.env
 Bin/ScreenConnect.ClientSetup.msi
 aaa9
 app_dev.php/_profiler/open
+geoserver/web/
 phpinfo/
 system/.env
 assets/.env
 assets/config.json
 demo/.env
-geoserver/web/
 info/
 project/.env
 sendgrid/.env

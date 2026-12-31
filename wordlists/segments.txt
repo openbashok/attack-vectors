@@ -79,8 +79,8 @@ default
 sendgrid
 staging
 debug
-tmp
 *
+tmp
 config.env
 static
 demo
@@ -100,8 +100,8 @@ var
 html
 .env.local.php
 temp
-.env.dist
 info.php
+.env.dist
 tests
 docker
 data
