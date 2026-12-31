@@ -331,6 +331,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.preprod
 .env.txt
 .ssh/id_ed25519
+@vite/client
 GponForm/diag_Form_images/
 app/.env.local
 autodiscover/autodiscover.json_@zdi/Powershell
@@ -343,7 +344,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.1
 .env.docker
 .env.test.local
-@vite/client
 app/.git/config
 pub/
 sftp-config.json
@@ -462,6 +462,7 @@ shared/.env
 .vscode/settings.json
 HNAP1/
 admin/
+api/v1/version
 compose/.env
 druid/index.html
 ecosystem.config.js
@@ -474,7 +475,6 @@ v2/_catalog
 .dockerenv
 .env.new
 actuator/configprops
-api/v1/version
 cms/.git/config
 config/.git/config
 config/application.yml

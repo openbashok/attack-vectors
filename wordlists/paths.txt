@@ -333,6 +333,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.config
 .env.preprod
 .env.txt
+@vite/client
 autodiscover/autodiscover.json
 build/.env
 config.inc.php
@@ -343,7 +344,6 @@ wp-config.bak
 .env.1
 .env.docker
 .env.test.local
-@vite/client
 app/.git/config
 conf/.env
 local_settings.py
@@ -458,6 +458,7 @@ shared/.env
 HNAP1/
 actuator/configprops
 admin/
+api/v1/version
 compose/.env
 config/application.yml
 config/aws.yml
@@ -472,7 +473,6 @@ vendor/.env
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockerenv
 .env.new
-api/v1/version
 app.js
 cms/.git/config
 config/.git/config

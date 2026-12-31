@@ -86,8 +86,8 @@ static
 demo
 beta
 config.php
-backup
 client
+backup
 laravel.log
 log
 HEAD
@@ -348,10 +348,10 @@ users
 sql
 .env.docker
 vpn
+@vite
 backup.zip
 testing
 wp-json
-@vite
 config.yml
 kyc
 production

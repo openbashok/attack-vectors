@@ -89,9 +89,9 @@ sse
 metadatauploader
 google-services.json
 server.js
+version
 aws.env
 mysql.sql
-version
 ScreenConnect.ClientSetup.msi
 requirements.txt
 env.json
@@ -159,9 +159,9 @@ v1
 login.cgi
 openapi.json
 update
+client
 wp-config.php.old
 HNAP1
-client
 login.htm
 sftp.json
 .git-credentials
