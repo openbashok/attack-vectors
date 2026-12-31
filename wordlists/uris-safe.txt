@@ -14,8 +14,8 @@ phpinfo.php
 .aws/credentials
 app/.env
 .env.old
-.env.prod
 config.json
+.env.prod
 api/.env
 info.php
 config/.env
@@ -31,8 +31,8 @@ docker-compose.yml
 wp-config.php
 .gitlab-ci.yml
 public/.env
-src/.env
 .well-known/security.txt
+src/.env
 web/.env
 _profiler/phpinfo
 server/.env
@@ -41,9 +41,9 @@ admin/.env
 config.js
 .env.backup
 docker-compose.yaml
+sitemap.xml
 secrets.json
 security.txt
-sitemap.xml
 www/.env
 core/.env
 site/.env
@@ -103,11 +103,11 @@ error.log
 mcp/
 shop/.env
 .env.local.php
+developmentserver/metadatauploader
 info
 portal/.env
 ../.env
 app_dev.php/_profiler/phpinfo
-developmentserver/metadatauploader
 test/.env
 settings.json
 blog/.env
@@ -250,8 +250,8 @@ version
 .aws/config
 admin/config.php
 phpinfo
-login.html
 config.php
+login.html
 .npmrc
 api/
 index.html
@@ -311,9 +311,9 @@ evox/about
 docker/.env
 .env.dev.local
 .git/logs/HEAD
+server-status
 .docker/.env
 files/
-server-status
 .travis.yml
 config/config.php
 settings.php
@@ -470,6 +470,7 @@ laravel/.env.example
 src/.env.local
 v2/_catalog
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+.dockerenv
 .env.new
 actuator/configprops
 api/v1/version
@@ -491,7 +492,6 @@ raw
 socket.io/_EIO=4_transport=websocket
 vendor/.env
 wp-config.old
-.dockerenv
 .env.bak_
 .env.old_
 .env.temp
@@ -1601,6 +1601,7 @@ api/credentials
 api/dev/.env
 api/docs
 api/docs/
+api/env
 api/shared/.env
 api/shared/config.env
 api/test/.env
@@ -2101,7 +2102,6 @@ api/actuator/env
 api/admin
 api/auth/callback
 api/debug
-api/env
 api/graphql
 api/hyper.Index/config
 api/info
@@ -2488,6 +2488,7 @@ services/deployment-agent/.env
 services/minio/.env
 services/registry/.env
 settings.php.bak
+settings.php.save
 shopdb/index.php_lang=en
 signin
 site/.git/config
@@ -8360,7 +8361,6 @@ settings.env
 settings.gradle
 settings.php.dist
 settings.php.old
-settings.php.save
 settings.php.txt
 settings.py.bak
 settings.yaml

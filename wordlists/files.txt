@@ -86,8 +86,8 @@ auth.json
 login.html
 open
 sse
-google-services.json
 metadatauploader
+google-services.json
 server.js
 aws.env
 mysql.sql
@@ -201,12 +201,12 @@ wc.db
 wp-login.php
 aab9
 %00.env
+server-status
 weblogin.cgi
 wp-config.php~
 .env.2
 .htaccess
 config.inc.php
-server-status
 .travis.yml
 home.tcl
 id_ed25519
@@ -329,6 +329,7 @@ credentials.yml
 ecosystem.config.js
 env.js
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+.dockerenv
 app.json
 bala
 raw
@@ -338,7 +339,6 @@ socket.io
 webui
 wp-config.old
 wso112233
-.dockerenv
 .env.bak~
 .env.old~
 .env.temp
@@ -1535,6 +1535,7 @@ server_info.php
 serverless.env.yml
 serviceAccountCredentials.json
 settings.php.bak
+settings.php.save
 setup.env
 setup.md
 site.tar.gz
@@ -3408,7 +3409,6 @@ settings.local.yml
 settings.old.php
 settings.php.dist
 settings.php.old
-settings.php.save
 settings.php.txt
 settings.py.bak
 settings.yaml

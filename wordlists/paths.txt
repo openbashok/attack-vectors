@@ -43,10 +43,10 @@ config.js
 .env.backup
 docker-compose.yaml
 secrets.json
+sitemap.xml
 www/.env
 core/.env
 security.txt
-sitemap.xml
 test.php
 site/.env
 appsettings.json
@@ -103,12 +103,12 @@ staging/.env
 error.log
 ../.env
 cms/.env
+developmentserver/metadatauploader
 mcp/
 portal/.env
 shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
-developmentserver/metadatauploader
 info
 test/.env
 settings.json
@@ -249,9 +249,9 @@ version
 admin/config.php
 phpinfo
 remote/login
+config.php
 login.html
 .npmrc
-config.php
 api/
 index.html
 .env.development.local
@@ -302,12 +302,12 @@ wp-config.php~
 HNAP1
 cgi-bin/home.tcl
 config/master.key
+server-status
 sitecore/login
 weblogin.cgi
 doc/index.html
 docker/.env
 evox/about
-server-status
 .git/logs/HEAD
 .env.dev.local
 .docker/.env
@@ -469,6 +469,7 @@ src/.env.local
 v2/_catalog
 vendor/.env
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
+.dockerenv
 .env.new
 api/v1/version
 app.js
@@ -491,7 +492,6 @@ service-account.json
 socket.io/
 wp-config.old
 wp-content/.env
-.dockerenv
 .env.bak~
 .env.old~
 .env.temp
@@ -1609,6 +1609,7 @@ api/credentials
 api/dev/.env
 api/docs
 api/docs/
+api/env
 api/graphql
 api/test/.env
 api/v1/auto_login
@@ -2115,7 +2116,6 @@ api/admin
 api/auth/callback
 api/command
 api/debug
-api/env
 api/hyper.Index/config
 api/info
 api/keys
@@ -2529,6 +2529,7 @@ services/minio/.env
 services/registry/.env
 settings%2ejson
 settings.php.bak
+settings.php.save
 shopdb/index.php
 signin
 site/.git/config
@@ -8285,7 +8286,6 @@ settings.env
 settings.gradle
 settings.php.dist
 settings.php.old
-settings.php.save
 settings.php.txt
 settings.py.bak
 settings.yaml
