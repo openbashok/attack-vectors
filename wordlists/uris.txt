@@ -135,6 +135,7 @@ system/.env
 assets/.env
 assets/config.json
 demo/.env
+geoserver/web/
 info/
 project/.env
 sendgrid/.env
@@ -149,7 +150,6 @@ apis/.env
 base/.env
 env-config.js
 env.json
-geoserver/web/
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -259,10 +259,10 @@ index.html
 wp-config.php.old
 login.htm
 manage/account/login
+openapi.json
 remote/login
 .env~
 admin/index.html
-openapi.json
 .env.stage
 Dr0v
 .git-credentials
@@ -291,10 +291,10 @@ Jenkinsfile
 aab9
 .docker/config.json
 .env.swp
+phpmyadmin/
 ws
 .svn/wc.db
 RDWeb
-phpmyadmin/
 .git/index
 .htaccess
 config/secrets.yml
@@ -302,13 +302,13 @@ wp-config.php~
 .env.sample
 .vscode/sftp.json
 HNAP1
+cgi-bin/home.tcl
 config/master.key
 doc/index.html
 evox/about
-cgi-bin/home.tcl
-docker/.env
 sitecore/login
 weblogin.cgi
+docker/.env
 .env.dev.local
 .git/logs/HEAD
 .docker/.env
@@ -363,6 +363,7 @@ phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+@vite/client
 admin/.git/config
 app/.env.production
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
@@ -382,7 +383,6 @@ v1
 .env.2
 .env.copy
 ?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
-@vite/client
 Gemfile.lock
 downloads/
 hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
@@ -539,6 +539,7 @@ wsman
 Dockerfile
 abc6
 abc8
+api/v1/version
 backups/.env
 config.php.old
 config.yml
@@ -568,7 +569,6 @@ v1/models
 wp-config.php.swp
 .pypirc
 .ssh/config
-api/v1/version
 auth.json
 credentials.yml
 development/.env
@@ -630,6 +630,7 @@ sites/default/settings.php
 sslvpn_logon.shtml
 wp-config.txt
 wp-content/uploads/
+www.cloudflare.com:443
 .env.local.backup
 .env_example
 .git/refs/heads/main
@@ -666,7 +667,6 @@ panel/.env
 sonicui/7/login/
 webui
 wiki
-www.cloudflare.com:443
 .env.aws
 .gitmodules
 .npmrc._default

@@ -134,6 +134,7 @@ system/.env
 assets/.env
 assets/config.json
 demo/.env
+geoserver/web/
 info/
 project/.env
 sendgrid/.env
@@ -148,7 +149,6 @@ apis/.env
 base/.env
 env-config.js
 env.json
-geoserver/web/
 uploads/.env
 .env.example.php
 .env.php-backup
@@ -256,9 +256,9 @@ api/
 index.html
 .env.development.local
 wp-config.php.old
+openapi.json
 login.htm
 manage/account/login
-openapi.json
 .env.stage
 .env~
 admin/index.html
@@ -290,25 +290,25 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.swp
 aab9
 .svn/wc.db
+phpmyadmin/
 ws
 .git/index
 RDWeb
 config/secrets.yml
-phpmyadmin/
 wp-config.php~
 .env.sample
 .htaccess
 .vscode/sftp.json
 HNAP1
 config/master.key
+cgi-bin/home.tcl
 doc/index.html
 docker/.env
 evox/about
-.git/logs/HEAD
-cgi-bin/home.tcl
-server-status
 sitecore/login
 weblogin.cgi
+.git/logs/HEAD
+server-status
 .env.dev.local
 .docker/.env
 .travis.yml
@@ -364,6 +364,7 @@ phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
+@vite/client
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/authLogin.cgi
@@ -379,7 +380,6 @@ terraform.tfvars
 v1
 .env.2
 .env.copy
-@vite/client
 Gemfile.lock
 api/.env.local
 docker-compose.override.yml
@@ -542,6 +542,7 @@ wsman
 abc6
 abc8
 adminer.php
+api/v1/version
 auth
 cgi-bin/luci/;stok=/locale
 docker/compose/.env
@@ -569,7 +570,6 @@ logon/LogonPoint/index.html
 mailer/.env
 sftp.json
 wp-login.php
-api/v1/version
 application-prod.yml
 auth.json
 health/liveliness
@@ -630,6 +630,7 @@ sites/all/libraries/mailchimp/.env
 sites/default/settings.php
 sslvpn_logon.shtml
 wp-content/uploads/
+www.cloudflare.com:443
 .env.local.backup
 .env.qa
 .env_example
@@ -665,7 +666,6 @@ sonicui/7/login/
 webui
 wiki
 wp-config.php.dist
-www.cloudflare.com:443
 .config/gcloud/application_default_credentials.json
 .env.vault
 .gitmodules
