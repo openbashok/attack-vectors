@@ -115,6 +115,7 @@ blog/.env
 home/.env
 main/.env
 new/.env
+aaa9
 apps/.env
 debug/default/view?panel=config
 laravel.log
@@ -124,7 +125,6 @@ server.js
 test
 google-services.json
 media/.env
-aaa9
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open?file=app/config/parameters.yml

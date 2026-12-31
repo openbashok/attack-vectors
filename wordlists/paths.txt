@@ -121,11 +121,11 @@ blog/.env
 home/.env
 local/.env
 server.js
+aaa9
 google-services.json
 laravel.log
 test
 media/.env
-aaa9
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
