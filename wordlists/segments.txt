@@ -94,8 +94,8 @@ HEAD
 .env.test
 view
 index.html
-.env.development
 .well-known
+.env.development
 var
 html
 .env.local.php
