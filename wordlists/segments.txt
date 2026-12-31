@@ -71,8 +71,8 @@ wp-content
 security.txt
 .env.prod
 .env.save
-info
 phpinfo.php
+info
 .env.old
 twilio
 default
@@ -2156,6 +2156,7 @@ android
 anonymous-cli-metrics.json
 api-backend
 api-node
+api.json
 api1
 api_source
 apiv1
@@ -4146,7 +4147,6 @@ api-key.txt
 api-test
 api.goover.city
 api.js
-api.json
 api2
 api3
 api4

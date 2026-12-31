@@ -1126,6 +1126,7 @@ amlogin
 amplify%2eyaml
 amplify%2eyml
 anonymous-cli-metrics.json
+api.json
 apmcfgupload
 app%2ephp
 app.js.map
@@ -2432,7 +2433,6 @@ apache2%2ephp
 apc%2ephp
 api-key.txt
 api.js
-api.json
 api_keys%2ejson
 apidocs
 apiserver-etcd-client.key

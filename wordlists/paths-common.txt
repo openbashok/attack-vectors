@@ -1587,6 +1587,7 @@ am_bin/amlogin
 anaconda/.env
 ansible/.env
 api-docs/
+api.json
 api/%2eenv
 api/.env.bak
 api/.env.dev

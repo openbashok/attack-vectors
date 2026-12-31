@@ -1580,6 +1580,7 @@ am_bin/amlogin
 anaconda/.env
 ansible/.env
 api-docs/
+api.json
 api/.env.bak
 api/.env.dev
 api/.env.development
@@ -4192,7 +4193,6 @@ api-test/.env
 api.env
 api.goover.city/release/composer/.env
 api.js
-api.json
 api/%2eenv
 api/%2eenv%2eback
 api/%2eenv%2eexample
