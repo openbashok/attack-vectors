@@ -289,8 +289,8 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .docker/config.json
 .env.swp
 aab9
-.svn/wc.db
 phpmyadmin/
+.svn/wc.db
 ws
 .git/index
 RDWeb
@@ -300,13 +300,13 @@ wp-config.php~
 .htaccess
 .vscode/sftp.json
 HNAP1
-config/master.key
 cgi-bin/home.tcl
+config/master.key
+sitecore/login
+weblogin.cgi
 doc/index.html
 docker/.env
 evox/about
-sitecore/login
-weblogin.cgi
 .git/logs/HEAD
 server-status
 .env.dev.local
@@ -355,6 +355,7 @@ config.py
 database/.env
 manager/html
 www/.git/config
+@vite/client
 app/.env.production
 config.yaml
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -364,7 +365,6 @@ phpunit/src/Util/PHP/eval-stdin.php
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .circleci/config.yml
-@vite/client
 admin/.git/config
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
 cgi-bin/authLogin.cgi
@@ -519,6 +519,7 @@ Dockerfile
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
+api/v1/version
 app.json
 backups/.env
 config.php.old
@@ -542,7 +543,6 @@ wsman
 abc6
 abc8
 adminer.php
-api/v1/version
 auth
 cgi-bin/luci/;stok=/locale
 docker/compose/.env
