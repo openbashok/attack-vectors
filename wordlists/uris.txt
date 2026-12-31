@@ -50,8 +50,8 @@ site/.env
 test.php
 appsettings.json
 database.sql
-env
 mcp
+env
 credentials.json
 .env.testing
 application.yml
@@ -92,15 +92,15 @@ v1/.env
 application/.env
 secrets.yml
 sendgrid.env
+sse
 backup/.env
 config.env
 debug.log
-sse
 staging/.env
 dashboard/.env
+mcp/
 cms/.env
 error.log
-mcp/
 shop/.env
 .env.local.php
 developmentserver/metadatauploader
@@ -109,12 +109,12 @@ portal/.env
 ../.env
 app_dev.php/_profiler/phpinfo
 test/.env
+Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 settings.json
 blog/.env
 home/.env
 main/.env
 new/.env
-Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 apps/.env
 debug/default/view?panel=config
 laravel.log
@@ -133,6 +133,7 @@ phpinfo/
 system/.env
 ?phpinfo=-1
 ?url=.env
+api/mcp
 assets/.env
 assets/config.json
 demo/.env
@@ -144,7 +145,6 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
-api/mcp
 api/v2/.env
 apis/.env
 base/.env
@@ -263,8 +263,8 @@ openapi.json
 admin/index.html
 remote/login
 .env~
-.env.stage
 Dr0v
+.env.stage
 .git-credentials
 favicon.ico/
 .htpasswd
