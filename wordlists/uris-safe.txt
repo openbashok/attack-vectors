@@ -273,9 +273,9 @@ login.jsp
 .ssh/id_rsa
 cgi-bin/login.cgi
 .env.template
+owa/auth/logon.aspx
 .env.staging.local
 config/database.yml
-owa/auth/logon.aspx
 actuator/env
 wp-config.php.save
 actuator/health

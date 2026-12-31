@@ -208,9 +208,9 @@ metadatauploader
 server.js
 aws.env
 erp
+logon.aspx
 mysql.sql
 platform
-logon.aspx
 stage
 base
 requirements.txt

@@ -271,9 +271,9 @@ login.jsp
 .env.live
 .env.template
 cgi-bin/login.cgi
+owa/auth/logon.aspx
 .env.staging.local
 config/database.yml
-owa/auth/logon.aspx
 actuator/env
 wp-config.php.save
 actuator/health

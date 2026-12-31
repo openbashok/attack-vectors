@@ -175,8 +175,8 @@ client
 .env.config
 .env.dev.local
 .env.jpg
-.env.staging.local
 logon.aspx
+.env.staging.local
 .env.docker
 backup.zip
 auth
