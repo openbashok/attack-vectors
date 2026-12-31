@@ -108,9 +108,9 @@ portal/.env
 shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
+developmentserver/metadatauploader
 info
 test/.env
-developmentserver/metadatauploader
 settings.json
 main/.env
 new/.env

@@ -107,8 +107,8 @@ info
 portal/.env
 ../.env
 app_dev.php/_profiler/phpinfo
-test/.env
 developmentserver/metadatauploader
+test/.env
 settings.json
 blog/.env
 home/.env

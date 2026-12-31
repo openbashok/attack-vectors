@@ -108,9 +108,9 @@ portal/.env
 shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
+developmentserver/metadatauploader
 info
 test/.env
-developmentserver/metadatauploader
 settings.json
 main/.env
 new/.env
@@ -2172,6 +2172,7 @@ build/%2eenv
 buildspec.yml
 cardea/backend/.env
 cdn/.env
+cdtoolgetcfg.cgi
 cgi-bin/config.exp
 cgi-bin/luci/;stok=/local
 cgi-bin/main.pl
@@ -4169,6 +4170,7 @@ api-test/.env
 api.env
 api.goover.city/release/composer/.env
 api.js
+api.json
 api/%2eenv%2eback
 api/%2eenv%2eexample
 api/%2eenv%2esample

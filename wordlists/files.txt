@@ -1414,6 +1414,7 @@ board.cgi
 buildspec.yml
 c
 callback
+cdtoolgetcfg.cgi
 clientaccesspolicy.xml
 cline_mcp_settings.json
 cmd.exe
@@ -2430,6 +2431,7 @@ apache2%2ephp
 apc%2ephp
 api-key.txt
 api.js
+api.json
 api_keys%2ejson
 apidocs
 apiserver-etcd-client.key

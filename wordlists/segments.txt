@@ -202,8 +202,8 @@ compose
 k8s
 bot
 developer
-google-services.json
 developmentserver
+google-services.json
 metadatauploader
 server.js
 aws.env
@@ -2799,6 +2799,7 @@ board.cgi
 buildspec.yml
 callback
 cdn
+cdtoolgetcfg.cgi
 clientaccesspolicy.xml
 cline_mcp_settings.json
 cmd.exe
@@ -4144,6 +4145,7 @@ api-key.txt
 api-test
 api.goover.city
 api.js
+api.json
 api2
 api3
 api4
