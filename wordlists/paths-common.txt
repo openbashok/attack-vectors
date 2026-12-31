@@ -325,6 +325,7 @@ config/app.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.ci
 .ssh/id_ed25519
+@vite/client
 app/.env.local
 backup.tar.gz
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -333,7 +334,6 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.config
 .env.preprod
 .env.txt
-@vite/client
 autodiscover/autodiscover.json
 build/.env
 config.inc.php
@@ -451,6 +451,7 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
+api/v1/version
 assets../.git/config
 media../.git/config
 shared/.env
@@ -458,7 +459,6 @@ shared/.env
 HNAP1/
 actuator/configprops
 admin/
-api/v1/version
 compose/.env
 config/application.yml
 config/aws.yml

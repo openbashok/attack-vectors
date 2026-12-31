@@ -325,6 +325,7 @@ config/app.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 .env.ci
 .ssh/id_ed25519
+@vite/client
 app/.env.local
 backup.tar.gz
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -333,7 +334,6 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.config
 .env.preprod
 .env.txt
-@vite/client
 autodiscover/autodiscover.json
 build/.env
 config.inc.php
@@ -451,6 +451,7 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
+api/v1/version
 assets../.git/config
 media../.git/config
 shared/.env
@@ -458,7 +459,6 @@ shared/.env
 HNAP1/
 actuator/configprops
 admin/
-api/v1/version
 compose/.env
 config/application.yml
 config/aws.yml
@@ -12732,6 +12732,7 @@ wp-content/plugins/contact-form-7-db/img/upload.php
 wp-content/plugins/export-wp-page-to-static-html/README.txt
 wp-content/plugins/formcraft/file-upload/server/content/files/pentest_proof_6c9f30.php
 wp-content/plugins/formcraft/file-upload/server/content/upload.php
+wp-content/plugins/local-sync/readme.txt
 wp-content/plugins/realia/libraries/PayPal-PHP-SDK/.env
 wp-content/plugins/some-plugin/config.php
 wp-content/plugins/wp-file-manager/lib/files/pentest_proof_6c9f30.php

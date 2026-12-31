@@ -85,8 +85,8 @@ config.env
 static
 demo
 beta
-config.php
 client
+config.php
 backup
 laravel.log
 log
@@ -216,10 +216,10 @@ stage
 Bin
 ScreenConnect.ClientSetup.msi
 base
+plugins
 requirements.txt
 env.json
 library
-plugins
 aaa9
 content
 env-config.js
@@ -347,8 +347,8 @@ users
 .env.staging.local
 sql
 .env.docker
-vpn
 @vite
+vpn
 backup.zip
 testing
 wp-json
@@ -1034,6 +1034,7 @@ msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_6.3.9600.16384_en
 openai.json
 opt
 picture
+readme.txt
 route
 sellers.json
 setup
@@ -1122,7 +1123,6 @@ password
 pluginlist.xml
 production.sqlite3
 psnlink
-readme.txt
 sdesktop
 secrets.toml
 sendgrid_keys

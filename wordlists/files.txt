@@ -88,8 +88,8 @@ open
 sse
 metadatauploader
 google-services.json
-server.js
 version
+server.js
 aws.env
 mysql.sql
 ScreenConnect.ClientSetup.msi
@@ -537,6 +537,7 @@ index.do
 license.txt
 next
 openai.json
+readme.txt
 remote
 sellers.json
 sign_in
@@ -597,7 +598,6 @@ oem-customization
 pluginlist.xml
 production.sqlite3
 r
-readme.txt
 secrets.toml
 sendgrid_keys
 serverless.yaml

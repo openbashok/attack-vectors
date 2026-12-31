@@ -324,6 +324,7 @@ config/app.php
 sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 wp-config.php.orig
 .env.ci
+@vite/client
 backup.zip
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -331,7 +332,6 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.preprod
 .env.txt
 .ssh/id_ed25519
-@vite/client
 GponForm/diag_Form_images/
 app/.env.local
 autodiscover/autodiscover.json_@zdi/Powershell
@@ -455,6 +455,7 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
+api/v1/version
 assets../.git/config
 media../.git/config
 shared/.env
@@ -462,7 +463,6 @@ shared/.env
 .vscode/settings.json
 HNAP1/
 admin/
-api/v1/version
 compose/.env
 druid/index.html
 ecosystem.config.js
