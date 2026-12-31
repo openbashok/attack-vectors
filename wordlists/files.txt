@@ -59,9 +59,9 @@ settings.json
 secrets.json
 docker-compose.yaml
 dump.sql
+sitemap.xml
 terraform.tfstate
 test.php
-sitemap.xml
 error.log
 web
 appsettings.json

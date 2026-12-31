@@ -33,8 +33,8 @@ wp-config.php
 .gitlab-ci.yml
 public/.env
 src/.env
-web/.env
 .well-known/security.txt
+web/.env
 _profiler/phpinfo
 server/.env
 frontend/.env
@@ -125,9 +125,9 @@ google-services.json
 laravel.log
 test
 media/.env
+aaa9
 mysql.sql
 secrets.env
-aaa9
 app_dev.php/_profiler/open
 geoserver/web/
 phpinfo/
@@ -342,6 +342,7 @@ wp-config.bak
 .env.1
 .env.docker
 .env.test.local
+@vite/client
 app/.git/config
 conf/.env
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -351,7 +352,6 @@ sftp-config.json
 www.zip
 .env.secret
 .netrc
-@vite/client
 config.py
 database/.env
 manager/html
@@ -470,6 +470,7 @@ v2/_catalog
 vendor/.env
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.new
+api/v1/version
 app.js
 cms/.git/config
 config/.git/config
@@ -498,7 +499,6 @@ wp-content/.env
 .remote-sync.json
 .ssh/id_dsa
 ReportServer
-api/v1/version
 app/config/.env
 app/settings.py
 auth.html

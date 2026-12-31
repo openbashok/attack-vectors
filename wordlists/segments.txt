@@ -67,8 +67,8 @@ bin
 secrets.yaml
 server
 wp-content
-.%2e
 security.txt
+.%2e
 .env.prod
 .env.save
 info
@@ -86,8 +86,8 @@ static
 demo
 beta
 config.php
-backup
 client
+backup
 laravel.log
 log
 HEAD
@@ -151,10 +151,10 @@ docker-compose.yaml
 new
 dump.sql
 node
+sitemap.xml
 terraform.tfstate
 test.php
 local
-sitemap.xml
 docs
 error.log
 media
@@ -198,9 +198,9 @@ open
 v3
 login.html
 sse
+version
 compose
 k8s
-version
 bot
 developer
 developmentserver
@@ -279,8 +279,8 @@ login.jsp
 .docker
 .env.sample
 .vscode
-database
 aab8
+database
 +CSCOE+
 files
 logon.html
@@ -350,11 +350,11 @@ sql
 vpn
 backup.zip
 wp-json
+@vite
 config.yml
 kyc
 production
 testing
-@vite
 resources
 sdk
 settings.php

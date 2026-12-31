@@ -43,8 +43,8 @@ config.js
 docker-compose.yaml
 secrets.json
 security.txt
-www/.env
 sitemap.xml
+www/.env
 core/.env
 site/.env
 test.php
@@ -124,9 +124,9 @@ server.js
 test
 google-services.json
 media/.env
+aaa9
 mysql.sql
 secrets.env
-aaa9
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 geoserver/web/
 phpinfo/
@@ -341,6 +341,7 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.1
 .env.docker
 .env.test.local
+@vite/client
 app/.git/config
 containers/json
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -348,7 +349,6 @@ pub/
 sftp-config.json
 terraform.tfstate.backup
 wp-config.bak
-@vite/client
 conf/.env
 config.py
 database/.env
@@ -472,6 +472,7 @@ v2/_catalog
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .env.new
 actuator/configprops
+api/v1/version
 cms/.git/config
 config/.git/config
 config/application.yml
@@ -496,7 +497,6 @@ wp-config.old
 .env.temp
 .remote-sync.json
 ReportServer
-api/v1/version
 app.js
 app/config/.env
 auth.html
