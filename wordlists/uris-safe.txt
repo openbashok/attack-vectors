@@ -538,6 +538,7 @@ wsman
 .env.zip
 .env_prod
 Dockerfile
+Public/home/js/check.js
 abc6
 abc8
 backups/.env
@@ -554,7 +555,6 @@ static/admin/javascript/hetong.js
 xmlrpc.php
 .env.www
 .github/workflows/deploy.yml
-Public/home/js/check.js
 RDWeb/Pages
 abc7
 adminer.php
@@ -575,6 +575,7 @@ development/.env
 health/liveliness
 mailer/.env
 protected/.env
+redfish/v1/
 status
 var/www/.env
 wp-login.php
@@ -583,7 +584,6 @@ wp-login.php
 application-prod.yml
 cgi-bin/.env
 production/.env
-redfish/v1/
 remote/login_lang=en
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz

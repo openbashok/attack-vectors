@@ -540,6 +540,7 @@ wsman
 .env.zip
 .env_prod
 .github/workflows/deploy.yml
+Public/home/js/check.js
 abc6
 abc8
 adminer.php
@@ -558,7 +559,6 @@ wp-config.php.swp
 .env.www
 .pypirc
 .ssh/config
-Public/home/js/check.js
 RDWeb/Pages
 abc7
 config.inc.php.bak
@@ -574,6 +574,7 @@ application-prod.yml
 auth.json
 health/liveliness
 protected/.env
+redfish/v1/
 status
 var/www/.env
 wp-config.php.txt
@@ -585,7 +586,6 @@ appsettings.Production.json
 cgi-bin/.env
 human.aspx
 production/.env
-redfish/v1/
 setup.cgi
 showLogin.cc
 vpn/js/rdx/core/lang/rdx_en.json.gz

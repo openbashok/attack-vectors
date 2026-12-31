@@ -382,6 +382,7 @@ abc6
 abc8
 adminer.php
 application-prod.yml
+check.js
 deploy.yml
 hetong.js
 i.php
@@ -391,7 +392,6 @@ wp-config.php.swp
 .env.www
 .pypirc
 abc7
-check.js
 config.inc.php.bak
 errors.log
 favicon.png
