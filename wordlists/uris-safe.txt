@@ -30,8 +30,8 @@ docker-compose.yml
 .env.test
 wp-config.php
 .gitlab-ci.yml
-public/.env
 .well-known/security.txt
+public/.env
 src/.env
 web/.env
 _profiler/phpinfo
@@ -11501,6 +11501,7 @@ command.php
 component/.env
 components
 components/
+components/com_sppagebuilder/assets/css/animate.min.css
 compose.yaml_v=18e6211f905e3d7d
 compose/production.env.example
 computeMetadata/v1/

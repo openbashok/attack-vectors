@@ -315,11 +315,11 @@ backups
 s3
 wp-config.php.old
 HNAP1
+css
 login.htm
 modules
 about
 chunks
-css
 $(pwd)
 autodiscover
 manager
@@ -1257,6 +1257,7 @@ ckeditor
 claude.json
 coder
 coffee
+components
 config%2einc%2ephp%2ebak
 config%2eyml
 connect.cgi
@@ -1377,7 +1378,6 @@ bucket.env
 charts
 class_parts
 cli
-components
 compose.yaml
 config.bak
 confluence

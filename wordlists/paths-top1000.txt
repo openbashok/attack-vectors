@@ -31,9 +31,9 @@ docker-compose.yml
 .env.test
 wp-config.php
 .gitlab-ci.yml
+.well-known/security.txt
 public/.env
 src/.env
-.well-known/security.txt
 web/.env
 _profiler/phpinfo
 server/.env
