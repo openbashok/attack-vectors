@@ -51,8 +51,8 @@ test.php
 appsettings.json
 database.sql
 env
-credentials.json
 mcp
+credentials.json
 .env.testing
 application.yml
 html/.env
@@ -100,10 +100,10 @@ staging/.env
 dashboard/.env
 cms/.env
 error.log
+mcp/
 shop/.env
 .env.local.php
 info
-mcp/
 portal/.env
 ../.env
 app_dev.php/_profiler/phpinfo
@@ -143,6 +143,7 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
+api/mcp
 api/v2/.env
 apis/.env
 base/.env
@@ -156,7 +157,6 @@ uploads/.env
 .env.php.backup
 .env.production.php
 administrator/.env
-api/mcp
 app_dev.php/_profiler/.env
 aws.env
 config.dev.php
@@ -330,6 +330,7 @@ backup.zip
 .env.txt
 .ssh/id_ed25519
 app/.env.local
+autodiscover/autodiscover.json?@zdi/Powershell
 backup.tar.gz
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -340,7 +341,6 @@ vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.test.local
 GponForm/diag_Form?images/
 app/.git/config
-autodiscover/autodiscover.json?@zdi/Powershell
 containers/json
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php

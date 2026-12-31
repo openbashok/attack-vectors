@@ -97,18 +97,18 @@ config.env
 debug.log
 sendgrid.env
 debug/default/view
-dashboard/.env
 sse
+dashboard/.env
 staging/.env
 error.log
 ../.env
 cms/.env
+mcp/
 portal/.env
 shop/.env
 .env.local.php
 app_dev.php/_profiler/phpinfo
 info
-mcp/
 test/.env
 developmentserver/metadatauploader
 settings.json
@@ -142,6 +142,7 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
+api/mcp
 api/v2/.env
 apis/.env
 base/.env
@@ -155,7 +156,6 @@ uploads/.env
 .env.php.backup
 .env.production.php
 administrator/.env
-api/mcp
 app_dev.php/_profiler/.env
 auth/.env
 aws.env
@@ -330,6 +330,7 @@ backup.tar.gz
 .env.config
 .env.preprod
 .env.txt
+autodiscover/autodiscover.json
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config.inc.php
@@ -341,7 +342,6 @@ wp-config.bak
 .env.docker
 .env.test.local
 app/.git/config
-autodiscover/autodiscover.json
 conf/.env
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php

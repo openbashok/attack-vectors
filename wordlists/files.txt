@@ -15,8 +15,8 @@ config.json
 .env.bak
 login
 robots.txt
-.env.staging
 mcp
+.env.staging
 .env.example
 .env.dev
 credentials
@@ -234,11 +234,11 @@ diag_Form
 register
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 authorized_keys
+autodiscover.json
 terraform.tfstate.backup
 wp-config.bak
 %252eenv
 .env.secret
-autodiscover.json
 local_settings.py
 microsoft.exchange.ediscovery.exporttool.application
 pub
