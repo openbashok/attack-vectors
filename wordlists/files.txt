@@ -100,6 +100,7 @@ env-config.js
 .env.php.bak
 .env.sample.php
 app.log
+version
 .env.example.php
 .env.php-backup
 .env.php-bak
@@ -109,7 +110,6 @@ config.dev.php
 configuration.json
 logs
 server.key
-version
 bedrock.env
 credentials.xml
 dev
@@ -170,8 +170,8 @@ database.php
 .env.template
 .htpasswd
 about
-.env.preprod
 client
+.env.preprod
 .env.config
 .env.dev.local
 .env.jpg
@@ -184,9 +184,9 @@ config.yml
 RDWeb
 settings.php
 configuration.php
+sdk
 wp-config.php.save
 phpmyadmin
-sdk
 .env.1
 .env.default
 .env_sample

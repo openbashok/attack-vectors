@@ -270,8 +270,8 @@ private
 wp-config.php.bak
 ws
 mail
-.env.stage
 health
+.env.stage
 remote
 rest
 wp-includes
@@ -355,11 +355,11 @@ kyc
 production
 testing
 resources
+sdk
 settings.php
 cloud
 configuration.php
 doc
-sdk
 wp-config.php.save
 bdd
 dist
@@ -373,6 +373,7 @@ phpinfo%2ephp
 refs
 secure
 welcome.cgi
+@vite
 Citrix
 ClientWebServic
 StoreWeb
@@ -382,7 +383,6 @@ microsoft-server-activesync
 public_html
 storeweb
 wsuscontent
-@vite
 Jenkinsfile
 Login
 LogonPoint

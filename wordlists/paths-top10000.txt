@@ -277,8 +277,8 @@ config/database.yml
 actuator/env
 wp-config.php.save
 actuator/health
-api.ipinfo.io:443
 sdk
+api.ipinfo.io:443
 .env.default
 config/database.php
 icanhazip.com:443
@@ -379,6 +379,7 @@ terraform.tfvars
 v1
 .env.2
 .env.copy
+@vite/client
 Gemfile.lock
 api/.env.local
 docker-compose.override.yml
@@ -392,7 +393,6 @@ vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .env.yml
 .ssh/authorized_keys
-@vite/client
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ___proxy_subdomain_whm/login/
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -569,6 +569,7 @@ logon/LogonPoint/index.html
 mailer/.env
 sftp.json
 wp-login.php
+api/v1/version
 application-prod.yml
 auth.json
 health/liveliness
@@ -580,7 +581,6 @@ wp-config.php.txt
 .github/workflows/ci.yml
 _profiler
 actuator/heapdump
-api/v1/version
 appsettings.Production.json
 cgi-bin/.env
 human.aspx

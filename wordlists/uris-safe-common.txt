@@ -277,10 +277,10 @@ owa/auth/logon.aspx
 .env.staging.local
 config/database.yml
 actuator/env
-wp-config.php.save
 actuator/health
-api.ipinfo.io:443
 sdk
+wp-config.php.save
+api.ipinfo.io:443
 .env.default
 config/database.php
 icanhazip.com:443
@@ -381,6 +381,7 @@ secrets.py
 v1
 .env.2
 .env.copy
+@vite/client
 Gemfile.lock
 _%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
 downloads/
@@ -393,7 +394,6 @@ vendor/phpunit/phpunit/LICENSE/eval-stdin.php
 vendor/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 .env.yml
-@vite/client
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 api/.env.local
@@ -568,6 +568,7 @@ v1/models
 wp-config.php.swp
 .pypirc
 .ssh/config
+api/v1/version
 auth.json
 credentials.yml
 development/.env
@@ -579,7 +580,6 @@ var/www/.env
 wp-login.php
 .env.prod.local
 .github/workflows/ci.yml
-api/v1/version
 application-prod.yml
 cgi-bin/.env
 production/.env
