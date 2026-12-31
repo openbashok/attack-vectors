@@ -40,8 +40,8 @@ logs
 .env.bak
 public
 laravel
-backend
 v1
+backend
 robots.txt
 aws
 credentials
@@ -200,12 +200,12 @@ login.html
 sse
 compose
 k8s
+version
 bot
 developer
 developmentserver
 google-services.json
 metadatauploader
-version
 server.js
 aws.env
 erp
@@ -354,10 +354,10 @@ config.yml
 kyc
 production
 testing
+@vite
 resources
 sdk
 settings.php
-@vite
 cloud
 configuration.php
 doc

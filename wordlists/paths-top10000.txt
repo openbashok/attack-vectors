@@ -124,9 +124,9 @@ google-services.json
 laravel.log
 test
 media/.env
+Bin/ScreenConnect.ClientSetup.msi
 mysql.sql
 secrets.env
-Bin/ScreenConnect.ClientSetup.msi
 aaa9
 app_dev.php/_profiler/open
 geoserver/web/
@@ -351,11 +351,11 @@ sftp-config.json
 www.zip
 .env.secret
 .netrc
+@vite/client
 config.py
 database/.env
 manager/html
 www/.git/config
-@vite/client
 app/.env.production
 config.yaml
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -498,6 +498,7 @@ wp-content/.env
 .remote-sync.json
 .ssh/id_dsa
 ReportServer
+api/v1/version
 app/config/.env
 app/settings.py
 auth.html
@@ -519,7 +520,6 @@ Dockerfile
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
-api/v1/version
 app.json
 backups/.env
 config.php.old

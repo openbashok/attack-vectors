@@ -123,9 +123,9 @@ server.js
 test
 google-services.json
 media/.env
+Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 mysql.sql
 secrets.env
-Bin/ScreenConnect.ClientSetup.msi_e=Access_y=Guest
 aaa9
 app_dev.php/_profiler/open_file=app/config/parameters.yml
 geoserver/web/
@@ -348,6 +348,7 @@ pub/
 sftp-config.json
 terraform.tfstate.backup
 wp-config.bak
+@vite/client
 conf/.env
 config.py
 database/.env
@@ -357,7 +358,6 @@ www.zip
 www/.git/config
 .env.secret
 .netrc
-@vite/client
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -496,6 +496,7 @@ wp-config.old
 .env.temp
 .remote-sync.json
 ReportServer
+api/v1/version
 app.js
 app/config/.env
 auth.html
@@ -521,7 +522,6 @@ wp-content/.env
 _layouts/15/error.aspx
 api/session/properties
 api/v1/.env
-api/v1/version
 app.json
 app/settings.py
 config.php_
