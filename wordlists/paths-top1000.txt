@@ -83,8 +83,8 @@ db.sql
 package-lock.json
 package.json
 yarn.lock
-htdocs/.env
 *
+htdocs/.env
 app/config/parameters.yml
 v1/.env
 v2/.env
@@ -314,11 +314,11 @@ server-status
 .travis.yml
 files/
 .env.uat
+GponForm/diag_Form
 config/config.php
 settings.php
 web/
 wp-config.php.orig
-GponForm/diag_Form
 admin/login.asp
 backup.zip
 config/app.php
@@ -335,6 +335,7 @@ build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 config.inc.php
 containers/json
+ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 wp-config.bak
@@ -343,7 +344,6 @@ wp-config.bak
 .env.test.local
 app/.git/config
 conf/.env
-ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 local_settings.py
 pub/
