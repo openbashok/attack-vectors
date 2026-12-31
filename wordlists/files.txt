@@ -92,9 +92,9 @@ server.js
 aws.env
 mysql.sql
 version
+ScreenConnect.ClientSetup.msi
 requirements.txt
 env.json
-ScreenConnect.ClientSetup.msi
 aaa9
 env-config.js
 .config.yaml
@@ -156,8 +156,8 @@ id_rsa
 .env.swp
 sh
 v1
-openapi.json
 login.cgi
+openapi.json
 update
 wp-config.php.old
 HNAP1
@@ -195,10 +195,10 @@ index
 phpinfo%2ephp
 welcome.cgi
 icanhazip.com:443
+ws
 Jenkinsfile
 wc.db
 wp-login.php
-ws
 aab9
 %00.env
 weblogin.cgi
@@ -206,12 +206,12 @@ wp-config.php~
 .env.2
 .htaccess
 config.inc.php
+server-status
 .travis.yml
 home.tcl
 id_ed25519
 json
 master.key
-server-status
 .EnV
 .env.ci
 swagger.json
