@@ -78,10 +78,10 @@ terraform.tfstate
 api/.git/config
 package-lock.json
 web.config
+*
 crm/.env
 db.sql
 yarn.lock
-*
 htdocs/.env
 package.json
 app/config/parameters.yml
@@ -319,12 +319,12 @@ config/config.php
 settings.php
 web/
 .env.uat
+@vite/client
 admin/login.asp
 config/app.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
 wp-config.php.orig
 .env.ci
-@vite/client
 backup.zip
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
@@ -446,6 +446,7 @@ solr/admin/info/system
 .env.tmp
 .env.yaml
 .yarnrc
+api/v1/version
 backup/.git/config
 config/aws.json
 server/.env.local
@@ -455,7 +456,6 @@ web/.env.local
 .env_backup
 .env_old
 .well-known/pki-validation/update
-api/v1/version
 assets../.git/config
 media../.git/config
 shared/.env
@@ -637,6 +637,7 @@ www.cloudflare.com:443
 .github/workflows/main.yml
 .gitignore
 _static/.env
+ads.txt
 api/config
 config
 database.php
@@ -652,7 +653,6 @@ releases/.env
 .git/refs/heads/master
 .idea/WebServers.xml
 .ssh/id_ecdsa
-ads.txt
 airflow.cfg
 ansible.cfg
 backend/.git/config

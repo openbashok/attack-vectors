@@ -34,8 +34,8 @@ config.php
 laravel.log
 info
 HEAD
-.env.test
 *
+.env.test
 index.html
 .env.development
 view
@@ -87,8 +87,8 @@ sse
 login.html
 open
 metadatauploader
-google-services.json
 version
+google-services.json
 server.js
 ScreenConnect.ClientSetup.msi
 aws.env
@@ -158,8 +158,8 @@ sh
 v1
 login.cgi
 openapi.json
-update
 client
+update
 wp-config.php.old
 HNAP1
 login.htm
@@ -473,6 +473,7 @@ zld_product_spec.js
 .env.js
 .env.local.backup
 access.log
+ads.txt
 docs
 portal
 prelogin.esp
@@ -483,7 +484,6 @@ wp-admin
 .env_production
 Auth
 WebServers.xml
-ads.txt
 airflow.cfg
 ansible.cfg
 app%2ejs
