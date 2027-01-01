@@ -101,10 +101,10 @@ mcp/
 staging/.env
 dashboard/.env
 cms/.env
+developmentserver/metadatauploader
 error.log
 shop/.env
 .env.local.php
-developmentserver/metadatauploader
 info
 portal/.env
 ../.env
@@ -247,8 +247,8 @@ version
 .env.production.local
 +CSCOE+/logon.html
 .env.dist
-.aws/config
 admin/config.php
+.aws/config
 phpinfo
 config.php
 login.html
@@ -310,16 +310,16 @@ doc/index.html
 docker/.env
 evox/about
 .env.dev.local
+files/
 .docker/.env
 .git/logs/HEAD
 server-status
-files/
 .travis.yml
+@vite/client
 config/config.php
 settings.php
 web/
 .env.uat
-@vite/client
 admin/login.asp
 config/app.php
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}/
@@ -438,6 +438,7 @@ rdweb
 swagger.json
 .ftpconfig
 .s3cfg
+api/v1/version
 config/credentials.yml.enc
 docker-compose/.env
 instance/config.py
@@ -446,7 +447,6 @@ solr/admin/info/system
 .env.tmp
 .env.yaml
 .yarnrc
-api/v1/version
 backup/.git/config
 config/aws.json
 server/.env.local
@@ -917,6 +917,7 @@ public/.env.staging
 root/.aws/config
 script/.env
 swagger/v1/swagger.json
+uploads/
 v1/completions
 v1/embeddings
 var/www/html/.env
@@ -1217,7 +1218,6 @@ testing/.env
 themes/admin/default/build/assets/favicon-19fbef86.svg
 tos/index.php?user/login
 upload/.env
-uploads/
 user
 userportal/webpages/myaccount/login.jsp
 versa/login
@@ -2233,6 +2233,7 @@ db/webdb/index.php?lang=en
 db/websql/index.php?lang=en
 dbadmin/index.php?lang=en
 debug/default/view.html
+debug/pprof/
 debugbar
 default.asp
 default.jsa

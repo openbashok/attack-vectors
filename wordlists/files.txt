@@ -157,8 +157,8 @@ sh
 .env.swp
 v1
 openapi.json
-login.cgi
 client
+login.cgi
 update
 wp-config.php.old
 HNAP1
@@ -210,12 +210,12 @@ wp-config.php~
 config.inc.php
 json
 .travis.yml
+files
 id_ed25519
 master.key
 .EnV
 .env.ci
 swagger.json
-files
 .env.tmp
 app.js
 sendgrid_keys%2ejson
@@ -337,6 +337,7 @@ hudson
 raw
 shell20211028
 socket.io
+uploads
 webui
 wp-config.old
 wso112233
@@ -368,7 +369,6 @@ mcp.json
 php.php
 sslvpn-portal
 tmindex.html
-uploads
 wsman
 .env.prev
 .env.saved
@@ -1511,6 +1511,7 @@ ows
 phpinfo.php.bak
 ping
 pipeline.yaml
+pprof
 project.json
 proxy
 public_html.zip
@@ -3246,7 +3247,6 @@ popen2
 post-commit
 post.js
 postgres.sql
-pprof
 pr.yml
 pre-commit
 pre-commit-config.yaml

@@ -125,9 +125,9 @@ old
 docker-compose.yml
 database.yml
 wp-config.php
+uploads
 blog
 settings
-uploads
 .svn
 crm
 services
@@ -190,10 +190,10 @@ yarn.lock
 apis
 .claude
 .github
+version
 auth.json
 sse
 store
-version
 wp-admin
 Bin
 ScreenConnect.ClientSetup.msi
@@ -202,8 +202,8 @@ open
 v3
 login.html
 developmentserver
-k8s
 metadatauploader
+k8s
 bot
 compose
 developer
@@ -281,8 +281,8 @@ login.jsp
 aab8
 .vscode
 database
-+CSCOE+
 files
++CSCOE+
 logon.html
 Pages
 .env.development.local
@@ -342,10 +342,10 @@ panel
 .env.dev.local
 .env.config
 .env.jpg
+@vite
 tools
 users
 .env.staging.local
-@vite
 sql
 .env.docker
 vpn
@@ -2985,6 +2985,7 @@ pipeline.yaml
 pipelines
 pmahomme
 portable-phpmyadmin
+pprof
 profiles
 program
 project.json
@@ -5360,7 +5361,6 @@ post.js
 postgres.sql
 posts
 ppid
-pprof
 pr.yml
 pre-commit
 pre-commit-config.yaml

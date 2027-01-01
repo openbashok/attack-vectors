@@ -102,10 +102,10 @@ debug/default/view
 dashboard/.env
 mcp/
 staging/.env
+developmentserver/metadatauploader
 error.log
 ../.env
 cms/.env
-developmentserver/metadatauploader
 portal/.env
 shop/.env
 .env.local.php
@@ -310,16 +310,16 @@ doc/index.html
 evox/about
 .env.dev.local
 .git/logs/HEAD
+files/
 .docker/.env
 .travis.yml
-files/
 .env.uat
+@vite/client
 GponForm/diag_Form
 config/config.php
 settings.php
 web/
 wp-config.php.orig
-@vite/client
 admin/login.asp
 backup.zip
 config/app.php
@@ -435,6 +435,7 @@ owa/auth/x.js
 rdweb
 redirect.php
 .ftpconfig
+api/v1/version
 docker-compose/.env
 instance/config.py
 solr/admin/cores
@@ -442,7 +443,6 @@ solr/admin/info/system
 .env.tmp
 .env.yaml
 .yarnrc
-api/v1/version
 backup/.git/config
 config/aws.json
 server/.env.local
@@ -911,6 +911,7 @@ public/.env.staging
 root/.aws/config
 script/.env
 scripts/.env
+uploads/
 v1/completions
 v1/embeddings
 var/www/html/.env
@@ -997,4 +998,3 @@ rest/.env
 runtime-env.js
 s3/bucket.env
 server/.env.production
-ssl-vpn/prelogin.esp
