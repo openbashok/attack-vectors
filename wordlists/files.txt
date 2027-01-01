@@ -33,8 +33,8 @@ config.env
 config.php
 laravel.log
 info
-HEAD
 *
+HEAD
 .env.test
 index.html
 .env.development
@@ -173,9 +173,9 @@ database.php
 about
 .env.preprod
 .env.dev.local
+logon.aspx
 .env.config
 .env.jpg
-logon.aspx
 .env.staging.local
 .env.docker
 backup.zip
@@ -479,6 +479,7 @@ portal
 prelogin.esp
 swagger-ui.html
 trace
+wiki
 wp-admin
 .env.pem
 .env.production.backup
@@ -513,7 +514,6 @@ schema.prisma
 sendgrid%2ejson
 stripe.env
 welcome
-wiki
 wp-1ogin_bak
 wp-config.php.dist
 wpconfig_bak
@@ -668,6 +668,7 @@ wp-settings.php
 Panels.txt
 amplify.yaml
 amplify.yml
+api.ipify.org:443
 backup.tar
 bedrock.json
 cacti.log
@@ -739,7 +740,6 @@ WebInterface
 _next
 admin.cgi
 api.env
-api.ipify.org:443
 aws-exports.js
 aws-ses.json
 backups

@@ -47,8 +47,8 @@ credentials
 aws
 mcp
 dev
-.env.staging
 auth
+.env.staging
 .env.example
 cgi-bin
 www
@@ -211,9 +211,9 @@ google-services.json
 server.js
 aws.env
 erp
+logon.aspx
 mysql.sql
 platform
-logon.aspx
 stage
 base
 requirements.txt
@@ -859,6 +859,7 @@ secret
 sslvpn
 trace
 views
+wiki
 wp-config.txt
 %2eenv%2estaging
 .azure
@@ -896,7 +897,6 @@ sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
 terraform
-wiki
 wso
 www.cloudflare.com:443
 zld_product_spec.js
@@ -1248,6 +1248,7 @@ afasio
 amplify.yaml
 amplify.yml
 anaconda
+api.ipify.org:443
 app_types
 backup.tar
 bedrock.json
@@ -1366,7 +1367,6 @@ __debug__
 __nextjs_action
 admin.cgi
 api.env
-api.ipify.org:443
 archive
 authenticate
 authentication

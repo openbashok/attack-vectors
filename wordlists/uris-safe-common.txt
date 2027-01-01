@@ -74,11 +74,11 @@ application.properties
 old/.env
 terraform.tfstate
 .svn/entries
+_
 api/.git/config
 login
 package-lock.json
 web.config
-_
 crm/.env
 db.sql
 yarn.lock
@@ -647,6 +647,7 @@ env/.env
 gcp-credentials.json
 portal/
 releases/.env
+wiki
 .env.production.backup
 .env.qa
 .env_production
@@ -666,7 +667,6 @@ metrics
 panel/.env
 sonicui/7/login/
 webui
-wiki
 .env.aws
 .gitmodules
 .npmrc._default
@@ -864,6 +864,7 @@ admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 ai/site-profile.json
 api-docs
+api.ipify.org:443
 api/config.env
 app.env
 app/.env.example
@@ -935,7 +936,6 @@ _next/static/chunks/app.js
 _next/static/chunks/main.js
 admin/login/livewire/update
 admin/phpinfo.php
-api.ipify.org:443
 api/client/update_arch=amd64_commit=08059e95dacafe0bf6e5782f8e2c8ec9cd8c5a17_os=windows
 api/v1/validate/code
 auth/register

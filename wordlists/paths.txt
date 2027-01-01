@@ -78,10 +78,10 @@ terraform.tfstate
 crm/.env
 old/.env
 web.config
+*
 api/.git/config
 db.sql
 package-lock.json
-*
 package.json
 yarn.lock
 htdocs/.env
@@ -645,6 +645,7 @@ database.php
 deployment.yaml
 portal/
 releases/.env
+wiki
 .env.aws
 .env.production.backup
 .env_production
@@ -664,7 +665,6 @@ metrics
 panel/.env
 sonicui/7/login/
 webui
-wiki
 wp-config.php.dist
 .config/gcloud/application_default_credentials.json
 .env.vault
@@ -863,6 +863,7 @@ admin-app/.env
 admin.php
 admin/modules/framework/amp_conf/var/www/html/admin/config.php
 ai/site-profile.json
+api.ipify.org:443
 app.env
 app/.env.example
 backup.tar
@@ -933,7 +934,6 @@ _next/static/chunks/main.js
 admin/config
 admin/login/livewire/update
 admin/phpinfo.php
-api.ipify.org:443
 api/client/update
 api/shared/config/.env
 api/shared/config/config.env
