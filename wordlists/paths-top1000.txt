@@ -262,8 +262,8 @@ login.htm
 manage/account/login
 admin/index.html
 .env.stage
-.htpasswd
 Dr0v
+.htpasswd
 .git-credentials
 .ssh/id_rsa
 .env.template
@@ -598,6 +598,7 @@ wp-content/debug.log
 .boto
 .env.gz
 .yarnrc.yml
+RDWeb/Pages/
 api
 api/.env.production
 api/config
@@ -616,7 +617,6 @@ sites/all/libraries/mailchimp/.env
 wp-config.txt
 .environment
 .git/refs/heads/main
-RDWeb/Pages/
 _static/.env
 actuator/logfile
 admin/login
@@ -677,6 +677,7 @@ actuator
 admin/info.php
 adminer.sql
 administrator/
+api/health
 application.yaml
 appsettings.production.json
 auth1.html
@@ -803,7 +804,6 @@ admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
 api-docs
 api/config.env
-api/health
 app
 app/etc/local.xml
 awstats/.env

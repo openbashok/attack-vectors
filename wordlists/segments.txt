@@ -83,9 +83,9 @@ debug
 tmp
 config.env
 static
+config.php
 demo
 client
-config.php
 beta
 backup
 laravel.log
@@ -131,9 +131,9 @@ settings
 .svn
 crm
 services
+images
 actuator
 dashboard
-images
 project
 secrets.yml
 .gitlab-ci.yml
@@ -267,9 +267,9 @@ twilio.env
 examples
 private
 db
+health
 ws
 wp-config.php.bak
-health
 mail
 .env.stage
 .docker
@@ -320,6 +320,7 @@ login.htm
 about
 css
 modules
+Dr0v
 autodiscover
 chunks
 conf
@@ -328,7 +329,6 @@ solr
 $(pwd)
 .env.template
 .htpasswd
-Dr0v
 manager
 php
 sftp.json
@@ -1952,6 +1952,7 @@ statement
 staticfiles
 strapi
 stylesheets
+support.png
 team-provider-info.json
 template.yaml
 testdata
@@ -2593,7 +2594,6 @@ styles
 subdomains
 subosito
 superset_config.py
-support.png
 svelte
 sw.js
 system-config

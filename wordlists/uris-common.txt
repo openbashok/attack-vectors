@@ -247,8 +247,8 @@ version
 .env.production.local
 +CSCOE+/logon.html
 .env.dist
-.aws/config
 admin/config.php
+.aws/config
 phpinfo
 config.php
 login.html
@@ -263,8 +263,8 @@ login.htm
 manage/account/login
 admin/index.html
 remote/login
-.env.stage
 Dr0v
+.env.stage
 .htpasswd
 .git-credentials
 .ssh/id_rsa
@@ -592,6 +592,7 @@ wp-admin/.env
 wp-config.php.txt
 .env.gz
 .yarnrc.yml
+RDWeb/Pages/
 actuator/heapdump
 api
 api/settings
@@ -609,7 +610,6 @@ sites/all/libraries/mailchimp/.env
 wp-content/debug.log
 .boto
 .environment
-RDWeb/Pages/
 ___proxy_subdomain_whm/login/
 ___proxy_subdomain_whm/login/?login_only=1
 _profiler
@@ -675,6 +675,7 @@ webui
 admin/info.php
 adminer.sql
 administrator/
+api/health
 application.properties.bak
 appsettings.Development.json
 appsettings.production.json
@@ -796,7 +797,6 @@ zabbix/favicon.ico
 ?url=http://testdomain.com
 admin/.env.production
 admin/modules/framework/amp_conf/htdocs/admin/config.php
-api/health
 app
 app/etc/local.xml
 auth?url=http://testdomain.com
@@ -1277,6 +1277,7 @@ __nextjs_action
 _netrc
 _next/static/chunks/main.js.map
 _profiler/phpinfo.php
+admin/assets/images/support.png
 amplify/team-provider-info.json
 angular/config.json
 api/.env.prod
@@ -1563,7 +1564,6 @@ admin/.env.prod.local
 admin/.env.production.local
 admin/.env.save
 admin/.env.test
-admin/assets/images/support.png
 admin/config/.env
 admin/config?cmd=cat%20/root/%2eaws/credentials
 admin/console/.env
