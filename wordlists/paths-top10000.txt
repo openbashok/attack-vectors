@@ -275,10 +275,10 @@ owa/auth/logon.aspx
 .env.staging.local
 config/database.yml
 actuator/env
+sdk
 wp-config.php.save
 actuator/health
 api.ipinfo.io:443
-sdk
 icanhazip.com:443
 .env.default
 .env_sample
@@ -301,13 +301,13 @@ sitecore/login
 weblogin.cgi
 wp-config.php~
 .htaccess
+HNAP1
 server-status
 .vscode/sftp.json
-HNAP1
 config/master.key
 docker/.env
-doc/index.html
 evox/about
+doc/index.html
 .env.dev.local
 .git/logs/HEAD
 files/
@@ -364,10 +364,10 @@ yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/.env.production
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
+cgi-bin/authLogin.cgi
 config.yaml
 .circleci/config.yml
 admin/.git/config
-cgi-bin/authLogin.cgi
 composer.json
 server/.git/config
 webpages/login.html
@@ -434,12 +434,12 @@ config/credentials.yml.enc
 owa/auth/x.js
 rdweb
 redirect.php
+solr/admin/cores
+solr/admin/info/system
 .ftpconfig
 api/v1/version
 docker-compose/.env
 instance/config.py
-solr/admin/cores
-solr/admin/info/system
 .env.tmp
 .env.yaml
 .yarnrc
@@ -456,6 +456,7 @@ web/.env.local
 assets../.git/config
 druid/index.html
 media../.git/config
+v2/_catalog
 vendor/.env
 .vscode/settings.json
 HNAP1/
@@ -469,7 +470,6 @@ global-protect/login.esp
 laravel/.env.example
 portal/redlion
 src/.env.local
-v2/_catalog
 wp-content/.env
 ..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd
 .dockerenv
@@ -528,6 +528,7 @@ config.yml
 config/environment.rb
 django/settings.py
 env.txt
+health
 logon/LogonPoint/tmindex.html
 sonicui/7/sslvpn-portal/
 v1/models
@@ -564,7 +565,6 @@ RDWeb/Pages
 abc7
 config.inc.php.bak
 credentials.yml
-health
 local.py
 logon/LogonPoint/index.html
 mailer/.env
@@ -1578,6 +1578,7 @@ admin/.env.prod.local
 admin/.env.production.local
 admin/.env.save
 admin/.env.test
+admin/assets/images/support.png
 admin/config/.env
 admin/console/.env
 admin/public/index.html
@@ -2089,7 +2090,6 @@ _rsc
 account/.env
 admin.cgi
 admin.jhtml
-admin/assets/images/support.png
 admin/db/index.php
 admin/index.php
 admin/phpMyAdmin/index.php

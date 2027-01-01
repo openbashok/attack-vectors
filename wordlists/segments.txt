@@ -49,8 +49,8 @@ mcp
 dev
 auth
 .env.staging
-.env.example
 cgi-bin
+.env.example
 www
 home
 .env.dev
@@ -60,8 +60,8 @@ app_dev.php
 env
 frontend
 core
-get
 assets
+get
 ip.cypher.rest:443
 bin
 secrets.yaml
@@ -85,8 +85,8 @@ config.env
 static
 demo
 beta
-client
 config.php
+client
 backup
 laravel.log
 log
@@ -133,8 +133,8 @@ crm
 services
 actuator
 dashboard
-project
 images
+project
 main
 secrets.yml
 .gitlab-ci.yml
@@ -268,8 +268,8 @@ examples
 private
 db
 ws
-wp-config.php.bak
 health
+wp-config.php.bak
 mail
 .env.stage
 remote
@@ -313,14 +313,15 @@ login.cgi
 root
 backups
 s3
-wp-config.php.old
 HNAP1
+wp-config.php.old
+about
 css
 login.htm
 modules
-about
 autodiscover
 chunks
+solr
 $(pwd)
 Dr0v
 manager
@@ -332,7 +333,6 @@ database.php
 etc
 secrets
 sites
-solr
 .env.template
 .htpasswd
 php
@@ -355,8 +355,8 @@ testing
 wp-json
 config.yml
 kyc
-resources
 sdk
+resources
 settings.php
 cloud
 configuration.php
@@ -412,13 +412,13 @@ config.inc.php
 workspace
 .travis.yml
 current
+evox
 id_ed25519
 master.key
 pub
 wp
 .EnV
 .env.ci
-evox
 luci
 proc
 swagger.json
@@ -501,12 +501,12 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 7
 @id
 LICENSE
+authLogin.cgi
 config%2ejs
 global-protect
 mailer
 .eNv
 @fs
-authLogin.cgi
 default_settings
 environ
 javascript
@@ -551,6 +551,7 @@ main.js
 website
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .env.docker.dev
+cores
 credentials.yml.enc
 db.php
 node_modules
@@ -566,7 +567,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 application.ini
 common%2ejs
 config%2ephp
-cores
 lang
 list
 live
@@ -594,6 +594,7 @@ service-account.json
 .env.travis
 .env_1
 .hg
+_catalog
 _layouts
 assets..
 configprops
@@ -611,7 +612,6 @@ withMongo
 withPostgres
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9664.16426_none_1d363a66af05244f
 .boto
-_catalog
 code
 credentials.yml
 ecosystem.config.js
@@ -2592,6 +2592,7 @@ styles
 subdomains
 subosito
 superset_config.py
+support.png
 svelte
 sw.js
 system-config
@@ -3027,7 +3028,6 @@ statamic
 stripe-credentials.json
 submit
 sunrise
-support.png
 system.php
 systembc
 tags
