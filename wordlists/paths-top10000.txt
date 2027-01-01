@@ -81,9 +81,9 @@ web.config
 api/.git/config
 db.sql
 package-lock.json
+*
 package.json
 yarn.lock
-*
 htdocs/.env
 app/config/parameters.yml
 v1/.env
@@ -103,6 +103,7 @@ staging/.env
 error.log
 mcp/
 ../.env
+Bin/ScreenConnect.ClientSetup.msi
 cms/.env
 portal/.env
 shop/.env
@@ -115,7 +116,6 @@ settings.json
 main/.env
 new/.env
 secrets.yaml
-Bin/ScreenConnect.ClientSetup.msi
 apps/.env
 blog/.env
 home/.env
@@ -126,10 +126,10 @@ laravel.log
 test
 aaa9
 media/.env
+geoserver/web/
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
-geoserver/web/
 phpinfo/
 system/.env
 api/mcp
@@ -277,12 +277,12 @@ config/database.yml
 actuator/env
 wp-config.php.save
 actuator/health
-sdk
 api.ipinfo.io:443
+sdk
+icanhazip.com:443
 .env.default
 .env_sample
 config/database.php
-icanhazip.com:443
 phpmyadmin/
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 Jenkinsfile

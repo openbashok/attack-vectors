@@ -170,9 +170,9 @@ application.properties
 parameters.yml
 shared
 site.zip
+geoserver
 .kube
 config.php.bak
-geoserver
 secrets.env
 service
 db.sql
@@ -199,6 +199,8 @@ open
 sse
 v3
 login.html
+Bin
+ScreenConnect.ClientSetup.msi
 k8s
 bot
 compose
@@ -211,8 +213,6 @@ aws.env
 erp
 mysql.sql
 platform
-Bin
-ScreenConnect.ClientSetup.msi
 logon.aspx
 stage
 base
@@ -364,12 +364,13 @@ doc
 json
 wp-config.php.save
 .env_sample
+api.ipinfo.io:443
 bdd
 dist
 sitecore
 .env.1
 .env.default
-api.ipinfo.io:443
+icanhazip.com:443
 index
 phpinfo%2ephp
 refs
@@ -379,7 +380,6 @@ Citrix
 ClientWebServic
 StoreWeb
 citrix
-icanhazip.com:443
 microsoft-server-activesync
 public_html
 storeweb
