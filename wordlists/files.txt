@@ -63,8 +63,8 @@ sitemap.xml
 terraform.tfstate
 test.php
 error.log
-appsettings.json
 web
+appsettings.json
 debug.log
 .env.testing
 backup.sql

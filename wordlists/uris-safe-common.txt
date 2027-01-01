@@ -49,8 +49,8 @@ core/.env
 site/.env
 test.php
 appsettings.json
-database.sql
 mcp
+database.sql
 env
 credentials.json
 .env.testing
@@ -128,6 +128,7 @@ media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open_file=app/config/parameters.yml
+geoserver/web/
 phpinfo/
 system/.env
 _phpinfo=-1
@@ -136,7 +137,6 @@ api/mcp
 assets/.env
 assets/config.json
 demo/.env
-geoserver/web/
 info/
 project/.env
 sendgrid/.env

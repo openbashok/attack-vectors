@@ -129,13 +129,13 @@ media/.env
 mysql.sql
 secrets.env
 app_dev.php/_profiler/open
+geoserver/web/
 phpinfo/
 system/.env
 api/mcp
 assets/.env
 assets/config.json
 demo/.env
-geoserver/web/
 info/
 project/.env
 sendgrid/.env
