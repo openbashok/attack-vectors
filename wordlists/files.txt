@@ -84,12 +84,12 @@ package.json
 yarn.lock
 auth.json
 sse
+ScreenConnect.ClientSetup.msi
 open
 login.html
 version
-ScreenConnect.ClientSetup.msi
-google-services.json
 metadatauploader
+google-services.json
 server.js
 aws.env
 mysql.sql
