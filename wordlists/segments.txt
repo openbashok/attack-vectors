@@ -3026,6 +3026,7 @@ statamic
 stripe-credentials.json
 submit
 sunrise
+support.png
 system.php
 systembc
 tags
@@ -5707,7 +5708,6 @@ suitecrm
 summatest
 supermind
 supervisor
-support.png
 svn
 svnserve.conf
 svpn
@@ -6041,6 +6041,7 @@ yarn-debug%2elog
 yiiold
 yum%2ecgi
 zipkin
+zzz
 ~admin
 ~champiot
 ~dev

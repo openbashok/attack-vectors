@@ -1549,6 +1549,7 @@ stripe-credentials.json
 submit
 sunrise
 support
+support.png
 system.php
 tags
 temp.php
@@ -3477,7 +3478,6 @@ stripe-keys%2ejson
 stripe-test.env
 style-css
 styles.css
-support.png
 svnserve.conf
 svs-path-check-nonexistent
 swagger.yaml

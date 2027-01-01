@@ -2075,6 +2075,7 @@ _phpmyadmin_/index.php?lang=en
 _rsc
 account/.env
 admin.jhtml
+admin/assets/images/support.png
 admin/db/index.php?lang=en
 admin/index.php?lang=en
 admin/phpMyAdmin/index.php?lang=en

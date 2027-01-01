@@ -2077,6 +2077,7 @@ _script_alert_1__/script_.html
 _src=connect
 account/.env
 admin.jhtml
+admin/assets/images/support.png
 admin/db/index.php_lang=en
 admin/index.php_lang=en
 admin/phpMyAdmin/index.php_lang=en

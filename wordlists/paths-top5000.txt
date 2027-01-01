@@ -2089,6 +2089,7 @@ _rsc
 account/.env
 admin.cgi
 admin.jhtml
+admin/assets/images/support.png
 admin/db/index.php
 admin/index.php
 admin/phpMyAdmin/index.php
@@ -4046,7 +4047,6 @@ admin/@vite/client
 admin/admin_phpinfo%2ephp4
 admin/adminer%2ephp
 admin/ajax.php
-admin/assets/images/support.png
 admin/auth.json
 admin/backend/.env
 admin/config%2ephp

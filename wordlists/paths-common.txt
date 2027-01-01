@@ -2089,6 +2089,7 @@ _rsc
 account/.env
 admin.cgi
 admin.jhtml
+admin/assets/images/support.png
 admin/db/index.php
 admin/index.php
 admin/phpMyAdmin/index.php
