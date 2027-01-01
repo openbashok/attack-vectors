@@ -194,12 +194,12 @@ version
 auth.json
 sse
 store
+v3
 wp-admin
 Bin
 ScreenConnect.ClientSetup.msi
 bak
 open
-v3
 login.html
 developmentserver
 metadatauploader
@@ -4776,6 +4776,7 @@ gel4y
 gemini.yml
 gena.cgi
 gerenciador_dev
+get-assets
 getImageMP4.php
 getMasterchainInfo
 getSpiritsFromVideo.php
