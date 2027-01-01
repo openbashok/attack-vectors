@@ -51,9 +51,9 @@ test.php
 site/.env
 appsettings.json
 database.sql
+mcp
 credentials.json
 env
-mcp
 application.yml
 .env.testing
 html/.env
@@ -96,14 +96,14 @@ secrets.yml
 config.env
 debug.log
 sendgrid.env
-debug/default/view
 sse
+debug/default/view
 dashboard/.env
 staging/.env
 error.log
+mcp/
 ../.env
 cms/.env
-mcp/
 portal/.env
 shop/.env
 .env.local.php
@@ -131,6 +131,7 @@ secrets.env
 app_dev.php/_profiler/open
 phpinfo/
 system/.env
+api/mcp
 assets/.env
 assets/config.json
 demo/.env
@@ -143,7 +144,6 @@ store/.env
 .env.php.bak
 .env.sample.php
 API/.env
-api/mcp
 api/v2/.env
 apis/.env
 base/.env
@@ -255,8 +255,8 @@ login.html
 api/
 index.html
 .env.development.local
-wp-config.php.old
 openapi.json
+wp-config.php.old
 login.htm
 manage/account/login
 .env.stage
@@ -286,10 +286,10 @@ icanhazip.com:443
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 Jenkinsfile
 configuration.php
+phpmyadmin/
 .docker/config.json
 .env.swp
 aab9
-phpmyadmin/
 ws
 .svn/wc.db
 .env.sample
@@ -298,14 +298,14 @@ RDWeb
 config/secrets.yml
 wp-config.php~
 .htaccess
+cgi-bin/home.tcl
+sitecore/login
+weblogin.cgi
 .vscode/sftp.json
 HNAP1
-cgi-bin/home.tcl
 config/master.key
 docker/.env
 server-status
-sitecore/login
-weblogin.cgi
 doc/index.html
 evox/about
 .env.dev.local
@@ -893,6 +893,7 @@ index.jsp
 infra/.env
 lab/.env
 lib/config.php
+llms.txt
 logs/error.log
 master/.env
 modules/faxnew/lang/
@@ -977,7 +978,6 @@ jquery-3.3.1.slim.min.js
 jquery-3.3.2.slim.min.js
 kylin/
 language/en-GB/en-GB.xml
-llms.txt
 local.settings.json
 login/livewire/update
 mapi.a1net.online:443
@@ -4046,6 +4046,7 @@ admin/@vite/client
 admin/admin_phpinfo%2ephp4
 admin/adminer%2ephp
 admin/ajax.php
+admin/assets/images/support.png
 admin/auth.json
 admin/backend/.env
 admin/config%2ephp
@@ -4996,4 +4997,3 @@ back-end/.env
 back-end/app/%2eenv
 back-end/app/.env.example
 back/%2eenv
-back/.env.bak
