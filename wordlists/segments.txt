@@ -857,6 +857,7 @@ reports
 rpc
 secret
 sslvpn
+trace
 views
 wp-config.txt
 %2eenv%2estaging
@@ -895,7 +896,6 @@ sqlite.db
 sqlite3.db
 sslvpn_logon.shtml
 terraform
-trace
 wiki
 wso
 www.cloudflare.com:443
@@ -919,6 +919,7 @@ arm64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_a9a411d0011704e1
 arm64_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_9e7d71a83f25cbb9
 bins
 blogs
+cdn-cgi
 challenge
 cloudflare
 feature
@@ -954,7 +955,6 @@ b
 back-end
 backup.sql.gz
 blue
-cdn-cgi
 cgi
 com
 community

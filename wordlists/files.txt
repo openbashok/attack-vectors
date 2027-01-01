@@ -478,6 +478,7 @@ docs
 portal
 prelogin.esp
 swagger-ui.html
+trace
 wp-admin
 .env.pem
 .env.production.backup
@@ -511,7 +512,6 @@ runtime-env.js
 schema.prisma
 sendgrid%2ejson
 stripe.env
-trace
 welcome
 wiki
 wp-1ogin_bak

@@ -639,6 +639,7 @@ www.cloudflare.com:443
 .github/workflows/main.yml
 .gitignore
 ads.txt
+cdn-cgi/trace
 config
 database.php
 deployment.yaml
@@ -655,7 +656,6 @@ ansible.cfg
 application.properties.bak
 appsettings.Development.json
 backend/.git/config
-cdn-cgi/trace
 cgi-bin/welcome
 cgi-mod/index.cgi
 compose.yml
