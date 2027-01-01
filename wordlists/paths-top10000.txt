@@ -42,8 +42,8 @@ admin/.env
 config.js
 .env.backup
 docker-compose.yaml
-secrets.json
 sitemap.xml
+secrets.json
 www/.env
 core/.env
 security.txt
@@ -313,8 +313,8 @@ doc/index.html
 files/
 .docker/.env
 .travis.yml
-.env.uat
 @vite/client
+.env.uat
 GponForm/diag_Form
 config/config.php
 settings.php
@@ -429,6 +429,7 @@ public/.git/config
 shell
 swagger.json
 .s3cfg
+api/v1/version
 backend/.env.local
 config/credentials.yml.enc
 owa/auth/x.js
@@ -437,7 +438,6 @@ redirect.php
 solr/admin/cores
 solr/admin/info/system
 .ftpconfig
-api/v1/version
 docker-compose/.env
 instance/config.py
 .env.tmp

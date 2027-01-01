@@ -29,8 +29,8 @@ laravel/.env
 docker-compose.yml
 .env.test
 wp-config.php
-.gitlab-ci.yml
 .well-known/security.txt
+.gitlab-ci.yml
 public/.env
 src/.env
 web/.env
@@ -314,8 +314,8 @@ files/
 server-status
 .docker/.env
 .git/logs/HEAD
-.travis.yml
 @vite/client
+.travis.yml
 config/config.php
 settings.php
 web/
@@ -432,6 +432,7 @@ docker-compose.override.yml
 docker-compose.prod.yml
 public/.git/config
 .ssh/authorized_keys
+api/v1/version
 backend/.env.local
 owa/auth/x.js
 rdweb
@@ -440,7 +441,6 @@ solr/admin/info/system
 swagger.json
 .ftpconfig
 .s3cfg
-api/v1/version
 config/credentials.yml.enc
 docker-compose/.env
 instance/config.py

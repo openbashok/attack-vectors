@@ -85,8 +85,8 @@ config.env
 static
 demo
 beta
-config.php
 client
+config.php
 backup
 laravel.log
 log
@@ -149,8 +149,8 @@ secrets.json
 administrator
 docker-compose.yaml
 new
-dump.sql
 sitemap.xml
+dump.sql
 node
 terraform.tfstate
 test.php
@@ -189,8 +189,8 @@ package.json
 yarn.lock
 apis
 .claude
-.github
 version
+.github
 auth.json
 sse
 store
@@ -340,9 +340,9 @@ php
 api:80
 panel
 .env.dev.local
+@vite
 .env.config
 .env.jpg
-@vite
 tools
 users
 .env.staging.local

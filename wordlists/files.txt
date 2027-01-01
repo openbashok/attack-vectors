@@ -58,8 +58,8 @@ database.sql
 settings.json
 secrets.json
 docker-compose.yaml
-dump.sql
 sitemap.xml
+dump.sql
 terraform.tfstate
 test.php
 web
@@ -84,8 +84,8 @@ package.json
 yarn.lock
 auth.json
 sse
-ScreenConnect.ClientSetup.msi
 version
+ScreenConnect.ClientSetup.msi
 open
 login.html
 metadatauploader
