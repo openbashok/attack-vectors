@@ -12,8 +12,8 @@ phpinfo
 .env.production
 webLanguage
 config.json
-.env.bak
 login
+.env.bak
 robots.txt
 mcp
 .env.staging
@@ -82,12 +82,12 @@ aws.yml
 package-lock.json
 package.json
 yarn.lock
-auth.json
 sse
+auth.json
 version
 ScreenConnect.ClientSetup.msi
-open
 login.html
+open
 metadatauploader
 google-services.json
 server.js
