@@ -664,6 +664,7 @@ main.js.map
 msil_microsoft-windows-p..ccess-web.resources_31bf3856ad364e35_10.0.14393.0_en-us_67a5643b8f3f85d7
 nc
 nc_gina_ver.txt
+phpMyAdmin
 php_info.php
 pma
 xmlrpc.php
@@ -695,7 +696,6 @@ mcp.json
 mifs
 miniconda
 php.php
-phpMyAdmin
 releases
 smtp
 sslvpn-portal

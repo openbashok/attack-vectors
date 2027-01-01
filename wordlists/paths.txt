@@ -1380,6 +1380,7 @@ owa/auth/errorFE.aspx
 p.php
 packages/.env
 packages/api/.env
+phpMyAdmin/index.php
 public/.env.development
 public/.env.live
 public/.env.preprod
@@ -1818,7 +1819,6 @@ pandora_console/
 payment/.env
 paypal.env
 pfbe/.env
-phpMyAdmin/index.php
 phpmyadmin
 pma
 pma/index.php
@@ -11099,6 +11099,7 @@ cloud/.env.prod
 cloud/.env.test
 cloud/.env.yaml
 cloud/Scraper.js
+cloudflare.com:443
 cloudflare/.env.wrangler
 cloudformation.json
 cmtq77l9idy06m
@@ -12108,6 +12109,7 @@ payments/%2eenv
 perplexity/.env
 php%252ephp
 php/phpinfo.php
+phpMyAdmin4.8.5/index.php
 phpexcel/.env
 phpinf.php
 phpinfo.html
@@ -12119,6 +12121,7 @@ pipeline.zip
 playground
 plugins/%252eenv
 plugins/payment/setup.env
+pmd/index.php
 pms/%252eenv
 pms/%2eenv
 poetry.lock

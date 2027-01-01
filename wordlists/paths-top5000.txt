@@ -1380,6 +1380,7 @@ owa/auth/errorFE.aspx
 p.php
 packages/.env
 packages/api/.env
+phpMyAdmin/index.php
 public/.env.development
 public/.env.live
 public/.env.preprod
@@ -1818,7 +1819,6 @@ pandora_console/
 payment/.env
 paypal.env
 pfbe/.env
-phpMyAdmin/index.php
 phpmyadmin
 pma
 pma/index.php
