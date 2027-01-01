@@ -68,8 +68,8 @@ database.yml
 prod/.env
 .kube/config
 config.php.bak
-dev/.env
 login
+dev/.env
 site.zip
 .env.json
 application.properties
