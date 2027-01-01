@@ -283,10 +283,10 @@ api.ipinfo.io:443
 .env_sample
 config/database.php
 icanhazip.com:443
+phpmyadmin/
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 Jenkinsfile
 configuration.php
-phpmyadmin/
 .docker/config.json
 .env.swp
 aab9
@@ -295,12 +295,12 @@ ws
 .env.sample
 .git/index
 RDWeb
-config/secrets.yml
-wp-config.php~
-.htaccess
 cgi-bin/home.tcl
+config/secrets.yml
 sitecore/login
 weblogin.cgi
+wp-config.php~
+.htaccess
 .vscode/sftp.json
 HNAP1
 config/master.key
@@ -454,6 +454,7 @@ web/.env.local
 .env_old
 .well-known/pki-validation/update
 assets../.git/config
+druid/index.html
 media../.git/config
 vendor/.env
 .vscode/settings.json
@@ -463,7 +464,6 @@ admin/
 compose/.env
 config/application.yml
 config/aws.yml
-druid/index.html
 ecosystem.config.js
 global-protect/login.esp
 laravel/.env.example

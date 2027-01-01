@@ -192,12 +192,12 @@ apis
 .github
 auth.json
 store
+version
 wp-admin
 bak
 open
 sse
 v3
-version
 login.html
 k8s
 bot
@@ -287,8 +287,8 @@ logon.html
 Pages
 .env.development.local
 .env.live
-.env~
 phpmyadmin
+.env~
 scripts
 .config
 build
@@ -366,6 +366,7 @@ wp-config.php.save
 .env_sample
 bdd
 dist
+sitecore
 .env.1
 .env.default
 api.ipinfo.io:443
@@ -373,7 +374,6 @@ index
 phpinfo%2ephp
 refs
 secure
-sitecore
 welcome.cgi
 Citrix
 ClientWebServic
@@ -397,18 +397,18 @@ wp-login.php
 aab9
 drupal
 master
+weblogin.cgi
 %00.env
 development
-weblogin.cgi
 .cache
 containers
+home.tcl
 mysql
 server-status
 wp-config.php~
 .env.2
 .htaccess
 config.inc.php
-home.tcl
 workspace
 .travis.yml
 current
@@ -542,6 +542,7 @@ ___proxy_subdomain_whm
 api-docs
 autodiscover.xml
 common
+druid
 environment
 ews
 exchange.asmx
@@ -552,7 +553,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .env.docker.dev
 credentials.yml.enc
 db.php
-druid
 node_modules
 redirect
 redirect.php
