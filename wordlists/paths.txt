@@ -72,10 +72,10 @@ prod/.env
 dev/.env
 .env.json
 site.zip
+*
 application.properties
 package-lock.json
 terraform.tfstate
-*
 .svn/entries
 crm/.env
 old/.env
@@ -11444,6 +11444,7 @@ drupal.zip
 dsim.env
 dump%252esql
 dump/backup.zip
+dvr/brief.xml
 dvr/cmd
 dw8J
 e50on8epc2fcr6

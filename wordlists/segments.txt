@@ -78,8 +78,8 @@ twilio
 default
 sendgrid
 staging
-debug
 *
+debug
 tmp
 config.env
 static
@@ -4646,6 +4646,7 @@ dump%2etar%2egz
 dump.7z
 dump.tgz
 dump.zip
+dvr
 dws
 dwsync.xml
 eLaStIcEmAiL

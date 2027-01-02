@@ -70,9 +70,9 @@ prod/.env
 .kube/config
 .env.json
 dev/.env
+*
 package-lock.json
 site.zip
-*
 application.properties
 old/.env
 terraform.tfstate

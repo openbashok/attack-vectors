@@ -70,9 +70,9 @@ prod/.env
 .kube/config
 .env.json
 dev/.env
+_
 package-lock.json
 site.zip
-_
 application.properties
 old/.env
 terraform.tfstate
@@ -11922,6 +11922,7 @@ dump%252esql
 dump.sql.gz_v=18e6211c419cec5e
 dump.sql_v=18e6211069cf7834
 dump/backup.zip
+dvr/brief.xml
 dvr/cmd
 dw8J
 e50on8epc2fcr6

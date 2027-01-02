@@ -72,10 +72,10 @@ prod/.env
 dev/.env
 .env.json
 site.zip
+*
 application.properties
 package-lock.json
 terraform.tfstate
-*
 .svn/entries
 crm/.env
 old/.env

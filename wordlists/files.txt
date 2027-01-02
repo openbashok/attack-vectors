@@ -33,8 +33,8 @@ config.env
 config.php
 laravel.log
 info
-HEAD
 *
+HEAD
 .env.test
 index.html
 .env.development
