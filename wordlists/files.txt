@@ -34,8 +34,8 @@ config.php
 laravel.log
 info
 HEAD
-.env.test
 *
+.env.test
 index.html
 .env.development
 view
@@ -61,8 +61,8 @@ docker-compose.yaml
 sitemap.xml
 dump.sql
 test.php
-terraform.tfstate
 web
+terraform.tfstate
 error.log
 appsettings.json
 debug.log
@@ -168,9 +168,9 @@ Dr0v
 database.php
 .env.template
 .htpasswd
+about
 sftp.json
 .git-credentials
-about
 .env.preprod
 .env.dev.local
 .env.staging.local
@@ -184,9 +184,9 @@ phpmyadmin
 settings.php
 auth
 configuration.php
+sdk
 wp-config.php.save
 RDWeb
-sdk
 .env.1
 .env.default
 index
@@ -242,6 +242,7 @@ microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup
 %252eenv
 .env.secret
+html
 pub
 sftp-config.json
 status
@@ -249,7 +250,6 @@ terraform.tfvars
 www.zip
 .netrc
 Pages
-html
 .%65%6e%76
 authLogin.cgi
 cloud
@@ -263,6 +263,7 @@ secrets.py
 Gemfile.lock
 docker-compose.override.yml
 environ
+system
 .env.project
 .env.yaml
 .env.yml
@@ -272,7 +273,6 @@ main
 moon
 routes.ini
 shell
-system
 test.hello
 .env-sample
 autodiscover.xml
@@ -287,6 +287,7 @@ formLogin
 .env.sandbox
 .env_backup
 api-docs
+cores
 login.esp
 rdweb
 settings
@@ -294,7 +295,6 @@ settings
 .env_old
 .yarnrc
 Login
-cores
 db.php
 main.js
 redirect.php

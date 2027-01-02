@@ -75,12 +75,12 @@ site.zip
 application.properties
 package-lock.json
 terraform.tfstate
+*
 .svn/entries
 crm/.env
 old/.env
 web.config
 yarn.lock
-*
 api/.git/config
 db.sql
 htdocs/.env
@@ -125,8 +125,8 @@ aaa9
 google-services.json
 laravel.log
 test
-media/.env
 geoserver/web/
+media/.env
 mysql.sql
 secrets.env
 api/mcp
@@ -297,17 +297,17 @@ wp-config.php~
 ws
 .htaccess
 .svn/wc.db
+HNAP1
 RDWeb
 cgi-bin/home.tcl
 config/master.key
 docker/.env
 sitecore/login
 weblogin.cgi
-HNAP1
+evox/about
 server-status
 .vscode/sftp.json
 doc/index.html
-evox/about
 .docker/.env
 .env.dev.local
 .git/logs/HEAD
@@ -349,6 +349,7 @@ terraform.tfstate.backup
 .env.docker
 app/.env.production
 app/.git/config
+manager/html
 pub/
 sftp-config.json
 www.zip
@@ -359,7 +360,6 @@ composer.json
 database/.env
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
-manager/html
 phpunit/phpunit/src/Util/PHP/eval-stdin.php
 phpunit/src/Util/PHP/eval-stdin.php
 www/.git/config
@@ -432,6 +432,8 @@ docker-compose/.env
 instance/config.py
 public/.git/config
 shell
+solr/admin/cores
+solr/admin/info/system
 swagger.json
 .env.tmp
 .env.yaml
@@ -441,8 +443,6 @@ owa/auth/x.js
 rdweb
 redirect.php
 server/.env.local
-solr/admin/cores
-solr/admin/info/system
 web/.env.local
 .env_backup
 .env_old
@@ -12040,6 +12040,7 @@ odinhttpcall1798459678
 odinhttpcall1798588369
 odinhttpcall1798588370
 odinhttpcall1798813315
+odinhttpcall1798851073
 old/.env.prod
 old/.env.test
 old/.git/reconx-6284c93a732e
