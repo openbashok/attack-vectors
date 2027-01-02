@@ -131,8 +131,8 @@ settings
 .svn
 crm
 services
-actuator
 images
+actuator
 dashboard
 project
 secrets.yml
@@ -1733,6 +1733,7 @@ stripe%2eyaml
 stub_status
 style
 sugar_version.json
+support.png
 test1
 testfiles
 theme
@@ -1952,7 +1953,6 @@ statement
 staticfiles
 strapi
 stylesheets
-support.png
 team-provider-info.json
 template.yaml
 testdata

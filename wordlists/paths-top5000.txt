@@ -1042,6 +1042,7 @@ access.log
 actuator/gateway/routes/pwn
 admin/.env.local
 admin/.env.staging
+admin/assets/images/support.png
 admin/assets/js/views/login.js
 admin/reports/status
 admin/reports/updates
@@ -1289,7 +1290,6 @@ __nextjs_action
 _netrc
 _next/static/chunks/main.js.map
 _profiler/phpinfo.php
-admin/assets/images/support.png
 amplify/team-provider-info.json
 angular/config.json
 api/.env.prod
