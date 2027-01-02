@@ -33,8 +33,8 @@ config.env
 config.php
 laravel.log
 info
-*
 HEAD
+*
 .env.test
 index.html
 .env.development
@@ -60,8 +60,8 @@ settings.json
 docker-compose.yaml
 sitemap.xml
 dump.sql
-web
 test.php
+web
 terraform.tfstate
 error.log
 appsettings.json
@@ -77,8 +77,8 @@ site.zip
 secrets.env
 db.sql
 entries
-version
 package-lock.json
+version
 web.config
 yarn.lock
 aws.yml
@@ -87,8 +87,8 @@ login.html
 sse
 ScreenConnect.ClientSetup.msi
 auth.json
-metadatauploader
 open
+metadatauploader
 google-services.json
 server.js
 aws.env
@@ -171,8 +171,8 @@ database.php
 about
 sftp.json
 .git-credentials
-.env.preprod
 .env.dev.local
+.env.preprod
 .env.staging.local
 logon.aspx
 .env.config
@@ -189,9 +189,9 @@ wp-config.php.save
 RDWeb
 .env.1
 .env.default
+.env_sample
 api.ipinfo.io:443
 index
-.env_sample
 icanhazip.com:443
 Jenkinsfile
 phpinfo%2ephp
@@ -237,10 +237,10 @@ sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.bak
 autodiscover.json
 local_settings.py
+status
 composer.json
 microsoft.exchange.ediscovery.exporttool.application
 pub
-status
 terraform.tfstate.backup
 %252eenv
 .env.secret
@@ -309,6 +309,7 @@ common%2ejs
 config%2ephp
 environment.rb
 wlwmanifest.xml
+.env_1
 _catalog
 config%2ejson
 ecosystem.config.js
@@ -320,7 +321,6 @@ service-account.json
 .dockerenv
 .env.development.sample
 .env.travis
-.env_1
 app.json
 configprops
 console
@@ -362,6 +362,7 @@ nc_gina_ver.txt
 php_info.php
 xmlrpc.php
 %2eenv%2elocal
+.env.www
 Dashboard.jspa
 Dockerfile
 admin-ajax.php
@@ -378,7 +379,6 @@ sslvpn-portal
 tmindex.html
 wsman
 .env.smtp
-.env.www
 .env.zip
 .env_example
 .git
@@ -784,6 +784,7 @@ services.php
 settings.local.json
 signin
 status.php
+support.png
 terraform.tfvars.json
 tokens
 two-factor-challenge
@@ -934,7 +935,6 @@ status.cgi
 stripe%2eyaml
 stub_status
 sugar_version.json
-support.png
 update%2ecgi
 userInfos
 values.yaml
