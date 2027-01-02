@@ -78,11 +78,11 @@ secrets.env
 db.sql
 entries
 package-lock.json
+version
 web.config
 yarn.lock
 aws.yml
 package.json
-version
 sse
 ScreenConnect.ClientSetup.msi
 auth.json
@@ -296,6 +296,7 @@ x.js
 .env_old
 .yarnrc
 Login
+__vite-browser-external:NxTest
 db.php
 list
 main.js
@@ -308,7 +309,6 @@ common%2ejs
 config%2ephp
 environment.rb
 wlwmanifest.xml
-__vite-browser-external:NxTest
 _catalog
 config%2ejson
 ecosystem.config.js
@@ -1108,6 +1108,7 @@ LocalSettings.php
 OEM.js
 Pulumi.yaml
 Script.ashx
+Settings
 XXxxX
 ZmSettings.js
 [chunk-name]%2e[hash]%2ejs
@@ -2366,7 +2367,6 @@ S
 SENDGRID.ENV
 SetIPTVCfg
 SetRemoteAccessCfg
-Settings
 SetupConfig.xml
 SolrSearch
 SyncServer.asmx

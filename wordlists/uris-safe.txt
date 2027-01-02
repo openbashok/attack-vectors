@@ -353,6 +353,7 @@ app/.git/config
 manager/html
 sftp-config.json
 terraform.tfstate.backup
+api/v1/version
 app/.env.production
 cgi-bin/authLogin.cgi
 composer.json
@@ -377,7 +378,6 @@ webpages/login.html
 .env.copy
 Gemfile.lock
 admin/.git/config
-api/v1/version
 config.yaml
 server/.git/config
 .env.yml
@@ -929,6 +929,7 @@ wp-content/uploads/pentest_proof_6c9f30.php
 .env.dusk.local
 .hg/hgrc
 .vault-token
+@id/__vite-browser-external:NxTest_import
 WebInterface/
 __tests__/test-become/.env
 _debugbar/open
@@ -1267,7 +1268,6 @@ xmldata_item=all
 .env_bak
 .hg/
 .streamlit/secrets.toml
-@id/__vite-browser-external:NxTest_import
 FileZilla.xml
 MagicInfo/config.js
 README.md
@@ -1608,6 +1608,7 @@ api/env
 api/shared/.env
 api/shared/config.env
 api/test/.env
+api/v1/Settings
 api/v1/auto_login
 api/v1/config
 api/v1/namespaces
@@ -4616,7 +4617,6 @@ api/users/_
 api/v1
 api/v1/%2eenv
 api/v1/Accounts
-api/v1/Settings
 api/v1/_
 api/v1/account/oauth/ticket
 api/v1/account/oauth/token
