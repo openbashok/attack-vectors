@@ -240,12 +240,12 @@ local_settings.py
 composer.json
 microsoft.exchange.ediscovery.exporttool.application
 pub
+status
 terraform.tfstate.backup
 %252eenv
 .env.secret
 html
 sftp-config.json
-status
 terraform.tfvars
 www.zip
 .netrc

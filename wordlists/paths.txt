@@ -10700,6 +10700,7 @@ api/auth/
 api/auth/csrf
 api/auth/local
 api/auth/signin
+api/auth/status
 api/aws
 api/aws/
 api/aws/s3.ts
