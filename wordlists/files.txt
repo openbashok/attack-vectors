@@ -87,8 +87,8 @@ sse
 ScreenConnect.ClientSetup.msi
 auth.json
 login.html
-open
 metadatauploader
+open
 google-services.json
 server.js
 aws.env

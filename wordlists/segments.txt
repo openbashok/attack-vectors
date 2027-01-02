@@ -148,8 +148,8 @@ secrets.json
 settings.json
 administrator
 docker-compose.yaml
-new
 sitemap.xml
+new
 dump.sql
 test.php
 node

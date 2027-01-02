@@ -29,8 +29,8 @@ laravel/.env
 docker-compose.yml
 .env.test
 wp-config.php
-.gitlab-ci.yml
 .well-known/security.txt
+.gitlab-ci.yml
 public/.env
 src/.env
 web/.env
@@ -97,10 +97,10 @@ sendgrid.env
 backup/.env
 config.env
 debug.log
+developmentserver/metadatauploader
 mcp/
 staging/.env
 dashboard/.env
-developmentserver/metadatauploader
 cms/.env
 error.log
 shop/.env

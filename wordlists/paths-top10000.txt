@@ -42,8 +42,8 @@ config.js
 .env.backup
 admin/.env
 docker-compose.yaml
-secrets.json
 sitemap.xml
+secrets.json
 www/.env
 test.php
 core/.env
@@ -99,8 +99,8 @@ config.env
 debug.log
 sendgrid.env
 debug/default/view
-dashboard/.env
 developmentserver/metadatauploader
+dashboard/.env
 mcp/
 staging/.env
 error.log
