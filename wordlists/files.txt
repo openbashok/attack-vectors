@@ -297,6 +297,7 @@ x.js
 .yarnrc
 Login
 db.php
+list
 main.js
 redirect.php
 .env.new
@@ -306,7 +307,6 @@ application.ini
 common%2ejs
 config%2ephp
 environment.rb
-list
 wlwmanifest.xml
 __vite-browser-external:NxTest
 _catalog

@@ -65,8 +65,8 @@ storage/logs/laravel.log
 .env.orig
 client/.env
 database.yml
-config.php.bak
 login
+config.php.bak
 prod/.env
 .kube/config
 dev/.env
@@ -100,9 +100,9 @@ debug.log
 sendgrid.env
 debug/default/view
 dashboard/.env
+developmentserver/metadatauploader
 mcp/
 staging/.env
-developmentserver/metadatauploader
 error.log
 ../.env
 cms/.env
@@ -522,7 +522,9 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 graphql
+health
 includes/config.php
+manager/text/list
 myapp/settings.py
 php_info.php
 proc/self/environ
@@ -537,10 +539,8 @@ config.inc.php.bak
 config.php.old
 config.php~
 config.yml
-health
 local.py
 logon/LogonPoint/tmindex.html
-manager/text/list
 sonicui/7/sslvpn-portal/
 v1/models
 vpn/index.html

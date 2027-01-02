@@ -67,8 +67,8 @@ client/.env
 config.php.bak
 prod/.env
 .kube/config
-.env.json
 login
+.env.json
 dev/.env
 package-lock.json
 site.zip
@@ -100,8 +100,8 @@ debug.log
 mcp/
 staging/.env
 dashboard/.env
-cms/.env
 developmentserver/metadatauploader
+cms/.env
 error.log
 shop/.env
 .env.local.php
@@ -525,8 +525,10 @@ docker/compose/.env
 docker/compose/withMySQL/.env
 docker/compose/withRedis/.env
 env.txt
+health
 includes/config.php
 index.php
+manager/text/list
 myapp/settings.py
 php_info.php
 proc/self/environ
@@ -538,10 +540,8 @@ api/v1/.env
 config.inc.php.bak
 config.php~
 graphql
-health
 local.py
 logon/LogonPoint/tmindex.html
-manager/text/list
 sonicui/7/sslvpn-portal/
 vpn/index.html
 wsman
