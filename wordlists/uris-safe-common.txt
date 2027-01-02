@@ -279,9 +279,9 @@ owa/auth/logon.aspx
 sdk
 wp-config.php.save
 actuator/env
+actuator/health
 api.ipinfo.io:443
 .env.default
-actuator/health
 config/database.php
 icanhazip.com:443
 configuration.php
@@ -330,6 +330,7 @@ sra__BA195980-CD49-458b-9E23-C84EE0ADCD75_/
 .env.1
 .env.ci
 .env.test.local
+autodiscover/autodiscover.json_@zdi/Powershell
 backup.zip
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -340,7 +341,6 @@ wp-config.bak
 .env.preprod
 .ssh/id_ed25519
 GponForm/diag_Form_images/
-autodiscover/autodiscover.json_@zdi/Powershell
 backup.tar.gz
 config.py
 containers/json

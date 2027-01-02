@@ -147,8 +147,8 @@ logon.html
 .env.development.local
 admin
 api
-.env.live
 health
+.env.live
 .env~
 id_rsa
 .env.uat
@@ -235,8 +235,8 @@ config.yaml
 register
 sra_{BA195980-CD49-458b-9E23-C84EE0ADCD75}
 wp-config.bak
-local_settings.py
 autodiscover.json
+local_settings.py
 composer.json
 microsoft.exchange.ediscovery.exporttool.application
 terraform.tfstate.backup

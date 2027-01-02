@@ -277,9 +277,9 @@ owa/auth/logon.aspx
 wp-config.php.save
 actuator/env
 sdk
+actuator/health
 api.ipinfo.io:443
 .env.default
-actuator/health
 config/database.php
 icanhazip.com:443
 Jenkinsfile
@@ -333,6 +333,7 @@ wp-config.bak
 .env.ci
 .env.test.local
 .ssh/id_ed25519
+autodiscover/autodiscover.json
 backup.tar.gz
 build/.env
 cgi-bin/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/bin/sh
@@ -341,7 +342,6 @@ local_settings.py
 vendor/phpunit/phpunit/Util/PHP/eval-stdin.php
 .env.config
 .env.preprod
-autodiscover/autodiscover.json
 config.py
 ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application
 lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
