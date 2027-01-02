@@ -172,8 +172,8 @@ config.php.bak
 geoserver
 shared
 site.zip
-.kube
 version
+.kube
 .env.json
 secrets.env
 service
@@ -324,13 +324,13 @@ autodiscover
 conf
 css
 modules
+@vite
 Dr0v
 chunks
 database.php
 $(pwd)
 .env.template
 .htpasswd
-@vite
 php
 sftp.json
 sites
@@ -360,6 +360,7 @@ configuration.php
 doc
 kyc
 wp-config.php.save
+index
 resources
 sitecore
 .env.1
@@ -367,7 +368,6 @@ sitecore
 .env_sample
 api.ipinfo.io:443
 cloud
-index
 json
 bdd
 dist

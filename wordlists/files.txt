@@ -77,8 +77,8 @@ site.zip
 secrets.env
 db.sql
 entries
-package-lock.json
 version
+package-lock.json
 web.config
 yarn.lock
 aws.yml
@@ -187,11 +187,11 @@ configuration.php
 sdk
 wp-config.php.save
 RDWeb
+index
 .env.1
 .env.default
 .env_sample
 api.ipinfo.io:443
-index
 icanhazip.com:443
 Jenkinsfile
 phpinfo%2ephp

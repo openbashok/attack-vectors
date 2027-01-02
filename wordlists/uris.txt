@@ -292,12 +292,12 @@ vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.swp
 aab9
 .env.sample
+.git/index
 cgi-bin/home.tcl
 sitecore/login
 weblogin.cgi
 ws
 .docker/config.json
-.git/index
 .htaccess
 config/secrets.yml
 wp-config.php~
@@ -305,12 +305,12 @@ wp-config.php~
 HNAP1
 RDWeb
 docker/.env
+@vite/client
 config/master.key
 doc/index.html
 evox/about
 .docker/.env
 .vscode/sftp.json
-@vite/client
 files/
 .env.dev.local
 server-status
@@ -341,6 +341,7 @@ wp-config.bak
 .env.preprod
 .ssh/id_ed25519
 GponForm/diag_Form?images/
+api/v1/version
 backup.tar.gz
 config.py
 containers/json
@@ -349,7 +350,6 @@ lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 local_settings.py
 pub/
 .env.docker
-api/v1/version
 app/.git/config
 manager/html
 sftp-config.json
@@ -12190,6 +12190,7 @@ invoice_links/env.env
 invoices/setup.env
 ionic/.env.capacitor
 iov93vih6jrhgq
+iplocate.io:443
 ipp
 irln9wanigpvh9
 istio/.env.mesh
