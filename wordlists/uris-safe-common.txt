@@ -60,11 +60,11 @@ settings.py
 backup.sql
 dump.sql
 storage/.env
+config.php.bak
 database.yml
 storage/logs/laravel.log
 .env.orig
 client/.env
-config.php.bak
 login
 prod/.env
 .kube/config
@@ -72,6 +72,7 @@ prod/.env
 dev/.env
 package-lock.json
 site.zip
+web.config
 _
 application.properties
 old/.env
@@ -80,7 +81,6 @@ yarn.lock
 .svn/entries
 api/.git/config
 htdocs/.env
-web.config
 crm/.env
 db.sql
 package.json
@@ -273,13 +273,13 @@ login.jsp
 .ssh/id_rsa
 favicon.ico/
 .env.template
-.env.staging.local
 config/database.yml
+.env.staging.local
 owa/auth/logon.aspx
+actuator/health
 sdk
 wp-config.php.save
 actuator/env
-actuator/health
 api.ipinfo.io:443
 .env.default
 config/database.php
@@ -451,6 +451,7 @@ web/.env.local
 .env_old
 .ftpconfig
 .s3cfg
+config/application.yml
 shared/.env
 .env_1
 backup/.git/config
@@ -466,7 +467,6 @@ v2/_catalog
 .env.new
 .well-known/pki-validation/update
 assets../.git/config
-config/application.yml
 docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 druid/index.html
@@ -573,6 +573,7 @@ v1/models
 wp-config.php.swp
 .pypirc
 .ssh/config
+appsettings.Production.json
 audio/.env
 auth.json
 credentials.yml
@@ -602,7 +603,6 @@ actuator/heapdump
 api
 api/settings
 app/etc/env.php
-appsettings.Production.json
 env.js
 infophp.php
 livewire/update
@@ -1324,6 +1324,7 @@ config/database.json
 config/env.js
 config/production.json
 config/runtime-env.js
+config/secrets.json
 console/.env
 credentials/config.json
 css/.env
@@ -1686,6 +1687,7 @@ config/config.env
 config/credentials/production.key
 config/dev.secret.exs
 config/env
+config/parameters.yml
 config/prod.secret.exs
 config/storage.yml
 connectionstrings.config
@@ -2194,7 +2196,6 @@ config/mail.json
 config/openai.json
 config/production.yml
 config/secrets.js
-config/secrets.json
 config/secrets/aws.json
 config/sendgrid.json
 config/settings.yml

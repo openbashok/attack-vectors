@@ -42,8 +42,8 @@ config.js
 .env.backup
 admin/.env
 docker-compose.yaml
-sitemap.xml
 secrets.json
+sitemap.xml
 www/.env
 test.php
 core/.env
@@ -60,18 +60,19 @@ application.yml
 settings.py
 backup.sql
 dump.sql
+config.php.bak
 login
 storage/.env
 storage/logs/laravel.log
 .env.orig
 client/.env
 database.yml
-config.php.bak
 prod/.env
 .kube/config
 dev/.env
 .env.json
 site.zip
+web.config
 application.properties
 package-lock.json
 terraform.tfstate
@@ -79,7 +80,6 @@ terraform.tfstate
 .svn/entries
 crm/.env
 old/.env
-web.config
 yarn.lock
 api/.git/config
 db.sql
@@ -270,14 +270,14 @@ cgi-bin/login.cgi
 login.jsp
 .env.live
 .env.template
+config/database.yml
 favicon.ico/
 .env.staging.local
-config/database.yml
 owa/auth/logon.aspx
 wp-config.php.save
 actuator/env
-sdk
 actuator/health
+sdk
 api.ipinfo.io:443
 .env.default
 config/database.php
@@ -440,6 +440,7 @@ swagger.json
 .env.yaml
 .s3cfg
 .yarnrc
+config/application.yml
 rdweb
 redirect.php
 server/.env.local
@@ -450,7 +451,6 @@ web/.env.local
 shared/.env
 backup/.git/config
 compose/.env
-config/application.yml
 config/aws.json
 ecosystem.config.js
 laravel/.env.example
@@ -566,6 +566,7 @@ wp-config.php.swp
 .ssh/config
 RDWeb/Pages
 abc7
+appsettings.Production.json
 cgi-bin/.env
 credentials.yml
 logon/LogonPoint/index.html
@@ -589,7 +590,6 @@ wp-config.php.txt
 .github/workflows/ci.yml
 _profiler
 actuator/heapdump
-appsettings.Production.json
 human.aspx
 setup.cgi
 showLogin.cc
@@ -1333,6 +1333,7 @@ config/credentials.yml
 config/env.js
 config/openai.json
 config/runtime-env.js
+config/secrets.json
 config/storage.yml
 connectionstrings.config
 console/.env
@@ -1698,6 +1699,7 @@ config/config.env
 config/credentials/production.key
 config/dev.secret.exs
 config/env
+config/parameters.yml
 config/prod.secret.exs
 config/vertex.json
 control/.env
@@ -2216,7 +2218,6 @@ config/local.yml
 config/mail.json
 config/production.yml
 config/secrets.js
-config/secrets.json
 config/secrets/aws.json
 config/sendgrid.json
 config/settings.json
@@ -5593,7 +5594,6 @@ config/packages/prod/parameters.yaml
 config/packages/security.yaml
 config/packages/sendgrid%2eyaml
 config/parameters%2eyml
-config/parameters.yml
 config/payment_processor.env
 config/plugins.js
 config/private.env

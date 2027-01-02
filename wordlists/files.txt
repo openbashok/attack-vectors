@@ -47,13 +47,13 @@ env
 .env.backup
 config.js
 sendgrid.env
-docker-compose.yml
 database.yml
+docker-compose.yml
 wp-config.php
 secrets.yml
 .gitlab-ci.yml
-credentials.json
 application.yml
+credentials.json
 database.sql
 secrets.json
 settings.json
@@ -69,8 +69,8 @@ debug.log
 .env.testing
 backup.sql
 .env.orig
-application.properties
 parameters.yml
+application.properties
 config.php.bak
 site.zip
 .env.json
@@ -78,8 +78,8 @@ secrets.env
 db.sql
 entries
 version
-package-lock.json
 web.config
+package-lock.json
 yarn.lock
 aws.yml
 package.json
@@ -145,8 +145,8 @@ login.jsp
 aab8
 logon.html
 .env.development.local
-api
 health
+api
 admin
 .env.live
 .env~
@@ -394,6 +394,7 @@ master
 wp-config.php.swp
 .pypirc
 abc7
+appsettings.Production.json
 errors.log
 favicon.png
 index.jsp
@@ -413,7 +414,6 @@ wp-json
 .env.conf
 app.db
 application_default_credentials.json
-appsettings.Production.json
 ci.yml
 database.db
 env%2ejs
