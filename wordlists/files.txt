@@ -189,11 +189,11 @@ wp-config.php.save
 RDWeb
 .env.1
 .env.default
+api.ipinfo.io:443
 index
 .env_sample
-api.ipinfo.io:443
-Jenkinsfile
 icanhazip.com:443
+Jenkinsfile
 phpinfo%2ephp
 welcome.cgi
 ws
@@ -250,8 +250,8 @@ terraform.tfvars
 www.zip
 .netrc
 Pages
-.%65%6e%76
 authLogin.cgi
+.%65%6e%76
 cloud
 composer.lock
 config%2ejs
@@ -291,6 +291,7 @@ cores
 login.esp
 rdweb
 settings
+x.js
 .env.docker.dev
 .env_old
 .yarnrc
@@ -298,7 +299,6 @@ Login
 db.php
 main.js
 redirect.php
-x.js
 .env.new
 .environment
 .ftpconfig

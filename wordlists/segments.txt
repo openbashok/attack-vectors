@@ -106,8 +106,8 @@ info.php
 settings.py
 tests
 data
-.env.backup
 owa
+.env.backup
 lib
 prod
 config.js
@@ -363,16 +363,16 @@ doc
 resources
 .env.1
 .env.default
+api.ipinfo.io:443
 cloud
 index
 json
 .env_sample
-api.ipinfo.io:443
 bdd
 dist
+icanhazip.com:443
 sitecore
 Jenkinsfile
-icanhazip.com:443
 phpinfo%2ephp
 refs
 secure
@@ -489,6 +489,7 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15713.0_none_ed855a5f1b45acc8
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15806.0_none_ef6ed2fb18694515
 .netrc
 __tests__
+authLogin.cgi
 ec
 framework
 include
@@ -501,7 +502,6 @@ x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.9696.16561_none_22a60268a7161780
 7
 @id
 LICENSE
-authLogin.cgi
 composer.lock
 config%2ejs
 global-protect
@@ -552,6 +552,7 @@ environment
 login.esp
 main.js
 website
+x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15840.3_none_ef68d661186ea5c4
 .env.docker.dev
 .env_old
@@ -561,7 +562,6 @@ node_modules
 redirect
 redirect.php
 session
-x.js
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15912.0_none_f151494915932ca3
 x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b
 .env.new

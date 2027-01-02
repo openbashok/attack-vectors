@@ -277,13 +277,13 @@ owa/auth/logon.aspx
 wp-config.php.save
 actuator/env
 sdk
+api.ipinfo.io:443
 .env.default
 actuator/health
-api.ipinfo.io:443
 config/database.php
+icanhazip.com:443
 Jenkinsfile
 configuration.php
-icanhazip.com:443
 .env.swp
 .env_sample
 phpmyadmin/
@@ -356,6 +356,7 @@ www.zip
 .circleci/config.yml
 .env.secret
 .netrc
+cgi-bin/authLogin.cgi
 composer.json
 database/.env
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -366,7 +367,6 @@ www/.git/config
 yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
-cgi-bin/authLogin.cgi
 composer.lock
 config.yaml
 secrets.py
@@ -430,6 +430,7 @@ boaform/admin/formLogin
 configuration/.env
 docker-compose/.env
 instance/config.py
+owa/auth/x.js
 public/.git/config
 shell
 solr/admin/cores
@@ -439,7 +440,6 @@ swagger.json
 .env.yaml
 .s3cfg
 .yarnrc
-owa/auth/x.js
 rdweb
 redirect.php
 server/.env.local

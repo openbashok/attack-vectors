@@ -279,12 +279,12 @@ owa/auth/logon.aspx
 sdk
 wp-config.php.save
 actuator/env
+api.ipinfo.io:443
 .env.default
 actuator/health
-api.ipinfo.io:443
 config/database.php
-configuration.php
 icanhazip.com:443
+configuration.php
 Jenkinsfile
 phpmyadmin/
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -354,6 +354,7 @@ pub/
 sftp-config.json
 terraform.tfstate.backup
 app/.env.production
+cgi-bin/authLogin.cgi
 composer.json
 database/.env
 laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -368,7 +369,6 @@ zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.secret
 .netrc
 cgi-bin/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/%%32%65%%32%65/bin/sh
-cgi-bin/authLogin.cgi
 composer.lock
 index.php?%25ADd+allow_url_include%3D1+%25ADd+auto_prepend_file%3Dphp://input
 secrets.py
@@ -436,13 +436,13 @@ configuration/.env
 docker-compose.prod.yml
 docker-compose/.env
 instance/config.py
+owa/auth/x.js
 public/.git/config
 solr/admin/cores?action=STATUS&wt=json
 solr/admin/info/system
 .env.tmp
 .env.yaml
 .yarnrc
-owa/auth/x.js
 rdweb
 server/.env.local
 swagger.json
