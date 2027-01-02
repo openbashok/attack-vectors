@@ -315,9 +315,9 @@ files/
 server-status
 .git/logs/HEAD
 .travis.yml
+@vite/client
 config/config.php
 settings.php
-@vite/client
 config/app.php
 web/
 wp-config.php.orig
@@ -430,6 +430,7 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
+api/v1/version
 config/credentials.yml.enc
 configuration/.env
 docker-compose.prod.yml
@@ -439,7 +440,6 @@ public/.git/config
 .env.tmp
 .env.yaml
 .yarnrc
-api/v1/version
 owa/auth/x.js
 rdweb
 server/.env.local

@@ -92,9 +92,9 @@ secrets.yml
 settings/.env
 sse
 .env.php
+Bin/ScreenConnect.ClientSetup.msi
 application/.env
 backup/.env
-Bin/ScreenConnect.ClientSetup.msi
 config.env
 debug.log
 sendgrid.env
@@ -313,10 +313,10 @@ evox/about
 .git/logs/HEAD
 .travis.yml
 files/
+@vite/client
 config/config.php
 settings.php
 wp-config.php.orig
-@vite/client
 config/app.php
 web/
 .env.uat
@@ -425,6 +425,7 @@ ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
 ___proxy_subdomain_whm/login/
+api/v1/version
 boaform/admin/formLogin
 configuration/.env
 docker-compose/.env
@@ -436,7 +437,6 @@ swagger.json
 .env.yaml
 .s3cfg
 .yarnrc
-api/v1/version
 owa/auth/x.js
 rdweb
 redirect.php
