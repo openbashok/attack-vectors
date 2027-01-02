@@ -49,8 +49,8 @@ aws
 dev
 .env.staging
 auth
-.env.example
 cgi-bin
+.env.example
 www
 home
 .env.dev
@@ -178,13 +178,13 @@ secrets.env
 service
 db.sql
 entries
+version
 cache
 package-lock.json
 web.config
 yarn.lock
 aws.yml
 download
-version
 workflows
 back
 compose
@@ -287,8 +287,8 @@ logon.html
 .env.development.local
 Pages
 .env.live
-.env~
 phpmyadmin
+.env~
 scripts
 .config
 build
@@ -333,10 +333,10 @@ $(pwd)
 php
 sftp.json
 .git-credentials
+@vite
 etc
 secrets
 sites
-@vite
 .env.preprod
 api:80
 panel
@@ -361,13 +361,13 @@ kyc
 wp-config.php.save
 doc
 resources
+sitecore
 .env.1
 .env.default
 api.ipinfo.io:443
 cloud
 index
 json
-sitecore
 .env_sample
 bdd
 dist
@@ -384,6 +384,7 @@ citrix
 microsoft-server-activesync
 public_html
 storeweb
+weblogin.cgi
 wsuscontent
 Login
 LogonPoint
@@ -394,9 +395,9 @@ register
 routes
 task
 wc.db
-weblogin.cgi
 wp-login.php
 drupal
+home.tcl
 master
 wp-config.php~
 %00.env
@@ -404,7 +405,6 @@ wp-config.php~
 .htaccess
 config.inc.php
 development
-home.tcl
 server-status
 .cache
 .travis.yml
@@ -412,10 +412,10 @@ containers
 master.key
 mysql
 evox
+pub
 workspace
 current
 id_ed25519
-pub
 wp
 .EnV
 .env.ci
@@ -451,6 +451,7 @@ webpages
 .s3cfg
 authorized_keys
 config.yaml
+downloads
 environments
 graphql
 heads
@@ -460,7 +461,6 @@ wp-config.bak
 yii
 autodiscover.json
 django
-downloads
 local_settings.py
 models
 shell
