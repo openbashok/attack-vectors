@@ -83,8 +83,8 @@ web.config
 yarn.lock
 aws.yml
 package.json
-login.html
 sse
+login.html
 ScreenConnect.ClientSetup.msi
 auth.json
 open
@@ -590,6 +590,7 @@ fgt_lang
 ftp-sync.json
 gradle.properties
 leafmailer2.8
+llms.txt
 local.settings.json
 manifest.json
 mftp
@@ -634,7 +635,6 @@ graphiql
 hgrc
 index%2ejs
 install.php
-llms.txt
 mainfunction.cgi
 out.php
 pods

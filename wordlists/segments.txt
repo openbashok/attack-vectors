@@ -65,8 +65,8 @@ get
 ip.cypher.rest:443
 bin
 secrets.yaml
-server
 security.txt
+server
 .%2e
 wp-content
 .env.prod
@@ -148,8 +148,8 @@ secrets.json
 settings.json
 administrator
 docker-compose.yaml
-new
 sitemap.xml
+new
 dump.sql
 test.php
 node
@@ -192,8 +192,8 @@ apis
 compose
 .claude
 .github
-login.html
 sse
+login.html
 store
 v3
 wp-admin
@@ -1113,6 +1113,7 @@ kcfinder
 kylin
 lab
 leafmailer2.8
+llms.txt
 local.settings.json
 magento
 manifest.json
@@ -1189,7 +1190,6 @@ install.php
 jolokia
 language
 lcomernbootcamp
-llms.txt
 member
 mobile
 model
