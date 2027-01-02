@@ -68,8 +68,8 @@ config.php.bak
 prod/.env
 .kube/config
 .env.json
-dev/.env
 login
+dev/.env
 package-lock.json
 site.zip
 _
@@ -257,8 +257,8 @@ api/
 .env_
 index.html
 .env.development.local
-wp-config.php.old
 openapi.json
+wp-config.php.old
 login.htm
 manage/account/login
 admin/index.html
@@ -285,8 +285,8 @@ actuator/health
 config/database.php
 icanhazip.com:443
 configuration.php
-Jenkinsfile
 phpmyadmin/
+Jenkinsfile
 vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.swp
 .env_sample
@@ -296,14 +296,14 @@ ws
 .env.sample
 .git/index
 .htaccess
+cgi-bin/home.tcl
 config/secrets.yml
+sitecore/login
+weblogin.cgi
 wp-config.php_
 .svn/wc.db
 HNAP1
 RDWeb
-cgi-bin/home.tcl
-sitecore/login
-weblogin.cgi
 config/master.key
 docker/.env
 evox/about
@@ -311,11 +311,11 @@ evox/about
 doc/index.html
 .docker/.env
 .env.dev.local
+@vite/client
 files/
 server-status
 .git/logs/HEAD
 .travis.yml
-@vite/client
 config/config.php
 settings.php
 config/app.php
@@ -397,6 +397,7 @@ vendor/phpunit/src/Util/PHP/eval-stdin.php
 V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 admin
 admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
+api/v1/version
 api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
@@ -430,7 +431,6 @@ ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php
 .env.sandbox
-api/v1/version
 config/credentials.yml.enc
 configuration/.env
 docker-compose.prod.yml
@@ -460,6 +460,7 @@ shared/.env
 src/.env.local
 src/.git/config
 static../.git/config
+v2/_catalog
 .dockerenv
 .env.new
 .env_1
@@ -470,7 +471,6 @@ docker/compose/withMongo/.env
 docker/compose/withPostgres/.env
 druid/index.html
 media../.git/config
-v2/_catalog
 wp-config.old
 .env.bak_
 .env.old_
@@ -541,6 +541,7 @@ graphql
 health
 local.py
 logon/LogonPoint/tmindex.html
+manager/text/list
 sonicui/7/sslvpn-portal/
 vpn/index.html
 wsman
@@ -554,7 +555,6 @@ backups/.env
 config.php.old
 config.yml
 i.php
-manager/text/list
 static/admin/javascript/hetong.js
 xmlrpc.php
 .github/workflows/deploy.yml
@@ -629,6 +629,7 @@ index.htm
 nginx/.env
 sites/default/settings.php
 sslvpn_logon.shtml
+wiki
 wp-config.txt
 wp-content/uploads/
 www.cloudflare.com:443
@@ -647,7 +648,6 @@ env/.env
 gcp-credentials.json
 portal/
 releases/.env
-wiki
 .env.production.backup
 .env.qa
 .env_production
